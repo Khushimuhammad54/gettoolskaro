@@ -3,6 +3,7 @@ import Script from 'next/script';
 const SIDEBAR = [
   '<aside class="sidebar">',
   '<a class="sb-brand" href="/"><img class="logo-img" src="/logo.png" alt="ToolKaro logo"><span class="sb-brand-t"><b>Tool<span>Karo</span></b><small>Everything you need. One place.</small></span></a>',
+  '<a class="sb-search" href="/dashboard/">⌕&nbsp; Search tools...</a>' +
   '<a class="sb-item active" href="/"><span class="sb-ic">🏠</span>All Tools</a>',
   '<a class="sb-item" href="/dashboard/"><span class="sb-ic">⭐</span>Dashboard & Favourites</a>',
   '<div class="sb-head">Categories</div>',
@@ -29,7 +30,7 @@ const HEADER = [
   '<nav class="main">',
   '<a href="/">Home</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/contact/">Contact</a>',
   '</nav>',
-  '<button id="tk-theme" type="button" aria-label="Toggle dark mode">🌙</button>',
+  '<button id="tk-theme" type="button" aria-label="Toggle dark mode">🌙</button><a class="top-cta" href="/dashboard/">All Tools</a>',
   '</div></header>',
   '<div class="tk-backdrop"></div>'
 ].join('\n');
