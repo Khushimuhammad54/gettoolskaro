@@ -1,10 +1,10 @@
 /* ToolKaro service worker — makes the PWA installable and usable offline.
-   Version: toolkaro-v1. Bump CACHE_NAME when the shell files change. */
-const CACHE_NAME = 'toolkaro-v1';
+   Version: toolkaro-v2. Code files (JS/CSS/pages) are network-first so fixes
+   reach visitors immediately; only images are cache-first. */
+const CACHE_NAME = 'toolkaro-v2';
 const PRECACHE = [
   '/',
-  '/index.html',
-  '/dashboard.html',
+  '/dashboard/',
   '/style.css',
   '/tools.js',
   '/logo.png',
@@ -30,28 +30,25 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET' || !req.url.startsWith(self.location.origin)) return;
-  // Pages: try the network first so content stays fresh, fall back to cache offline.
-  if (req.mode === 'navigate') {
+  const isImage = /\.(png|jpg|jpeg|gif|svg|webp|ico)$/i.test(new URL(req.url).pathname);
+  if (isImage) {
+    // Images: cache first (they rarely change), refresh in background.
     event.respondWith(
-      fetch(req).then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
-        return res;
-      }).catch(() => caches.match(req).then((hit) => hit || caches.match('/index.html')))
+      caches.match(req).then((hit) => {
+        const net = fetch(req).then((res) => {
+          if (res && res.ok) { const copy = res.clone(); caches.open(CACHE_NAME).then((c) => c.put(req, copy)); }
+          return res;
+        }).catch(() => hit);
+        return hit || net;
+      })
     );
     return;
   }
-  // Static assets: cache first, then network (and store the fresh copy).
+  // Pages, JS and CSS: network first so updates arrive immediately; cache is the offline fallback.
   event.respondWith(
-    caches.match(req).then((hit) => {
-      if (hit) return hit;
-      return fetch(req).then((res) => {
-        if (res && res.ok) {
-          const copy = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
-        }
-        return res;
-      });
-    })
+    fetch(req).then((res) => {
+      if (res && res.ok) { const copy = res.clone(); caches.open(CACHE_NAME).then((c) => c.put(req, copy)); }
+      return res;
+    }).catch(() => caches.match(req).then((hit) => hit || (req.mode === 'navigate' ? caches.match('/') : undefined)))
   );
 });
