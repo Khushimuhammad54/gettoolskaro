@@ -75,6 +75,7 @@ def extract(page_html):
     canon = re.search(r'<link rel="canonical" href="([^"]*)"', head)
     ogs = re.findall(r'<meta property="(og:[^"]*)" content="([^"]*)"', head)
     jsonlds = re.findall(r'<script type="application/ld\+json">(.*?)</script>', head, re.S)
+    styles = re.findall(r"<style[^>]*>(.*?)</style>", head, re.S)
     # body: split header / main / footer
     hdr = re.search(r"(<header class=\"site\">.*?</header>)", body, re.S)
     ftr = re.search(r"(<footer class=\"site\">.*?</footer>)", body, re.S)
@@ -109,7 +110,7 @@ def extract(page_html):
         "jsonlds": [clean_url(j) for j in jsonlds],
         "header": hdr.group(1) if hdr else "",
         "footer": ftr.group(1) if ftr else "",
-        "main": main.strip(), "scripts": scripts, "body_class": cls,
+        "main": main.strip(), "scripts": scripts, "body_class": cls, "styles": styles,
     }
 
 def js_str(s):
@@ -126,6 +127,8 @@ def gen_page(data, section, out_path):
         head_bits.append('<meta property="%s" content=%s />' % (k, "{" + js_str(v) + "}"))
     for j in data["jsonlds"]:
         head_bits.append('<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: %s }} />' % js_str(j.strip()))
+    for st in data.get("styles", []):
+        head_bits.append('<style dangerouslySetInnerHTML={{ __html: %s }} />' % js_str(st.strip()))
     code = """import Head from 'next/head';
 import { useEffect } from 'react';
 
@@ -158,7 +161,7 @@ export default function Page() {
     </>
   );
 }
-""" % (js_str(main), js_str(json.dumps(data["scripts"], ensure_ascii=False)), js_str(data["body_class"]), "\n        ".join(head_bits))
+""" % (js_str(main), json.dumps(data["scripts"], ensure_ascii=False), js_str(data["body_class"]), "\n        ".join(head_bits))
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(code, encoding="utf-8")
 

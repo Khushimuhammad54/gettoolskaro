@@ -240,8 +240,10 @@ document.addEventListener('click',e=>{
 if($('dash-grid')){
   const cards=[...document.querySelectorAll('.tool-card')];
   let favs=[]; try{favs=JSON.parse(localStorage.getItem('tk_favs')||'[]')}catch(err){}
-  const paintStars=()=>{document.querySelectorAll('.star').forEach(b=>{const on=favs.includes(b.dataset.fav);b.classList.toggle('on',on);b.textContent=on?'★':'☆'})};
-  document.querySelectorAll('.star').forEach(b=>{b.onclick=()=>{const h=b.dataset.fav;favs=favs.includes(h)?favs.filter(x=>x!==h):[...favs,h];try{localStorage.setItem('tk_favs',JSON.stringify(favs))}catch(err){}paintStars();apply()}});
+  favs=favs.map(h=>{const m=/^tools\/([a-z0-9-]+)\.html$/.exec(h||'');return m?'/tools/'+m[1]+'/':h});
+  const keyOf=b=>{const c=b.closest('.tool-card');const a=c?c.querySelector('a'):null;return a?a.getAttribute('href'):(b.dataset.fav||'')};
+  const paintStars=()=>{document.querySelectorAll('.star').forEach(b=>{const on=favs.includes(keyOf(b));b.classList.toggle('on',on);b.textContent=on?'★':'☆'})};
+  document.querySelectorAll('.star').forEach(b=>{b.onclick=()=>{const h=keyOf(b);favs=favs.includes(h)?favs.filter(x=>x!==h):[...favs,h];try{localStorage.setItem('tk_favs',JSON.stringify(favs))}catch(err){}paintStars();apply()}});
   paintStars();
   let cat='all';
   const apply=()=>{
@@ -250,7 +252,7 @@ if($('dash-grid')){
     cards.forEach(c=>{
       const href=c.querySelector('a').getAttribute('href');
       const okCat=cat==='all'||c.dataset.cat===cat||(cat==='fav'&&favs.includes(href));
-      const okQ=!q||c.dataset.name.includes(q)||c.querySelector('h3').textContent.toLowerCase().includes(q);
+      const okQ=!q||(c.dataset.name+' '+c.querySelector('h3').textContent.toLowerCase()).split(/[^a-z0-9]+/).some(w=>w&&w.startsWith(q));
       const showIt=okCat&&okQ; c.style.display=showIt?'':'none'; if(showIt)visible++;
     });
     $('dash-empty').style.display=visible?'none':'block';
