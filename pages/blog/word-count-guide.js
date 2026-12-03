@@ -1,0 +1,41 @@
+import Head from 'next/head';
+import { useEffect } from 'react';
+
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/blog/\">Home</a> › <a href=\"/blog/\">Blog</a> › Word Counts</div>\n<article class=\"post\">\n<h1>How Long Should It Be? A Simple Guide to Word Counts</h1>\n<p>Almost every piece of writing has a length that works — and lengths that fail. Too short looks thin; too long loses the reader. Here are the ranges that experienced writers aim for, and how to check your own text as you write.</p>\n<h2>Essays and Assignments</h2>\n<p>School essays typically run 300–1,000 words depending on level; university assignments often specify 1,500–3,000. When a limit is given, markers usually accept within 10% either way — but being 40% under signals an undeveloped answer. Structure helps: a 1,000-word essay is roughly a 100-word introduction, three 250-word body sections and a 150-word conclusion.</p>\n<h2>Blog Posts and SEO Articles</h2>\n<p>For search traffic, depth wins: guides and tutorials that fully answer a question commonly run 1,200–2,500 words, while short news or update posts work at 400–800. Length alone does not rank — covering the topic completely does. Keep your main keyword natural (about 1–2% density) and check both numbers with a <a href=\"/tools/word-counter/\">word counter</a> before publishing.</p>\n<h2>Speeches and Presentations</h2>\n<p>People speak at roughly 130–150 words per minute. So a 5-minute speech is about 650–750 words, and a 10-minute talk is 1,300–1,500. Always rehearse with a timer: written text that “feels” like five minutes often runs eight.</p>\n<h2>Cover Letters and Social Posts</h2>\n<p>A cover letter should fit one page: 250–400 words. Social platforms reward brevity — most high-performing posts are under 60 words, and character limits (shown live in the word counter) keep you honest. Headlines and titles convert best in Title Case, which the <a href=\"/tools/case-converter/\">Case Converter</a> applies in one click.</p>\n<h2>The Working Habit</h2>\n<p>Draft freely first, then measure and trim. Cutting 15% almost always makes writing sharper. The ToolKaro <a href=\"/tools/word-counter/\">Word Counter</a> shows words, characters, sentences and reading time as you type, so length never surprises you at the end.</p>\n<div class=\"cta\"><b>Try it now:</b> <a href=\"/tools/word-counter/\">Open the free Word Counter →</a></div>\n</article>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/word-counter/\">Word Counter</a><a href=\"/tools/case-converter/\">Case Converter</a><a href=\"/tools/password-generator/\">Password Generator</a>\n</div></section>\n</div>";
+const SCRIPTS = "[]";
+const BODY_CLASS = "";
+
+export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
+  return (
+    <>
+      <Head>
+        <title>How Long Should It Be? A Simple Guide to Word Counts | ToolKaro Blog</title>
+        <meta name="description" content={"Ideal word counts for essays, blog posts, speeches, cover letters and social media posts — plus how reading time and keyword density affect your writing. Free word counter included."} />
+        <meta name="keywords" content={"word count guide, how long should a blog post be, essay word count, speech length words, ideal word count"} />
+        <meta name="robots" content={"index, follow"} />
+        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/blog/word-count-guide/"} />
+        <meta property="og:type" content={"article"} />
+        <meta property="og:title" content={"How Long Should It Be? A Simple Guide to Word Counts"} />
+        <meta property="og:description" content={"Target lengths for essays, blogs, speeches and posts — and how to hit them without padding."} />
+        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/blog/word-count-guide/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How Long Should It Be? A Simple Guide to Word Counts\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://teal-puffpuff-d8ef0b.netlify.app/blog/word-count-guide.html\"}" }} />
+      </Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+    </>
+  );
+}

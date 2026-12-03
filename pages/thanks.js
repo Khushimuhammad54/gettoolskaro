@@ -1,0 +1,34 @@
+import Head from 'next/head';
+import { useEffect } from 'react';
+
+const BODY = "<div class=\"wrap\">\n<h1 class=\"page\" style=\"margin-top:34px\">Thank You — Message Sent ✅</h1>\n<p class=\"lede\">Your message is on its way to the ToolKaro team. We usually reply within two working days. Meanwhile, feel free to keep using the tools:</p>\n<p><a class=\"btn\" href=\"/dashboard/\" style=\"display:inline-block;color:#fff\">Open the Tools Dashboard</a></p>\n</div>";
+const SCRIPTS = "[]";
+const BODY_CLASS = "";
+
+export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
+  return (
+    <>
+      <Head>
+        <title>Message Sent — Thank You | ToolKaro</title>
+        <meta name="description" content={"Thank you — your message has been sent to the ToolKaro team."} />
+        <meta name="robots" content={"noindex, follow"} />
+      </Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+    </>
+  );
+}

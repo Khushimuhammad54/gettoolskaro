@@ -1,0 +1,42 @@
+import Head from 'next/head';
+import { useEffect } from 'react';
+
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/tools/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › Age Calculator</div>\n<h1 class=\"page\">Age Calculator</h1>\n<p class=\"lede\">Enter your date of birth to calculate your exact age in years, months and days — plus the total number of days and weeks you have lived.</p>\n<div class=\"toolbox\">\n<label for=\"age-dob\">Date of birth</label>\n<input type=\"date\" id=\"age-dob\">\n<button class=\"btn\" id=\"age-btn\" type=\"button\">Calculate my age</button>\n<div class=\"result\" id=\"age-out\"></div>\n</div>\n<section class=\"block\">\n<h2>How to Use the Age Calculator</h2>\n<ol>\n<li>Select your date of birth in the date box.</li>\n<li>Click “Calculate my age”.</li>\n<li>See your exact age in years, months and days, plus your total days and weeks lived.</li>\n</ol>\n</section>\n<section class=\"block\">\n<h2>Why You Need Your Exact Age</h2>\n<p>“How old are you?” sounds simple, but official forms rarely want just the year. School admissions, competitive exams, government jobs, passports and insurance forms often ask for your age in years, months and days — sometimes on a fixed cut-off date. A small mistake can make an application invalid, which is why an exact age calculator is so useful.</p>\n<p>The tricky part is the calendar itself: months have different lengths and leap years add an extra day every four years. This calculator handles all of that automatically. For the manual method and worked examples, read our guide on <a href=\"/blog/how-to-calculate-your-exact-age/\">how to calculate your exact age</a>. Planning around a deadline instead? Try the <a href=\"/tools/days-calculator/\">Days Calculator</a> to count days between any two dates.</p>\n</section>\n<section class=\"block\">\n<h2>Frequently Asked Questions</h2>\n<div class=\"faq\"><h3>How is exact age calculated?</h3><p>Exact age is the time between your date of birth and today, expressed in full years, then the remaining full months, then the remaining days. This calculator does that arithmetic for you, including leap years.</p></div>\n<div class=\"faq\"><h3>Why do forms ask for age on a specific date?</h3><p>Schools, exams and jobs often need your age on a cut-off date (for example 31 December) rather than today. Count to that date the same way: full years, then months, then days from your birth date.</p></div>\n<div class=\"faq\"><h3>Is my date of birth stored anywhere?</h3><p>No. The calculation runs entirely in your browser on your device. Nothing is sent to a server.</p></div>\n</section>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/days-calculator/\">Days Calculator</a><a href=\"/tools/bmi-calculator/\">BMI Calculator</a><a href=\"/tools/percentage-calculator/\">Percentage Calculator</a><a href=\"/tools/unit-converter/\">Unit Converter</a>\n</div></section>\n</div>";
+const SCRIPTS = "[]";
+const BODY_CLASS = "";
+
+export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
+  return (
+    <>
+      <Head>
+        <title>Age Calculator — Calculate Your Exact Age in Years, Months & Days | ToolKaro</title>
+        <meta name="description" content={"Free age calculator. Enter your date of birth to find your exact age in years, months and days, plus total days and weeks lived. Instant and private."} />
+        <meta name="keywords" content={"age calculator, calculate age from date of birth, how old am I, exact age calculator, dob calculator, age in days"} />
+        <meta name="robots" content={"index, follow"} />
+        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/age-calculator/"} />
+        <meta property="og:type" content={"website"} />
+        <meta property="og:title" content={"Age Calculator — Your Exact Age in Years, Months & Days"} />
+        <meta property="og:description" content={"Enter your date of birth and get your exact age, total days lived and weeks lived — instantly."} />
+        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/age-calculator/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Age Calculator\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/age-calculator.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"How is exact age calculated?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Exact age is the time between your date of birth and today, expressed in full years, then the remaining full months, then the remaining days. This calculator does that arithmetic for you, including leap years.\"}},\n{\"@type\":\"Question\",\"name\":\"Why do forms ask for age on a specific date?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Schools, exams and jobs often need your age on a cut-off date (for example 31 December) rather than today. Count to that date the same way: full years, then months, then days from your birth date.\"}},\n{\"@type\":\"Question\",\"name\":\"Is my date of birth stored anywhere?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The calculation runs entirely in your browser on your device. Nothing is sent to a server.\"}}]}" }} />
+      </Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+    </>
+  );
+}

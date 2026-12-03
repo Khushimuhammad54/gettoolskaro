@@ -1,0 +1,42 @@
+import Head from 'next/head';
+import { useEffect } from 'react';
+
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/tools/\">Home</a> › <a href=\"/tools/dashboard/\">Tools</a> › Video Audio Extractor (MP4 to Audio)</div>\n<h1 class=\"page\">Video Audio Extractor</h1>\n<p class=\"lede\">Pull the complete audio track out of any video — a song from a clip, a voice note from a recording, a lecture from a screen capture.</p>\n<div class=\"toolbox\">\n<label for=\"vae-file\">Choose a video file</label>\n<input type=\"file\" id=\"vae-file\" accept=\"video/*,audio/*\">\n<button class=\"btn\" id=\"vae-btn\" type=\"button\">Extract Audio</button>\n<div class=\"result\" id=\"vae-out\"></div>\n</div>\n<section class=\"block\">\n<h2>How It Works</h2>\n<p>Choose a video from your device and press Extract Audio. ToolKaro decodes the sound track in your browser and saves it as a WAV file at full original quality. One honest note: browsers cannot create MP3 files directly, so the audio comes as WAV — the uncompressed master format that MP3s are made from, which any player or editor accepts. Your video is never uploaded.</p>\n</section>\n<section class=\"block\">\n<h2>Frequently Asked Questions</h2>\n<div class=\"faq\"><h3>What format is the extracted audio?</h3><p>WAV — the original, uncompressed quality of the video’s audio track. Browsers cannot encode MP3 files directly, so the audio is delivered as WAV, which is the same master quality MP3 files are made from and plays everywhere.</p></div>\n<div class=\"faq\"><h3>Which videos work best?</h3><p>MP4 videos with standard AAC audio — phone recordings, screen recordings and most downloaded clips. Very long videos can take a little while and use more memory.</p></div>\n<div class=\"faq\"><h3>Is my video uploaded?</h3><p>No. The audio is extracted on your own device; the video never leaves it.</p></div>\n</section>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/video-thumbnail/\">Video Thumbnail Grabber</a><a href=\"/tools/image-downloader/\">Image Downloader</a><a href=\"/tools/image-to-pdf/\">Image to PDF</a><a href=\"/tools/word-counter/\">Word Counter</a></div>\n</section>\n</div>";
+const SCRIPTS = "[]";
+const BODY_CLASS = "";
+
+export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
+  return (
+    <>
+      <Head>
+        <title>MP4 to MP3 Audio Extractor — Get the Audio from Any Video Free | ToolKaro</title>
+        <meta name="description" content={"Extract the audio from MP4 and other videos free online — the full sound track as a high-quality WAV file. Private, in your browser; no uploads, no sign-up."} />
+        <meta name="keywords" content={"mp4 to mp3, video to audio, extract audio from video, video audio extractor, mp4 to wav"} />
+        <meta name="robots" content={"index, follow"} />
+        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/video-audio-extractor/"} />
+        <meta property="og:type" content={"website"} />
+        <meta property="og:title" content={"MP4 to MP3 Audio Extractor — Get the Audio from Any Video Free | ToolKaro"} />
+        <meta property="og:description" content={"Extract the audio from MP4 and other videos free online — the full sound track as a high-quality WAV file. Private, in your browser; no uploads, no sign-up."} />
+        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/video-audio-extractor/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Video Audio Extractor\", \"url\": \"https://teal-puffpuff-d8ef0b.netlify.app/tools/video-audio-extractor.html\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Extract the audio from MP4 and other videos free online \\u2014 the full sound track as a high-quality WAV file. Private, in your browser; no uploads, no sign-up.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What format is the extracted audio?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"WAV \\u2014 the original, uncompressed quality of the video\\u2019s audio track. Browsers cannot encode MP3 files directly, so the audio is delivered as WAV, which is the same master quality MP3 files are made from and plays everywhere.\"}}, {\"@type\": \"Question\", \"name\": \"Which videos work best?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"MP4 videos with standard AAC audio \\u2014 phone recordings, screen recordings and most downloaded clips. Very long videos can take a little while and use more memory.\"}}, {\"@type\": \"Question\", \"name\": \"Is my video uploaded?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The audio is extracted on your own device; the video never leaves it.\"}}]}" }} />
+      </Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+    </>
+  );
+}

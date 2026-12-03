@@ -1,0 +1,35 @@
+import Head from 'next/head';
+import { useEffect } from 'react';
+
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › Privacy Policy</div>\n<h1 class=\"page\">Privacy Policy</h1>\n<section class=\"block\">\n<p><b>Last updated: 3 December 2026</b></p>\n<h2 style=\"margin-top:16px\">Your Content Stays on Your Device</h2>\n<p>All ToolKaro tools run entirely inside your web browser. Any text you type, dates you enter, images you select and passwords you generate are processed on your own device and are never transmitted to, or stored on, our servers. We cannot see your content.</p>\n<h2 style=\"margin-top:16px\">Online Tools</h2>\n<p>Three tools use public online services to fetch public data: the Currency Converter fetches published exchange rates, the Worldwide Dictionary fetches word definitions, and the Worldwide Translator sends the text you type to a free translation service (MyMemory) so it can be translated. Please do not enter private or sensitive text into the Translator. All other tools — including every file tool — work entirely on your device.</p>\n<h2 style=\"margin-top:16px\">Ratings and Comments</h2>\n<p>Each tool page lets visitors leave a star rating and a comment. If you post one, the name you enter and your comment are stored in our database (Supabase) and shown publicly on that tool's page, so please do not include private information in a comment. Ratings are stored without any name. To have a comment removed, contact us through the Contact page.</p>\n<h2 style=\"margin-top:16px\">Information We May Collect</h2>\n<p>Like most websites, our hosting provider may record standard server logs (such as pages visited, browser type and approximate location from IP address) for security and maintenance. If analytics or advertising services are added in future, they may use cookies to measure visits and show relevant ads; this policy will be updated to describe them before they are enabled.</p>\n<h2 style=\"margin-top:16px\">Cookies</h2>\n<p>The tools themselves set no cookies and store nothing about you. We use Google Analytics to count visitors and understand which countries they visit from and which tools they use; Google Analytics sets its own cookies and collects anonymous usage statistics (pages visited, approximate country-level location, device type). It never sees anything you type into the tools. You can block cookies in your browser settings at any time without affecting the tools.</p>\n<h2 style=\"margin-top:16px\">External Links</h2>\n<p>Our pages may link to other websites. We are not responsible for the privacy practices of external sites.</p>\n<h2 style=\"margin-top:16px\">Changes</h2>\n<p>We may update this policy from time to time. The current version will always be available on this page.</p>\n</section>\n</div>";
+const SCRIPTS = "[]";
+const BODY_CLASS = "";
+
+export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
+  return (
+    <>
+      <Head>
+        <title>Privacy Policy | ToolKaro</title>
+        <meta name="description" content={"ToolKaro privacy policy: all tools run in your browser. We do not collect, upload or store your text, images, dates or generated passwords."} />
+        <meta name="robots" content={"index, follow"} />
+        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/privacy-policy/"} />
+      </Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+    </>
+  );
+}

@@ -1,0 +1,42 @@
+import Head from 'next/head';
+import { useEffect } from 'react';
+
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/tools/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › Unzip Files Online</div>\n<h1 class=\"page\">Unzip Files Online</h1>\n<p class=\"lede\">Open a ZIP archive right in your browser: see every file inside it and download the ones you need — no software to install, nothing uploaded.</p>\n<div class=\"toolbox\">\n<label for=\"uz-file\">Choose a ZIP file</label>\n<input type=\"file\" id=\"uz-file\" accept=\".zip,application/zip\">\n<div class=\"result\" id=\"uz-out\"><div id=\"uz-list\"></div></div>\n</div>\n<section class=\"block\">\n<h2>How to Use the Unzip Files Online</h2>\n<ol>\n<li>Choose a .zip file from your device.</li>\n<li>The tool lists every file inside it, with sizes.</li>\n<li>Download any file individually — folders inside the ZIP are shown in the names.</li>\n</ol>\n</section>\n<section class=\"block\">\n<h2>About This Tool</h2>\n<p>ZIP files bundle many files into one download, but phones and shared computers often have no unzip software. This extractor opens the archive locally in your browser using the JSZip library — your files are never uploaded, which also makes it safe for private documents.</p>\n</section>\n<section class=\"block\">\n<h2>Frequently Asked Questions</h2>\n<div class=\"faq\"><h3>Is it safe to unzip private files here?</h3><p>Yes — the archive is opened on your own device; nothing is sent to a server. The file list and downloads all happen in your browser.</p></div>\n<div class=\"faq\"><h3>Which formats are supported?</h3><p>ZIP archives (.zip). Other formats like RAR and 7z need dedicated software and are not supported in the browser.</p></div>\n<div class=\"faq\"><h3>Is there a size limit?</h3><p>Only your device's memory. Most everyday ZIP files — documents, photos, small projects — work fine.</p></div>\n</section>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/files-to-zip/\">Files to ZIP</a><a href=\"/tools/merge-pdf/\">Merge PDF</a><a href=\"/tools/split-pdf/\">Split PDF</a><a href=\"/tools/image-to-text/\">Image to Text (OCR)</a>\n</div></section>\n</div>";
+const SCRIPTS = "[]";
+const BODY_CLASS = "";
+
+export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
+  return (
+    <>
+      <Head>
+        <title>Unzip Files Online — Extract ZIP Archives Free in Your Browser | ToolKaro</title>
+        <meta name="description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
+        <meta name="keywords" content={"unzip files online, extract zip, open zip file, zip extractor online"} />
+        <meta name="robots" content={"index, follow"} />
+        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/unzip-files/"} />
+        <meta property="og:type" content={"website"} />
+        <meta property="og:title" content={"Unzip Files Online — Free Online Tool | ToolKaro"} />
+        <meta property="og:description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
+        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/unzip-files/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Unzip Files Online\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/unzip-files.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Is it safe to unzip private files here?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 the archive is opened on your own device; nothing is sent to a server. The file list and downloads all happen in your browser.\"}}, {\"@type\": \"Question\", \"name\": \"Which formats are supported?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"ZIP archives (.zip). Other formats like RAR and 7z need dedicated software and are not supported in the browser.\"}}, {\"@type\": \"Question\", \"name\": \"Is there a size limit?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Only your device's memory. Most everyday ZIP files \\u2014 documents, photos, small projects \\u2014 work fine.\"}}]}" }} />
+      </Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+    </>
+  );
+}

@@ -1,0 +1,42 @@
+import Head from 'next/head';
+import { useEffect } from 'react';
+
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/tools/\">Home</a> › <a href=\"/tools/dashboard/\">Tools</a> › Text to PDF Converter</div>\n<h1 class=\"page\">Text to PDF Converter</h1>\n<p class=\"lede\">Type or paste your text and download it as a proper PDF document — notes, letters and essays, ready to share or print.</p>\n<div class=\"toolbox\">\n<label for=\"t2p-input\">Your text</label>\n<textarea id=\"t2p-input\" rows=\"10\" placeholder=\"Type or paste your text here…\"></textarea>\n<button class=\"btn\" id=\"t2p-btn\" type=\"button\">Download as PDF</button>\n<div class=\"result\" id=\"t2p-out\"></div>\n</div>\n<section class=\"block\">\n<h2>How It Works</h2>\n<p>Write or paste your text into the box and press the button. ToolKaro lays the text out on standard pages with comfortable margins and builds a real PDF on your device — nothing is uploaded. Long documents flow onto extra pages automatically.</p>\n</section>\n<section class=\"block\">\n<h2>Frequently Asked Questions</h2>\n<div class=\"faq\"><h3>What can I use Text to PDF for?</h3><p>Notes, essays, letters, invoices, stories — anything written. Paste or type the text, and download a clean, standard PDF.</p></div>\n<div class=\"faq\"><h3>Does it support long documents?</h3><p>Yes. Long text is automatically split across as many pages as needed.</p></div>\n<div class=\"faq\"><h3>Which characters are supported?</h3><p>Standard English letters, numbers and punctuation. Text is set in a clean Helvetica font.</p></div>\n</section>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-to-word/\">PDF to Word</a><a href=\"/tools/image-to-pdf/\">Image to PDF</a><a href=\"/tools/word-counter/\">Word Counter</a><a href=\"/tools/case-converter/\">Case Converter</a></div>\n</section>\n</div>";
+const SCRIPTS = "[]";
+const BODY_CLASS = "";
+
+export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
+  return (
+    <>
+      <Head>
+        <title>Text to PDF Converter — Turn Typed Text into a PDF Free | ToolKaro</title>
+        <meta name="description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
+        <meta name="keywords" content={"text to pdf, txt to pdf, type and save as pdf, text to pdf converter online free"} />
+        <meta name="robots" content={"index, follow"} />
+        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/text-to-pdf/"} />
+        <meta property="og:type" content={"website"} />
+        <meta property="og:title" content={"Text to PDF Converter — Turn Typed Text into a PDF Free | ToolKaro"} />
+        <meta property="og:description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
+        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/text-to-pdf/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Text to PDF Converter\", \"url\": \"https://teal-puffpuff-d8ef0b.netlify.app/tools/text-to-pdf.html\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads \\u2014 made in your browser.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What can I use Text to PDF for?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Notes, essays, letters, invoices, stories \\u2014 anything written. Paste or type the text, and download a clean, standard PDF.\"}}, {\"@type\": \"Question\", \"name\": \"Does it support long documents?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Long text is automatically split across as many pages as needed.\"}}, {\"@type\": \"Question\", \"name\": \"Which characters are supported?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Standard English letters, numbers and punctuation. Text is set in a clean Helvetica font.\"}}]}" }} />
+      </Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+    </>
+  );
+}

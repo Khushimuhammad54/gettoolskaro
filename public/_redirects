@@ -1,0 +1,3 @@
+/tools/*.html /tools/:splat/ 301
+/blog/*.html /blog/:splat/ 301
+/*.html /:splat/ 301

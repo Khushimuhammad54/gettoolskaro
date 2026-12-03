@@ -1,0 +1,42 @@
+import Head from 'next/head';
+import { useEffect } from 'react';
+
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/tools/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › BMI Calculator</div>\n<h1 class=\"page\">BMI Calculator</h1>\n<p class=\"lede\">Calculate your Body Mass Index (BMI) from your weight and height, see your weight category, and find the healthy weight range for your height.</p>\n<div class=\"toolbox\">\n<div class=\"row\">\n<div><label for=\"bmi-w\">Weight (kg)</label><input type=\"number\" id=\"bmi-w\" placeholder=\"e.g. 70\" min=\"1\" step=\"any\"></div>\n<div><label for=\"bmi-h\">Height (cm)</label><input type=\"number\" id=\"bmi-h\" placeholder=\"e.g. 175\" min=\"1\" step=\"any\"></div>\n</div>\n<button class=\"btn\" id=\"bmi-btn\" type=\"button\">Calculate BMI</button>\n<div class=\"result\" id=\"bmi-out\"></div>\n</div>\n<section class=\"block\">\n<h2>How to Use the BMI Calculator</h2>\n<ol>\n<li>Enter your weight in kilograms.</li>\n<li>Enter your height in centimetres.</li>\n<li>Click “Calculate BMI” to see your score, your category and your healthy weight range.</li>\n</ol>\n</section>\n<section class=\"block\">\n<h2>Understanding Your BMI Result</h2>\n<p>BMI (Body Mass Index) compares your weight with your height to give a quick indication of whether you are underweight, in the healthy range, overweight or obese. The standard adult categories are: under 18.5 underweight, 18.5–24.9 healthy, 25–29.9 overweight, and 30 or above obese.</p>\n<p>BMI is a screening tool, not a diagnosis. It does not account for muscle mass, bone density or where fat is stored, so athletes may score high while being very fit. Use your result as a starting point, and read our full guide — <a href=\"/blog/what-is-bmi-how-to-calculate/\">What is BMI and how do you calculate it?</a> — for the formula, examples and limitations. Need to convert pounds or feet first? Use the <a href=\"/tools/unit-converter/\">Unit Converter</a>.</p>\n</section>\n<section class=\"block\">\n<h2>Frequently Asked Questions</h2>\n<div class=\"faq\"><h3>What is the BMI formula?</h3><p>BMI = weight in kilograms divided by height in metres squared. For example, 70 kg at 1.75 m gives 70 ÷ (1.75 × 1.75) = 22.9.</p></div>\n<div class=\"faq\"><h3>What is a healthy BMI?</h3><p>For most adults, a BMI between 18.5 and 24.9 is considered the healthy range. Below 18.5 is underweight, 25–29.9 is overweight and 30 or above is obese.</p></div>\n<div class=\"faq\"><h3>Is BMI accurate for everyone?</h3><p>BMI is a useful screening guide, but it does not measure body fat directly. Very muscular people can have a high BMI without excess fat, and BMI ranges differ for children and teenagers.</p></div>\n</section>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/unit-converter/\">Unit Converter</a><a href=\"/tools/age-calculator/\">Age Calculator</a><a href=\"/tools/percentage-calculator/\">Percentage Calculator</a><a href=\"/tools/days-calculator/\">Days Calculator</a>\n</div></section>\n</div>";
+const SCRIPTS = "[]";
+const BODY_CLASS = "";
+
+export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
+  return (
+    <>
+      <Head>
+        <title>BMI Calculator — Check Your Body Mass Index Free Online | ToolKaro</title>
+        <meta name="description" content={"Free BMI calculator. Enter your weight and height to calculate your Body Mass Index, see your weight category and your healthy weight range. Instant results."} />
+        <meta name="keywords" content={"bmi calculator, body mass index, calculate bmi, healthy weight calculator, bmi chart, am I overweight"} />
+        <meta name="robots" content={"index, follow"} />
+        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/bmi-calculator/"} />
+        <meta property="og:type" content={"website"} />
+        <meta property="og:title" content={"BMI Calculator — Check Your Body Mass Index"} />
+        <meta property="og:description" content={"Calculate your BMI from your weight and height and see your healthy weight range."} />
+        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/bmi-calculator/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"BMI Calculator\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/bmi-calculator.html\",\"applicationCategory\":\"HealthApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"What is the BMI formula?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"BMI = weight in kilograms divided by height in metres squared. For example, 70 kg at 1.75 m gives 70 ÷ (1.75 × 1.75) = 22.9.\"}},\n{\"@type\":\"Question\",\"name\":\"What is a healthy BMI?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For most adults, a BMI between 18.5 and 24.9 is considered the healthy range. Below 18.5 is underweight, 25–29.9 is overweight and 30 or above is obese.\"}},\n{\"@type\":\"Question\",\"name\":\"Is BMI accurate for everyone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"BMI is a useful screening guide, but it does not measure body fat directly. Very muscular people can have a high BMI without excess fat, and BMI ranges differ for children and teenagers.\"}}]}" }} />
+      </Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+    </>
+  );
+}

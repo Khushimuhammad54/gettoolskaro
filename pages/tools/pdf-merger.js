@@ -1,0 +1,42 @@
+import Head from 'next/head';
+import { useEffect } from 'react';
+
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/tools/\">Home</a> › <a href=\"/tools/dashboard/\">Tools</a> › Merge PDF</div>\n<h1 class=\"page\">Merge PDF — Combine PDFs into One</h1>\n<p class=\"lede\">Join two or more PDF files into a single document — contracts, forms, certificates and chapters, in the order you pick them.</p>\n<div class=\"toolbox\">\n<label for=\"pm-file\">Choose two or more PDF files</label>\n<input type=\"file\" id=\"pm-file\" accept=\"application/pdf,.pdf\" multiple>\n<button class=\"btn\" id=\"pm-btn\" type=\"button\">Merge PDFs</button>\n<div class=\"result\" id=\"pm-out\"></div>\n</div>\n<section class=\"block\">\n<h2>How It Works</h2>\n<p>Select your PDF files (hold Ctrl, or tap to pick several), then press Merge PDFs. ToolKaro reads each document on your own device and joins the pages in the order the files were selected — the first file's pages come first. The combined PDF downloads instantly. Nothing is uploaded to any server, so private documents stay private.</p>\n</section>\n<section class=\"block\">\n<h2>Frequently Asked Questions</h2>\n<div class=\"faq\"><h3>How do I merge PDF files?</h3><p>Choose two or more PDF files, then press Merge PDFs. The files are joined in the order you selected them, and the combined PDF downloads instantly.</p></div>\n<div class=\"faq\"><h3>Are my PDF files uploaded to a server?</h3><p>No. The merging happens entirely inside your browser on your own device. Your documents never leave your phone or computer.</p></div>\n<div class=\"faq\"><h3>Is there a limit on file size or number of files?</h3><p>There is no ToolKaro limit. Very large files depend on your device's memory — if a merge fails, try fewer or smaller files. Password-protected PDFs cannot be merged.</p></div>\n</section>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-splitter/\">Split PDF</a><a href=\"/tools/pdf-to-word/\">PDF to Word</a><a href=\"/tools/image-to-pdf/\">Image to PDF</a><a href=\"/tools/files-to-zip/\">Files to ZIP</a></div>\n</section>\n</div>";
+const SCRIPTS = "[{\"src\": \"https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js\"}]";
+const BODY_CLASS = "";
+
+export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
+  return (
+    <>
+      <Head>
+        <title>Merge PDF — Combine PDF Files into One Free Online | ToolKaro</title>
+        <meta name="description" content={"Merge PDF files free online: combine two or more PDFs into a single document, in the order you choose. No sign-up, no uploads — merged privately in your browser."} />
+        <meta name="keywords" content={"merge pdf, combine pdf, join pdf files, pdf merger online free, merge pdf files into one"} />
+        <meta name="robots" content={"index, follow"} />
+        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/pdf-merger/"} />
+        <meta property="og:type" content={"website"} />
+        <meta property="og:title" content={"Merge PDF — Combine PDF Files into One Free Online | ToolKaro"} />
+        <meta property="og:description" content={"Merge PDF files free online: combine two or more PDFs into a single document, in the order you choose. No sign-up, no uploads — merged privately in your browser."} />
+        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/pdf-merger/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"PDF Merger\", \"url\": \"https://teal-puffpuff-d8ef0b.netlify.app/tools/pdf-merger.html\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Merge PDF files free online: combine two or more PDFs into a single document, in the order you choose. No sign-up, no uploads — merged privately in your browser.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How do I merge PDF files?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Choose two or more PDF files, then press Merge PDFs. The files are joined in the order you selected them, and the combined PDF downloads instantly.\"}}, {\"@type\": \"Question\", \"name\": \"Are my PDF files uploaded to a server?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The merging happens entirely inside your browser on your own device. Your documents never leave your phone or computer.\"}}, {\"@type\": \"Question\", \"name\": \"Is there a limit on file size or number of files?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"There is no ToolKaro limit. Very large files depend on your device's memory — if a merge fails, try fewer or smaller files. Password-protected PDFs cannot be merged.\"}}]}" }} />
+      </Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+    </>
+  );
+}
