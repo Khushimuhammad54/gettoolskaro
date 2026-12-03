@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
         <meta name="keywords" content={"json to csv, csv to json, json csv converter, convert json online"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/json-csv-converter/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/json-csv-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"JSON ↔ CSV Converter — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/json-csv-converter/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"JSON ↔ CSV Converter\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/json-csv-converter.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/json-csv-converter/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"JSON ↔ CSV Converter\",\"url\":\"https://gettoolskaro.com/tools/json-csv-converter/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"What JSON shape does JSON \\u2192 CSV need?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"An array of objects, like [{&quot;name&quot;:&quot;Ali&quot;,&quot;age&quot;:30}]. The keys become the CSV column headers.\"}}, {\"@type\": \"Question\", \"name\": \"Will numbers stay numbers in CSV \\u2192 JSON?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Values that look like numbers are converted to real JSON numbers; everything else stays a string.\"}}, {\"@type\": \"Question\", \"name\": \"Is my data uploaded to a server?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The conversion runs entirely in your browser.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

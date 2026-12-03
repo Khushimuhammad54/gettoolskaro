@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text."} />
         <meta name="keywords" content={"text to bytes, bytes to text, utf-8 bytes, string to bytes, byte converter"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/text-to-bytes/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-bytes/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Text to Bytes Converter — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/text-to-bytes/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Text to Bytes Converter\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/text-to-bytes.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/text-to-bytes/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Text to Bytes Converter\",\"url\":\"https://gettoolskaro.com/tools/text-to-bytes/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"How many bytes is the letter A?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"One byte: 65 in decimal, 41 in hex. Most basic English letters and digits are one byte in UTF-8.\"}}, {\"@type\": \"Question\", \"name\": \"Why is an emoji 4 bytes?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Emoji live far beyond the original 128-character ASCII set, so UTF-8 uses up to four bytes to represent them.\"}}, {\"@type\": \"Question\", \"name\": \"What numbers can I paste for Bytes \\u2192 Text?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Any list of numbers from 0 to 255, separated by spaces or commas \\u2014 for example 72 101 108 108 111 spells 'Hello'.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
         <meta name="keywords" content={"currency converter, exchange rate, usd to pkr, dollar rate today, money converter, forex converter"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/currency-converter/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/currency-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Currency Converter — Live Exchange Rates for 160+ Currencies | ToolKaro"} />
         <meta property="og:description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/currency-converter/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Currency Converter\", \"url\": \"https://teal-puffpuff-d8ef0b.netlify.app/tools/currency-converter.html\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/currency-converter/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Currency Converter\", \"url\": \"https://gettoolskaro.com/tools/currency-converter/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How often are the rates updated?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The rates come from a live exchange-rate service and are refreshed about once a day. The date of the rates being used is shown under the result.\"}}, {\"@type\": \"Question\", \"name\": \"Why is the bank's rate different?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Banks and money changers add a small margin (spread) to the mid-market rate. This converter shows the mid-market reference rate, so you can judge how fair an offered rate is.\"}}, {\"@type\": \"Question\", \"name\": \"Which currencies are supported?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"More than 160 world currencies, including USD, PKR, INR, EUR, GBP, AED, SAR, QAR, KWD, TRY, CNY, JPY, AUD and CAD.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

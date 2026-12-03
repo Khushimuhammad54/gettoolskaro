@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free online log calculator. Calculate logarithms in base 10, base 2, base e (natural log) or any custom base, instantly and accurately."} />
         <meta name="keywords" content={"log calculator, logarithm calculator, natural log calculator, log base 2, ln calculator"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/log-calculator/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/log-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Log Calculator — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free online log calculator. Calculate logarithms in base 10, base 2, base e (natural log) or any custom base, instantly and accurately."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/log-calculator/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Log Calculator\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/log-calculator.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/log-calculator/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Log Calculator\",\"url\":\"https://gettoolskaro.com/tools/log-calculator/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"What is log base 10 of 1000?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"log\\u2081\\u2080(1000) = 3, because 10\\u00b3 = 1000.\"}}, {\"@type\": \"Question\", \"name\": \"What is the natural log (ln)?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The natural log uses the constant e (\\u2248 2.718) as its base. It appears throughout science and finance, especially in growth and decay calculations.\"}}, {\"@type\": \"Question\", \"name\": \"Why can't I take the log of zero or a negative number?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No power of a positive base ever gives zero or a negative result, so the logarithm is undefined there \\u2014 the calculator will tell you instead of showing a wrong answer.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"BMI explained in plain words: the Body Mass Index formula, the healthy range, worked examples, and the situations where BMI can mislead you. Plus a free BMI calculator."} />
         <meta name="keywords" content={"what is bmi, how to calculate bmi, body mass index formula, healthy bmi range, bmi explained"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/blog/what-is-bmi-how-to-calculate/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"What Is BMI and How Do You Calculate It?"} />
         <meta property="og:description" content={"The BMI formula, healthy ranges and limitations — explained simply, with examples."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/blog/what-is-bmi-how-to-calculate/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"What Is BMI and How Do You Calculate It?\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://teal-puffpuff-d8ef0b.netlify.app/blog/what-is-bmi-how-to-calculate.html\"}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"What Is BMI and How Do You Calculate It?\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate.html\"}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

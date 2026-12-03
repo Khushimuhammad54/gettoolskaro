@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free unit converter. Convert length, weight, area, temperature, volume, speed, time and data storage (MB, GB) — metres to feet, kg to pounds, litres to gallons, km/h to mph and more, instantly."} />
         <meta name="keywords" content={"unit converter, kg to lbs, metres to feet, celsius to fahrenheit, acres to square feet, length converter, weight converter, temperature converter"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/unit-converter/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/unit-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Unit Converter — Length, Weight, Area & Temperature"} />
         <meta property="og:description" content={"Convert between metric and imperial units instantly — free and accurate."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/unit-converter/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Unit Converter\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/unit-converter.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/unit-converter/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Unit Converter\",\"url\":\"https://gettoolskaro.com/tools/unit-converter/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"How do I convert kilograms to pounds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Multiply kilograms by 2.20462. Example: 70 kg × 2.20462 = 154.3 lb. Or simply use the Weight section of this converter.\"}},\n{\"@type\":\"Question\",\"name\":\"How do I convert Celsius to Fahrenheit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Multiply the Celsius temperature by 9/5 and add 32. Example: 30°C × 9/5 + 32 = 86°F.\"}},\n{\"@type\":\"Question\",\"name\":\"How many square feet are in an acre?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"One acre equals 43,560 square feet (about 4,046.86 square metres).\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

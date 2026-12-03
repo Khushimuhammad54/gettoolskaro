@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/tools/:slug.html", "destination": "/tools/:slug/", "permanent": true },
+    { "source": "/blog/:slug.html", "destination": "/blog/:slug/", "permanent": true },
+    { "source": "/:page.html", "destination": "/:page/", "permanent": true },
+    { "source": "/index.html", "destination": "/", "permanent": true }
+  ]
+}

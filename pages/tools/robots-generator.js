@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt file for your website."} />
         <meta name="keywords" content={"robots.txt generator, create robots txt, robots file maker, seo robots, crawl control"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/robots-generator/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/robots-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Robots.txt Generator — Create a robots.txt File for Your Website | ToolKaro"} />
         <meta property="og:description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt file for your website."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/robots-generator/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Robots.txt Generator\", \"url\": \"https://teal-puffpuff-d8ef0b.netlify.app/tools/robots-generator.html\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/robots-generator/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Robots.txt Generator\", \"url\": \"https://gettoolskaro.com/tools/robots-generator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Where does robots.txt go?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"At the very root of your domain: https://yoursite.com/robots.txt. It must be a plain text file named exactly \\u201crobots.txt\\u201d.\"}}, {\"@type\": \"Question\", \"name\": \"Should I block my admin folder?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 blocking /admin/ or /wp-admin/ keeps crawlers out of login and management areas and saves your crawl budget for real content.\"}}, {\"@type\": \"Question\", \"name\": \"What happens if I have no robots.txt?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Crawlers assume everything is allowed. That is fine for many small sites, but adding the file with your sitemap line helps search engines find pages faster.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

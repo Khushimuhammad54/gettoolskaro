@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://teal-puffpuff-d8ef0b.netlify.app/sitemap.xml
+Sitemap: https://gettoolskaro.com/sitemap.xml

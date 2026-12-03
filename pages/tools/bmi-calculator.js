@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free BMI calculator. Enter your weight and height to calculate your Body Mass Index, see your weight category and your healthy weight range. Instant results."} />
         <meta name="keywords" content={"bmi calculator, body mass index, calculate bmi, healthy weight calculator, bmi chart, am I overweight"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/bmi-calculator/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/bmi-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"BMI Calculator — Check Your Body Mass Index"} />
         <meta property="og:description" content={"Calculate your BMI from your weight and height and see your healthy weight range."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/bmi-calculator/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"BMI Calculator\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/bmi-calculator.html\",\"applicationCategory\":\"HealthApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/bmi-calculator/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"BMI Calculator\",\"url\":\"https://gettoolskaro.com/tools/bmi-calculator/\",\"applicationCategory\":\"HealthApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"What is the BMI formula?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"BMI = weight in kilograms divided by height in metres squared. For example, 70 kg at 1.75 m gives 70 ÷ (1.75 × 1.75) = 22.9.\"}},\n{\"@type\":\"Question\",\"name\":\"What is a healthy BMI?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"For most adults, a BMI between 18.5 and 24.9 is considered the healthy range. Below 18.5 is underweight, 25–29.9 is overweight and 30 or above is obese.\"}},\n{\"@type\":\"Question\",\"name\":\"Is BMI accurate for everyone?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"BMI is a useful screening guide, but it does not measure body fat directly. Very muscular people can have a high BMI without excess fat, and BMI ranges differ for children and teenagers.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

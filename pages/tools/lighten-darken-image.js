@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free image brightness tool. Lighten a dark photo or darken a bright one with a simple slider, preview instantly, and download — your image never leaves your device."} />
         <meta name="keywords" content={"lighten image, darken image, brighten photo online, image brightness adjuster"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/lighten-darken-image/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/lighten-darken-image/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Lighten / Darken Image — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free image brightness tool. Lighten a dark photo or darken a bright one with a simple slider, preview instantly, and download — your image never leaves your device."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/lighten-darken-image/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Lighten / Darken Image\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/lighten-darken-image.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/lighten-darken-image/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Lighten / Darken Image\",\"url\":\"https://gettoolskaro.com/tools/lighten-darken-image/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Does this reduce image quality?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The image is saved as a PNG at its original size, so no extra compression is added. Extreme lightening of very dark photos can reveal noise that was hidden in the shadows.\"}}, {\"@type\": \"Question\", \"name\": \"What is the difference between lighten and darken here?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"One slider does both: positive values lighten, negative values darken, and 0 is the original photo.\"}}, {\"@type\": \"Question\", \"name\": \"Is my photo uploaded anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The editing happens in your browser.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

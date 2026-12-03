@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free image converter. Convert images between JPG, PNG and WebP formats instantly in your browser — no upload, no watermark, no sign-up."} />
         <meta name="keywords" content={"image converter, png to jpg, jpg to png, webp converter, convert image online, image format converter"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/image-converter/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/image-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image Converter — JPG, PNG & WebP"} />
         <meta property="og:description" content={"Convert image formats instantly in your browser. Private and free."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/image-converter/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Image Converter\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/image-converter.html\",\"applicationCategory\":\"MultimediaApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/image-converter/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Image Converter\",\"url\":\"https://gettoolskaro.com/tools/image-converter/\",\"applicationCategory\":\"MultimediaApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"Which image format should I use?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"JPG is best for photos and smallest file sizes. PNG keeps sharp edges and transparency, ideal for logos and screenshots. WebP gives the smallest files for websites and is supported by all modern browsers.\"}},\n{\"@type\":\"Question\",\"name\":\"What happens to transparency when converting PNG to JPG?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"JPG does not support transparency, so transparent areas are filled with white during conversion. If you need transparency preserved, convert to PNG or WebP instead.\"}},\n{\"@type\":\"Question\",\"name\":\"Are my images uploaded to a server?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Conversion happens entirely in your browser on your own device.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

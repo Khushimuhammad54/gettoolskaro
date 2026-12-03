@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"The ToolKaro dashboard: search and filter all 60 free online tools — calculators, converters, word counter and image tools. Star your favourites and jump back to recently used tools."} />
         <meta name="keywords" content={"tools dashboard, all online tools, free tools list, calculator dashboard, favourite tools, toolkaro dashboard"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/dashboard/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/dashboard/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"ToolKaro Dashboard — All Free Tools in One Place"} />
         <meta property="og:description" content={"Search, filter and favourite all 60 free ToolKaro tools."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/dashboard/"} />
-        <meta property="og:image" content={"https://teal-puffpuff-d8ef0b.netlify.app/logo.png"} />
+        <meta property="og:url" content={"https://gettoolskaro.com/dashboard/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free professional CV builder. Fill one form, pick from 3 polished templates, see a live A4 preview and download a print-ready PDF — no sign-up, your data never leaves your device."} />
         <meta name="keywords" content={"cv builder, resume builder, create cv online free, professional cv maker, cv template, resume maker"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/cv-builder/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/cv-builder/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"CV Builder — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Build a professional CV with live preview and 3 templates. Download a print-ready PDF, free and private."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/cv-builder/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"CV Builder\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/cv-builder.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/cv-builder/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"CV Builder\",\"url\":\"https://gettoolskaro.com/tools/cv-builder/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Is my CV data uploaded anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The builder runs entirely in your browser. Your draft is saved only in your own browser storage so you can continue later — ToolKaro never receives it.\"}}, {\"@type\": \"Question\", \"name\": \"How do I download the CV as a PDF?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Click \\u201cDownload / Print PDF\\u201d and choose \\u201cSave as PDF\\u201d in the print dialog. The print layout contains only your CV, sized for A4.\"}}, {\"@type\": \"Question\", \"name\": \"Which template should I choose?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Classic suits traditional employers and office roles, Modern suits tech and creative roles, and Minimal is the safest choice for applicant tracking systems (ATS) because it is a clean single column.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

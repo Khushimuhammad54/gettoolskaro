@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free meta tag generator: create SEO title, description, keywords and Open Graph social tags for any web page, with live character counts and copy-ready HTML."} />
         <meta name="keywords" content={"meta tag generator, seo meta tags, open graph generator, meta description generator, html meta tags"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/meta-tag-generator/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/meta-tag-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Meta Tag Generator — SEO & Social Meta Tags for Your Website | ToolKaro"} />
         <meta property="og:description" content={"Free meta tag generator: create SEO title, description, keywords and Open Graph social tags for any web page, with live character counts and copy-ready HTML."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/meta-tag-generator/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Meta Tag Generator\", \"url\": \"https://teal-puffpuff-d8ef0b.netlify.app/tools/meta-tag-generator.html\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/meta-tag-generator/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Meta Tag Generator\", \"url\": \"https://gettoolskaro.com/tools/meta-tag-generator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How long should a title tag be?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"About 50\\u201360 characters. Longer titles get cut off in Google results. The counter above the field shows your length as you type.\"}}, {\"@type\": \"Question\", \"name\": \"Do keywords meta tags still help SEO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Google ignores the keywords tag for ranking, but some other engines still read it \\u2014 including it costs nothing.\"}}, {\"@type\": \"Question\", \"name\": \"Where do I paste the generated tags?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Inside the &lt;head&gt; section of your page's HTML, ideally near the top. Website builders like WordPress have SEO plugins with fields for the same values.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

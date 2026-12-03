@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free text to handwriting converter. Turn typed text into realistic handwritten notes in several handwriting styles and ink colours, then download the page as an image."} />
         <meta name="keywords" content={"text to handwriting, handwriting converter, typed to handwritten, handwriting generator, notes maker"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/text-to-handwriting/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-handwriting/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Text to Handwriting — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free text to handwriting converter. Turn typed text into realistic handwritten notes in several handwriting styles and ink colours, then download the page as an image."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/text-to-handwriting/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Text to Handwriting\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/text-to-handwriting.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/text-to-handwriting/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Text to Handwriting\",\"url\":\"https://gettoolskaro.com/tools/text-to-handwriting/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Is my text uploaded to a server?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The handwriting page is drawn in your browser with a canvas, and the download is generated on your device.\"}}, {\"@type\": \"Question\", \"name\": \"Which handwriting styles are available?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Three Google handwriting fonts \\u2014 a neat rounded style, a marker-pen style and a tall slim style \\u2014 each in four ink colours.\"}}, {\"@type\": \"Question\", \"name\": \"How much text fits on one page?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The page grows with your text, up to about 40 lines. For very long notes, split the text into a few pages.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

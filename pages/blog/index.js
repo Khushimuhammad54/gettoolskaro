@@ -28,11 +28,11 @@ export default function Page() {
         <meta name="description" content={"Practical guides from ToolKaro: how to compress images without losing quality, calculate your exact age, understand BMI, create strong passwords and choose the right word count."} />
         <meta name="keywords" content={"toolkaro blog, how to guides, compress image guide, age calculator guide, bmi guide, password guide, word count guide"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/blog/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/blog/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"ToolKaro Blog — Practical Guides"} />
         <meta property="og:description" content={"Step-by-step guides for everyday tasks, with free tools to do them instantly."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/blog/"} />
+        <meta property="og:url" content={"https://gettoolskaro.com/blog/"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

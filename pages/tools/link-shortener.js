@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free link shortener. Paste any long URL and get a short, clean link for WhatsApp, social media and messages — with your recent links saved on your device."} />
         <meta name="keywords" content={"link shortener, url shortener, shorten url, short link maker, tiny url alternative"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/link-shortener/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/link-shortener/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Link Shortener — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free link shortener. Paste any long URL and get a short, clean link for WhatsApp, social media and messages — with your recent links saved on your device."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/link-shortener/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Link Shortener\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/link-shortener.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/link-shortener/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Link Shortener\",\"url\":\"https://gettoolskaro.com/tools/link-shortener/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Is it free with no sign-up?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 shortening is free and unlimited for normal use, and no account is needed.\"}},{\"@type\": \"Question\", \"name\": \"Can I choose my own short name?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Free public shorteners assign the short code automatically. Custom names need an account with a shortening service.\"}},{\"@type\": \"Question\", \"name\": \"Where is my history stored?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Only in your browser (localStorage). Clearing your browser data clears the list; the short links themselves keep working.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

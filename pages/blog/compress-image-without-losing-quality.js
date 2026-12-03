@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Learn how to compress JPG and PNG images without losing visible quality: the right quality settings for web, print and upload forms, plus a free private compressor tool."} />
         <meta name="keywords" content={"compress image without losing quality, how to compress image, reduce image size, image compression quality settings, compress jpg online"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/blog/compress-image-without-losing-quality/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/blog/compress-image-without-losing-quality/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Compress an Image Without Losing Quality"} />
         <meta property="og:description" content={"The quality settings that shrink photos by 60–80% while keeping them sharp — for web, print and upload forms."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/blog/compress-image-without-losing-quality/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How to Compress an Image Without Losing Quality\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://teal-puffpuff-d8ef0b.netlify.app/blog/compress-image-without-losing-quality.html\"}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/blog/compress-image-without-losing-quality/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How to Compress an Image Without Losing Quality\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://gettoolskaro.com/blog/compress-image-without-losing-quality.html\"}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

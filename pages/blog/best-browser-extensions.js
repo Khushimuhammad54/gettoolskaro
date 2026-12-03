@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"The best free browser extensions for Chrome, Edge and Firefox: ad blocking, passwords, grammar, screenshots, dark mode and more — what each one does and why it is worth installing."} />
         <meta name="keywords" content={"best browser extensions, chrome extensions, free extensions, browser add ons, useful extensions"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/blog/best-browser-extensions/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/blog/best-browser-extensions/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"10 Best Free Browser Extensions Everyone Should Install"} />
         <meta property="og:description" content={"Ad blocking, passwords, grammar, screenshots and more — the free extensions that genuinely make browsing better."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/blog/best-browser-extensions/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"10 Best Free Browser Extensions Everyone Should Install\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://teal-puffpuff-d8ef0b.netlify.app/blog/best-browser-extensions.html\"}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/blog/best-browser-extensions/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"10 Best Free Browser Extensions Everyone Should Install\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://gettoolskaro.com/blog/best-browser-extensions.html\"}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

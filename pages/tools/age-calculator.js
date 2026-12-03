@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free age calculator. Enter your date of birth to find your exact age in years, months and days, plus total days and weeks lived. Instant and private."} />
         <meta name="keywords" content={"age calculator, calculate age from date of birth, how old am I, exact age calculator, dob calculator, age in days"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/age-calculator/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/age-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Age Calculator — Your Exact Age in Years, Months & Days"} />
         <meta property="og:description" content={"Enter your date of birth and get your exact age, total days lived and weeks lived — instantly."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/age-calculator/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Age Calculator\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/age-calculator.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/age-calculator/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Age Calculator\",\"url\":\"https://gettoolskaro.com/tools/age-calculator/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"How is exact age calculated?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Exact age is the time between your date of birth and today, expressed in full years, then the remaining full months, then the remaining days. This calculator does that arithmetic for you, including leap years.\"}},\n{\"@type\":\"Question\",\"name\":\"Why do forms ask for age on a specific date?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Schools, exams and jobs often need your age on a cut-off date (for example 31 December) rather than today. Count to that date the same way: full years, then months, then days from your birth date.\"}},\n{\"@type\":\"Question\",\"name\":\"Is my date of birth stored anywhere?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The calculation runs entirely in your browser on your device. Nothing is sent to a server.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free image resizer. Resize any image to exact pixel width and height for websites, application forms and social media. Works privately in your browser, no upload."} />
         <meta name="keywords" content={"image resizer, resize image online, resize photo, image size changer, resize image to pixels, photo resizer"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/image-resizer/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/image-resizer/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image Resizer — Exact Pixel Sizes, Free"} />
         <meta property="og:description" content={"Resize images to any pixel dimensions in your browser. No upload needed."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/image-resizer/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Image Resizer\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/image-resizer.html\",\"applicationCategory\":\"MultimediaApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/image-resizer/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Image Resizer\",\"url\":\"https://gettoolskaro.com/tools/image-resizer/\",\"applicationCategory\":\"MultimediaApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"What size should a passport-style photo be?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Requirements vary by country and form. A common digital size is 350 × 450 pixels or 600 × 600 pixels. Always check the exact pixel and file-size requirements on the form, then set those numbers here and compress afterwards if the file is still too large.\"}},\n{\"@type\":\"Question\",\"name\":\"Will resizing make my image blurry?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Making an image smaller stays sharp. Making it much larger than the original can look soft, because the tool has to stretch existing pixels. For best quality, start from the largest original you have.\"}},\n{\"@type\":\"Question\",\"name\":\"Are my images uploaded anywhere?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Resizing happens on your own device inside your browser. Nothing is sent to a server.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

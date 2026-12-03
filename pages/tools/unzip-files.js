@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
         <meta name="keywords" content={"unzip files online, extract zip, open zip file, zip extractor online"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/unzip-files/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/unzip-files/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Unzip Files Online — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/unzip-files/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Unzip Files Online\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/unzip-files.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/unzip-files/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Unzip Files Online\",\"url\":\"https://gettoolskaro.com/tools/unzip-files/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Is it safe to unzip private files here?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 the archive is opened on your own device; nothing is sent to a server. The file list and downloads all happen in your browser.\"}}, {\"@type\": \"Question\", \"name\": \"Which formats are supported?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"ZIP archives (.zip). Other formats like RAR and 7z need dedicated software and are not supported in the browser.\"}}, {\"@type\": \"Question\", \"name\": \"Is there a size limit?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Only your device's memory. Most everyday ZIP files \\u2014 documents, photos, small projects \\u2014 work fine.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

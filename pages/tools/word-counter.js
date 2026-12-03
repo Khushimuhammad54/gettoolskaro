@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free online word counter. Count words, characters, sentences and paragraphs, check reading time and keyword density for SEO. Instant results as you type — no sign-up."} />
         <meta name="keywords" content={"word counter, character counter, count words online, reading time calculator, keyword density checker, word count tool"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/word-counter/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/word-counter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Word Counter — Free Online Word & Character Counter"} />
         <meta property="og:description" content={"Count words, characters, sentences and reading time instantly. Includes keyword density for SEO writing."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/word-counter/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Word Counter\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/word-counter.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/word-counter/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Word Counter\",\"url\":\"https://gettoolskaro.com/tools/word-counter/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"How do I count words in my text?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Paste or type your text into the box above. The word count, character count, sentence count and reading time update instantly as you type.\"}},\n{\"@type\":\"Question\",\"name\":\"What is a good keyword density for SEO?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most writers aim for a natural keyword density of about 1–2%. Higher densities can look like keyword stuffing to search engines, so keep your writing natural.\"}},\n{\"@type\":\"Question\",\"name\":\"How is reading time calculated?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Reading time is estimated at an average adult reading speed of about 200 words per minute.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

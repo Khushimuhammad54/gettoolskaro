@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"How to calculate your exact age in years, months and days for forms and applications: the simple manual method, worked examples, and a free age calculator."} />
         <meta name="keywords" content={"how to calculate exact age, age in years months days, calculate age manually, age for application form, exact age calculation"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/blog/how-to-calculate-your-exact-age/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Calculate Your Exact Age in Years, Months and Days"} />
         <meta property="og:description" content={"The manual method with worked examples — plus a free calculator that does it instantly."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/blog/how-to-calculate-your-exact-age/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How to Calculate Your Exact Age in Years, Months and Days\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://teal-puffpuff-d8ef0b.netlify.app/blog/how-to-calculate-your-exact-age.html\"}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How to Calculate Your Exact Age in Years, Months and Days\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age.html\"}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

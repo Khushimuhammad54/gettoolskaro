@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free image compressor. Reduce JPG and PNG file size by up to 80% without uploading your images anywhere — compression happens privately in your browser."} />
         <meta name="keywords" content={"image compressor, compress image online, reduce image size, compress jpg, compress png, image size reducer, shrink photo"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/image-compressor/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/image-compressor/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image Compressor — Smaller Files, Private & Free"} />
         <meta property="og:description" content={"Compress images in your browser. No upload, no watermark, no sign-up."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/image-compressor/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Image Compressor\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/image-compressor.html\",\"applicationCategory\":\"MultimediaApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/image-compressor/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Image Compressor\",\"url\":\"https://gettoolskaro.com/tools/image-compressor/\",\"applicationCategory\":\"MultimediaApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"Are my images uploaded to a server?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Compression happens entirely inside your browser using your own device. Your images never leave your computer or phone, which makes this tool safe for personal photos and documents.\"}},\n{\"@type\":\"Question\",\"name\":\"What quality setting should I choose?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"80% quality is the sweet spot for most photos: the file shrinks dramatically while the image still looks sharp. Use 90% for images you will print or display large, and 60–70% when smallest size matters most.\"}},\n{\"@type\":\"Question\",\"name\":\"Will compression change my image dimensions?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. This compressor keeps the same width and height and only reduces file size. To change dimensions, use our Image Resizer tool.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

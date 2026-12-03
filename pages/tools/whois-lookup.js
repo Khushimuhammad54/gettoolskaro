@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free whois lookup. Find any domain's registrar, registration date, expiry date, nameservers and exact age — using the official RDAP registry service."} />
         <meta name="keywords" content={"whois lookup, domain age checker, domain registrar lookup, when was a domain registered, domain expiry checker"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/whois-lookup/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/whois-lookup/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Whois & Domain Age Checker — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free whois lookup. Find any domain's registrar, registration date, expiry date, nameservers and exact age — using the official RDAP registry service."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/whois-lookup/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Whois & Domain Age Checker\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/whois-lookup.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/whois-lookup/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Whois & Domain Age Checker\",\"url\":\"https://gettoolskaro.com/tools/whois-lookup/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Why is the owner's name and email hidden?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Privacy laws and registrar privacy services hide personal details for most domains now. You will still see the registrar, dates and nameservers, which are public.\"}}, {\"@type\": \"Question\", \"name\": \"How is domain age calculated?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"From the registration (creation) date in the registry record to today \\u2014 shown in years and days.\"}}, {\"@type\": \"Question\", \"name\": \"A lookup failed \\u2014 why?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Some small or country registries do not offer RDAP data, and brand-new domains can take a little time to appear. Try again later, or check a different domain.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

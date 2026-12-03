@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free morse code translator. Convert text to morse code (dots and dashes) and decode morse back to text, instantly in your browser."} />
         <meta name="keywords" content={"morse code translator, morse code converter, text to morse, morse to text, sos morse"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/morse-code/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/morse-code/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Morse Code Translator — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free morse code translator. Convert text to morse code (dots and dashes) and decode morse back to text, instantly in your browser."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/morse-code/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Morse Code Translator\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/morse-code.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/morse-code/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Morse Code Translator\",\"url\":\"https://gettoolskaro.com/tools/morse-code/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"What is SOS in morse code?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"SOS is \\u2026 --- \\u2026 \\u2014 three dots, three dashes, three dots. It was chosen because it is unmistakable, not because it stands for words.\"}}, {\"@type\": \"Question\", \"name\": \"How do I write a space between words in morse?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Use a slash with spaces around it: ' / '. Letters within a word are separated by a single space.\"}}, {\"@type\": \"Question\", \"name\": \"Does morse code have capital letters?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No \\u2014 morse has one case. Decoding always produces capital letters, which is normal.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

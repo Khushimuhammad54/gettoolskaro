@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free loan EMI calculator. Enter loan amount, interest rate and tenure to calculate your monthly EMI, total payment and total interest. Plan your loan before you borrow."} />
         <meta name="keywords" content={"emi calculator, loan calculator, monthly payment calculator, loan emi calculator, interest calculator, car loan calculator, home loan emi"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/loan-calculator/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/loan-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Loan EMI Calculator — Know Your Monthly Payment"} />
         <meta property="og:description" content={"Calculate EMI, total payment and total interest for any loan in seconds."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/loan-calculator/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Loan EMI Calculator\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/loan-calculator.html\",\"applicationCategory\":\"FinanceApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/loan-calculator/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Loan EMI Calculator\",\"url\":\"https://gettoolskaro.com/tools/loan-calculator/\",\"applicationCategory\":\"FinanceApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"What is EMI?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"EMI (Equated Monthly Instalment) is the fixed amount you pay the lender every month until the loan is repaid. Each EMI covers part of the principal and part of the interest.\"}},\n{\"@type\":\"Question\",\"name\":\"How is EMI calculated?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"EMI = P × r × (1 + r)^n ÷ ((1 + r)^n − 1), where P is the loan amount, r is the monthly interest rate (annual rate ÷ 12 ÷ 100) and n is the number of monthly payments.\"}},\n{\"@type\":\"Question\",\"name\":\"Does a longer loan tenure reduce total cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A longer tenure lowers the monthly EMI but increases the total interest you pay over the life of the loan. A shorter tenure costs more per month but less overall.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

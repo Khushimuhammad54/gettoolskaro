@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free URL encoder and decoder. Percent-encode special characters for safe links, or decode an encoded URL back to readable text. Instant and private."} />
         <meta name="keywords" content={"url encoder, url decoder, percent encoding, encode url online, decode url"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/url-encoder/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/url-encoder/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"URL Encoder / Decoder — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free URL encoder and decoder. Percent-encode special characters for safe links, or decode an encoded URL back to readable text. Instant and private."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/url-encoder/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"URL Encoder / Decoder\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/url-encoder.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/url-encoder/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"URL Encoder / Decoder\",\"url\":\"https://gettoolskaro.com/tools/url-encoder/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"What does %20 mean in a URL?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"%20 is the percent-encoding of a space character. Every % sign is followed by two hexadecimal digits for one character.\"}}, {\"@type\": \"Question\", \"name\": \"Should I encode the whole URL or just parts?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"This tool encodes everything except letters, numbers and a few safe marks \\u2014 which is exactly right for query values and text you place inside a link.\"}}, {\"@type\": \"Question\", \"name\": \"Is anything uploaded?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No \\u2014 encoding and decoding happen in your browser.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

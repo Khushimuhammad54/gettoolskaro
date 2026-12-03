@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free case converter. Convert text to UPPERCASE, lowercase, Title Case or Sentence case instantly, remove extra spaces and copy with one click."} />
         <meta name="keywords" content={"case converter, uppercase to lowercase, title case converter, sentence case, text converter, change text case online"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/case-converter/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/case-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Case Converter — Change Text Case Instantly"} />
         <meta property="og:description" content={"Convert text between UPPERCASE, lowercase, Title Case and Sentence case in one click."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/case-converter/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Case Converter\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/case-converter.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/case-converter/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Case Converter\",\"url\":\"https://gettoolskaro.com/tools/case-converter/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"What is Title Case?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Title Case capitalises the first letter of every word, like this: The Quick Brown Fox. It is commonly used for headlines, titles and headings.\"}},\n{\"@type\":\"Question\",\"name\":\"What is Sentence case?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sentence case capitalises only the first letter of each sentence, with the rest in lowercase — the normal style for paragraphs and articles.\"}},\n{\"@type\":\"Question\",\"name\":\"Can I convert a whole document at once?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Paste as much text as you like into the box and click a conversion button. The whole text converts instantly, and your original is only changed in the box itself.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

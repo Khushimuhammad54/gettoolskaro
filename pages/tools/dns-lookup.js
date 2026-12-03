@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free DNS lookup tool. Check any domain's A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly using public DNS-over-HTTPS."} />
         <meta name="keywords" content={"dns lookup, dns checker, mx lookup, txt record lookup, ns lookup, ptr lookup, check dns records"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/dns-lookup/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/dns-lookup/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"DNS Lookup — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free DNS lookup tool. Check any domain's A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly using public DNS-over-HTTPS."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/dns-lookup/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"DNS Lookup\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/dns-lookup.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/dns-lookup/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"DNS Lookup\",\"url\":\"https://gettoolskaro.com/tools/dns-lookup/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"How long do DNS changes take to appear?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Usually minutes, but a record's TTL (shown with each result) is how long other servers may cache the old value \\u2014 full worldwide propagation can take up to 24\\u201348 hours in the worst case.\"}}, {\"@type\": \"Question\", \"name\": \"Why does my domain show no MX records?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"It means no mail servers are configured for the domain \\u2014 email to that domain cannot be delivered until MX records are added with your email provider.\"}}, {\"@type\": \"Question\", \"name\": \"What is a PTR record?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"PTR is reverse DNS: it maps an IP address back to a hostname. For PTR lookups, enter the IP address and the tool reverses it automatically.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

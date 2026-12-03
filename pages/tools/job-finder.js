@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free job finder. Search fresh job listings from real employers worldwide — filter by keyword and remote-only, then apply on the employer's own page."} />
         <meta name="keywords" content={"job finder, find jobs online, remote jobs, job search, latest jobs, apply for jobs"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/job-finder/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/job-finder/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Job Finder — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free job finder. Search fresh job listings from real employers worldwide — filter by keyword and remote-only, then apply on the employer's own page."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/job-finder/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Job Finder\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/job-finder.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/job-finder/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Job Finder\",\"url\":\"https://gettoolskaro.com/tools/job-finder/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Are these real, current jobs?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 listings come live from the Arbeitnow job board each time you search. Always check the closing date on the employer's page.\"}},{\"@type\": \"Question\", \"name\": \"Do I apply through ToolKaro?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No \\u2014 Apply opens the employer's own page. That is safer and your application reaches the right system.\"}},{\"@type\": \"Question\", \"name\": \"Why do I mostly see European and remote jobs?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"That is what this job board specialises in. Use the remote-only filter if you are searching from elsewhere.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

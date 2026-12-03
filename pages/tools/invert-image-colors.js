@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free invert image colors tool. Turn any photo into its negative with one click and download it. Works in your browser — nothing is uploaded."} />
         <meta name="keywords" content={"invert image colors, photo negative, invert colors online, negative image maker"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/invert-image-colors/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/invert-image-colors/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Invert Image Colors — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free invert image colors tool. Turn any photo into its negative with one click and download it. Works in your browser — nothing is uploaded."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/invert-image-colors/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Invert Image Colors\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/invert-image-colors.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/invert-image-colors/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Invert Image Colors\",\"url\":\"https://gettoolskaro.com/tools/invert-image-colors/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"What does inverting do to colours?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Each colour channel is replaced by 255 minus its value: white becomes black, red becomes cyan, blue becomes yellow, and so on.\"}}, {\"@type\": \"Question\", \"name\": \"Can I invert back to the original?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 inverting an inverted image restores the original exactly.\"}}, {\"@type\": \"Question\", \"name\": \"Is my image uploaded?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No, the inversion happens in your browser.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

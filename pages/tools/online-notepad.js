@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free online notepad. Write notes in your browser with automatic saving, a live word count, and one-click download as a text file. No sign-up."} />
         <meta name="keywords" content={"online notepad, free notepad, notepad online, write notes online, browser notepad"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/online-notepad/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/online-notepad/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Online Notepad — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free online notepad. Write notes in your browser with automatic saving, a live word count, and one-click download as a text file. No sign-up."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/online-notepad/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Online Notepad\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/online-notepad.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/online-notepad/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Online Notepad\",\"url\":\"https://gettoolskaro.com/tools/online-notepad/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Where are my notes stored?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"In your browser's local storage on this device only. They are not uploaded, and they will not appear on your other devices.\"}}, {\"@type\": \"Question\", \"name\": \"What happens if I clear my browser data?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The notes are erased, like any local storage. Use the Download button to keep a permanent copy of anything important.\"}}, {\"@type\": \"Question\", \"name\": \"Is there a word limit?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Only your browser's local storage limit (usually several megabytes of text) \\u2014 far more than normal notes need.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

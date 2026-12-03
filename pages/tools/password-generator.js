@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free password generator. Create strong, random passwords with letters, numbers and symbols — generated securely on your own device, never sent anywhere."} />
         <meta name="keywords" content={"password generator, strong password generator, random password generator, secure password, create password online"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/password-generator/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/password-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Password Generator — Strong & Random"} />
         <meta property="og:description" content={"Generate strong random passwords on your own device. Free, private, instant."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/password-generator/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Password Generator\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/password-generator.html\",\"applicationCategory\":\"SecurityApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/password-generator/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Password Generator\",\"url\":\"https://gettoolskaro.com/tools/password-generator/\",\"applicationCategory\":\"SecurityApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"What makes a password strong?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Length matters most: use at least 14–16 characters with a mix of lowercase, uppercase, numbers and symbols, and never reuse the same password on two sites.\"}},\n{\"@type\":\"Question\",\"name\":\"Are passwords from this generator stored anywhere?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Passwords are generated inside your browser using your device's secure random number generator. They are never sent to or stored on any server.\"}},\n{\"@type\":\"Question\",\"name\":\"How should I remember strong passwords?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Use a reputable password manager, or write passwords down and keep the paper somewhere physically safe. Read our strong password guide for a memorable-passphrase method.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Most passwords fall in seconds. Learn the rules that actually keep accounts safe: length, uniqueness, the passphrase trick, and when to use a password generator."} />
         <meta name="keywords" content={"strong password, how to create a strong password, password tips, passphrase, password security, secure password ideas"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/blog/strong-password-guide/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/blog/strong-password-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Create a Strong Password You Will Actually Remember"} />
         <meta property="og:description" content={"Length beats complexity. The passphrase trick, the reuse trap, and when a generator is the better answer."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/blog/strong-password-guide/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How to Create a Strong Password You Will Actually Remember\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://teal-puffpuff-d8ef0b.netlify.app/blog/strong-password-guide.html\"}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/blog/strong-password-guide/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How to Create a Strong Password You Will Actually Remember\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://gettoolskaro.com/blog/strong-password-guide.html\"}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

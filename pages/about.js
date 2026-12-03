@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"ToolKaro offers free online calculators, converters, a word counter and image tools that run entirely in your browser. No sign-up, no uploads, no tracking of your content."} />
         <meta name="keywords" content={"about toolkaro, free online tools, private online tools, browser tools"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/about/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/about/"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

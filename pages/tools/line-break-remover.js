@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free line break remover. Remove line breaks from text, join paragraphs into one line, or keep paragraph breaks — with extra-space cleanup. Instant, in your browser."} />
         <meta name="keywords" content={"line break remover, remove line breaks, paragraph to line, remove extra spaces, text cleaner"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/line-break-remover/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/line-break-remover/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Line Break Remover — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free line break remover. Remove line breaks from text, join paragraphs into one line, or keep paragraph breaks — with extra-space cleanup. Instant, in your browser."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/line-break-remover/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Line Break Remover\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/line-break-remover.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/line-break-remover/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Line Break Remover\",\"url\":\"https://gettoolskaro.com/tools/line-break-remover/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Why does copied PDF text have so many line breaks?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"PDFs store text as positioned lines, not flowing paragraphs, so copying inserts a break at every visual line. This tool removes them.\"}}, {\"@type\": \"Question\", \"name\": \"What is the difference between the modes?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"'Space' joins lines with a space (best for prose), 'Remove completely' joins without any space (best for fixing split words or codes), and 'Paragraph' keeps your paragraph structure.\"}}, {\"@type\": \"Question\", \"name\": \"Is my text uploaded?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No, everything runs in your browser.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

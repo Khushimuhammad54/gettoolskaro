@@ -28,11 +28,11 @@ export default function Page() {
         <meta name="description" content={"Contact the ToolKaro team: ask for help with a tool, report a problem, or suggest a new free tool. We usually reply within two working days."} />
         <meta name="keywords" content={"contact toolkaro, toolkaro support, suggest a tool, report a problem"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/contact/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/contact/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Contact Us — ToolKaro"} />
         <meta property="og:description" content={"Ask for help, report a problem or suggest a new tool."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/contact/"} />
+        <meta property="og:url" content={"https://gettoolskaro.com/contact/"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

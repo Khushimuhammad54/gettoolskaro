@@ -27,7 +27,7 @@ export default function Page() {
         <title>Privacy Policy | ToolKaro</title>
         <meta name="description" content={"ToolKaro privacy policy: all tools run in your browser. We do not collect, upload or store your text, images, dates or generated passwords."} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/privacy-policy/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/privacy-policy/"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

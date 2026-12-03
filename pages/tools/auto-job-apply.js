@@ -28,12 +28,12 @@ export default function Page() {
         <meta name="description" content={"Free job application assistant. Save your profile once, paste any job post, and get a tailored cover letter and application email instantly — plus a tracker for every application."} />
         <meta name="keywords" content={"auto job apply, cover letter generator, job application email, apply for jobs fast, application tracker"} />
         <meta name="robots" content={"index, follow"} />
-        <link rel="canonical" href={"https://teal-puffpuff-d8ef0b.netlify.app/tools/auto-job-apply/"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/auto-job-apply/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Auto Job Apply Assistant — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free job application assistant. Save your profile once, paste any job post, and get a tailored cover letter and application email instantly — plus a tracker for every application."} />
-        <meta property="og:url" content={"https://teal-puffpuff-d8ef0b.netlify.app/tools/auto-job-apply/"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Auto Job Apply Assistant\",\"url\":\"https://teal-puffpuff-d8ef0b.netlify.app/tools/auto-job-apply.html\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/auto-job-apply/"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Auto Job Apply Assistant\",\"url\":\"https://gettoolskaro.com/tools/auto-job-apply/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Does it submit the application for me?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No website can submit to an employer's system without your account login \\u2014 and you should never give that to a tool. This assistant prepares everything so your own submission takes under a minute.\"}},{\"@type\": \"Question\", \"name\": \"Is my profile uploaded anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Your profile and tracker live only in your browser's local storage.\"}},{\"@type\": \"Question\", \"name\": \"How does the letter get \\u201ctailored\\u201d?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"It matches the skills in your profile against the words in the job description and highlights the overlap in the letter.\"}}]}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
