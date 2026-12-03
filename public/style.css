@@ -289,3 +289,7 @@ footer.site{background:#171130;color:#d9d4f5;padding:20px 0;margin-top:0}
 .post img.post-img{width:100%;height:auto;border-radius:14px;margin:10px 0 18px;display:block}
 .example{background:#f5f2ff;border:1px solid #ddd2ff;border-radius:12px;padding:15px 17px;margin:18px 0;font-size:15px}
 .example b{color:#6a4bf0}
+
+.tk-list{margin:6px 0 2px;font-size:13.5px;line-height:1.75}
+.tk-list b{color:#6a4bf0}
+.tk-list a{color:#4f46e5;font-weight:600;white-space:nowrap}
