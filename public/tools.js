@@ -1253,9 +1253,10 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
    ['Auto Job Apply Assistant','tools/auto-job-apply/','📨','job apply cover letter application email'],
    ['CV Builder','tools/cv-builder/','📄','cv builder resume maker professional template']
   ];
-  const wrap=document.createElement('div');wrap.className='tk-hsearch';
+  let wrap=document.querySelector('.tk-hsearch');
+  if(!wrap){wrap=document.createElement('div');wrap.className='tk-hsearch';
   wrap.innerHTML='<input type="text" id="tk-hq" placeholder="🔍 Search tools…" autocomplete="off" aria-label="Search tools"><div class="tk-hresults" id="tk-hresults"></div>';
-  nav.insertAdjacentElement('afterend',wrap);
+  nav.insertAdjacentElement('afterend',wrap);}
   const q=wrap.querySelector('#tk-hq'),box=wrap.querySelector('#tk-hresults');
   let current=[];
   function render(){
