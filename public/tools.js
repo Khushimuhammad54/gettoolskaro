@@ -697,14 +697,14 @@ if($('uc-cat')){
 
 /* ================= AI Help Assistant (smart, site-trained) ================= */
 function tkAnswer(qRaw){
+  const q=' '+qRaw.toLowerCase()+' ';
+  const has=(...ws)=>ws.some(w=>q.includes(w));
+  const A=(text,slug,label)=>({text:text,slug:slug,label:label});
   if(has('cv','resume','biodata'))return A('The CV Builder creates a professional CV with a live A4 preview, 3 templates (Classic, Modern, Minimal) and a print-ready PDF download. Your data stays in your browser — pair it with the Job Finder to apply.','tools/cv-builder/','Open CV Builder');
 
   if(has('shorten','short link','tiny url','chhota link'))return A('The Link Shortener turns any long URL into a short, shareable link in one click — free, no sign-up, with your recent links saved on your device.','tools/link-shortener/','Open Link Shortener');
   if(has('cover letter','application email')||(has('apply')&&has('job','naukri')))return A('The Auto Job Apply Assistant saves your profile once, then builds a tailored cover letter and application email for any job post in one click — plus an application tracker.','tools/auto-job-apply/','Open Auto Job Apply Assistant');
   if(has('job','naukri','career','rozgar'))return A('The Job Finder searches live listings from real employers — filter by keyword or remote-only, then apply on the employer\'s own page. Prepare your application with the Auto Job Apply Assistant.','tools/job-finder/','Open Job Finder');
-  const q=' '+qRaw.toLowerCase()+' ';
-  const has=(...ws)=>ws.some(w=>q.includes(w));
-  const A=(text,slug,label)=>({text:text,slug:slug,label:label});
   if(has('unzip','extract zip','open zip'))return A('The Unzip Files tool opens a ZIP archive right in your browser — you see every file inside and download the ones you need. Nothing is uploaded.','tools/unzip-files/','Open Unzip Files');
   if(has('dns'))return A('The DNS Lookup tool checks any domain\'s A, MX, TXT, NS and other records live, using Google\'s public DNS service.','tools/dns-lookup/','Open DNS Lookup');
   if(has('whois','domain age','domain kitna purana','domain registered'))return A('The Whois & Domain Age Checker shows a domain\'s registrar, registration date, expiry and exact age from the official registry.','tools/whois-lookup/','Open Whois Lookup');
@@ -771,7 +771,7 @@ function tkAnswer(qRaw){
   if(has('contact','message bhejo','send message','email karo','rabta','baat karni'))return A('You can message the ToolKaro team from the Contact page — help with a tool, a problem to report, or a suggestion for a new tool. We usually reply within two working days.','contact/','Contact Us');
   if(has('about','contact','who made','owner','kis ne banaya'))return A('ToolKaro is a free toolbox built on one principle: your data stays on your device. You can read more on the About page.','about/','About ToolKaro');
   if(has('thank','shukriya','great','nice','acha'))return A('You are welcome! If a tool helped you, sharing ToolKaro with a friend is the best way to support the site. Anything else I can find for you?');
-  if(has('hello','hi','salam','aoa','hey','assalam'))return A('Hello! I am the ToolKaro assistant. Ask me things like "convert PDF to Word", "compress image", "check a scam link" — or tap a suggestion below.');
+  if(has(' hello ',' hi ',' salam ',' aoa ',' hey ',' assalam '))return A('Hello! I am the ToolKaro assistant. Ask me things like "convert PDF to Word", "compress image", "check a scam link" — or tap a suggestion below.');
   return A('I could not match that to a tool yet — but here is the full picture: ToolKaro has 60 free tools (calculators, converters, image tools, PDF tools — merge, split, OCR and ZIP included — YouTube and SEO tools, a scam checker, a translator, a dictionary, budget and profit tools). The dashboard is the fastest way to find the right one. Try asking, for example, "PDF to Word" or "BMI".','dashboard/','Browse All 60 Tools');
 }
 (function(){
@@ -799,7 +799,7 @@ function tkAnswer(qRaw){
   const answer=q=>{
     const typing=addMsg('<span class="tk-dots"><i></i><i></i><i></i></span>','bot');
     setTimeout(()=>{
-      const a=tkAnswer(q);
+      let a; try{a=tkAnswer(q)}catch(e){a={text:'Sorry — something went wrong on my side. Please try the Dashboard to find your tool.',slug:'dashboard/',label:'Open the Dashboard'}}
       let html=a.text.replace(/</g,'&lt;');
       if(a.slug)html+='<br><a class="tk-go" href="'+prefix+a.slug+'">'+a.label+' →</a>';
       typing.innerHTML=html; body.scrollTop=body.scrollHeight;

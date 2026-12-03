@@ -100,11 +100,11 @@ input[type=range]{padding:0}
 @keyframes tkPulse{0%{box-shadow:0 0 0 0 rgba(37,99,235,.35)}70%{box-shadow:0 0 0 16px rgba(37,99,235,0)}100%{box-shadow:0 0 0 0 rgba(37,99,235,0)}}
 @media (prefers-reduced-motion: reduce){.tk-badge,.tk-badge::before,.tk-badge::after,.tk-orbit{animation:none}}
 @media (max-width:640px){.tk-badge{width:62px;height:62px}.tk-badge img{width:42px;height:42px}.tk-orbit{display:none}}
-.tk-chat-btn{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#2563eb,#0d9488);color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 10px 25px rgba(37,99,235,.4);font-family:inherit}
+.tk-chat-btn{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#6a4bf0,#8b5cf6);color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 10px 25px rgba(106,75,240,.4);font-family:inherit}
 .tk-chat-btn:hover{filter:brightness(1.07)}
 .tk-chat-panel{position:fixed;right:18px;bottom:76px;z-index:71;width:360px;max-width:calc(100vw - 24px);height:520px;max-height:calc(100vh - 110px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px rgba(15,23,42,.28);display:none;flex-direction:column;overflow:hidden}
 .tk-chat-panel.open{display:flex}
-.tk-chat-head{background:linear-gradient(135deg,#2563eb,#0d9488);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px}
+.tk-chat-head{background:linear-gradient(135deg,#6a4bf0,#8b5cf6);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px}
 .tk-chat-head img{width:34px;height:34px;border-radius:9px}
 .tk-chat-head b{font-size:16px;display:block;line-height:1.2}
 .tk-chat-head span{font-size:12.5px;opacity:.9}
@@ -116,8 +116,8 @@ input[type=range]{padding:0}
 .tk-msg a.tk-go{display:inline-block;margin-top:8px;background:var(--blue);color:#fff;padding:7px 14px;border-radius:999px;font-weight:700;font-size:13.5px}
 .tk-msg a.tk-go:hover{text-decoration:none;filter:brightness(1.1)}
 .tk-chips{display:flex;gap:7px;flex-wrap:wrap;padding:10px 12px 2px;background:#fff}
-.tk-chip{background:#eef4ff;border:1px solid #dbe7ff;color:var(--blue);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
-.tk-chip:hover{background:#dbe7ff}
+.tk-chip{background:#f1efff;border:1px solid #ddd2ff;color:var(--blue);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+.tk-chip:hover{background:#e4dcff}
 .tk-chat-form{display:flex;gap:8px;padding:12px;background:#fff;border-top:1px solid var(--line)}
 .tk-chat-form input{flex:1;border:1px solid var(--line);border-radius:999px;padding:10px 15px;font-size:14.5px;font-family:inherit}
 .tk-chat-form button{background:var(--blue);color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer;font-family:inherit}
