@@ -30,14 +30,10 @@ const HEADER = [
   '</nav>',
   '<a class="top-cta" href="/dashboard/">All Tools</a>',
   '</div></header>',
-  '<div class="tk-backdrop"></div>',
-  '<div class="shell">',
-  SIDEBAR,
-  '<div class="page-main">'
+  '<div class="tk-backdrop"></div>'
 ].join('\n');
 
 const FOOTER = [
-  '</div></div>',
   '<footer class="site"><div class="wrap foot-bar">',
   '<div class="foot-brand"><img class="logo-img" src="/logo.png" alt="ToolKaro logo"><span><b>ToolKaro</b> — Free online tools for everyone.</span></div>',
   '<nav class="foot-links"><a href="/privacy-policy/">Privacy Policy</a><span class="sep">|</span><a href="/contact/">Contact Us</a><span class="sep">|</span><a href="/sitemap.xml">Sitemap</a></nav>',
@@ -49,7 +45,12 @@ export default function App({ Component, pageProps }) {
   return (
     <>
       <div dangerouslySetInnerHTML={{ __html: HEADER }} />
-      <Component {...pageProps} />
+      <div className="shell">
+        <div className="sb-wrap" dangerouslySetInnerHTML={{ __html: SIDEBAR }} />
+        <div className="page-main">
+          <Component {...pageProps} />
+        </div>
+      </div>
       <div dangerouslySetInnerHTML={{ __html: FOOTER }} />
       <Script src="/tools.js" strategy="afterInteractive" />
     </>
