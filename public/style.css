@@ -611,3 +611,8 @@ header.site nav.main a{color:#454e61}
 .foot-links a{text-decoration:underline}
 .block p a,.lede a,.sec-s a{text-decoration:underline}
 #google_translate_element{width:15rem;max-width:15rem;overflow:hidden;flex:none}
+
+/* ===== UI v12 — FREE tag + fine print contrast, font-swap & translate CLS ===== */
+.tag-v6{background:var(--blue);color:#fff}
+.foot-fine{color:#454e61}
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf{display:none!important}
