@@ -582,3 +582,16 @@ form.sb-search{padding:.55rem .85rem;margin-bottom:.4rem}
 .trend-chip svg{width:1.05rem;height:1.05rem;color:var(--blue)}
 .trend-chip:hover{color:var(--blue)}
 html[data-theme="dark"] .trend-chip{box-shadow:none;border:1px solid #2b303d}
+
+/* ===== UI v9 — CLS fixes (icon/font/translate shifts) + speed ===== */
+@font-face{font-family:'Inter Fallback';src:local('Arial'),local('Helvetica Neue');size-adjust:107.64%;ascent-override:90.49%;descent-override:22.56%;line-gap-override:0%}
+body{font-family:Inter,'Inter Fallback',ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+i[data-lucide]{display:inline-block;flex:none;vertical-align:middle}
+.ic i[data-lucide]{width:2.125rem;height:2.125rem}
+.tic-v6 i[data-lucide]{width:1.5rem;height:1.5rem}
+.sb-ic i[data-lucide]{width:1.1rem;height:1.1rem}
+.trend-chip i[data-lucide]{width:1.05rem;height:1.05rem}
+form.sb-search i[data-lucide]{width:1.1rem;height:1.1rem}
+#google_translate_element{min-width:9.5rem;min-height:2.375rem;display:flex;align-items:center}
+.goog-te-banner-frame{display:none!important}
+body{top:0!important}
