@@ -35,7 +35,8 @@ export default function Page() {
         <meta property="og:url" content={"https://gettoolskaro.com/tools/unit-converter/"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Unit Converter\",\"url\":\"https://gettoolskaro.com/tools/unit-converter/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"How do I convert kilograms to pounds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Multiply kilograms by 2.20462. Example: 70 kg × 2.20462 = 154.3 lb. Or simply use the Weight section of this converter.\"}},\n{\"@type\":\"Question\",\"name\":\"How do I convert Celsius to Fahrenheit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Multiply the Celsius temperature by 9/5 and add 32. Example: 30°C × 9/5 + 32 = 86°F.\"}},\n{\"@type\":\"Question\",\"name\":\"How many square feet are in an acre?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"One acre equals 43,560 square feet (about 4,046.86 square metres).\"}}]}" }} />
-      </Head>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Unit Converter\",\"item\":\"https://gettoolskaro.com/tools/unit-converter/\"}]}" }} />
+</Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>
   );

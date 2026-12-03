@@ -34,7 +34,8 @@ export default function Page() {
         <meta property="og:description" content={"Length beats complexity. The passphrase trick, the reuse trap, and when a generator is the better answer."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/strong-password-guide/"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How to Create a Strong Password You Will Actually Remember\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://gettoolskaro.com/blog/strong-password-guide.html\"}" }} />
-      </Head>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://gettoolskaro.com/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Create a Strong Password You Will Actually Remember\",\"item\":\"https://gettoolskaro.com/blog/strong-password-guide/\"}]}" }} />
+</Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>
   );

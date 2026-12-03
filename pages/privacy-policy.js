@@ -28,7 +28,8 @@ export default function Page() {
         <meta name="description" content={"ToolKaro privacy policy: all tools run in your browser. We do not collect, upload or store your text, images, dates or generated passwords."} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/privacy-policy/"} />
-      </Head>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/privacy-policy/\"}]}" }} />
+</Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>
   );

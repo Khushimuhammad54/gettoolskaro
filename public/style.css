@@ -371,3 +371,13 @@ html[data-theme="dark"] #tk-theme{background:#262950}
 html[data-theme="dark"] .sb-item:hover{background:#262452}
 html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3{color:var(--ink)}
 html[data-theme="dark"] .result{background:#12142e;color:var(--ink)}
+
+/* ===== Master design polish (UI v4 everywhere) ===== */
+:root{--radius:16px}
+body{font-family:'Plus Jakarta Sans','Segoe UI',system-ui,-apple-system,Roboto,sans-serif}
+.toolbox{border-radius:18px;box-shadow:0 12px 32px rgba(90,60,220,.07)}
+.btn{background:linear-gradient(135deg,#6a4bf0,#8b5cf6)}
+h1.page{letter-spacing:-.02em}
+.block h2{letter-spacing:-.01em}
+.card{border-radius:16px}
+input,select,textarea{border-radius:10px}
