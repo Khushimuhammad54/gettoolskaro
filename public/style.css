@@ -603,3 +603,11 @@ body{top:0!important}
 .tk-hsearch{display:block}
 @media(max-width:720px){.top-cta{display:none}.tk-hsearch{flex:1 1 auto;min-width:0;margin-left:.6rem}}
 :root{--mut:#5d6678;--muted:#5d6678}
+
+/* ===== UI v11 — accessibility contrast + landmarks + translate cap ===== */
+header.site nav.main a{color:#454e61}
+.tag{background:var(--blue);color:#fff}
+.foot-bar{color:#4a5265}
+.foot-links a{text-decoration:underline}
+.block p a,.lede a,.sec-s a{text-decoration:underline}
+#google_translate_element{width:15rem;max-width:15rem;overflow:hidden;flex:none}
