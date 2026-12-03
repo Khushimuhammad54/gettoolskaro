@@ -26,13 +26,18 @@ export default function Page() {
       <Head>
         <title>Worldwide Dictionary — English Meanings, Pronunciation & Synonyms | ToolKaro</title>
         <meta name="description" content={"Free online English dictionary: meanings, phonetic pronunciation with audio, example sentences and synonyms for any English word. Instant results."} />
-        <meta name="keywords" content={"dictionary, english dictionary, word meaning, definition, pronunciation, synonyms, vocabulary"} />
+        <meta name="keywords" content={"dictionary, english dictionary, word meaning, definition, pronunciation, synonyms, vocabulary, worldwide dictionary online, free worldwide dictionary online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/worldwide-dictionary/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Worldwide Dictionary — English Meanings, Pronunciation & Synonyms | ToolKaro"} />
         <meta property="og:description" content={"Free online English dictionary: meanings, phonetic pronunciation with audio, example sentences and synonyms for any English word. Instant results."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/worldwide-dictionary/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"Worldwide Dictionary — English Meanings, Pronunciation & Synonyms | ToolKaro"} />
+        <meta name="twitter:description" content={"Free online English dictionary: meanings, phonetic pronunciation with audio, example sentences and synonyms for any English word. Instant results."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Worldwide Dictionary\", \"url\": \"https://gettoolskaro.com/tools/worldwide-dictionary/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Is this dictionary free?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes, completely free. Definitions, pronunciations and synonyms come from a free public dictionary service.\"}}, {\"@type\": \"Question\", \"name\": \"Can I hear how a word is pronounced?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 when an audio recording exists for the word, a play button appears next to the phonetic spelling.\"}}, {\"@type\": \"Question\", \"name\": \"Which language does it cover?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"English words with English meanings. For translating sentences between languages, use the Worldwide Translator instead.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Worldwide Dictionary\",\"item\":\"https://gettoolskaro.com/tools/worldwide-dictionary/\"}]}" }} />

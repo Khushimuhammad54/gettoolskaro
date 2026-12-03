@@ -26,13 +26,18 @@ export default function Page() {
       <Head>
         <title>DNS Lookup — Check A, MX, TXT, NS & All DNS Records Free | ToolKaro</title>
         <meta name="description" content={"Free DNS lookup tool. Check any domain's A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly using public DNS-over-HTTPS."} />
-        <meta name="keywords" content={"dns lookup, dns checker, mx lookup, txt record lookup, ns lookup, ptr lookup, check dns records"} />
+        <meta name="keywords" content={"dns lookup, dns checker, mx lookup, txt record lookup, ns lookup, ptr lookup, check dns records, dns lookup online, free dns lookup online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/dns-lookup/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"DNS Lookup — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free DNS lookup tool. Check any domain's A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly using public DNS-over-HTTPS."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/dns-lookup/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"DNS Lookup — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:description" content={"Free DNS lookup tool. Check any domain's A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly using public DNS-over-HTTPS."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"DNS Lookup\",\"url\":\"https://gettoolskaro.com/tools/dns-lookup/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"How long do DNS changes take to appear?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Usually minutes, but a record's TTL (shown with each result) is how long other servers may cache the old value \\u2014 full worldwide propagation can take up to 24\\u201348 hours in the worst case.\"}}, {\"@type\": \"Question\", \"name\": \"Why does my domain show no MX records?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"It means no mail servers are configured for the domain \\u2014 email to that domain cannot be delivered until MX records are added with your email provider.\"}}, {\"@type\": \"Question\", \"name\": \"What is a PTR record?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"PTR is reverse DNS: it maps an IP address back to a hostname. For PTR lookups, enter the IP address and the tool reverses it automatically.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"DNS Lookup\",\"item\":\"https://gettoolskaro.com/tools/dns-lookup/\"}]}" }} />

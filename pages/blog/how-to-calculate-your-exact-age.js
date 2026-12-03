@@ -33,6 +33,11 @@ export default function Page() {
         <meta property="og:title" content={"How to Calculate Your Exact Age in Years, Months and Days"} />
         <meta property="og:description" content={"The manual method with worked examples — plus a free calculator that does it instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"How to Calculate Your Exact Age in Years, Months and Days"} />
+        <meta name="twitter:description" content={"The manual method with worked examples — plus a free calculator that does it instantly."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"How to Calculate Your Exact Age in Years, Months and Days\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age.html\"}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://gettoolskaro.com/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"How to Calculate Your Exact Age in Years, Months and Days\",\"item\":\"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/\"}]}" }} />
 </Head>

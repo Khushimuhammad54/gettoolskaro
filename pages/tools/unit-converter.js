@@ -26,13 +26,18 @@ export default function Page() {
       <Head>
         <title>Unit Converter — Length, Weight, Area & Temperature Converter | ToolKaro</title>
         <meta name="description" content={"Free unit converter: length, weight, area, temperature, volume, speed, time and data — metres to feet, kg to pounds, litres to gallons and more, instantly."} />
-        <meta name="keywords" content={"unit converter, kg to lbs, metres to feet, celsius to fahrenheit, acres to square feet, length converter, weight converter, temperature converter"} />
+        <meta name="keywords" content={"unit converter, kg to lbs, metres to feet, celsius to fahrenheit, acres to square feet, length converter, weight converter, temperature converter, unit converter online, free unit converter online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/unit-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Unit Converter — Length, Weight, Area & Temperature"} />
         <meta property="og:description" content={"Convert between metric and imperial units instantly — free and accurate."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/unit-converter/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"Unit Converter — Length, Weight, Area & Temperature"} />
+        <meta name="twitter:description" content={"Convert between metric and imperial units instantly — free and accurate."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Unit Converter\",\"url\":\"https://gettoolskaro.com/tools/unit-converter/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"How do I convert kilograms to pounds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Multiply kilograms by 2.20462. Example: 70 kg × 2.20462 = 154.3 lb. Or simply use the Weight section of this converter.\"}},\n{\"@type\":\"Question\",\"name\":\"How do I convert Celsius to Fahrenheit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Multiply the Celsius temperature by 9/5 and add 32. Example: 30°C × 9/5 + 32 = 86°F.\"}},\n{\"@type\":\"Question\",\"name\":\"How many square feet are in an acre?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"One acre equals 43,560 square feet (about 4,046.86 square metres).\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Unit Converter\",\"item\":\"https://gettoolskaro.com/tools/unit-converter/\"}]}" }} />

@@ -33,6 +33,11 @@ export default function Page() {
         <meta property="og:title" content={"ToolKaro Blog — Practical Guides"} />
         <meta property="og:description" content={"Step-by-step guides for everyday tasks, with free tools to do them instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"ToolKaro Blog — Practical Guides"} />
+        <meta name="twitter:description" content={"Step-by-step guides for everyday tasks, with free tools to do them instantly."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

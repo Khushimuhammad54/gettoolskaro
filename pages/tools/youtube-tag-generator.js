@@ -26,13 +26,18 @@ export default function Page() {
       <Head>
         <title>YouTube Tag Generator — Generate SEO Tags for Your Videos | ToolKaro</title>
         <meta name="description" content={"Free YouTube tag generator: enter your video topic and get ready-to-paste SEO tags with a 500-character counter, variations, how-to and language versions."} />
-        <meta name="keywords" content={"youtube tag generator, youtube tags, video tags generator, youtube seo tags, tags for youtube videos"} />
+        <meta name="keywords" content={"youtube tag generator, youtube tags, video tags generator, youtube seo tags, tags for youtube videos, youtube tag generator online, free youtube tag generator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/youtube-tag-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"YouTube Tag Generator — Generate SEO Tags for Your Videos | ToolKaro"} />
         <meta property="og:description" content={"Free YouTube tag generator: enter your video topic and get ready-to-paste SEO tags with a 500-character counter, variations, how-to and language versions."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/youtube-tag-generator/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"YouTube Tag Generator — Generate SEO Tags for Your Videos | ToolKaro"} />
+        <meta name="twitter:description" content={"Free YouTube tag generator: enter your video topic and get ready-to-paste SEO tags with a 500-character counter, variations, how-to and language versions."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"YouTube Tag Generator\", \"url\": \"https://gettoolskaro.com/tools/youtube-tag-generator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How many tags should a YouTube video have?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Quality beats quantity. A focused set that fills roughly 300\\u2013500 characters with relevant phrases is better than dozens of unrelated tags.\"}}, {\"@type\": \"Question\", \"name\": \"Do tags still matter for YouTube SEO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Tags play a smaller role than titles and descriptions, but they still help with misspellings, variations and niche phrases \\u2014 and they cost you nothing to add.\"}}, {\"@type\": \"Question\", \"name\": \"Can I use these tags on Shorts?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. The same tag set works for Shorts \\u2014 paste it in YouTube Studio when you upload.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"YouTube Tag Generator\",\"item\":\"https://gettoolskaro.com/tools/youtube-tag-generator/\"}]}" }} />

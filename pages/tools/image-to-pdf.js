@@ -26,13 +26,18 @@ export default function Page() {
       <Head>
         <title>Image to PDF Converter — Combine JPG & PNG into One PDF Free | ToolKaro</title>
         <meta name="description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
-        <meta name="keywords" content={"image to pdf, jpg to pdf, png to pdf, combine images into pdf, photo to pdf converter"} />
+        <meta name="keywords" content={"image to pdf, jpg to pdf, png to pdf, combine images into pdf, photo to pdf converter, image to pdf online, free image to pdf online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image to PDF Converter — Combine JPG & PNG into One PDF Free | ToolKaro"} />
         <meta property="og:description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-to-pdf/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"Image to PDF Converter — Combine JPG & PNG into One PDF Free | ToolKaro"} />
+        <meta name="twitter:description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Image to PDF Converter\", \"url\": \"https://gettoolskaro.com/tools/image-to-pdf/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser \\u2014 no uploads.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How many images can I combine?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"As many as your device can handle comfortably \\u2014 each image becomes one page of the PDF, in the order you selected them.\"}}, {\"@type\": \"Question\", \"name\": \"Which image formats are supported?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"JPG, PNG, WebP and most other formats your browser can display. Images are placed on standard A4-style pages, centred and scaled to fit.\"}}, {\"@type\": \"Question\", \"name\": \"Are my images uploaded?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The PDF is assembled entirely in your browser; your images never leave your device.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Image to PDF\",\"item\":\"https://gettoolskaro.com/tools/image-to-pdf/\"}]}" }} />

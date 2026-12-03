@@ -26,13 +26,18 @@ export default function Page() {
       <Head>
         <title>Age Calculator — Calculate Your Exact Age in Years, Months & Days | ToolKaro</title>
         <meta name="description" content={"Free age calculator. Enter your date of birth to find your exact age in years, months and days, plus total days and weeks lived. Instant and private."} />
-        <meta name="keywords" content={"age calculator, calculate age from date of birth, how old am I, exact age calculator, dob calculator, age in days"} />
+        <meta name="keywords" content={"age calculator, calculate age from date of birth, how old am I, exact age calculator, dob calculator, age in days, age calculator online, free age calculator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/age-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Age Calculator — Your Exact Age in Years, Months & Days"} />
         <meta property="og:description" content={"Enter your date of birth and get your exact age, total days lived and weeks lived — instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/age-calculator/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"Age Calculator — Your Exact Age in Years, Months & Days"} />
+        <meta name="twitter:description" content={"Enter your date of birth and get your exact age, total days lived and weeks lived — instantly."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Age Calculator\",\"url\":\"https://gettoolskaro.com/tools/age-calculator/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"How is exact age calculated?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Exact age is the time between your date of birth and today, expressed in full years, then the remaining full months, then the remaining days. This calculator does that arithmetic for you, including leap years.\"}},\n{\"@type\":\"Question\",\"name\":\"Why do forms ask for age on a specific date?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Schools, exams and jobs often need your age on a cut-off date (for example 31 December) rather than today. Count to that date the same way: full years, then months, then days from your birth date.\"}},\n{\"@type\":\"Question\",\"name\":\"Is my date of birth stored anywhere?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The calculation runs entirely in your browser on your device. Nothing is sent to a server.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Age Calculator\",\"item\":\"https://gettoolskaro.com/tools/age-calculator/\"}]}" }} />

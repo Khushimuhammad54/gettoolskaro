@@ -33,6 +33,11 @@ export default function Page() {
         <meta property="og:title" content={"10 Best Free Browser Extensions Everyone Should Install"} />
         <meta property="og:description" content={"Ad blocking, passwords, grammar, screenshots and more — the free extensions that genuinely make browsing better."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/best-browser-extensions/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"10 Best Free Browser Extensions Everyone Should Install"} />
+        <meta name="twitter:description" content={"Ad blocking, passwords, grammar, screenshots and more — the free extensions that genuinely make browsing better."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"10 Best Free Browser Extensions Everyone Should Install\",\"author\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ToolKaro\"},\"datePublished\":\"2026-12-03\",\"dateModified\":\"2026-12-03\",\"mainEntityOfPage\":\"https://gettoolskaro.com/blog/best-browser-extensions.html\"}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://gettoolskaro.com/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"10 Best Free Browser Extensions Everyone Should Install\",\"item\":\"https://gettoolskaro.com/blog/best-browser-extensions/\"}]}" }} />
 </Head>

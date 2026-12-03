@@ -33,6 +33,10 @@ export default function Page() {
         <meta property="og:title" content={"ToolKaro Dashboard — All Free Tools in One Place"} />
         <meta property="og:description" content={"Search, filter and favourite all 60 free ToolKaro tools."} />
         <meta property="og:url" content={"https://gettoolskaro.com/dashboard/"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"ToolKaro Dashboard — All Free Tools in One Place"} />
+        <meta name="twitter:description" content={"Search, filter and favourite all 60 free ToolKaro tools."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"}]}" }} />
 </Head>

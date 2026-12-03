@@ -26,13 +26,18 @@ export default function Page() {
       <Head>
         <title>Auto Job Apply Assistant — Cover Letter & Application Email in One Click | ToolKaro</title>
         <meta name="description" content={"Free job application assistant: save your profile once, paste any job post and get a tailored cover letter and application email instantly, plus a tracker."} />
-        <meta name="keywords" content={"auto job apply, cover letter generator, job application email, apply for jobs fast, application tracker"} />
+        <meta name="keywords" content={"auto job apply, cover letter generator, job application email, apply for jobs fast, application tracker, auto job apply assistant online, free auto job apply assistant online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/auto-job-apply/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Auto Job Apply Assistant — Free Online Tool | ToolKaro"} />
         <meta property="og:description" content={"Free job application assistant. Save your profile once, paste any job post, and get a tailored cover letter and application email instantly — plus a tracker for every application."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/auto-job-apply/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"Auto Job Apply Assistant — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:description" content={"Free job application assistant. Save your profile once, paste any job post, and get a tailored cover letter and application email instantly — plus a tracker for every application."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Auto Job Apply Assistant\",\"url\":\"https://gettoolskaro.com/tools/auto-job-apply/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Does it submit the application for me?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No website can submit to an employer's system without your account login \\u2014 and you should never give that to a tool. This assistant prepares everything so your own submission takes under a minute.\"}},{\"@type\": \"Question\", \"name\": \"Is my profile uploaded anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Your profile and tracker live only in your browser's local storage.\"}},{\"@type\": \"Question\", \"name\": \"How does the letter get \\u201ctailored\\u201d?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"It matches the skills in your profile against the words in the job description and highlights the overlap in the letter.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Auto Job Apply Assistant\",\"item\":\"https://gettoolskaro.com/tools/auto-job-apply/\"}]}" }} />

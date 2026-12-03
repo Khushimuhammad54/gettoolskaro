@@ -26,13 +26,18 @@ export default function Page() {
       <Head>
         <title>Hashtag Generator — TikTok, Instagram, Facebook & X Tags | ToolKaro</title>
         <meta name="description" content={"Free hashtag generator for TikTok, Instagram, Facebook and X: enter a topic and get ready-to-copy hashtags in the right format for each platform."} />
-        <meta name="keywords" content={"hashtag generator, tiktok hashtags, instagram hashtags, generate hashtags, social media tags, fyp hashtags"} />
+        <meta name="keywords" content={"hashtag generator, tiktok hashtags, instagram hashtags, generate hashtags, social media tags, fyp hashtags, hashtag generator online, free hashtag generator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/hashtag-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Hashtag Generator — TikTok, Instagram, Facebook & X Tags | ToolKaro"} />
         <meta property="og:description" content={"Free hashtag generator for TikTok, Instagram, Facebook and X: enter a topic and get ready-to-copy hashtags in the right format for each platform."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/hashtag-generator/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"Hashtag Generator — TikTok, Instagram, Facebook & X Tags | ToolKaro"} />
+        <meta name="twitter:description" content={"Free hashtag generator for TikTok, Instagram, Facebook and X: enter a topic and get ready-to-copy hashtags in the right format for each platform."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Hashtag Generator\", \"url\": \"https://gettoolskaro.com/tools/hashtag-generator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How many hashtags should I use on TikTok?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Around 8\\u201315: a few broad discovery tags plus specific niche tags that describe exactly what is in the video.\"}}, {\"@type\": \"Question\", \"name\": \"Why do the hashtags have no spaces?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Hashtags must be one unbroken word \\u2014 #streetfood works, #street food does not. The generator joins multi-word topics correctly, keeping readable capitalisation.\"}}, {\"@type\": \"Question\", \"name\": \"Can I use the same tags on every post?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vary them. Repeating one identical block on every post looks spammy to platforms; generate per topic instead.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Hashtag Generator\",\"item\":\"https://gettoolskaro.com/tools/hashtag-generator/\"}]}" }} />

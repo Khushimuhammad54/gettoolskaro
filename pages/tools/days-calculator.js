@@ -26,13 +26,18 @@ export default function Page() {
       <Head>
         <title>Days Calculator — Count Days Between Two Dates Free Online | ToolKaro</title>
         <meta name="description" content={"Free days calculator. Count the exact number of days between two dates, shown in days, weeks, months and years. Perfect for deadlines, projects and countdowns."} />
-        <meta name="keywords" content={"days calculator, days between dates, date calculator, how many days between, countdown calculator, date difference calculator"} />
+        <meta name="keywords" content={"days calculator, days between dates, date calculator, how many days between, countdown calculator, date difference calculator, days calculator online, free days calculator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/days-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Days Calculator — Days Between Two Dates"} />
         <meta property="og:description" content={"Count days between any two dates and see the gap in weeks, months and years."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/days-calculator/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"Days Calculator — Days Between Two Dates"} />
+        <meta name="twitter:description" content={"Count days between any two dates and see the gap in weeks, months and years."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Days Calculator\",\"url\":\"https://gettoolskaro.com/tools/days-calculator/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"How do I count the days between two dates?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pick the start date and the end date above and click Calculate. The tool subtracts the two dates and shows the difference in days, weeks, months and years.\"}},\n{\"@type\":\"Question\",\"name\":\"Does the result include both the start and end day?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The result is the standard difference between the two dates (end minus start). If you need to count both endpoints inclusively — for example for billing days — add 1 to the result.\"}},\n{\"@type\":\"Question\",\"name\":\"Can I count days in the past?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Enter any two dates, past or future. If the first date is later than the second, the tool still shows the size of the gap.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Days Calculator\",\"item\":\"https://gettoolskaro.com/tools/days-calculator/\"}]}" }} />
