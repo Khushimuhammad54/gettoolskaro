@@ -1484,3 +1484,11 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
     navigator.serviceWorker.register('/sw.js').catch(() => { /* offline / first visit: try again next load */ });
   });
 }
+
+/* Sidebar (UI v3): burger toggle for mobile */
+document.addEventListener('click',function(e){
+  if(!e.target.closest)return;
+  if(e.target.closest('#tk-burger')){document.body.classList.toggle('nav-open');}
+  else if(e.target.closest('.tk-backdrop')){document.body.classList.remove('nav-open');}
+  else if(e.target.closest('.sidebar a')){document.body.classList.remove('nav-open');}
+});
