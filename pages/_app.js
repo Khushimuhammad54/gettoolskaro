@@ -26,7 +26,7 @@ const HEADER = [
   '<button id="tk-burger" aria-label="Open menu">☰</button>',
   '<a class="logo" href="/"><img class="logo-img" src="/logo.png" alt="ToolKaro logo">Tool<span>Karo</span></a>',
   '<nav class="main">',
-  '<a href="/blog/">Blog</a><a href="/about/">About</a><a href="/contact/">Contact</a>',
+  '<a href="/">Home</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/contact/">Contact</a>',
   '</nav>',
   '<a class="top-cta" href="/dashboard/">All Tools</a>',
   '</div></header>',
