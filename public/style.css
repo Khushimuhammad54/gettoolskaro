@@ -381,3 +381,56 @@ h1.page{letter-spacing:-.02em}
 .block h2{letter-spacing:-.01em}
 .card{border-radius:16px}
 input,select,textarea{border-radius:10px}
+
+/* ===== UI v5 — bigger text, bigger cards, professional (her word 2026-12-04) ===== */
+body{font-size:17px;line-height:1.65}
+header.top{padding:16px 26px}
+.logo{font-size:25px}
+nav.main a{font-size:16.5px}
+.sb-item{padding:12px 16px;font-size:16px;border-radius:12px}
+.sb-head{font-size:13px}
+.crumbs{font-size:15px}
+h1.page{font-size:37px}
+.lede{font-size:19.5px;max-width:780px}
+section.block h2{font-size:29px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.card{padding:28px 26px;border-radius:18px}
+.card .ic{font-size:38px}
+.card h3{font-size:21px;margin:10px 0 6px}
+.card p{font-size:16px}
+.toolbox{padding:32px;font-size:17px}
+.toolbox label{font-size:16.5px;margin:14px 0 6px}
+.toolbox input,.toolbox select,.toolbox textarea{padding:14px 15px;font-size:17px;border-radius:12px}
+.btn{padding:15px 32px;font-size:17.5px}
+.result{font-size:18px;padding:20px;border-radius:12px}
+.chip{font-size:16px;padding:10px 20px}
+.hero-v4{padding:56px 52px}
+.hero-v4 h1{font-size:52px}
+.hv4-sub{font-size:19.5px}
+.hv4-badge{font-size:14px;padding:8px 16px}
+.hv4-search input{font-size:18px;padding:17px 20px}
+.hv4-search button{font-size:17px;padding:0 30px}
+.cat-card{padding:24px;gap:18px;border-radius:18px}
+.cat-card h3{font-size:20px}
+.cat-card p{font-size:15px}
+.cat-ic{width:60px;height:60px;font-size:30px;border-radius:16px}
+.pop-card{padding:22px 24px;border-radius:18px}
+.pop-card h3{font-size:19px}
+.pop-tag{font-size:13px}
+.faq h3{font-size:19px}
+.faq p{font-size:16.5px}
+.postcard h3{font-size:22px}
+article.post h1{font-size:37px}
+article.post p,article.post li{font-size:18.5px}
+article.post h2{font-size:26px}
+.related a{font-size:16px;padding:9px 18px}
+.share a,.share button{font-size:16px;padding:9px 18px}
+footer.site li{font-size:15.5px}
+footer.site h4{font-size:17.5px}
+.stat b{font-size:26px}
+.stat span{font-size:14.5px}
+@media(max-width:640px){
+  .hero-v4{padding:30px 22px}.hero-v4 h1{font-size:35px}
+  h1.page{font-size:30px}.card{padding:22px}.toolbox{padding:22px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+}
