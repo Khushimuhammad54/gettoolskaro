@@ -951,7 +951,7 @@ function tkRate(n){return n>=1?tkFmt(n):String(parseFloat(n.toPrecision(4)));}
   btn.addEventListener('click',()=>{
     const g=id=>parseFloat(document.getElementById(id).value)||0;
     const inc=g('hb-income'),save=g('hb-save');
-    const cats=[['Rent / home loan',g('hb-rent'),'#2563eb'],['Groceries & kitchen',g('hb-groc'),'#0d9488'],['Bills & utilities',g('hb-util'),'#7c3aed'],['Transport & fuel',g('hb-trans'),'#d97706'],['Education',g('hb-edu'),'#db2777'],['Health',g('hb-health'),'#0891b2'],['Eating out & fun',g('hb-fun'),'#65a30d'],['Other',g('hb-other'),'#64748b']];
+    const cats=[['Rent / home loan',g('hb-rent'),'#2563eb'],['Groceries & kitchen',g('hb-groc'),'#0d9488'],['Bills & utilities',g('hb-util'),'#2e6be0'],['Transport & fuel',g('hb-trans'),'#d97706'],['Education',g('hb-edu'),'#db2777'],['Health',g('hb-health'),'#0891b2'],['Eating out & fun',g('hb-fun'),'#65a30d'],['Other',g('hb-other'),'#64748b']];
     if(inc<=0){out.innerHTML='<span class="bad">Enter your monthly income first.</span>';show(out);return;}
     const total=cats.reduce((a,c)=>a+c[1],0),left=inc-total,afterSave=left-save;
     const bars=cats.filter(c=>c[1]>0).map(c=>'<div style="margin:7px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><span>'+c[0]+'</span><b>Rs '+tkFmt(c[1])+' &middot; '+(c[1]/inc*100).toFixed(1)+'%</b></div><div style="background:#e2e8f0;border-radius:6px;height:10px"><div style="width:'+Math.min(100,c[1]/inc*100)+'%;background:'+c[2]+';height:10px;border-radius:6px"></div></div></div>').join('');
@@ -1572,3 +1572,6 @@ document.addEventListener('click',function(e){
   });
   sync();
 })();
+
+/* Lucide icons (pinned version) */
+(function(){var s=document.createElement('script');s.src='https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js';s.onload=function(){if(window.lucide)lucide.createIcons()};document.head.appendChild(s)})();
