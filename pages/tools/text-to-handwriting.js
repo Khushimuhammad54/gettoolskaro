@@ -25,7 +25,7 @@ export default function Page() {
     <>
       <Head>
         <title>Text to Handwriting Converter — Typed Text to Handwritten Notes | ToolKaro</title>
-        <meta name="description" content={"Free text to handwriting converter. Turn typed text into realistic handwritten notes in several handwriting styles and ink colours, then download the page as an image."} />
+        <meta name="description" content={"Free text to handwriting converter: turn typed text into realistic handwritten notes in several styles and ink colours, then download the page as an image."} />
         <meta name="keywords" content={"text to handwriting, handwriting converter, typed to handwritten, handwriting generator, notes maker"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-handwriting/"} />

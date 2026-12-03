@@ -25,7 +25,7 @@ export default function Page() {
     <>
       <Head>
         <title>Health Checker — BMI, Calories, Water, Heart Rate & Body Fat | ToolKaro</title>
-        <meta name="description" content={"Free health checker: BMI, healthy weight range, daily calories (BMR & TDEE), water intake, heart-rate zones and body-fat estimate in one quick check. Private and free."} />
+        <meta name="description" content={"Free health checker: BMI, healthy weight range, daily calories, water intake, heart-rate zones and a body-fat estimate in one quick, private check."} />
         <meta name="keywords" content={"health checker, bmi checker, calorie calculator, bmr calculator, body fat calculator, heart rate zones, water intake calculator"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/health-checker/"} />

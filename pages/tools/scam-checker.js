@@ -25,7 +25,7 @@ export default function Page() {
     <>
       <Head>
         <title>Scam Checker — Is This Website or App a Scam? Free Check | ToolKaro</title>
-        <meta name="description" content={"Free scam checker: paste any website link for an instant red-flag report — impersonation, no HTTPS, disguised addresses — plus a scam-app checklist. Stay safe online."} />
+        <meta name="description" content={"Free scam checker: paste any website link for an instant red-flag report — impersonation, no HTTPS, disguised addresses — plus a scam-app checklist."} />
         <meta name="keywords" content={"scam checker, is this website a scam, scam website checker, check website safety, fake website checker, app scam check"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/scam-checker/"} />

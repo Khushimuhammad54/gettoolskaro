@@ -25,7 +25,7 @@ export default function Page() {
     <>
       <Head>
         <title>Unit Converter — Length, Weight, Area & Temperature Converter | ToolKaro</title>
-        <meta name="description" content={"Free unit converter. Convert length, weight, area, temperature, volume, speed, time and data storage (MB, GB) — metres to feet, kg to pounds, litres to gallons, km/h to mph and more, instantly."} />
+        <meta name="description" content={"Free unit converter: length, weight, area, temperature, volume, speed, time and data — metres to feet, kg to pounds, litres to gallons and more, instantly."} />
         <meta name="keywords" content={"unit converter, kg to lbs, metres to feet, celsius to fahrenheit, acres to square feet, length converter, weight converter, temperature converter"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/unit-converter/"} />

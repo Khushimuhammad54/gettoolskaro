@@ -25,7 +25,7 @@ export default function Page() {
     <>
       <Head>
         <title>Tools Dashboard — Search, Filter & Save Your Favourite Tools | ToolKaro</title>
-        <meta name="description" content={"The ToolKaro dashboard: search and filter all 60 free online tools — calculators, converters, word counter and image tools. Star your favourites and jump back to recently used tools."} />
+        <meta name="description" content={"The ToolKaro dashboard: search and filter all 60 free online tools. Star your favourites and jump back to recently used tools — calculators, converters and more."} />
         <meta name="keywords" content={"tools dashboard, all online tools, free tools list, calculator dashboard, favourite tools, toolkaro dashboard"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/dashboard/"} />

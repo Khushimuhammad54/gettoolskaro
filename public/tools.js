@@ -1472,10 +1472,15 @@ if($('wh-go')){$('wh-go').onclick=async()=>{const o=$('wh-out');show(o);const d=
   window.googleTranslateElementInit=function(){
     new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'google_translate_element');
   };
-  var sc=document.createElement('script');
-  sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
-  sc.async=true;
-  document.head.appendChild(sc);
+  var loadTkTranslate=function(){
+    if(window.__tkTrLoaded)return; window.__tkTrLoaded=true;
+    var sc=document.createElement('script');
+    sc.src='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    sc.async=true;
+    document.head.appendChild(sc);
+  };
+  var tkIdle=function(){ if('requestIdleCallback' in window)requestIdleCallback(loadTkTranslate,{timeout:2500}); else setTimeout(loadTkTranslate,1200); };
+  if(document.readyState==='complete')tkIdle(); else window.addEventListener('load',tkIdle);
 })();
 
 /* ---------- PWA: register the service worker (installable Android app) ---------- */

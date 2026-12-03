@@ -25,7 +25,7 @@ export default function Page() {
     <>
       <Head>
         <title>House Budget Maker — Monthly Household Budget Planner | ToolKaro</title>
-        <meta name="description" content={"Free house budget maker: enter your monthly income and household expenses — rent, groceries, bills, transport — to see your balance, savings and where the money goes."} />
+        <meta name="description" content={"Free house budget maker: enter monthly income and expenses — rent, groceries, bills, transport — to see your balance, savings and where the money goes."} />
         <meta name="keywords" content={"house budget, monthly budget planner, household budget, ghar ka budget, budget maker, family budget calculator"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/house-budget/"} />
