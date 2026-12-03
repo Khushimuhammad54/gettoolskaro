@@ -3,7 +3,7 @@ import Script from 'next/script';
 const SIDEBAR = [
   '<aside class="sidebar">',
   '<a class="sb-brand" href="/"><img class="logo-img" src="/logo.png" alt="ToolKaro logo"><span class="sb-brand-t"><b>Tool<span>Karo</span></b><small>Everything you need. One place.</small></span></a>',
-  '<a class="sb-search" href="/dashboard/"><i data-lucide="search"></i>&nbsp; Search tools...</a>' +
+  '<form class="sb-search" action="/dashboard/" method="get"><i data-lucide="search"></i><input name="q" type="search" placeholder="Search tools..." aria-label="Search tools"></form>' +
   '<a class="sb-item active" href="/"><span class="sb-ic"><i data-lucide="house"></i></span>All Tools</a>',
   '<a class="sb-item" href="/dashboard/"><span class="sb-ic"><i data-lucide="layout-dashboard"></i></span>Dashboard & Favourites</a>',
   '<div class="sb-head">Categories</div>',
@@ -18,8 +18,9 @@ const SIDEBAR = [
   '<div class="sb-head">Site</div>',
   '<a class="sb-item" href="/blog/"><span class="sb-ic"><i data-lucide="newspaper"></i></span>Blog</a>',
   '<a class="sb-item" href="/about/"><span class="sb-ic"><i data-lucide="info"></i></span>About</a>',
-  '<a class="sb-item" href="/contact/"><span class="sb-ic">✉️</span>Contact</a>',
-  '<div class="sb-priv"><div class="sb-priv-t">🛡️ Your Privacy Matters</div>All tools run in your browser — no files are uploaded.</div>',
+  '<a class="sb-item" href="/contact/"><span class="sb-ic"><i data-lucide="mail"></i></span>Contact</a>',
+  '<div class="sb-priv"><div class="sb-priv-t">Your Privacy Matters</div>All tools run in your browser — no files are uploaded.</div>',
+  '<a class="sb-cta" href="/dashboard/">All 60 Tools →</a>',
   '</aside>'
 ].join('\n');
 
