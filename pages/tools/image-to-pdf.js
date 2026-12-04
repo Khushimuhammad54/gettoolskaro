@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image to PDF Converter — Combine JPG & PNG into One PDF Free | ToolKaro</title>
+        <title>Image to PDF Converter — JPG & PNG into One PDF | ToolKaro</title>
         <meta name="description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
         <meta name="keywords" content={"image to pdf, jpg to pdf, png to pdf, combine images into pdf, photo to pdf converter, image to pdf online, free image to pdf online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-pdf/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Image to PDF Converter — Combine JPG & PNG into One PDF Free | ToolKaro"} />
+        <meta property="og:title" content={"Image to PDF Converter — JPG & PNG into One PDF"} />
         <meta property="og:description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-to-pdf/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Image to PDF Converter — Combine JPG & PNG into One PDF Free | ToolKaro"} />
+        <meta name="twitter:title" content={"Image to PDF Converter — JPG & PNG into One PDF"} />
         <meta name="twitter:description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Image to PDF Converter\", \"url\": \"https://gettoolskaro.com/tools/image-to-pdf/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser \\u2014 no uploads.\"}" }} />

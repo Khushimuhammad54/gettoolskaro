@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Morse Code Translator — Text to Morse & Morse to Text | ToolKaro</title>
+        <title>Morse Code Translator — Text to Morse & Back | ToolKaro</title>
         <meta name="description" content={"Free morse code translator. Convert text to morse code (dots and dashes) and decode morse back to text, instantly in your browser."} />
         <meta name="keywords" content={"morse code translator, morse code converter, text to morse, morse to text, sos morse, morse code translator online, free morse code translator online"} />
         <meta name="robots" content={"index, follow"} />

@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>House Budget Maker — Monthly Household Budget Planner | ToolKaro</title>
+        <title>House Budget Maker — Monthly Household Budget | ToolKaro</title>
         <meta name="description" content={"Free house budget maker: enter monthly income and expenses — rent, groceries, bills, transport — to see your balance, savings and where the money goes."} />
         <meta name="keywords" content={"house budget, monthly budget planner, household budget, ghar ka budget, budget maker, family budget calculator, house budget maker online, free house budget maker online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/house-budget/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"House Budget Maker — Monthly Household Budget Planner | ToolKaro"} />
+        <meta property="og:title" content={"House Budget Maker — Monthly Household Budget"} />
         <meta property="og:description" content={"Free house budget maker: enter your monthly income and household expenses — rent, groceries, bills, transport — to see your balance, savings and where the money goes."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/house-budget/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"House Budget Maker — Monthly Household Budget Planner | ToolKaro"} />
+        <meta name="twitter:title" content={"House Budget Maker — Monthly Household Budget"} />
         <meta name="twitter:description" content={"Free house budget maker: enter your monthly income and household expenses — rent, groceries, bills, transport — to see your balance, savings and where the money goes."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"House Budget Maker\", \"url\": \"https://gettoolskaro.com/tools/house-budget/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

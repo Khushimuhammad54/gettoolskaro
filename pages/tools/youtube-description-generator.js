@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>YouTube Description Generator — Professional Video Descriptions | ToolKaro</title>
+        <title>YouTube Description Generator — Pro Descriptions | ToolKaro</title>
         <meta name="description" content={"Free YouTube description generator: build a professional video description with about section, chapters, links and hashtags from a simple form. Copy and paste."} />
         <meta name="keywords" content={"youtube description generator, video description maker, youtube description template, description for youtube video, youtube description generator online, free youtube description generator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/youtube-description-generator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"YouTube Description Generator — Professional Video Descriptions | ToolKaro"} />
+        <meta property="og:title" content={"YouTube Description Generator — Pro Descriptions"} />
         <meta property="og:description" content={"Free YouTube description generator: build a professional video description with about section, chapters, links and hashtags from a simple form. Copy and paste."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/youtube-description-generator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"YouTube Description Generator — Professional Video Descriptions | ToolKaro"} />
+        <meta name="twitter:title" content={"YouTube Description Generator — Pro Descriptions"} />
         <meta name="twitter:description" content={"Free YouTube description generator: build a professional video description with about section, chapters, links and hashtags from a simple form. Copy and paste."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"YouTube Description Generator\", \"url\": \"https://gettoolskaro.com/tools/youtube-description-generator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

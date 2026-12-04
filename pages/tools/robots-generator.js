@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Robots.txt Generator — Create a robots.txt File for Your Website | ToolKaro</title>
+        <title>Robots.txt Generator — Create a robots.txt File | ToolKaro</title>
         <meta name="description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt file for your website."} />
         <meta name="keywords" content={"robots.txt generator, create robots txt, robots file maker, seo robots, crawl control, robots.txt generator online, free robots.txt generator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/robots-generator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Robots.txt Generator — Create a robots.txt File for Your Website | ToolKaro"} />
+        <meta property="og:title" content={"Robots.txt Generator — Create a robots.txt File"} />
         <meta property="og:description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt file for your website."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/robots-generator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Robots.txt Generator — Create a robots.txt File for Your Website | ToolKaro"} />
+        <meta name="twitter:title" content={"Robots.txt Generator — Create a robots.txt File"} />
         <meta name="twitter:description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt file for your website."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Robots.txt Generator\", \"url\": \"https://gettoolskaro.com/tools/robots-generator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

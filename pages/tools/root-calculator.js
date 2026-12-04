@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Root Calculator — Square Root, Cube Root & Nth Root Free Online | ToolKaro</title>
+        <title>Root Calculator — Square, Cube & Nth Root | ToolKaro</title>
         <meta name="description" content={"Free online root calculator. Find square roots, cube roots and any nth root of a number instantly, with the checking power shown."} />
         <meta name="keywords" content={"root calculator, square root calculator, cube root calculator, nth root, sqrt calculator, root calculator online, free root calculator online"} />
         <meta name="robots" content={"index, follow"} />

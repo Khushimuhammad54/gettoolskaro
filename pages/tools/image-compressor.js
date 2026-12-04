@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Compressor — Compress JPG & PNG Online Free, No Upload | ToolKaro</title>
+        <title>Image Compressor — Compress JPG & PNG, No Upload | ToolKaro</title>
         <meta name="description" content={"Free image compressor. Reduce JPG and PNG file size by up to 80% without uploading your images anywhere — compression happens privately in your browser."} />
         <meta name="keywords" content={"image compressor, compress image online, reduce image size, compress jpg, compress png, image size reducer, shrink photo"} />
         <meta name="robots" content={"index, follow"} />

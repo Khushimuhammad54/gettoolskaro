@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Color Picker — Pick HEX & RGB Colors from Any Image | ToolKaro</title>
+        <title>Image Color Picker — Pick HEX & RGB Colors | ToolKaro</title>
         <meta name="description" content={"Free image color picker. Upload an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
         <meta name="keywords" content={"image color picker, color picker from image, hex color from image, eyedropper tool online"} />
         <meta name="robots" content={"index, follow"} />

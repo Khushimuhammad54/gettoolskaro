@@ -25,10 +25,19 @@ export default function Page() {
     <>
       <Head>
         <title>About ToolKaro — Free Online Tools That Respect Your Privacy</title>
-        <meta name="description" content={"ToolKaro offers free online calculators, converters, a word counter and image tools that run entirely in your browser — no sign-up, no uploads, no content tracking."} />
+        <meta name="description" content={"ToolKaro offers free online calculators, converters, a word counter and image tools that run entirely in your browser — no sign-up, no uploads."} />
         <meta name="keywords" content={"about toolkaro, free online tools, private online tools, browser tools"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/about/"} />
+        <meta property="og:type" content={"website"} />
+        <meta property="og:title" content={"About ToolKaro — Free Online Tools That Respect Your Privacy"} />
+        <meta property="og:description" content={"ToolKaro offers free online calculators, converters, a word counter and image tools that run entirely in your browser — no sign-up, no uploads."} />
+        <meta property="og:url" content={"https://gettoolskaro.com/about/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"About ToolKaro — Free Online Tools That Respect Your Privacy"} />
+        <meta name="twitter:description" content={"ToolKaro offers free online calculators, converters, a word counter and image tools that run entirely in your browser — no sign-up, no uploads."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"About ToolKaro\",\"item\":\"https://gettoolskaro.com/about/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

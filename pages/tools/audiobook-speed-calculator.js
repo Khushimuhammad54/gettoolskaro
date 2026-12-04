@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Audiobook Speed Calculator — Listening Time at Any Speed | ToolKaro</title>
+        <title>Audiobook Speed Calculator — Listening Time | ToolKaro</title>
         <meta name="description" content={"Free audiobook speed calculator. Enter a book's length and a playback speed to see the real listening time and how much time you save."} />
         <meta name="keywords" content={"audiobook speed calculator, listening time calculator, playback speed calculator, audiobook time, audiobook speed calculator online, free audiobook speed calculator online"} />
         <meta name="robots" content={"index, follow"} />

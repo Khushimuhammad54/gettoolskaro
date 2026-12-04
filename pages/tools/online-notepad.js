@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Online Notepad — Free Notepad That Saves Automatically | ToolKaro</title>
+        <title>Online Notepad — Free Notepad That Saves | ToolKaro</title>
         <meta name="description" content={"Free online notepad. Write notes in your browser with automatic saving, a live word count, and one-click download as a text file. No sign-up."} />
         <meta name="keywords" content={"online notepad, free notepad, notepad online, write notes online, browser notepad"} />
         <meta name="robots" content={"index, follow"} />

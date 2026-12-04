@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Expenditure Calculator — Track Daily Expenses & Totals | ToolKaro</title>
+        <title>Expenditure Calculator — Track Daily Expenses | ToolKaro</title>
         <meta name="description" content={"Free expenditure calculator: add your daily expenses item by item, see totals by category and your average spend. Saved in your browser, private and instant."} />
         <meta name="keywords" content={"expenditure calculator, expense calculator, daily expense tracker, kharcha calculator, spending tracker, expense total, expenditure calculator online, free expenditure calculator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/expenditure-calculator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Expenditure Calculator — Track Daily Expenses & Totals | ToolKaro"} />
+        <meta property="og:title" content={"Expenditure Calculator — Track Daily Expenses"} />
         <meta property="og:description" content={"Free expenditure calculator: add your daily expenses item by item, see totals by category and your average spend. Saved in your browser, private and instant."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/expenditure-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Expenditure Calculator — Track Daily Expenses & Totals | ToolKaro"} />
+        <meta name="twitter:title" content={"Expenditure Calculator — Track Daily Expenses"} />
         <meta name="twitter:description" content={"Free expenditure calculator: add your daily expenses item by item, see totals by category and your average spend. Saved in your browser, private and instant."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Expenditure Calculator\", \"url\": \"https://gettoolskaro.com/tools/expenditure-calculator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

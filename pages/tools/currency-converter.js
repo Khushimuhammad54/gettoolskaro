@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Currency Converter — Live Exchange Rates for 160+ Currencies | ToolKaro</title>
+        <title>Currency Converter — Live Exchange Rates | ToolKaro</title>
         <meta name="description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
         <meta name="keywords" content={"currency converter, exchange rate, usd to pkr, dollar rate today, money converter, forex converter, currency converter online, free currency converter online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/currency-converter/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Currency Converter — Live Exchange Rates for 160+ Currencies | ToolKaro"} />
+        <meta property="og:title" content={"Currency Converter — Live Exchange Rates"} />
         <meta property="og:description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/currency-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Currency Converter — Live Exchange Rates for 160+ Currencies | ToolKaro"} />
+        <meta name="twitter:title" content={"Currency Converter — Live Exchange Rates"} />
         <meta name="twitter:description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Currency Converter\", \"url\": \"https://gettoolskaro.com/tools/currency-converter/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

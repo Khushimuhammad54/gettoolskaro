@@ -24,8 +24,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Lighten & Darken Image Online — Brightness Adjuster Free | ToolKaro</title>
-        <meta name="description" content={"Free image brightness tool. Lighten a dark photo or darken a bright one with a simple slider, preview instantly, and download — your image never leaves your device."} />
+        <title>Lighten & Darken Image — Brightness Adjuster | ToolKaro</title>
+        <meta name="description" content={"Free image brightness tool. Lighten a dark photo or darken a bright one with a simple slider, preview instantly, and download."} />
         <meta name="keywords" content={"lighten image, darken image, brighten photo online, image brightness adjuster"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/lighten-darken-image/"} />

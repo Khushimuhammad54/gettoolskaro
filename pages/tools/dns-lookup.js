@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>DNS Lookup — Check A, MX, TXT, NS & All DNS Records Free | ToolKaro</title>
+        <title>DNS Lookup — Check A, MX, TXT, NS & All Records | ToolKaro</title>
         <meta name="description" content={"Free DNS lookup tool. Check any domain's A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly using public DNS-over-HTTPS."} />
         <meta name="keywords" content={"dns lookup, dns checker, mx lookup, txt record lookup, ns lookup, ptr lookup, check dns records, dns lookup online, free dns lookup online"} />
         <meta name="robots" content={"index, follow"} />

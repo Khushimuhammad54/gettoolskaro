@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>MP4 to MP3 Audio Extractor — Get the Audio from Any Video Free | ToolKaro</title>
+        <title>MP4 to MP3 Audio Extractor — Audio from Any Video | ToolKaro</title>
         <meta name="description" content={"Extract the audio from MP4 and other videos free online — the full sound track as a high-quality WAV file. Private, in your browser; no uploads, no sign-up."} />
         <meta name="keywords" content={"mp4 to mp3, video to audio, extract audio from video, video audio extractor, mp4 to wav, video audio extractor online, free video audio extractor online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/video-audio-extractor/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"MP4 to MP3 Audio Extractor — Get the Audio from Any Video Free | ToolKaro"} />
+        <meta property="og:title" content={"MP4 to MP3 Audio Extractor — Audio from Any Video"} />
         <meta property="og:description" content={"Extract the audio from MP4 and other videos free online — the full sound track as a high-quality WAV file. Private, in your browser; no uploads, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/video-audio-extractor/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"MP4 to MP3 Audio Extractor — Get the Audio from Any Video Free | ToolKaro"} />
+        <meta name="twitter:title" content={"MP4 to MP3 Audio Extractor — Audio from Any Video"} />
         <meta name="twitter:description" content={"Extract the audio from MP4 and other videos free online — the full sound track as a high-quality WAV file. Private, in your browser; no uploads, no sign-up."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Video Audio Extractor\", \"url\": \"https://gettoolskaro.com/tools/video-audio-extractor/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Extract the audio from MP4 and other videos free online \\u2014 the full sound track as a high-quality WAV file. Private, in your browser; no uploads, no sign-up.\"}" }} />

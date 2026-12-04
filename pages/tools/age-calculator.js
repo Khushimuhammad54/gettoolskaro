@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Age Calculator — Calculate Your Exact Age in Years, Months & Days | ToolKaro</title>
+        <title>Age Calculator — Your Exact Age in Years & Days | ToolKaro</title>
         <meta name="description" content={"Free age calculator. Enter your date of birth to find your exact age in years, months and days, plus total days and weeks lived. Instant and private."} />
         <meta name="keywords" content={"age calculator, calculate age from date of birth, how old am I, exact age calculator, dob calculator, age in days, age calculator online, free age calculator online"} />
         <meta name="robots" content={"index, follow"} />

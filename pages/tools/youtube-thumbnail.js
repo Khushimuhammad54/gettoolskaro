@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>YouTube Thumbnail Downloader — Download Video Thumbnails in HD | ToolKaro</title>
+        <title>YouTube Thumbnail Downloader — Thumbnails in HD | ToolKaro</title>
         <meta name="description" content={"Free YouTube thumbnail downloader: paste any YouTube video link to view and download its thumbnail in HD (1280x720), SD and HQ quality instantly."} />
         <meta name="keywords" content={"youtube thumbnail downloader, download youtube thumbnail, youtube thumbnail grabber, yt thumbnail hd, video thumbnail download, youtube thumbnail downloader online, free youtube thumbnail downloader online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/youtube-thumbnail/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"YouTube Thumbnail Downloader — Download Video Thumbnails in HD | ToolKaro"} />
+        <meta property="og:title" content={"YouTube Thumbnail Downloader — Thumbnails in HD"} />
         <meta property="og:description" content={"Free YouTube thumbnail downloader: paste any YouTube video link to view and download its thumbnail in HD (1280x720), SD and HQ quality instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/youtube-thumbnail/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"YouTube Thumbnail Downloader — Download Video Thumbnails in HD | ToolKaro"} />
+        <meta name="twitter:title" content={"YouTube Thumbnail Downloader — Thumbnails in HD"} />
         <meta name="twitter:description" content={"Free YouTube thumbnail downloader: paste any YouTube video link to view and download its thumbnail in HD (1280x720), SD and HQ quality instantly."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"YouTube Thumbnail Downloader\", \"url\": \"https://gettoolskaro.com/tools/youtube-thumbnail/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

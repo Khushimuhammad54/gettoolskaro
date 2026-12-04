@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Scam Checker — Is This Website or App a Scam? Free Check | ToolKaro</title>
+        <title>Scam Checker — Is This Website or App a Scam? | ToolKaro</title>
         <meta name="description" content={"Free scam checker: paste any website link for an instant red-flag report — impersonation, no HTTPS, disguised addresses — plus a scam-app checklist."} />
         <meta name="keywords" content={"scam checker, is this website a scam, scam website checker, check website safety, fake website checker, app scam check, scam checker online, free scam checker online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/scam-checker/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Scam Checker — Is This Website or App a Scam? Free Check | ToolKaro"} />
+        <meta property="og:title" content={"Scam Checker — Is This Website or App a Scam?"} />
         <meta property="og:description" content={"Free scam checker: paste any website link for an instant red-flag report — impersonation, no HTTPS, disguised addresses — plus a scam-app checklist. Stay safe online."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/scam-checker/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Scam Checker — Is This Website or App a Scam? Free Check | ToolKaro"} />
+        <meta name="twitter:title" content={"Scam Checker — Is This Website or App a Scam?"} />
         <meta name="twitter:description" content={"Free scam checker: paste any website link for an instant red-flag report — impersonation, no HTTPS, disguised addresses — plus a scam-app checklist. Stay safe online."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Scam Website & App Checker\", \"url\": \"https://gettoolskaro.com/tools/scam-checker/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Free scam checker: paste any website link for an instant red-flag report \\u2014 impersonation, no HTTPS, disguised addresses \\u2014 plus a scam-app checklist. Stay safe online.\"}" }} />

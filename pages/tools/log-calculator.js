@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Log Calculator — Logarithm in Any Base Free Online | ToolKaro</title>
+        <title>Log Calculator — Logarithm in Any Base | ToolKaro</title>
         <meta name="description" content={"Free online log calculator. Calculate logarithms in base 10, base 2, base e (natural log) or any custom base, instantly and accurately."} />
         <meta name="keywords" content={"log calculator, logarithm calculator, natural log calculator, log base 2, ln calculator, log calculator online, free log calculator online"} />
         <meta name="robots" content={"index, follow"} />

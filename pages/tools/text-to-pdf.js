@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Text to PDF Converter — Turn Typed Text into a PDF Free | ToolKaro</title>
+        <title>Text to PDF Converter — Turn Text into a PDF | ToolKaro</title>
         <meta name="description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
         <meta name="keywords" content={"text to pdf, txt to pdf, type and save as pdf, text to pdf converter online free"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-pdf/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Text to PDF Converter — Turn Typed Text into a PDF Free | ToolKaro"} />
+        <meta property="og:title" content={"Text to PDF Converter — Turn Text into a PDF"} />
         <meta property="og:description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/text-to-pdf/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Text to PDF Converter — Turn Typed Text into a PDF Free | ToolKaro"} />
+        <meta name="twitter:title" content={"Text to PDF Converter — Turn Text into a PDF"} />
         <meta name="twitter:description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Text to PDF Converter\", \"url\": \"https://gettoolskaro.com/tools/text-to-pdf/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads \\u2014 made in your browser.\"}" }} />

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>URL Encoder / Decoder — Encode & Decode URLs Free Online | ToolKaro</title>
+        <title>URL Encoder / Decoder — Encode & Decode URLs | ToolKaro</title>
         <meta name="description" content={"Free URL encoder and decoder. Percent-encode special characters for safe links, or decode an encoded URL back to readable text. Instant and private."} />
         <meta name="keywords" content={"url encoder, url decoder, percent encoding, encode url online, decode url"} />
         <meta name="robots" content={"index, follow"} />

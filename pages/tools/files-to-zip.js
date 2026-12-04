@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Files to ZIP — Pack Multiple Files into One ZIP Free | ToolKaro</title>
-        <meta name="description" content={"Pack files into a ZIP free online: select documents, photos and more and download them as one ZIP archive. No sign-up, no uploads — zipped privately in your browser."} />
+        <title>Files to ZIP — Pack Files into One ZIP | ToolKaro</title>
+        <meta name="description" content={"Pack files into a ZIP free online: select documents, photos and more and download them as one ZIP archive. No sign-up, no uploads."} />
         <meta name="keywords" content={"files to zip, create zip file online, zip files free, make zip archive, compress files into zip"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/files-to-zip/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Files to ZIP — Pack Multiple Files into One ZIP Free | ToolKaro"} />
+        <meta property="og:title" content={"Files to ZIP — Pack Files into One ZIP"} />
         <meta property="og:description" content={"Pack files into a ZIP free online: select documents, photos and more and download them as one ZIP archive. No sign-up, no uploads — zipped privately in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/files-to-zip/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Files to ZIP — Pack Multiple Files into One ZIP Free | ToolKaro"} />
+        <meta name="twitter:title" content={"Files to ZIP — Pack Files into One ZIP"} />
         <meta name="twitter:description" content={"Pack files into a ZIP free online: select documents, photos and more and download them as one ZIP archive. No sign-up, no uploads — zipped privately in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Files to ZIP\", \"url\": \"https://gettoolskaro.com/tools/files-to-zip/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Pack files into a ZIP free online: select documents, photos and more and download them as one ZIP archive. No sign-up, no uploads — zipped privately in your browser.\"}" }} />

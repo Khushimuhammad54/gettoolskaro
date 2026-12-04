@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Building Structure Estimator — House Construction Cost Calculator | ToolKaro</title>
-        <meta name="description" content={"Estimate house construction cost: enter plot size, floors and construction type (grey structure or complete) to get a full cost estimate with a material breakdown."} />
+        <title>Building Structure Estimator — Construction Cost | ToolKaro</title>
+        <meta name="description" content={"Estimate house construction cost: enter plot size, floors and construction type (grey structure or complete) to get a full cost estimate."} />
         <meta name="keywords" content={"construction cost calculator, house construction cost, building estimator, grey structure cost, cost per square foot, makaan banane ka kharcha, building structure estimator online, free building structure estimator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/building-estimator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Building Structure Estimator — House Construction Cost Calculator | ToolKaro"} />
+        <meta property="og:title" content={"Building Structure Estimator — Construction Cost"} />
         <meta property="og:description" content={"Estimate house construction cost: enter plot size, floors and construction type (grey structure or complete) to get a full cost estimate with a material breakdown."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/building-estimator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Building Structure Estimator — House Construction Cost Calculator | ToolKaro"} />
+        <meta name="twitter:title" content={"Building Structure Estimator — Construction Cost"} />
         <meta name="twitter:description" content={"Estimate house construction cost: enter plot size, floors and construction type (grey structure or complete) to get a full cost estimate with a material breakdown."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Building Structure Estimator\", \"url\": \"https://gettoolskaro.com/tools/building-estimator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

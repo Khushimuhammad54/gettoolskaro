@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Video Thumbnail Grabber — Capture Any Frame as an Image Free | ToolKaro</title>
-        <meta name="description" content={"Grab a thumbnail from any video free online: pick a second and save that frame as a high-quality JPG image. Perfect for YouTube thumbnails. Private, in your browser."} />
+        <title>Video Thumbnail Grabber — Capture Any Frame | ToolKaro</title>
+        <meta name="description" content={"Grab a thumbnail from any video free online: pick a second and save that frame as a high-quality JPG image. Perfect for YouTube thumbnails."} />
         <meta name="keywords" content={"video thumbnail grabber, capture frame from video, video to image, get thumbnail from video, video screenshot tool, video thumbnail grabber online, free video thumbnail grabber online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/video-thumbnail/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Video Thumbnail Grabber — Capture Any Frame as an Image Free | ToolKaro"} />
+        <meta property="og:title" content={"Video Thumbnail Grabber — Capture Any Frame"} />
         <meta property="og:description" content={"Grab a thumbnail from any video free online: pick a second and save that frame as a high-quality JPG image. Perfect for YouTube thumbnails. Private, in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/video-thumbnail/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Video Thumbnail Grabber — Capture Any Frame as an Image Free | ToolKaro"} />
+        <meta name="twitter:title" content={"Video Thumbnail Grabber — Capture Any Frame"} />
         <meta name="twitter:description" content={"Grab a thumbnail from any video free online: pick a second and save that frame as a high-quality JPG image. Perfect for YouTube thumbnails. Private, in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Video Thumbnail Grabber\", \"url\": \"https://gettoolskaro.com/tools/video-thumbnail/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Grab a thumbnail from any video free online: pick a second and save that frame as a high-quality JPG image. Perfect for YouTube thumbnails. Private, in your browser.\"}" }} />

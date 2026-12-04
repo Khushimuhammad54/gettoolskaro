@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Profit Calculator — Profit, Margin & Markup for Your Business | ToolKaro</title>
+        <title>Profit Calculator — Profit, Margin & Markup | ToolKaro</title>
         <meta name="description" content={"Free profit calculator: enter cost price, selling price, quantity and extra expenses to get total profit, profit margin, markup and break-even units instantly."} />
         <meta name="keywords" content={"profit calculator, profit margin calculator, markup calculator, business profit, munafa calculator, break even calculator, profit calculator online, free profit calculator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/profit-calculator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Profit Calculator — Profit, Margin & Markup for Your Business | ToolKaro"} />
+        <meta property="og:title" content={"Profit Calculator — Profit, Margin & Markup"} />
         <meta property="og:description" content={"Free profit calculator: enter cost price, selling price, quantity and extra expenses to get total profit, profit margin, markup and break-even units instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/profit-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Profit Calculator — Profit, Margin & Markup for Your Business | ToolKaro"} />
+        <meta name="twitter:title" content={"Profit Calculator — Profit, Margin & Markup"} />
         <meta name="twitter:description" content={"Free profit calculator: enter cost price, selling price, quantity and extra expenses to get total profit, profit margin, markup and break-even units instantly."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Profit Calculator\", \"url\": \"https://gettoolskaro.com/tools/profit-calculator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

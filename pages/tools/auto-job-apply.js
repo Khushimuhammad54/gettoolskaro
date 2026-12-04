@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Auto Job Apply Assistant — Cover Letter & Application Email in One Click | ToolKaro</title>
+        <title>Auto Job Apply Assistant — Cover Letter & Email | ToolKaro</title>
         <meta name="description" content={"Free job application assistant: save your profile once, paste any job post and get a tailored cover letter and application email instantly, plus a tracker."} />
         <meta name="keywords" content={"auto job apply, cover letter generator, job application email, apply for jobs fast, application tracker, auto job apply assistant online, free auto job apply assistant online"} />
         <meta name="robots" content={"index, follow"} />

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Password Generator — Create Strong Random Passwords Free | ToolKaro</title>
+        <title>Password Generator — Create Strong Passwords | ToolKaro</title>
         <meta name="description" content={"Free password generator. Create strong, random passwords with letters, numbers and symbols — generated securely on your own device, never sent anywhere."} />
         <meta name="keywords" content={"password generator, strong password generator, random password generator, secure password, create password online"} />
         <meta name="robots" content={"index, follow"} />

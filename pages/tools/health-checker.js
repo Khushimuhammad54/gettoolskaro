@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Health Checker — BMI, Calories, Water, Heart Rate & Body Fat | ToolKaro</title>
+        <title>Health Checker — BMI, Calories & Water Intake | ToolKaro</title>
         <meta name="description" content={"Free health checker: BMI, healthy weight range, daily calories, water intake, heart-rate zones and a body-fat estimate in one quick, private check."} />
         <meta name="keywords" content={"health checker, bmi checker, calorie calculator, bmr calculator, body fat calculator, heart rate zones, water intake calculator, health checker online, free health checker online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/health-checker/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Health Checker — BMI, Calories, Water, Heart Rate & Body Fat | ToolKaro"} />
+        <meta property="og:title" content={"Health Checker — BMI, Calories & Water Intake"} />
         <meta property="og:description" content={"Free health checker: BMI, healthy weight range, daily calories (BMR & TDEE), water intake, heart-rate zones and body-fat estimate in one quick check. Private and free."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/health-checker/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Health Checker — BMI, Calories, Water, Heart Rate & Body Fat | ToolKaro"} />
+        <meta name="twitter:title" content={"Health Checker — BMI, Calories & Water Intake"} />
         <meta name="twitter:description" content={"Free health checker: BMI, healthy weight range, daily calories (BMR & TDEE), water intake, heart-rate zones and body-fat estimate in one quick check. Private and free."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Health Checker\", \"url\": \"https://gettoolskaro.com/tools/health-checker/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Free health checker: BMI, healthy weight range, daily calories (BMR & TDEE), water intake, heart-rate zones and body-fat estimate in one quick check. Private and free.\"}" }} />

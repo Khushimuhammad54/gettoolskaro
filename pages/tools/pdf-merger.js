@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Merge PDF — Combine PDF Files into One Free Online | ToolKaro</title>
-        <meta name="description" content={"Merge PDF files free online: combine two or more PDFs into a single document, in the order you choose. No sign-up, no uploads — merged privately in your browser."} />
+        <title>Merge PDF — Combine PDF Files into One | ToolKaro</title>
+        <meta name="description" content={"Merge PDF files free online: combine two or more PDFs into a single document, in the order you choose. No sign-up, no uploads."} />
         <meta name="keywords" content={"merge pdf, combine pdf, join pdf files, pdf merger online free, merge pdf files into one"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-merger/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Merge PDF — Combine PDF Files into One Free Online | ToolKaro"} />
+        <meta property="og:title" content={"Merge PDF — Combine PDF Files into One"} />
         <meta property="og:description" content={"Merge PDF files free online: combine two or more PDFs into a single document, in the order you choose. No sign-up, no uploads — merged privately in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/pdf-merger/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Merge PDF — Combine PDF Files into One Free Online | ToolKaro"} />
+        <meta name="twitter:title" content={"Merge PDF — Combine PDF Files into One"} />
         <meta name="twitter:description" content={"Merge PDF files free online: combine two or more PDFs into a single document, in the order you choose. No sign-up, no uploads — merged privately in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"PDF Merger\", \"url\": \"https://gettoolskaro.com/tools/pdf-merger/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Merge PDF files free online: combine two or more PDFs into a single document, in the order you choose. No sign-up, no uploads — merged privately in your browser.\"}" }} />

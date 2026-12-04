@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Bionic Reading Converter — Read Faster with Bold Word Starts | ToolKaro</title>
+        <title>Bionic Reading — Read Faster with Bold Starts | ToolKaro</title>
         <meta name="description" content={"Free bionic reading converter. Paste any text and the start of each word is bolded, guiding your eyes so you can read faster with less effort."} />
         <meta name="keywords" content={"bionic reading, bionic reading converter, speed reading tool, bold text reader, bionic reading converter online, free bionic reading converter online"} />
         <meta name="robots" content={"index, follow"} />

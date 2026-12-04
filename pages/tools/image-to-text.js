@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image to Text (OCR) — Extract Text from Photos Free Online | ToolKaro</title>
+        <title>Image to Text (OCR) — Extract Text from Photos | ToolKaro</title>
         <meta name="description" content={"Extract text from images free with OCR: turn photos of documents, screenshots and notes into editable text in English and Urdu. Images never leave your device."} />
         <meta name="keywords" content={"image to text, ocr online free, extract text from image, photo to text, image to text converter, urdu ocr"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-text/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Image to Text (OCR) — Extract Text from Photos Free Online | ToolKaro"} />
+        <meta property="og:title" content={"Image to Text (OCR) — Extract Text from Photos"} />
         <meta property="og:description" content={"Extract text from images free online with OCR: turn photos of documents, screenshots and notes into editable text, in English and Urdu. Your image never leaves your device."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-to-text/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Image to Text (OCR) — Extract Text from Photos Free Online | ToolKaro"} />
+        <meta name="twitter:title" content={"Image to Text (OCR) — Extract Text from Photos"} />
         <meta name="twitter:description" content={"Extract text from images free online with OCR: turn photos of documents, screenshots and notes into editable text, in English and Urdu. Your image never leaves your device."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Image to Text (OCR)\", \"url\": \"https://gettoolskaro.com/tools/image-to-text/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Extract text from images free online with OCR: turn photos of documents, screenshots and notes into editable text, in English and Urdu. Your image never leaves your device.\"}" }} />

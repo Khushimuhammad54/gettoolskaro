@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Meta Tag Generator — SEO & Social Meta Tags for Your Website | ToolKaro</title>
+        <title>Meta Tag Generator — SEO & Social Meta Tags | ToolKaro</title>
         <meta name="description" content={"Free meta tag generator: create SEO title, description, keywords and Open Graph social tags for any web page, with live character counts and copy-ready HTML."} />
         <meta name="keywords" content={"meta tag generator, seo meta tags, open graph generator, meta description generator, html meta tags, meta tag generator online, free meta tag generator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/meta-tag-generator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Meta Tag Generator — SEO & Social Meta Tags for Your Website | ToolKaro"} />
+        <meta property="og:title" content={"Meta Tag Generator — SEO & Social Meta Tags"} />
         <meta property="og:description" content={"Free meta tag generator: create SEO title, description, keywords and Open Graph social tags for any web page, with live character counts and copy-ready HTML."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/meta-tag-generator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Meta Tag Generator — SEO & Social Meta Tags for Your Website | ToolKaro"} />
+        <meta name="twitter:title" content={"Meta Tag Generator — SEO & Social Meta Tags"} />
         <meta name="twitter:description" content={"Free meta tag generator: create SEO title, description, keywords and Open Graph social tags for any web page, with live character counts and copy-ready HTML."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Meta Tag Generator\", \"url\": \"https://gettoolskaro.com/tools/meta-tag-generator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

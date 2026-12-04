@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Invert Image Colors Online — Photo Negative Maker Free | ToolKaro</title>
+        <title>Invert Image Colors — Photo Negative Maker | ToolKaro</title>
         <meta name="description" content={"Free invert image colors tool. Turn any photo into its negative with one click and download it. Works in your browser — nothing is uploaded."} />
         <meta name="keywords" content={"invert image colors, photo negative, invert colors online, negative image maker"} />
         <meta name="robots" content={"index, follow"} />

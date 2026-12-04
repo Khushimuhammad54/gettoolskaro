@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Unzip Files Online — Extract ZIP Archives Free in Your Browser | ToolKaro</title>
+        <title>Unzip Files — Extract ZIP Archives in Browser | ToolKaro</title>
         <meta name="description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
         <meta name="keywords" content={"unzip files online, extract zip, open zip file, zip extractor online"} />
         <meta name="robots" content={"index, follow"} />

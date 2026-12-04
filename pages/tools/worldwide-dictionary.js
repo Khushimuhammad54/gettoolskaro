@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Worldwide Dictionary — English Meanings, Pronunciation & Synonyms | ToolKaro</title>
+        <title>Worldwide Dictionary — Meanings & Pronunciation | ToolKaro</title>
         <meta name="description" content={"Free online English dictionary: meanings, phonetic pronunciation with audio, example sentences and synonyms for any English word. Instant results."} />
         <meta name="keywords" content={"dictionary, english dictionary, word meaning, definition, pronunciation, synonyms, vocabulary, worldwide dictionary online, free worldwide dictionary online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/worldwide-dictionary/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Worldwide Dictionary — English Meanings, Pronunciation & Synonyms | ToolKaro"} />
+        <meta property="og:title" content={"Worldwide Dictionary — Meanings & Pronunciation"} />
         <meta property="og:description" content={"Free online English dictionary: meanings, phonetic pronunciation with audio, example sentences and synonyms for any English word. Instant results."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/worldwide-dictionary/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Worldwide Dictionary — English Meanings, Pronunciation & Synonyms | ToolKaro"} />
+        <meta name="twitter:title" content={"Worldwide Dictionary — Meanings & Pronunciation"} />
         <meta name="twitter:description" content={"Free online English dictionary: meanings, phonetic pronunciation with audio, example sentences and synonyms for any English word. Instant results."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Worldwide Dictionary\", \"url\": \"https://gettoolskaro.com/tools/worldwide-dictionary/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />

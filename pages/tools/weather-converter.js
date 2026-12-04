@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Weather Converter — Temperature, Wind, Pressure & Rain Units | ToolKaro</title>
-        <meta name="description" content={"Free weather unit converter: Celsius to Fahrenheit, wind speed km/h to mph and knots, pressure hPa to inHg, rainfall mm to inches — with a plain-English feel guide."} />
+        <title>Weather Converter — Temperature, Wind & Pressure | ToolKaro</title>
+        <meta name="description" content={"Free weather unit converter: Celsius to Fahrenheit, wind speed km/h to mph and knots, pressure hPa to inHg, rainfall mm to inches."} />
         <meta name="keywords" content={"weather converter, celsius to fahrenheit, wind speed converter, kmh to mph, pressure converter hpa to inhg, rainfall converter, weather converter online, free weather converter online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/weather-converter/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Weather Converter — Temperature, Wind, Pressure & Rain Units | ToolKaro"} />
+        <meta property="og:title" content={"Weather Converter — Temperature, Wind & Pressure"} />
         <meta property="og:description" content={"Free weather unit converter: Celsius to Fahrenheit, wind speed km/h to mph and knots, pressure hPa to inHg, rainfall mm to inches — with a plain-English feel guide."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/weather-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Weather Converter — Temperature, Wind, Pressure & Rain Units | ToolKaro"} />
+        <meta name="twitter:title" content={"Weather Converter — Temperature, Wind & Pressure"} />
         <meta name="twitter:description" content={"Free weather unit converter: Celsius to Fahrenheit, wind speed km/h to mph and knots, pressure hPa to inHg, rainfall mm to inches — with a plain-English feel guide."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Weather Converter\", \"url\": \"https://gettoolskaro.com/tools/weather-converter/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Free weather unit converter: Celsius to Fahrenheit, wind speed km/h to mph and knots, pressure hPa to inHg, rainfall mm to inches \\u2014 with a plain-English feel guide.\"}" }} />

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Loan EMI Calculator — Calculate Monthly Loan Payments Free | ToolKaro</title>
+        <title>Loan EMI Calculator — Calculate Monthly Payments | ToolKaro</title>
         <meta name="description" content={"Free loan EMI calculator: enter amount, interest rate and tenure to get your monthly EMI, total payment and total interest. Plan before you borrow."} />
         <meta name="keywords" content={"emi calculator, loan calculator, monthly payment calculator, loan emi calculator, interest calculator, car loan calculator, home loan emi, loan emi calculator online, free loan emi calculator online"} />
         <meta name="robots" content={"index, follow"} />

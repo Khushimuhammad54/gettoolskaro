@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Step Counter — Live Phone Step Counter & Steps to KM Converter | ToolKaro</title>
+        <title>Step Counter — Live Phone Step Counter & KM | ToolKaro</title>
         <meta name="description" content={"Free step counter: count steps live with your phone’s motion sensor, and convert steps to kilometres, miles and calories. No app install, no sign-up."} />
         <meta name="keywords" content={"step counter, pedometer online, steps to km, steps to calories, how many steps in a km, walk counter"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/step-counter/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Step Counter — Live Phone Step Counter & Steps to KM Converter | ToolKaro"} />
+        <meta property="og:title" content={"Step Counter — Live Phone Step Counter & KM"} />
         <meta property="og:description" content={"Free step counter: count steps live with your phone’s motion sensor, and convert steps to kilometres, miles and calories. No app install, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/step-counter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Step Counter — Live Phone Step Counter & Steps to KM Converter | ToolKaro"} />
+        <meta name="twitter:title" content={"Step Counter — Live Phone Step Counter & KM"} />
         <meta name="twitter:description" content={"Free step counter: count steps live with your phone’s motion sensor, and convert steps to kilometres, miles and calories. No app install, no sign-up."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Step Counter\", \"url\": \"https://gettoolskaro.com/tools/step-counter/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Free step counter: count steps live with your phone\\u2019s motion sensor, and convert steps to kilometres, miles and calories. No app install, no sign-up.\"}" }} />

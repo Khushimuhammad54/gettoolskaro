@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Downloader — Save Images from a Link Free Online | ToolKaro</title>
-        <meta name="description" content={"Free image downloader: paste a direct image URL and save the JPG, PNG or WebP file to your device. No sign-up; honest fallbacks when a host blocks direct downloads."} />
+        <title>Image Downloader — Save Images from a Link | ToolKaro</title>
+        <meta name="description" content={"Free image downloader: paste a direct image URL and save the JPG, PNG or WebP file to your device. No sign-up."} />
         <meta name="keywords" content={"image downloader, download image from url, save image from link, photo downloader online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-downloader/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Image Downloader — Save Images from a Link Free Online | ToolKaro"} />
+        <meta property="og:title" content={"Image Downloader — Save Images from a Link"} />
         <meta property="og:description" content={"Free image downloader: paste a direct image URL and save the JPG, PNG or WebP file to your device. No sign-up; honest fallbacks when a host blocks direct downloads."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-downloader/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Image Downloader — Save Images from a Link Free Online | ToolKaro"} />
+        <meta name="twitter:title" content={"Image Downloader — Save Images from a Link"} />
         <meta name="twitter:description" content={"Free image downloader: paste a direct image URL and save the JPG, PNG or WebP file to your device. No sign-up; honest fallbacks when a host blocks direct downloads."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Image Downloader\", \"url\": \"https://gettoolskaro.com/tools/image-downloader/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Free image downloader: paste a direct image URL and save the JPG, PNG or WebP file to your device. No sign-up; honest fallbacks when a host blocks direct downloads.\"}" }} />

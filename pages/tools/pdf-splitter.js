@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Split PDF — Extract Pages or Split into Single Pages Free | ToolKaro</title>
-        <meta name="description" content={"Split PDF files free online: extract a page range into a new PDF, or split a PDF into one file per page. No sign-up, no uploads — done privately in your browser."} />
+        <title>Split PDF — Extract Pages or Split into Pages | ToolKaro</title>
+        <meta name="description" content={"Split PDF files free online: extract a page range into a new PDF, or split a PDF into one file per page. No sign-up, no uploads."} />
         <meta name="keywords" content={"split pdf, extract pdf pages, separate pdf pages, pdf splitter online free, split pdf into pages"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-splitter/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Split PDF — Extract Pages or Split into Single Pages Free | ToolKaro"} />
+        <meta property="og:title" content={"Split PDF — Extract Pages or Split into Pages"} />
         <meta property="og:description" content={"Split PDF files free online: extract a page range into a new PDF, or split a PDF into one file per page. No sign-up, no uploads — done privately in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/pdf-splitter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Split PDF — Extract Pages or Split into Single Pages Free | ToolKaro"} />
+        <meta name="twitter:title" content={"Split PDF — Extract Pages or Split into Pages"} />
         <meta name="twitter:description" content={"Split PDF files free online: extract a page range into a new PDF, or split a PDF into one file per page. No sign-up, no uploads — done privately in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"PDF Splitter\", \"url\": \"https://gettoolskaro.com/tools/pdf-splitter/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}, \"description\": \"Split PDF files free online: extract a page range into a new PDF, or split a PDF into one file per page. No sign-up, no uploads — done privately in your browser.\"}" }} />

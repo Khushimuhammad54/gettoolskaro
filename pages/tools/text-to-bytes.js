@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Text to Bytes & Bytes to Text Converter Free Online | ToolKaro</title>
+        <title>Text to Bytes — Convert Text & Bytes | ToolKaro</title>
         <meta name="description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text."} />
         <meta name="keywords" content={"text to bytes, bytes to text, utf-8 bytes, string to bytes, byte converter, text to bytes converter online, free text to bytes converter online"} />
         <meta name="robots" content={"index, follow"} />

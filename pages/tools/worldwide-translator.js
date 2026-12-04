@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Worldwide Translator — Translate Text Between 50+ Languages | ToolKaro</title>
+        <title>Worldwide Translator — Translate 50+ Languages | ToolKaro</title>
         <meta name="description" content={"Free online translator for 50+ languages: English, Urdu, Hindi, Arabic, Spanish, French, German, Chinese and many more. Translate words and sentences instantly."} />
         <meta name="keywords" content={"translator, translate, english to urdu, urdu to english, language translator, online translation, tarjuma"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/worldwide-translator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Worldwide Translator — Translate Text Between 50+ Languages | ToolKaro"} />
+        <meta property="og:title" content={"Worldwide Translator — Translate 50+ Languages"} />
         <meta property="og:description" content={"Free online translator for 50+ languages: English, Urdu, Hindi, Arabic, Spanish, French, German, Chinese and many more. Translate words and sentences instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/worldwide-translator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/logo.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Worldwide Translator — Translate Text Between 50+ Languages | ToolKaro"} />
+        <meta name="twitter:title" content={"Worldwide Translator — Translate 50+ Languages"} />
         <meta name="twitter:description" content={"Free online translator for 50+ languages: English, Urdu, Hindi, Arabic, Spanish, French, German, Chinese and many more. Translate words and sentences instantly."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/logo.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebApplication\", \"name\": \"Worldwide Translator\", \"url\": \"https://gettoolskaro.com/tools/worldwide-translator/\", \"applicationCategory\": \"UtilitiesApplication\", \"operatingSystem\": \"Any\", \"offers\": {\"@type\": \"Offer\", \"price\": \"0\", \"priceCurrency\": \"USD\"}}" }} />
