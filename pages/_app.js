@@ -1,4 +1,5 @@
 import Script from 'next/script';
+import { useRouter } from 'next/router';
 
 const SIDEBAR = [
   '<aside class="sidebar">',
@@ -48,6 +49,8 @@ const FOOTER = [
 ].join('\n');
 
 export default function App({ Component, pageProps }) {
+  const router = useRouter();
+  const isToolPage = router.pathname.startsWith('/tools/');
   return (
     <>
       <div dangerouslySetInnerHTML={{ __html: HEADER }} />
@@ -58,7 +61,8 @@ export default function App({ Component, pageProps }) {
         </main>
       </div>
       <div dangerouslySetInnerHTML={{ __html: FOOTER }} />
-      <Script src="/tools.js" strategy="afterInteractive" />
+      <Script src="/site.js" strategy="afterInteractive" />
+      {isToolPage && <Script src="/tools.js" strategy="afterInteractive" />}
     </>
   );
 }
