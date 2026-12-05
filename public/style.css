@@ -914,3 +914,38 @@ header.site nav.main a{color:#33333b}
 .tk-hresults a:hover{background:#f5f5fa}
 .tk-list b{color:#33333b}
 .tool-card-v6:hover,.cat-card-v6:hover{border-color:#292931}
+
+/* ===== UI v17.2 — user's own type chart (Dec 2026) ===== */
+/* User's chart (NOT iLovePDF's values): H1 desktop 32-48px / mobile 24-32px;
+   H2 desktop 24-32px / mobile 20-24px; H3 desktop 18-24px / mobile 16-20px;
+   body desktop 16-18px / mobile 16px. Rules: title weight 700 or 600 so
+   titles stand out; title line-height 1.2-1.3 so 2-line titles don't look
+   cramped. v17 sizes were already inside the chart ranges, so this block
+   only fixes what was outside it: mobile H1 line-height, H2 line-heights,
+   H3 + card-title weight/line-height, and mobile body size (root font
+   shrinks to 14.5px at <=420px, so 1rem body text was only 14.5px on phones).
+   NOTE: the desktop line-height:25px on H3/card titles must be re-set to
+   20px on mobile, or 25px/16px = 1.56 breaks the 1.2-1.3 rule.
+   CSS only: no text, URL, title, meta, H1 or sitemap change. Colors, pills,
+   grid, header v16 and blog v15 format untouched. Hero H1 42px/52px w600 and
+   subtitle left as-is (already match the chart). */
+
+/* ---- H2: line-height desktop 28px/34px = 1.21 (was 30px) ---- */
+/* .sec-head h2 (homepage section headings) also normalised to the same H2. */
+section.block h2,article.post h2,.sec-head h2{font-size:28px;line-height:34px;font-weight:600}
+
+/* ---- H3: weight 500 -> 600 (contrast rule), line-height 28px -> 25px = 1.25 ---- */
+article.post h3,.faq h3,.postcard h3{font-weight:600;line-height:25px}
+
+/* ---- Tool-card titles: weight 500 -> 600, line-height 28px -> 25px = 1.25 ---- */
+.card h3,.tk-grid .card h3,.tool-card-v6 h3,.cat-card-v6 h3{font-weight:600;line-height:25px}
+
+/* ---- Mobile (<=767px): H1 line-height 34px -> 30px = 1.25; H2 20px/25px = 1.25;
+   H3 + card titles 16px/20px = 1.25, weight 600; body text 16px (was 14.5px). ---- */
+@media(max-width:767px){
+  .tk-hero .home-h1,h1.page,article.post h1{line-height:30px}
+  section.block h2,article.post h2,.sec-head h2{font-size:20px;line-height:25px;font-weight:600}
+  article.post h3,.faq h3,.postcard h3{font-weight:600;line-height:20px}
+  .card h3,.tk-grid .card h3,.tool-card-v6 h3,.cat-card-v6 h3{font-weight:600;line-height:20px}
+  body,section.block p,section.block li,article.post p,article.post li,.toolbox p,.toolbox li{font-size:16px}
+}
