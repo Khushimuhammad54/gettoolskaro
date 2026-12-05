@@ -712,3 +712,82 @@ html[data-theme="dark"] .sb-item.active{background:#3a1d1c;color:#ff8a84}
 html[data-theme="dark"] .sb-item.active .cnt{background:rgba(255,138,132,.16);color:#ff8a84}
 html[data-theme="dark"] .cat-card-v6 .tic-v6,html[data-theme="dark"] .tool-card-v6 .tic-v6{background:#3a1d1c}
 html[data-theme="dark"] footer.site{background:#111827}
+
+/* ===== UI v14 — iLovePDF homepage match (Dec 2026): full-width home, flat filterable grid ===== */
+/* Append this whole block VERBATIM at the end of public/style.css. Nothing
+   else in style.css changes. The v13 layer already supplies: red accent
+   #e5322d, pale-grey bg #f8f9fa, white cards, 6-col grid, dark footer. */
+
+/* Homepage only: hide the left sidebar, reclaim its 15.5rem margin, keep
+   the header logo visible, widen content to 1152px (iLovePDF width). */
+body.home .sidebar{display:none}
+body.home #tk-burger{display:none}
+body.home header.site,body.home footer.site,body.home .shell{margin-left:0}
+body.home header.site .logo{display:inline-flex}
+body.home .page-main .wrap{max-width:72rem}
+
+/* Filter pills must work outside .tk-hero too (the /tools/ page). */
+.tk-hero-pills .hp-pill{background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;font-weight:700;font-size:.9rem;color:var(--ink);cursor:pointer;font-family:inherit}
+.tk-hero-pills .hp-pill:hover{border-color:var(--red);color:var(--red)}
+.tk-hero-pills .hp-pill.active{background:#111827;border-color:#111827;color:#fff}
+
+/* Count line under the tabs + flat-grid spacing + 40px red icons. */
+.tk-count{text-align:center;color:var(--mut);font-size:.875rem;margin:1.125rem 0 0}
+.tk-tools{margin-top:1.75rem}
+.tk-grid .card .ic{height:auto;margin-bottom:.625rem}
+.tk-grid .card .ic svg{width:2.5rem;height:2.5rem}
+.tk-grid .card h3{font-size:1rem}
+.tk-grid .card p{font-size:.875rem}
+
+/* Airier rhythm for the kept sections below the grid (iLovePDF spacing). */
+body.home section.block{margin-top:2.25rem}
+
+/* Dark mode: active pill goes light, mirroring the existing v13 rule. */
+html[data-theme="dark"] .tk-hero-pills .hp-pill.active{background:#e5e7eb;border-color:#e5e7eb;color:#111827}
+
+/* ===== UI v14.1 — sidebar removed entirely + iLovePDF exact-match pass (Dec 2026) ===== */
+/* Sidebar: gone everywhere — iLovePDF has none. Safety net + kill the 250px left offset. */
+.sidebar,.sb-wrap,#tk-burger{display:none!important}
+body header.site,body footer.site,body .shell{margin-left:0}
+body header.site .logo{display:inline-flex}
+
+/* Nav: iLovePDF-style uppercase links. */
+header.site nav.main a{text-transform:uppercase;font-size:.85rem;font-weight:700;letter-spacing:.03em}
+header.site nav.main .nav-drop summary{font-size:.85rem;letter-spacing:.03em}
+
+/* Grid: 5 columns on desktop like iLovePDF (was 6); bare red icons, no tinted square. */
+@media(min-width:1101px){.grid{grid-template-columns:repeat(5,1fr)}}
+.tk-grid .card{padding:1.5rem 1.375rem}
+.tk-grid .card .ic{background:none;width:auto;height:auto;padding:0;border-radius:0;color:#e5322d}
+.tk-grid .card .ic svg{width:3rem;height:3rem}
+.tk-grid .card h3{font-size:1.125rem}
+
+/* Hero H1: 40px max like iLovePDF (was 46px). */
+.tk-hero .home-h1{font-size:clamp(1.75rem,4vw,2.5rem)}
+
+/* Footer: iLovePDF exact — main #292931 (from live ilovepdf.com CSS .footer-main),
+   white uppercase titles, white links; light bottom bar #f5f5fa with #161616 text. */
+footer.site{background:#292931;padding-bottom:0}
+footer.site .foot-cols h4{color:#fff;font-size:1rem;font-weight:600;text-transform:uppercase;padding-bottom:1rem;margin-bottom:0}
+.foot-cols li{padding-bottom:1rem;margin-bottom:0}
+.foot-cols li a{color:#fff;font-size:.875rem;line-height:1.125rem}
+.foot-cols li a:hover{color:#fff;text-decoration:underline}
+.foot-bar{background:#f5f5fa;color:#161616;max-width:none;padding:1.125rem 1.5rem 1.375rem}
+.foot-bar a{color:#161616}
+.foot-bar a:hover{color:#e5322d}
+.foot-bar .foot-links a{color:#161616;font-weight:600}
+.foot-bar .foot-brand{color:#161616}
+.foot-bar .foot-fine{color:#161616;width:100%;text-align:center}
+.foot-bar .foot-social a{background:rgba(0,0,0,.08);color:#161616}
+.foot-bar .foot-social a:hover{background:#e5322d;color:#fff}
+html[data-theme="dark"] footer.site{background:#292931}
+html[data-theme="dark"] .foot-bar{background:#f5f5fa;color:#161616}
+html[data-theme="dark"] .foot-bar a{color:#161616}
+
+/* Mobile header (<=760px): nav becomes one scrollable row, no translate row. */
+@media(max-width:760px){
+  header.site nav.main{flex-wrap:nowrap}
+  #tk-lang{display:none}
+  .tk-hsearch{flex:1 1 100%;max-width:none;margin:.25rem 0 0}
+  header.site .wrap{row-gap:.5rem}
+}

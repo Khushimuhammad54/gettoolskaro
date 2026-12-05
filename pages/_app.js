@@ -1,34 +1,9 @@
 import Script from 'next/script';
 import { useRouter } from 'next/router';
 
-const SIDEBAR = [
-  '<aside class="sidebar">',
-  '<a class="sb-brand" href="/"><img class="logo-img" src="/logo.webp" alt="ToolKaro logo"><span class="sb-brand-t"><b>Tool<span>Karo</span></b><small>Everything you need. One place.</small></span></a>',
-  '<form class="sb-search" action="/dashboard/" method="get"><i data-lucide="search"></i><input name="q" type="search" placeholder="Search tools..." aria-label="Search tools"></form>' +
-  '<a class="sb-item active" href="/"><span class="sb-ic"><i data-lucide="house"></i></span>All Tools</a>',
-  '<a class="sb-item" href="/dashboard/"><span class="sb-ic"><i data-lucide="layout-dashboard"></i></span>Dashboard & Favourites</a>',
-  '<div class="sb-head">Categories</div>',
-  '<a class="sb-item" href="/#cat-calculators"><span class="sb-ic"><i data-lucide="calculator"></i></span>Calculators<span class="cnt">14</span></a>',
-  '<a class="sb-item" href="/#cat-converters"><span class="sb-ic"><i data-lucide="languages"></i></span>Converters & Text<span class="cnt">16</span></a>',
-  '<a class="sb-item" href="/#cat-images"><span class="sb-ic"><i data-lucide="image"></i></span>Image Tools<span class="cnt">7</span></a>',
-  '<a class="sb-item" href="/#cat-pdf"><span class="sb-ic"><i data-lucide="file-text"></i></span>PDF Tools<span class="cnt">28</span></a>',
-  '<a class="sb-item" href="/#cat-files"><span class="sb-ic"><i data-lucide="folder"></i></span>File Tools<span class="cnt">2</span></a>',
-  '<a class="sb-item" href="/#cat-safety"><span class="sb-ic"><i data-lucide="shield-check"></i></span>Safety & Downloads<span class="cnt">3</span></a>',
-  '<a class="sb-item" href="/#cat-youtube"><span class="sb-ic"><i data-lucide="youtube"></i></span>YouTube & Social<span class="cnt">4</span></a>',
-  '<a class="sb-item" href="/#cat-seo"><span class="sb-ic"><i data-lucide="globe"></i></span>SEO & Web Tools<span class="cnt">5</span></a>',
-  '<a class="sb-item" href="/#cat-jobs"><span class="sb-ic"><i data-lucide="briefcase"></i></span>Jobs & Career<span class="cnt">3</span></a>',
-  '<div class="sb-head">Site</div>',
-  '<a class="sb-item" href="/blog/"><span class="sb-ic"><i data-lucide="newspaper"></i></span>Blog</a>',
-  '<a class="sb-item" href="/about/"><span class="sb-ic"><i data-lucide="info"></i></span>About</a>',
-  '<a class="sb-item" href="/contact/"><span class="sb-ic"><i data-lucide="mail"></i></span>Contact</a>',
-  '<div class="sb-priv"><div class="sb-priv-t">Your Privacy Matters</div>All tools run in your browser — no files are uploaded.</div>',
-  '<a class="sb-cta" href="/dashboard/">All 82 Tools →</a>',
-  '</aside>'
-].join('\n');
 
 const HEADER = [
   '<header class="site"><div class="wrap">',
-  '<button id="tk-burger" aria-label="Open menu">☰</button>',
   '<a class="logo" href="/"><img class="logo-img" src="/logo.webp" alt="ToolKaro logo">Tool<span>Karo</span></a>',
   '<nav class="main">',
   '<a href="/">Home</a>' +
@@ -61,7 +36,6 @@ export default function App({ Component, pageProps }) {
     <>
       <div dangerouslySetInnerHTML={{ __html: HEADER }} />
       <div className="shell">
-        <div className="sb-wrap" dangerouslySetInnerHTML={{ __html: SIDEBAR }} />
         <main className="page-main">
           <Component {...pageProps} />
         </main>
