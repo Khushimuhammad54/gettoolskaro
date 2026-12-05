@@ -63,7 +63,7 @@ article.post ul{margin-left:1.375rem}
 footer.site{background:#0f172a;color:#cbd5e1;margin-top:2.75rem;padding:2.125rem 0}
 footer.site a{color:#93c5fd}
 footer.site .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.25rem}
-footer.site h4{color:#fff;margin-bottom:0.5625rem;font-size:1rem}
+footer.site h2{color:#fff;margin-bottom:0.5625rem;font-size:1rem}
 footer.site li{list-style:none;margin-bottom:0.375rem;font-size:0.9062rem}
 footer.site .fine{border-top:0.0625rem solid #1e293b;margin-top:1.5rem;padding-top:1rem;font-size:0.8438rem;color:#94a3b8}
 img.preview{max-width:100%;border-radius:0.5625rem;margin-top:0.75rem;border:1px solid var(--line)}
@@ -405,7 +405,7 @@ article.post h2{font-size:1.625rem}
 .related a{font-size:1rem;padding:0.5625rem 1.125rem}
 .share a,.share button{font-size:1rem;padding:0.5625rem 1.125rem}
 footer.site li{font-size:0.9688rem}
-footer.site h4{font-size:1.0938rem}
+footer.site h2{font-size:1.0938rem}
 .stat b{font-size:1.625rem}
 .stat span{font-size:0.9062rem}
 @media(max-width:640px){
@@ -448,7 +448,7 @@ nav.main a:hover{color:var(--blue)}
 .related a,.share a,.share button{background:var(--surface);box-shadow:var(--shadow-sm);border:0}
 .stat{background:var(--surface);box-shadow:var(--shadow-sm);border:0;border-radius:0.875rem}
 footer.site{background:transparent;color:var(--mut);border-top:0.0625rem solid var(--line)}
-footer.site h4{color:var(--ink)}
+footer.site h2{color:var(--ink)}
 footer.site a{color:var(--mut)}
 footer.site .fine{border-top:0.0625rem solid var(--line);color:var(--mut)}
 .hero-v6{text-align:center;padding:2.25rem 1.25rem 2.375rem;max-width:56.25rem;margin:0 auto}
@@ -653,7 +653,7 @@ footer.site{background:#1f2937;color:#d1d5db;padding:0 0 1.25rem}
 footer.site a{color:#d1d5db}
 footer.site a:hover{color:#fff}
 .foot-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.25rem;max-width:91.25rem;margin:0 auto;padding:1.75rem 1.125rem .5rem}
-.foot-cols h4{color:#fff;font-size:.95rem;margin-bottom:.5rem}
+.foot-cols h2{color:#fff;font-size:.95rem;margin-bottom:.5rem}
 .foot-cols ul{list-style:none}
 .foot-cols li{margin-bottom:.3rem;font-size:.875rem}
 .foot-bar{color:#d1d5db}
@@ -714,7 +714,7 @@ header.site nav.main .nav-drop summary{font-size:.85rem;letter-spacing:.03em}
 /* Footer: iLovePDF exact — main #292931 (from live ilovepdf.com CSS .footer-main),
    white uppercase titles, white links; light bottom bar #f5f5fa with #161616 text. */
 footer.site{background:#292931;padding-bottom:0}
-footer.site .foot-cols h4{color:#fff;font-size:1rem;font-weight:600;text-transform:uppercase;padding-bottom:1rem;margin-bottom:0}
+footer.site .foot-cols h2{color:#fff;font-size:1rem;font-weight:600;text-transform:uppercase;padding-bottom:1rem;margin-bottom:0}
 .foot-cols li{padding-bottom:1rem;margin-bottom:0}
 .foot-cols li a{color:#fff;font-size:.875rem;line-height:1.125rem}
 .foot-cols li a:hover{color:#fff;text-decoration:underline}
@@ -949,3 +949,34 @@ article.post h3,.faq h3,.postcard h3{font-weight:600;line-height:25px}
   .card h3,.tk-grid .card h3,.tool-card-v6 h3,.cat-card-v6 h3{font-weight:600;line-height:20px}
   body,section.block p,section.block li,article.post p,article.post li,.toolbox p,.toolbox li{font-size:16px}
 }
+
+/* ---- UI v17.3 — Accessibility + blog CLS fixes (6 Dec 2026) ----
+   Heading order: tool-card titles + blog-index cards are now H2 (were H3 after the H1);
+   footer column headings are now H2 (were H4). The rules below keep their exact look.
+   Contrast: darker red #d42a24 = 5.05:1 on white, 4.62:1 on #fef2f2 (WCAG AA 4.5:1)
+   for small red text and small white-on-red buttons. #e5322d kept for icons, large
+   text (logo, 3:1) and hover states. Blog CLS: the 48rem column was applied only
+   after JS added body.blog-post (~800ms), narrowing the column 1081->769px (CLS 0.108).
+   The :has() rule applies it from first paint, no JS needed. */
+.page-main .wrap:has(> article.post){max-width:48rem}
+
+/* Card titles now H2: same look as the old H3 card titles (20px/25px w600 desktop, 16px/20px mobile). */
+.tk-grid .card h2{font-size:1.25rem;line-height:25px;font-weight:600;color:#33333b;margin:.5rem 0}
+.card:hover h2{color:#161616}
+.tk-blogcard h2{font-size:1.125rem;line-height:1.35;margin:0}
+.tk-blogcard h2 a{color:var(--ink)}
+.tk-blogcard h2 a:hover{color:#e5322d;text-decoration:none}
+@media(max-width:767px){.tk-grid .card h2{font-size:16px;line-height:20px}}
+
+/* Contrast: small red text -> #d42a24 (was #e5322d, 4.35:1). */
+section.block p a,section.block li a,.toolbox p a{color:#d42a24}
+article.post p a,article.post li a{color:#d42a24}
+section.block .postcard h3 a{color:#d42a24}
+.tk-list a{color:#d42a24}
+.tk-blogcard-more{color:#d42a24}
+.example b{color:#d42a24}
+.btn.alt,.btn.ghost{color:#d42a24;border-color:#d42a24}
+
+/* Contrast: small white-on-red buttons -> #d42a24 background (was #e5322d, 4.35:1). */
+.top-cta,.btn,.sb-cta,.primary-v6,.searchbar-v6 button,.tk-chat-btn,.tk-chat-head{background:#d42a24}
+.cta{background:#d42a24;border-color:#d42a24}
