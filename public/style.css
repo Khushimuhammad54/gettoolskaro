@@ -808,3 +808,23 @@ article.post>ol>li::before{content:counter(tkstep);position:absolute;left:0;top:
   article.post h1{font-size:1.75rem}
 }
 
+
+/* ===== UI v16 — header: logo left + compact search (iLovePDF-style, Dec 2026) ===== */
+/* Append-only. Fixes two header bugs: (1) #tk-lang sat at the FAR LEFT because the
+   old rule used the class selector .tk-lang (order:5) while the element has id="tk-lang",
+   so it had default order 0 and pushed the logo ~280px inward; (2) the search bar was
+   up to 32.5rem/520px wide and centered (margin:0 auto), dominating row 1.
+   iLovePDF-style result: logo pinned far left, compact search on the right.
+   Desktop only (min-width:761px) so the <=760px mobile rules (search full-width own
+   row, nav scrollable row, translate hidden) keep working untouched. */
+@media(min-width:761px){
+  .logo{order:1;flex:0 0 auto;margin:0}
+  .tk-hsearch{order:2;flex:0 1 15rem;max-width:15rem;min-width:0;margin:0 0 0 auto}
+  .tk-hsearch input{padding:.5rem .875rem;font-size:.875rem}
+  #tk-lang{order:3;flex:0 0 auto}
+  .top-cta{order:4}
+  /* Nav LAST (order 5) so it wraps to row 2 on its own: with nav in the middle
+     (order 3) the 240px translate widget wrapped to a 3rd row. Row 1 is now
+     logo | search | translate | CTA; row 2 is the nav pill bar. */
+  nav.main{order:5}
+}
