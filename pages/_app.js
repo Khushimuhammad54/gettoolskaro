@@ -15,7 +15,7 @@ const HEADER = [
   '</nav>',
   '<div class="tk-hsearch"><input type="text" id="tk-hq" placeholder="Search tools..." autocomplete="off" aria-label="Search tools"><div class="tk-hresults" id="tk-hresults"></div></div>',
   '<div id="tk-lang"><span aria-hidden="true" style="font-size:15px">🌐</span><div id="google_translate_element"></div></div>',
-  '<button id="tk-theme" type="button" aria-label="Toggle dark mode">🌙</button><a class="top-cta" href="/dashboard/">Browse Tools</a>',
+  '<a class="top-cta" href="/dashboard/">Browse Tools</a>',
   '</div></header>',
   '<div class="tk-backdrop"></div>'
 ].join('\n');

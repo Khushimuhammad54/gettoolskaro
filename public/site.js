@@ -258,19 +258,7 @@ document.addEventListener('click',function(e){
   else if(e.target.closest('.sidebar a')){document.body.classList.remove('nav-open');}
 });
 
-/* ---------- Dark mode toggle ---------- */
-(function(){
-  var btn=document.getElementById('tk-theme');
-  var sync=function(){ if(btn)btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'\u2600\uFE0F':'\uD83C\uDF19'; };
-  document.addEventListener('click',function(e){
-    if(!e.target.closest||!e.target.closest('#tk-theme'))return;
-    var dark=document.documentElement.getAttribute('data-theme')==='dark';
-    if(dark){document.documentElement.removeAttribute('data-theme'); try{localStorage.setItem('tk-theme','light')}catch(err){}}
-    else{document.documentElement.setAttribute('data-theme','dark'); try{localStorage.setItem('tk-theme','dark')}catch(err){}}
-    sync();
-  });
-  sync();
-})();
+
 
 /* Lucide icons (pinned version) */
 (function(){var s=document.createElement('script');s.src='https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js';s.onload=function(){if(window.lucide)lucide.createIcons()};document.head.appendChild(s)})();

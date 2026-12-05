@@ -295,13 +295,12 @@ footer.site{background:#171130;color:#d9d4f5;padding:1.25rem 0;margin-top:0}
 .tk-list b{color:#1855cb}
 .tk-list a{color:#4f46e5;font-weight:600;white-space:nowrap}
 
-/* ===== UI v4 — dashboard mockup match + dark mode ===== */
+/* ===== UI v4 — dashboard mockup match ===== */
 .sb-brand{display:flex;align-items:center;gap:0.625rem;padding:0.125rem 0.5rem 1rem;text-decoration:none}
 .sb-brand .logo-img{width:2.5rem;height:2.5rem;border-radius:0.625rem}
 .sb-brand-t b{font-size:1.25rem;color:var(--ink);line-height:1.1}
 .sb-brand-t b span{color:var(--blue)}
 .sb-brand-t small{display:block;color:var(--mut);font-size:0.6562rem;margin-top:0.0625rem}
-#tk-theme{order:4;background:#e8eefb;border:1px solid var(--line);border-radius:62.4375rem;font-size:0.9375rem;padding:0.5rem 0.8125rem;cursor:pointer;line-height:1}
 .hero-v4{display:grid;grid-template-columns:1.05fr .95fr;gap:1.625rem;align-items:center;background:linear-gradient(120deg,#ece5ff,#e2efff 55%,#f2e9ff);border-radius:1.625rem;padding:2.375rem 2.5rem;margin:1.375rem 0 0.5rem;overflow:hidden}
 .hero-v4 h1{font-size:2.75rem;line-height:1.12;margin:0.875rem 0 0.75rem;color:#14102e}
 .hero-v4 p{color:#4a4560;font-size:1.0625rem;max-width:32.5rem}
@@ -351,27 +350,6 @@ footer.site{background:#171130;color:#d9d4f5;padding:1.25rem 0;margin-top:0}
 @media(max-width:1100px){.cat-grid4{grid-template-columns:repeat(2,1fr)}.pop-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){.hero-v4{grid-template-columns:1fr;padding:1.625rem 1.375rem}.hero-v4 h1{font-size:2.0625rem}.hv4-img{max-width:26.875rem}}
 @media(max-width:560px){.cat-grid4{grid-template-columns:1fr}.pop-grid{grid-template-columns:1fr}}
-/* ===== Dark mode ===== */
-html[data-theme="dark"]{--ink:#eceef7;--mut:#a7abc4;--bg:#0f1126;--card:#1b1d3a;--line:#2e3157}
-html[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
-html[data-theme="dark"] header.site{background:rgba(18,19,44,.95);box-shadow:0 1px 0 var(--line)}
-html[data-theme="dark"] .sidebar{background:#14152e;border-color:var(--line)}
-html[data-theme="dark"] .card,html[data-theme="dark"] .toolbox,html[data-theme="dark"] .postcard,html[data-theme="dark"] .faq,html[data-theme="dark"] .trust-row{background:var(--card);border-color:var(--line)}
-html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:#12142e;color:var(--ink);border-color:var(--line)}
-html[data-theme="dark"] .tk-chat-panel{background:#1b1d3a;color:var(--ink);border-color:var(--line)}
-html[data-theme="dark"] .tk-msg.bot{background:#262950;color:var(--ink)}
-html[data-theme="dark"] .hero-v4{background:linear-gradient(120deg,#241d4d,#1b2a52 55%,#2c1e56)}
-html[data-theme="dark"] .hero-v4 h1{color:#f2f0ff}
-html[data-theme="dark"] .hero-v4 p{color:#c6c3e0}
-html[data-theme="dark"] .hv4-ti b{color:#e8e4ff}
-html[data-theme="dark"] .hv4-ti>span{color:#a7a3c8}
-html[data-theme="dark"] .hv4-search{background:#12142e}
-html[data-theme="dark"] .hv4-search input{color:var(--ink)}
-html[data-theme="dark"] .example{background:#241f4d;border-color:#3d3480;color:var(--ink)}
-html[data-theme="dark"] #tk-theme{background:#262950}
-html[data-theme="dark"] .sb-item:hover{background:#262452}
-html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3{color:var(--ink)}
-html[data-theme="dark"] .result{background:#12142e;color:var(--ink)}
 
 /* ===== Master design polish (UI v4 everywhere) ===== */
 :root{--radius:1rem}
@@ -443,7 +421,6 @@ header.top{background:rgba(233,235,240,.88);backdrop-filter:blur(16px);border-bo
 nav.main{background:var(--surface);box-shadow:var(--shadow-sm);border-radius:1.5rem;padding:0.4375rem 0.75rem;border:0}
 nav.main a{padding:0.5rem 0.875rem;border-radius:1rem;color:#646c7b}
 nav.main a:hover{color:var(--blue)}
-#tk-theme{width:2.75rem;height:2.75rem;border-radius:50%;box-shadow:var(--shadow-sm);background:var(--surface);border:0;font-size:1.1875rem}
 .top-cta{background:var(--blue);color:#fff;padding:0.75rem 1.375rem;border-radius:1.375rem;font-weight:700;font-size:0.9688rem;box-shadow:4px 5px 12px #b9c5dd,-3px -3px 8px #fff;text-decoration:none}
 .top-cta:hover{background:#2e6be0;color:#fff}
 .sb-brand{display:none}
@@ -503,15 +480,6 @@ footer.site .fine{border-top:0.0625rem solid var(--line);color:var(--mut)}
 .tool-card-v6 h3{font-size:1.2188rem;margin:0}
 .tool-card-v6 p{font-size:0.9062rem;color:var(--mut);margin:0;line-height:1.45}
 .sec-head h2{font-size:1.625rem}
-html[data-theme="dark"]{--bg:#14161d;--surface:#1e212b;--card:#1e212b;--ink:#e9ebf2;--mut:#9aa1b1;--line:#2c303c;--shadow:8px 8px 18px #0e1013,-8px -8px 18px #262a35;--shadow-sm:4px 4px 10px #0e1013,-4px -4px 10px #262a35;--inset:inset 4px 4px 9px #0e1013,inset -4px -4px 9px #262a35}
-html[data-theme="dark"] header.top{background:rgba(20,22,29,.88)}
-html[data-theme="dark"] .card,html[data-theme="dark"] .toolbox,html[data-theme="dark"] .cat-card-v6,html[data-theme="dark"] .tool-card-v6,html[data-theme="dark"] .postcard{background:var(--surface);border-color:rgba(255,255,255,.06)}
-html[data-theme="dark"] .tic-v6{background:#262a35}
-html[data-theme="dark"] .tag-v6{background:#2c303c;color:#9aa1b1}
-html[data-theme="dark"] .top-cta,html[data-theme="dark"] .primary-v6,html[data-theme="dark"] .searchbar-v6 button,html[data-theme="dark"] .btn{box-shadow:none}
-html[data-theme="dark"] .hero-v6 h1{color:var(--ink)}
-html[data-theme="dark"] .result{background:#232a3d;color:var(--ink)}
-html[data-theme="dark"] footer.site{background:transparent}
 @media(max-width:1000px){.tool-grid-v6{grid-template-columns:repeat(3,1fr)}.cat-grid-v6{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){.tool-grid-v6{grid-template-columns:repeat(2,1fr)}.cat-grid-v6{grid-template-columns:1fr}.hero-v6 h1{font-size:2.3125rem}.hero-v6{padding:1.625rem 0.5rem 1.875rem}.top-cta{display:none}}
 
@@ -535,7 +503,6 @@ header.site{background:rgba(233,235,240,.88);backdrop-filter:blur(16px)}
   header.site{margin-left:13.375rem}
   header.site .logo{display:inline-flex}
 }
-html[data-theme="dark"] header.site{background:rgba(20,22,29,.88)}
 
 /* ===== UI v7 — rem base + fluid component scaling ===== */
 html{font-size:16px;scrollbar-gutter:stable}
@@ -562,10 +529,6 @@ form.sb-search input{flex:1;min-width:0;border:0;background:transparent;outline:
   header.site,footer.site,.shell{margin-left:15.5rem}
   .shell{max-width:93.75rem}
 }
-html[data-theme="dark"] .sb-item.active{background:#27334d;color:#cfe0ff}
-html[data-theme="dark"] .sb-cta{box-shadow:none}
-html[data-theme="dark"] .sidebar{scrollbar-color:#333a49 transparent}
-html[data-theme="dark"] .sidebar::-webkit-scrollbar-thumb{background:#333a49}
 
 /* ===== UI v8.1 — sidebar height compaction (fits the viewport) ===== */
 .sidebar{gap:.22rem;padding:.8rem}
@@ -582,7 +545,6 @@ form.sb-search{padding:.55rem .85rem;margin-bottom:.4rem}
 .trend-chip{display:inline-flex;align-items:center;gap:.5rem;background:var(--surface);border-radius:2rem;padding:.65rem 1.1rem;font-weight:600;font-size:.95rem;color:var(--ink);box-shadow:var(--shadow-sm);text-decoration:none}
 .trend-chip svg{width:1.05rem;height:1.05rem;color:var(--blue)}
 .trend-chip:hover{color:var(--blue)}
-html[data-theme="dark"] .trend-chip{box-shadow:none;border:1px solid #2b303d}
 
 /* ===== UI v9 — CLS fixes (icon/font/translate shifts) + speed ===== */
 @font-face{font-family:'Inter Fallback';src:local('Arial'),local('Helvetica Neue');size-adjust:107.64%;ascent-override:90.49%;descent-override:22.56%;line-gap-override:0%}
@@ -699,19 +661,6 @@ footer.site a:hover{color:#fff}
 .foot-fine{color:#9ca3af}
 .foot-social a{background:rgba(255,255,255,.12);color:#fff}
 .foot-social a:hover{background:var(--red)}
-/* dark mode keeps working with the new look */
-html[data-theme="dark"]{--bg:#14161d;--card:#1e212b;--surface:#1e212b;--line:#2c303c}
-html[data-theme="dark"] body{background:var(--bg)}
-html[data-theme="dark"] header.site{background:#1a1d2b;border-color:var(--line)}
-html[data-theme="dark"] .tk-hero .home-h1{color:var(--ink)}
-html[data-theme="dark"] .nav-menu{background:#1e212b;border-color:var(--line)}
-html[data-theme="dark"] nav.main .nav-menu a{color:var(--ink)}
-html[data-theme="dark"] .chip.active{background:#e5e7eb;border-color:#e5e7eb;color:#111827}
-html[data-theme="dark"] .tk-hero .hp-pill.active{background:#e5e7eb;border-color:#e5e7eb;color:#111827}
-html[data-theme="dark"] .sb-item.active{background:#3a1d1c;color:#ff8a84}
-html[data-theme="dark"] .sb-item.active .cnt{background:rgba(255,138,132,.16);color:#ff8a84}
-html[data-theme="dark"] .cat-card-v6 .tic-v6,html[data-theme="dark"] .tool-card-v6 .tic-v6{background:#3a1d1c}
-html[data-theme="dark"] footer.site{background:#111827}
 
 /* ===== UI v14 — iLovePDF homepage match (Dec 2026): full-width home, flat filterable grid ===== */
 /* Append this whole block VERBATIM at the end of public/style.css. Nothing
@@ -742,8 +691,6 @@ body.home .page-main .wrap{max-width:72rem}
 /* Airier rhythm for the kept sections below the grid (iLovePDF spacing). */
 body.home section.block{margin-top:2.25rem}
 
-/* Dark mode: active pill goes light, mirroring the existing v13 rule. */
-html[data-theme="dark"] .tk-hero-pills .hp-pill.active{background:#e5e7eb;border-color:#e5e7eb;color:#111827}
 
 /* ===== UI v14.1 — sidebar removed entirely + iLovePDF exact-match pass (Dec 2026) ===== */
 /* Sidebar: gone everywhere — iLovePDF has none. Safety net + kill the 250px left offset. */
@@ -780,9 +727,6 @@ footer.site .foot-cols h4{color:#fff;font-size:1rem;font-weight:600;text-transfo
 .foot-bar .foot-fine{color:#161616;width:100%;text-align:center}
 .foot-bar .foot-social a{background:rgba(0,0,0,.08);color:#161616}
 .foot-bar .foot-social a:hover{background:#e5322d;color:#fff}
-html[data-theme="dark"] footer.site{background:#292931}
-html[data-theme="dark"] .foot-bar{background:#f5f5fa;color:#161616}
-html[data-theme="dark"] .foot-bar a{color:#161616}
 
 /* Mobile header (<=760px): nav becomes one scrollable row, no translate row. */
 @media(max-width:760px){
@@ -791,3 +735,76 @@ html[data-theme="dark"] .foot-bar a{color:#161616}
   .tk-hsearch{flex:1 1 100%;max-width:none;margin:.25rem 0 0}
   header.site .wrap{row-gap:.5rem}
 }
+
+/* ===== UI v15 — iLovePDF blog format (Dec 2026) ===== */
+/* Append this whole block VERBATIM at the end of public/style.css. Nothing
+   else in style.css changes. The v13/v14 layers already supply: red accent
+   #e5322d, pale-grey bg #f8f9fa, white cards, dark footer #292931.
+   Blog pages use NEW .tk-* classes + article.post scoping, so the homepage,
+   tool pages and dashboard are untouched. */
+
+/* ---- Blog index: iLovePDF-style card grid ---- */
+.tk-bloggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;padding:1.5rem 0 2.5rem}
+.tk-blogcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(15,23,42,.05);display:flex;flex-direction:column}
+.tk-blogcard:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(15,23,42,.10);border-color:#f0b4b1}
+.tk-blogcard>a{display:block}
+.tk-blogcard img{width:100%;height:11.25rem;object-fit:cover;display:block}
+.tk-blogcard-body{padding:1rem 1.125rem 1.125rem;display:flex;flex-direction:column;gap:.375rem;flex:1}
+.tk-blogcard-date{font-size:.8125rem;font-weight:600;color:var(--mut);margin:0}
+.tk-blogcard h3{font-size:1.125rem;line-height:1.35;margin:0}
+.tk-blogcard h3 a{color:var(--ink)}
+.tk-blogcard h3 a:hover{color:#e5322d;text-decoration:none}
+.tk-blogcard-body>p{color:var(--mut);font-size:.9375rem;line-height:1.5;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tk-blogcard-more{color:#e5322d;font-weight:700;font-size:.9rem;margin-top:auto;padding-top:.375rem}
+.tk-blogcard-more:hover{color:#c62a26;text-decoration:underline}
+
+/* ---- Article pages: narrow readable column like iLovePDF ---- */
+/* BODY_CLASS="blog-post" is set on every post file; the column is 48rem. */
+body.blog-post .page-main .wrap{max-width:48rem}
+article.post h1{font-size:2.25rem;line-height:1.2;letter-spacing:-.02em;margin:.75rem 0 .5rem}
+.tk-post-meta{color:var(--mut);font-size:.9375rem;margin:0 0 1.125rem}
+.tk-post-meta time{font-weight:700;color:var(--ink)}
+article.post p.tk-lede{font-size:1.25rem;line-height:1.6;color:var(--ink)}
+article.post h2{font-size:1.5rem;line-height:1.3;margin:2rem 0 .75rem}
+article.post p a,article.post li a{color:#e5322d;font-weight:600}
+article.post p a:hover,article.post li a:hover{color:#c62a26;text-decoration:underline}
+article.post>ul>li::marker{color:#e5322d}
+/* Numbered steps: red circled numbers, iLovePDF-style. */
+article.post>ol{counter-reset:tkstep;list-style:none;margin:1rem 0;padding:0}
+article.post>ol>li{counter-increment:tkstep;position:relative;padding-left:2.75rem;margin-bottom:.875rem}
+article.post>ol>li::before{content:counter(tkstep);position:absolute;left:0;top:.0625rem;width:1.75rem;height:1.75rem;border-radius:50%;background:#e5322d;color:#fff;font-weight:700;font-size:.9375rem;display:flex;align-items:center;justify-content:center;line-height:1}
+/* Worked-example + CTA boxes: red-tinted, iLovePDF-style. */
+.example{background:#fef2f2;border:1px solid #fecaca}
+.example b{color:#e5322d}
+.cta{background:#e5322d;border-color:#e5322d;color:#fff}
+.cta b{color:#fff}
+.cta a{color:#fff;font-weight:700}
+.cta a:hover{color:#fff;text-decoration:underline}
+/* FAQ: one card per question. */
+.tk-faq-item{border:1px solid var(--line);border-radius:12px;padding:1rem 1.125rem;margin-bottom:.75rem;background:#fff}
+.tk-faq-item .tk-faq-q{font-weight:700;font-size:1.0625rem;color:var(--ink);margin:0 0 .25rem}
+.tk-faq-item .tk-faq-a{margin:0;color:#334155}
+/* Share buttons: red hover. */
+.share{margin:1.5rem 0 .25rem}
+.share a:hover,.share button:hover{border-color:#e5322d;color:#e5322d}
+/* Related Guides: iLovePDF-style cards with cover image. */
+.tk-relgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:.75rem}
+.tk-relcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:block;color:var(--ink)}
+.tk-relcard:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(15,23,42,.10);border-color:#f0b4b1;text-decoration:none}
+.tk-relcard img{width:100%;height:9rem;object-fit:cover;display:block}
+.tk-relcard span{display:block;padding:.75rem .875rem}
+.tk-relcard b{font-size:.9375rem;line-height:1.35;display:block}
+.tk-relcard:hover b{color:#e5322d}
+.tk-relcard.tk-relcard-text span{padding:1rem}
+
+/* ---- Responsive ---- */
+@media(max-width:900px){
+  .tk-bloggrid{grid-template-columns:repeat(2,1fr)}
+  .tk-relgrid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .tk-bloggrid{grid-template-columns:1fr}
+  .tk-relgrid{grid-template-columns:1fr}
+  article.post h1{font-size:1.75rem}
+}
+
