@@ -620,3 +620,95 @@ header.site nav.main a{color:#454e61}
 @media(min-width:901px){#tk-lang{display:flex;align-items:center;gap:.35rem;width:15rem;height:2.375rem;overflow:hidden;flex:0 0 auto}#google_translate_element{min-width:12rem;min-height:2.375rem}}
 
 .sb-item{color:#454e61}.cnt{color:#454e61}
+
+/* ===== UI v13 — iLovePDF-style redesign (Dec 2026): red accent, pale-grey bg, white cards, dark footer ===== */
+:root{--red:#e5322d;--red-d:#c62a26;--bg:#f8f9fa;--card:#ffffff;--surface:#ffffff;--line:#e5e7eb;--radius:12px}
+body{background:var(--bg)}
+a:hover{color:var(--red)}
+header.site{background:#fff;border-bottom:1px solid var(--line);box-shadow:none}
+header.site nav.main a{color:#374151}
+header.site nav.main a:hover{color:var(--red)}
+nav.main a.active{color:var(--red)}
+/* header dropdowns: hover on desktop, <details> tap on touch */
+nav.main .nav-drop{position:relative}
+nav.main .nav-drop summary{list-style:none;cursor:pointer;color:#374151;font-weight:700;font-size:.9375rem;text-transform:uppercase;letter-spacing:.02em;padding:.25rem 0;white-space:nowrap}
+nav.main .nav-drop summary::-webkit-details-marker{display:none}
+nav.main .nav-drop summary::after{content:" \25be";font-size:.75em;color:var(--mut)}
+nav.main .nav-drop summary:hover{color:var(--red)}
+nav.main .nav-drop summary:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:4px}
+.nav-menu{display:none;position:absolute;top:calc(100% + 10px);left:0;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px rgba(15,23,42,.16);padding:14px 16px;gap:20px;z-index:80;min-width:340px}
+.nav-drop[open] .nav-menu{display:flex}
+@media(hover:hover){.nav-drop:hover .nav-menu{display:flex}}
+.nav-menu .nav-col{display:flex;flex-direction:column;gap:2px;min-width:150px}
+.nav-menu .nav-col b{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+nav.main .nav-menu a{font-size:.9rem;font-weight:600;color:var(--ink);padding:3px 0;white-space:nowrap}
+nav.main .nav-menu a:hover{color:var(--red)}
+.nav-menu-wide{flex-wrap:wrap;max-width:min(880px,92vw);gap:22px}
+.nav-menu-wide .nav-col{min-width:160px}
+/* buttons: red primary */
+.btn{background:#e5322d;box-shadow:0 6px 16px rgba(229,50,45,.28);border-radius:999px}
+.btn:hover{background:var(--red-d);filter:none}
+.btn.alt{background:#fff;color:var(--red);border:1.5px solid var(--red);box-shadow:none}
+.btn.ghost{background:#fff;color:var(--red);border:1px solid var(--red)}
+.top-cta{background:#e5322d;box-shadow:0 6px 16px rgba(229,50,45,.30)}
+.top-cta:hover{background:var(--red-d)}
+.sb-cta{background:#e5322d;box-shadow:0 6px 16px rgba(229,50,45,.28)}
+.sb-cta:hover{background:var(--red-d)}
+.sb-item.active{background:#fdeceb;color:var(--red);box-shadow:none}
+.sb-item.active .cnt{background:rgba(229,50,45,.14);color:var(--red)}
+.sb-item:hover{color:var(--red)}
+.chip.active{background:#111827;border-color:#111827;color:#fff}
+/* white cards, thin grey border, soft shadow, hover lift */
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 3px rgba(15,23,42,.05);padding:1.125rem 1rem}
+.card::before{display:none}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(15,23,42,.10);border-color:#f0b4b1}
+.card .ic{color:var(--red);margin-bottom:.5rem}
+.card h3{font-size:1rem;margin:.25rem 0 .25rem}
+.card p{font-size:.875rem;color:var(--mut)}
+.toolbox{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.postcard{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.cat-card-v6,.tool-card-v6,.cat-card4,.pop-card,.cat-card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
+.cat-card-v6:hover,.tool-card-v6:hover,.cat-card4:hover,.pop-card:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(15,23,42,.10);border-color:#f0b4b1}
+.cat-card-v6 .tic-v6,.tool-card-v6 .tic-v6{color:var(--red);background:#fdeceb;box-shadow:none}
+.related a:hover{border-color:var(--red);color:var(--red)}
+/* 6-column tool grid, down to 2 on mobile */
+.grid{grid-template-columns:repeat(6,1fr);gap:.875rem}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:.75rem}}
+/* centered hero: bold dark H1, grey sub, pill filters (active = dark pill) */
+.tk-hero{text-align:center;padding:2.5rem 1rem 1.75rem;max-width:56rem;margin:0 auto}
+.tk-hero .home-h1{margin:0 0 .75rem;font-size:clamp(2rem,4.5vw,2.875rem);font-weight:900;letter-spacing:-.02em;line-height:1.15;color:var(--ink)}
+.tk-hero-sub{color:var(--mut);font-size:1.125rem;max-width:44rem;margin:0 auto}
+.tk-hero-pills{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-top:1.375rem}
+.tk-hero .hp-pill{background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;font-weight:700;font-size:.9rem;color:var(--ink);cursor:pointer;font-family:inherit}
+.tk-hero .hp-pill:hover{border-color:var(--red);color:var(--red);text-decoration:none}
+.tk-hero .hp-pill.active{background:#111827;border-color:#111827;color:#fff}
+.hp-pills a{display:inline-flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;font-weight:700;font-size:.875rem;color:var(--ink)}
+.hp-pills a:hover{border-color:var(--red);color:var(--red);text-decoration:none}
+.hp-pills a .dot{width:.55rem;height:.55rem;border-radius:50%;display:inline-block}
+/* dark charcoal footer with grouped columns */
+footer.site{background:#1f2937;color:#d1d5db;padding:0 0 1.25rem}
+footer.site a{color:#d1d5db}
+footer.site a:hover{color:#fff}
+.foot-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.25rem;max-width:91.25rem;margin:0 auto;padding:1.75rem 1.125rem .5rem}
+.foot-cols h4{color:#fff;font-size:.95rem;margin-bottom:.5rem}
+.foot-cols ul{list-style:none}
+.foot-cols li{margin-bottom:.3rem;font-size:.875rem}
+.foot-bar{color:#d1d5db}
+.foot-links a{color:#e5e7eb}
+.foot-fine{color:#9ca3af}
+.foot-social a{background:rgba(255,255,255,.12);color:#fff}
+.foot-social a:hover{background:var(--red)}
+/* dark mode keeps working with the new look */
+html[data-theme="dark"]{--bg:#14161d;--card:#1e212b;--surface:#1e212b;--line:#2c303c}
+html[data-theme="dark"] body{background:var(--bg)}
+html[data-theme="dark"] header.site{background:#1a1d2b;border-color:var(--line)}
+html[data-theme="dark"] .tk-hero .home-h1{color:var(--ink)}
+html[data-theme="dark"] .nav-menu{background:#1e212b;border-color:var(--line)}
+html[data-theme="dark"] nav.main .nav-menu a{color:var(--ink)}
+html[data-theme="dark"] .chip.active{background:#e5e7eb;border-color:#e5e7eb;color:#111827}
+html[data-theme="dark"] .tk-hero .hp-pill.active{background:#e5e7eb;border-color:#e5e7eb;color:#111827}
+html[data-theme="dark"] .sb-item.active{background:#3a1d1c;color:#ff8a84}
+html[data-theme="dark"] .sb-item.active .cnt{background:rgba(255,138,132,.16);color:#ff8a84}
+html[data-theme="dark"] .cat-card-v6 .tic-v6,html[data-theme="dark"] .tool-card-v6 .tic-v6{background:#3a1d1c}
+html[data-theme="dark"] footer.site{background:#111827}

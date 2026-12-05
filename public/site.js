@@ -130,6 +130,28 @@ if($('dash-grid')){
    ['Merge PDF','tools/pdf-merger/','🔗','merge combine join pdf files'],
    ['Split PDF','tools/pdf-splitter/','✂️','split extract pages separate pdf'],
    ['Image to Text (OCR)','tools/image-to-text/','🔤','ocr image to text extract photo scan'],
+   ['Compress PDF','tools/compress-pdf/','🗜️','compress pdf reduce size shrink smaller'],
+   ['PDF to JPG','tools/pdf-to-jpg/','🖼️','pdf to jpg convert image picture'],
+   ['Rotate PDF','tools/rotate-pdf/','🔄','rotate pdf turn pages sideways'],
+   ['Add Page Numbers','tools/page-numbers/','🔢','page numbers pdf numbering stamp'],
+   ['Watermark PDF','tools/watermark-pdf/','💧','watermark pdf stamp text logo'],
+   ['Organize PDF','tools/organize-pdf/','🗂️','organize pdf reorder sort pages'],
+   ['Remove Pages','tools/remove-pages/','✂️','remove pages pdf delete blank'],
+   ['Crop PDF','tools/crop-pdf/','✂️','crop pdf trim margins cut'],
+   ['PDF to Markdown','tools/pdf-to-markdown/','📝','pdf to markdown md convert text'],
+   ['Sign PDF','tools/sign-pdf/','✒️','sign pdf signature draw'],
+   ['Compare PDF','tools/compare-pdf/','🔍','compare pdf files differences versions'],
+   ['HTML to PDF','tools/html-to-pdf/','🌐','html to pdf converter code webpage'],
+   ['PDF to PowerPoint','tools/pdf-to-powerpoint/','📊','pdf to powerpoint ppt slides'],
+   ['PDF to Excel','tools/pdf-to-excel/','📈','pdf to excel xlsx spreadsheet tables'],
+   ['Excel to PDF','tools/excel-to-pdf/','📄','excel to pdf xlsx spreadsheet'],
+   ['Word to PDF','tools/word-to-pdf/','📄','word to pdf docx document'],
+   ['Edit PDF','tools/edit-pdf/','✏️','edit pdf online add text annotate'],
+   ['PDF Forms','tools/pdf-forms/','📋','pdf forms fillable filler fields'],
+   ['Redact PDF','tools/redact-pdf/','⬛','redact pdf black out hide sensitive'],
+   ['Scan to PDF','tools/scan-to-pdf/','📷','scan to pdf camera photo document'],
+   ['PDF to PDF/A','tools/pdf-to-pdfa/','🗄️','pdf to pdfa archival archive'],
+   ['OCR PDF','tools/ocr-pdf/','🔤','ocr pdf searchable scanned text'],
    ['Files to ZIP','tools/files-to-zip/','🗜️','zip archive pack files create'],
    ['Scam Checker','tools/scam-checker/','🛡️','scam check website link fake fraud'],
    ['Image Downloader','tools/image-downloader/','⬇️','download image save picture url'],
@@ -255,3 +277,7 @@ document.addEventListener('click',function(e){
 
 /* Sidebar active state follows the current page */
 (function(){try{var p=location.pathname;document.querySelectorAll('.sb-item').forEach(function(a){var h=a.getAttribute('href')||'';if(h.indexOf('#')>=0)return;var on=(h===p)||(h==='/dashboard/'&&p.indexOf('/dashboard')===0)||(h==='/blog/'&&p.indexOf('/blog')===0);if(on)a.classList.add('active');else a.classList.remove('active')})}catch(e){}})();
+
+/* Header nav: active item + one dropdown open at a time */
+(function(){try{var p=location.pathname;document.querySelectorAll('nav.main a').forEach(function(a){var h=a.getAttribute('href')||'';var on=(h===p)||(h!=='/'&&h!=='/blog/'&&p.indexOf(h)===0);if(on)a.classList.add('active')})}catch(e){}})();
+document.querySelectorAll('.nav-drop').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){document.querySelectorAll('.nav-drop').forEach(function(o){if(o!==d)o.open=false})}})});
