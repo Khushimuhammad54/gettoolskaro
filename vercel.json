@@ -1,8 +1,84 @@
 {
   "redirects": [
-    { "source": "/tools/:slug.html", "destination": "/tools/:slug/", "permanent": true },
-    { "source": "/blog/:slug.html", "destination": "/blog/:slug/", "permanent": true },
-    { "source": "/:page.html", "destination": "/:page/", "permanent": true },
-    { "source": "/index.html", "destination": "/", "permanent": true }
+    {
+      "source": "/blog/umar-kaise-nikalein-age-calculator/",
+      "destination": "/blog/how-to-calculate-age-for-official-documents/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/umar-kaise-nikalein-age-calculator.html",
+      "destination": "/blog/how-to-calculate-age-for-official-documents/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bmi-kaise-calculate-karein/",
+      "destination": "/blog/bmi-chart-healthy-weight-range/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bmi-kaise-calculate-karein.html",
+      "destination": "/blog/bmi-chart-healthy-weight-range/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/usd-to-pkr-rate-kaise-check-karein/",
+      "destination": "/blog/usd-to-pkr-for-freelancers/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/usd-to-pkr-rate-kaise-check-karein.html",
+      "destination": "/blog/usd-to-pkr-for-freelancers/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/image-compress-kaise-karein/",
+      "destination": "/blog/how-to-compress-images-for-whatsapp/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/image-compress-kaise-karein.html",
+      "destination": "/blog/how-to-compress-images-for-whatsapp/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/loan-emi-kaise-calculate-karein/",
+      "destination": "/blog/how-to-calculate-home-loan-emi/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/loan-emi-kaise-calculate-karein.html",
+      "destination": "/blog/how-to-calculate-home-loan-emi/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-to-word-kaise-convert-karein/",
+      "destination": "/blog/how-to-convert-scanned-pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-to-word-kaise-convert-karein.html",
+      "destination": "/blog/how-to-convert-scanned-pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/:slug.html",
+      "destination": "/tools/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:slug.html",
+      "destination": "/blog/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/:page.html",
+      "destination": "/:page/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }
