@@ -680,8 +680,7 @@ body.home .page-main .wrap{max-width:72rem}
 .tk-hero-pills .hp-pill:hover{border-color:var(--red);color:var(--red)}
 .tk-hero-pills .hp-pill.active{background:#111827;border-color:#111827;color:#fff}
 
-/* Count line under the tabs + flat-grid spacing + 40px red icons. */
-.tk-count{text-align:center;color:var(--mut);font-size:.875rem;margin:1.125rem 0 0}
+/* Flat-grid spacing + 40px red icons. */
 .tk-tools{margin-top:1.75rem}
 .tk-grid .card .ic{height:auto;margin-bottom:.625rem}
 .tk-grid .card .ic svg{width:2.5rem;height:2.5rem}
@@ -828,3 +827,90 @@ article.post>ol>li::before{content:counter(tkstep);position:absolute;left:0;top:
      logo | search | translate | CTA; row 2 is the nav pill bar. */
   nav.main{order:5}
 }
+
+
+/* ===== UI v17 — iLovePDF exact typography + colors, site-wide (Dec 2026) ===== */
+/* Source: live ilovepdf.com CSS (web.c64268a.css).
+   Type scale: H1 .title1 42px/52px w600 #33333b (mobile 24px/34px); H2 .title2
+   28px/30px w600 #33333b (mobile 20px/30px); H3 20px/28px w500 #33333b (mobile
+   16px/20px); body 16px #47474f; muted #707078; card h3 20px/28px w500, card p
+   13px/18px #707078; links #e5322d w500; buttons #e5322d, hover #bd060a;
+   borders #d6d6df; card hover border #292931, h3 #161616; footer #292931 /
+   #f5f5fa (already exact, untouched). Font stack kept (Inter/system —
+   iLovePDF's Graphik is a commercial font, not available). Body line-height
+   kept 1.6 (iLovePDF's 20px/16px is too tight for ToolKaro's long text).
+   CSS only: no text, URL, title, meta, H1 or sitemap change. Pills, grid,
+   header v16 and blog v15 format untouched. */
+:root{--ink:#33333b;--mut:#47474f;--blue:#e5322d;--teal:#e5322d;--line:#d6d6df;--bg:#fff}
+
+/* ---- Hero (homepage): iLovePDF .home-title exact ---- */
+.tk-hero{max-width:68.75rem;padding:1.5rem 1.5rem 1.75rem}
+.tk-hero .home-h1{font-size:2.625rem;line-height:3.25rem;font-weight:600;letter-spacing:0;color:#33333b;max-width:68.75rem;margin:0 auto .25rem;text-wrap:balance}
+.tk-hero-sub{font-size:1.375rem;line-height:2rem;font-weight:400;color:#47474f;max-width:61.25rem;margin:0 auto .75rem}
+
+/* ---- Type scale: H1 / H2 / H3 / body ---- */
+body{font-size:1rem;line-height:1.6}
+h1.page{font-size:2.625rem;line-height:3.25rem;font-weight:600;letter-spacing:0;color:#33333b}
+.lede{font-size:1.375rem;line-height:2rem;font-weight:400;color:#47474f;max-width:61.25rem}
+section.block h2{font-size:1.75rem;line-height:1.875rem;font-weight:600;letter-spacing:0;color:#33333b}
+section.block p,section.block li{color:#47474f}
+article.post h1{font-size:2.625rem;line-height:3.25rem;font-weight:600;letter-spacing:0;color:#33333b}
+article.post h2{font-size:1.75rem;line-height:1.875rem;font-weight:600;letter-spacing:0;color:#33333b}
+article.post h3,.faq h3,.postcard h3{font-size:1.25rem;line-height:1.75rem;font-weight:500;color:#33333b}
+article.post p,article.post li{font-size:1rem;line-height:1.7;color:#47474f}
+.tk-faq-item .tk-faq-a{color:#47474f}
+
+/* ---- Tool cards: iLovePDF .tools__item exact ---- */
+.card h3,.tk-grid .card h3,.tool-card-v6 h3,.cat-card-v6 h3{font-size:1.25rem;line-height:1.75rem;font-weight:500;color:#33333b;margin:.5rem 0}
+.card p,.tk-grid .card p,.tool-card-v6 p{font-size:.8125rem;line-height:1.125rem;color:#707078}
+.card:hover{border-color:#292931}
+.card:hover h3{color:#161616}
+
+/* ---- Links, buttons, inputs (iLovePDF red) ---- */
+section.block p a,section.block li a,.toolbox p a{color:#e5322d;font-weight:500}
+.btn{box-shadow:none}
+.btn:hover{background:#bd060a}
+.top-cta:hover{background:#bd060a}
+.primary-v6{background:#e5322d;box-shadow:none}
+.primary-v6:hover{background:#bd060a}
+.searchbar-v6 button{background:#e5322d}
+.searchbar-v6 button:hover{background:#bd060a}
+.btn.ghost{border-color:#e5322d}
+.toolbox input,.toolbox select,.toolbox textarea{border-color:#d6d6df;font-size:1rem}
+.tk-list a{color:#e5322d}
+.chip.active{background:#292931;border-color:#292931}
+
+/* ---- Results, stats, misc surfaces ---- */
+.result{background:#fff;border:1px solid #d6d6df}
+.stat{background:#f5f5fa}
+.stat b{color:#33333b}
+
+/* ---- Nav + logo ---- */
+header.site nav.main a{color:#33333b}
+.logo span{color:#e5322d}
+
+/* ---- Mobile (iLovePDF breakpoints: 767px / 991px) ---- */
+@media(max-width:991px){
+  .tk-hero-sub{font-size:1.25rem;line-height:1.75rem}
+}
+@media(max-width:767px){
+  .tk-hero .home-h1{font-size:24px;line-height:34px}
+  .tk-hero-sub{font-size:16px;line-height:20px}
+  h1.page{font-size:24px;line-height:34px}
+  .lede{font-size:16px;line-height:20px}
+  section.block h2{font-size:20px;line-height:30px}
+  article.post h1{font-size:24px;line-height:34px}
+  article.post h2{font-size:20px;line-height:30px}
+  article.post h3,.faq h3,.postcard h3{font-size:16px;line-height:20px}
+  .card h3,.tk-grid .card h3,.tool-card-v6 h3{font-size:16px;line-height:20px}
+  .card p,.tk-grid .card p,.tool-card-v6 p{font-size:12px;line-height:16px}
+}
+
+/* ---- UI v17.1 — leftover blue/purple accents (chat button, search input) ---- */
+.tk-chat-btn{background:#e5322d;box-shadow:0 10px 25px rgba(229,50,45,.35)}
+.tk-chat-btn:hover{background:#bd060a;filter:none}
+.tk-chat-head{background:#e5322d}
+.tk-hsearch input{background:#fff;border-color:#d6d6df}
+.tk-hresults a:hover{background:#f5f5fa}
+.tk-list b{color:#33333b}
+.tool-card-v6:hover,.cat-card-v6:hover{border-color:#292931}
