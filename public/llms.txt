@@ -1,0 +1,46 @@
+# ToolKaro
+
+> ToolKaro is a free collection of 82 online tools that run entirely in your browser — no sign-up, no uploads, no watermarks. Calculators, converters, PDF tools, image tools, file tools and more, plus practical guides on the ToolKaro blog.
+
+## Tools
+
+- [All 82 Free Online Tools](https://gettoolskaro.com/tools/)
+- [Merge PDF](https://gettoolskaro.com/tools/pdf-merger/)
+- [Split PDF](https://gettoolskaro.com/tools/pdf-splitter/)
+- [Compress PDF](https://gettoolskaro.com/tools/compress-pdf/)
+- [PDF to Word](https://gettoolskaro.com/tools/pdf-to-word/)
+- [Age Calculator](https://gettoolskaro.com/tools/age-calculator/)
+- [BMI Calculator](https://gettoolskaro.com/tools/bmi-calculator/)
+- [Word Counter](https://gettoolskaro.com/tools/word-counter/)
+- [Image Compressor](https://gettoolskaro.com/tools/image-compressor/)
+- [Password Generator](https://gettoolskaro.com/tools/password-generator/)
+- [Currency Converter](https://gettoolskaro.com/tools/currency-converter/)
+- [Unit Converter](https://gettoolskaro.com/tools/unit-converter/)
+
+## Categories
+
+- PDF Tools (28): merge, split, compress, convert, rotate, watermark, sign, redact, OCR and more
+- Calculators (14): age, BMI, percentage, loan EMI, days, health, step counter and more
+- Converters & Text (16): unit, weather, word counter, case converter, Morse code, JSON-CSV and more
+- Image Tools (7): compressor, resizer, converter, color picker, thumbnail grabber and more
+- File Tools (2): files to ZIP, unzip files online
+- Safety & Downloads (3): scam checker, image downloader, video audio extractor
+- YouTube & Social (4): thumbnail downloader, tag generator, description generator, hashtag generator
+- SEO & Web Tools (5): meta tag generator, robots.txt generator, DNS lookup, Whois lookup, link shortener
+- Jobs & Career (3): job finder, auto job apply assistant, CV builder
+
+## Guides
+
+- [ToolKaro Blog](https://gettoolskaro.com/blog/)
+- [How to Compress a PDF](https://gettoolskaro.com/blog/how-to-compress-pdf/)
+- [How to Calculate Your Exact Age](https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/)
+- [What Is BMI and How Do You Calculate It?](https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/)
+- [How to Create a Strong Password](https://gettoolskaro.com/blog/strong-password-guide/)
+- [How to Compress an Image Without Losing Quality](https://gettoolskaro.com/blog/compress-image-without-losing-quality/)
+
+## About
+
+- [About ToolKaro](https://gettoolskaro.com/about/)
+- [Privacy Policy](https://gettoolskaro.com/privacy-policy/)
+- [Contact](https://gettoolskaro.com/contact/)
+- [Sitemap](https://gettoolskaro.com/sitemap.xml)
