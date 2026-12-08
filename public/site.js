@@ -118,3 +118,13 @@ document.addEventListener('click',function(e){
 /* Header nav: active item + one dropdown open at a time */
 (function(){try{var p=location.pathname;document.querySelectorAll('nav.main a').forEach(function(a){var h=a.getAttribute('href')||'';var on=(h===p)||(h!=='/'&&h!=='/blog/'&&p.indexOf(h)===0);if(on)a.classList.add('active')})}catch(e){}})();
 document.querySelectorAll('.nav-drop').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){document.querySelectorAll('.nav-drop').forEach(function(o){if(o!==d)o.open=false})}})});
+
+/* Header nav: close dropdown when clicking anywhere else on the page (Dec 2026) */
+document.addEventListener('click',function(e){
+  if(!e.target||!e.target.closest)return;
+  if(e.target.closest('.nav-drop'))return;
+  document.querySelectorAll('.nav-drop[open]').forEach(function(d){d.open=false});
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){document.querySelectorAll('.nav-drop[open]').forEach(function(d){d.open=false})}
+});
