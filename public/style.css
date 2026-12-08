@@ -1005,3 +1005,11 @@ nav.main .nav-drop summary::after{color:#cbd5e1}
 nav.main .nav-drop summary:hover{color:#ffd166}
 nav.main .nav-menu a{color:var(--ink)}
 nav.main .nav-menu a:hover{color:var(--red)}
+
+/* ===== UI v20 — dropdown menus in navy to match the nav bar (Dec 2026) ===== */
+/* Convert / All Tools dropdown panels get the same deep navy as the nav bar,
+   with white links and light column headings so every word stays readable. */
+.nav-menu{background:#1e3a5f;border-color:rgba(255,255,255,.18)}
+.nav-menu .nav-col b{color:#cbd5e1}
+nav.main .nav-menu a{color:#fff}
+nav.main .nav-menu a:hover{color:#ffd166}
