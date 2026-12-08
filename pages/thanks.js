@@ -27,6 +27,7 @@ export default function Page() {
         <title>Message Sent — Thank You | ToolKaro</title>
         <meta name="description" content={"Thank you — your message has been sent to the ToolKaro team."} />
         <meta name="robots" content={"noindex, follow"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/thanks/"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>
