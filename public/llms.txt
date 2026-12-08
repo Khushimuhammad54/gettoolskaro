@@ -1,46 +1,242 @@
 # ToolKaro
 
-> ToolKaro is a free collection of 82 online tools that run entirely in your browser — no sign-up, no uploads, no watermarks. Calculators, converters, PDF tools, image tools, file tools and more, plus practical guides on the ToolKaro blog.
+> ToolKaro is a free collection of 82 online tools that run entirely in your browser — no sign-up, no uploads, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the ToolKaro blog.
+
+## About ToolKaro
+
+- [About ToolKaro](https://gettoolskaro.com/about/): what ToolKaro is, who built it and how your privacy is protected — every tool runs on your own device, nothing is uploaded.
+- [Contact ToolKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Lahore, Punjab, Pakistan.
+- [All 82 Free Online Tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
+- [ToolKaro Blog](https://gettoolskaro.com/blog/): 89 practical guides that explain how each tool works, with examples and answers to common questions.
+- [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
+
+## Key facts
+
+- 82 free online tools in 9 categories: 28 PDF tools, 14 calculators, 16 converters and text tools, 7 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 5 SEO and web tools, 3 jobs and career tools.
+- 89 how-to guides on the ToolKaro blog, one for almost every tool, each with worked examples and a FAQ section.
+- No sign-up, no uploads, no watermarks and no usage limits on any tool.
+- Privacy: all calculations and file processing happen inside the visitor’s own browser. Text, images and files never leave their device.
+- Founded in December 2026 by Khushi Muhammad, Lahore, Punjab, Pakistan. Last updated 6 December 2026.
 
 ## Tools
 
-- [All 82 Free Online Tools](https://gettoolskaro.com/tools/)
-- [Merge PDF](https://gettoolskaro.com/tools/pdf-merger/)
-- [Split PDF](https://gettoolskaro.com/tools/pdf-splitter/)
-- [Compress PDF](https://gettoolskaro.com/tools/compress-pdf/)
-- [PDF to Word](https://gettoolskaro.com/tools/pdf-to-word/)
-- [Age Calculator](https://gettoolskaro.com/tools/age-calculator/)
-- [BMI Calculator](https://gettoolskaro.com/tools/bmi-calculator/)
-- [Word Counter](https://gettoolskaro.com/tools/word-counter/)
-- [Image Compressor](https://gettoolskaro.com/tools/image-compressor/)
-- [Password Generator](https://gettoolskaro.com/tools/password-generator/)
-- [Currency Converter](https://gettoolskaro.com/tools/currency-converter/)
-- [Unit Converter](https://gettoolskaro.com/tools/unit-converter/)
+### PDF Tools (28)
 
-## Categories
+Merge, split, compress, rotate, watermark, sign, redact, OCR and convert PDF files.
 
-- PDF Tools (28): merge, split, compress, convert, rotate, watermark, sign, redact, OCR and more
-- Calculators (14): age, BMI, percentage, loan EMI, days, health, step counter and more
-- Converters & Text (16): unit, weather, word counter, case converter, Morse code, JSON-CSV and more
-- Image Tools (7): compressor, resizer, converter, color picker, thumbnail grabber and more
-- File Tools (2): files to ZIP, unzip files online
-- Safety & Downloads (3): scam checker, image downloader, video audio extractor
-- YouTube & Social (4): thumbnail downloader, tag generator, description generator, hashtag generator
-- SEO & Web Tools (5): meta tag generator, robots.txt generator, DNS lookup, Whois lookup, link shortener
-- Jobs & Career (3): job finder, auto job apply assistant, CV builder
+- [Add Page Numbers](https://gettoolskaro.com/tools/page-numbers/): Add page numbers to PDF files in seconds — stamp “Page 1 of 10” style numbers on every page, exactly where you want them. Free, with no uploads.
+- [Compare PDF](https://gettoolskaro.com/tools/compare-pdf/): Compare PDF files free online: upload two PDFs and see exactly which lines are only in the first, only in the second, or in both — plus a downloadable …
+- [Compress PDF](https://gettoolskaro.com/tools/compress-pdf/): Compress PDF online and shrink a large PDF to a smaller file in seconds — free, with no sign-up and no uploads. Your document never leaves your browser.
+- [Crop PDF](https://gettoolskaro.com/tools/crop-pdf/): Crop PDF online and trim the margins off every page — or just the edges you choose — in seconds. Free, with no sign-up and no uploads.
+- [Edit PDF](https://gettoolskaro.com/tools/edit-pdf/): Edit PDF online right in your browser — stamp your own text onto any page of a PDF, pick where it goes, and download the updated file in seconds.
+- [Excel to PDF](https://gettoolskaro.com/tools/excel-to-pdf/): Convert Excel to PDF free online: upload an Excel file (.xlsx or .xls) and download the first sheet as a clean, printable PDF — no sign-up, no uploads.
+- [HTML to PDF](https://gettoolskaro.com/tools/html-to-pdf/): Use this HTML to PDF converter free online: paste your HTML code below and download it as a PDF — no sign-up, no website URL needed, and your code never …
+- [Image to PDF](https://gettoolskaro.com/tools/image-to-pdf/): Combine your photos and images into one tidy PDF — one image per page.
+- [Image to Text (OCR)](https://gettoolskaro.com/tools/image-to-text/): Turn a photo of a document, a screenshot or a page from a book into editable text — no typing it out by hand.
+- [Merge PDF](https://gettoolskaro.com/tools/pdf-merger/): Join two or more PDF files into a single document — contracts, forms, certificates and chapters, in the order you pick them.
+- [OCR PDF](https://gettoolskaro.com/tools/ocr-pdf/): OCR PDF files in your browser — read the text out of scanned pages and rebuild the PDF with a searchable text layer you can copy and find.
+- [Organize PDF](https://gettoolskaro.com/tools/organize-pdf/): Organize PDF online — reorder, delete and add pages the way you want, then download one tidy PDF. Free, with no sign-up and no uploads.
+- [PDF Forms](https://gettoolskaro.com/tools/pdf-forms/): Fill PDF forms online without printing or scanning — complete the fields in your PDF right in your browser, then download the filled form.
+- [PDF to Excel](https://gettoolskaro.com/tools/pdf-to-excel/): Convert PDF to Excel free online: turn the text in your PDF into a real Excel spreadsheet (.xlsx) — one row per line, split into columns — ready to open and …
+- [PDF to JPG](https://gettoolskaro.com/tools/pdf-to-jpg/): Convert PDF to JPG and turn every page of your PDF into a JPG image — free, online, with no sign-up and no uploads. Your document never leaves your browser.
+- [PDF to Markdown](https://gettoolskaro.com/tools/pdf-to-markdown/): Convert PDF to markdown free online: turn any text-based PDF into clean Markdown (.md) — one heading per page, paragraphs in order — ready for GitHub, …
+- [PDF to PDF/A](https://gettoolskaro.com/tools/pdf-to-pdfa/): Convert PDF to PDFA for long-term archiving — your file is re-saved with embedded metadata (title, author and creation date) so it stays readable for years.
+- [PDF to PowerPoint](https://gettoolskaro.com/tools/pdf-to-powerpoint/): Convert PDF to PowerPoint free online: each page of your PDF becomes a full slide in a real PowerPoint (.pptx) file — ready to open in PowerPoint or Google …
+- [PDF to Word](https://gettoolskaro.com/tools/pdf-to-word/): Turn a PDF into an editable Word document (.docx). The text is extracted and rebuilt as clean paragraphs — free, private, and with no file upload.
+- [Redact PDF](https://gettoolskaro.com/tools/redact-pdf/): Redact PDF files in your browser — drag a box over anything sensitive, or type a word to black out everywhere, then download the redacted PDF.
+- [Remove Pages](https://gettoolskaro.com/tools/remove-pages/): Remove pages from PDF files in seconds — delete blank, wrong or unwanted pages and download a clean PDF. Free, with no sign-up and no uploads.
+- [Rotate PDF](https://gettoolskaro.com/tools/rotate-pdf/): Rotate PDF online free and turn sideways or upside-down pages the right way up in seconds — no sign-up, no uploads. Your document never leaves your browser.
+- [Scan to PDF](https://gettoolskaro.com/tools/scan-to-pdf/): Scan to PDF with your phone or computer — snap pages with your camera or pick photos, and ToolKaro turns each image into a page of one tidy PDF.
+- [Sign PDF](https://gettoolskaro.com/tools/sign-pdf/): Sign PDF online free: type your name or draw your signature with your mouse or finger, and ToolKaro places it on the last page of your PDF — ready to …
+- [Split PDF](https://gettoolskaro.com/tools/pdf-splitter/): Pull a page range out of a big PDF, or split a document into one file per page — handy for forms, chapters and single-page sharing.
+- [Text to PDF](https://gettoolskaro.com/tools/text-to-pdf/): Type or paste your text and download it as a proper PDF document — notes, letters and essays, ready to share or print.
+- [Watermark PDF](https://gettoolskaro.com/tools/watermark-pdf/): Add watermark to PDF files in seconds — stamp your name, brand or “Confidential” across every page, with the opacity you choose. Free, with no uploads.
+- [Word to PDF](https://gettoolskaro.com/tools/word-to-pdf/): Convert Word to PDF free online: upload a Word document (.docx) and download it as a PDF in seconds — no sign-up, and your file never leaves your browser.
+
+### Calculators (14)
+
+Age, BMI, percentage, loan EMI, days between dates, health, steps and household budgets.
+
+- [Age Calculator](https://gettoolskaro.com/tools/age-calculator/): Enter your date of birth to calculate your exact age in years, months and days — plus the total number of days and weeks you have lived.
+- [Audiobook Speed Calculator](https://gettoolskaro.com/tools/audiobook-speed-calculator/): Listening at 1.5× or 2×? Enter the audiobook's full length and your playback speed to see the real time it will take — and how much you save.
+- [BMI Calculator](https://gettoolskaro.com/tools/bmi-calculator/): Calculate your Body Mass Index (BMI) from your weight and height, see your weight category, and find the healthy weight range for your height.
+- [Building Structure Estimator](https://gettoolskaro.com/tools/building-estimator/): Estimate what your house will cost to build — grey structure or complete — from your plot size, floors and construction quality.
+- [Days Calculator](https://gettoolskaro.com/tools/days-calculator/): Count the exact number of days between two dates — and see the same gap in weeks, months and years.
+- [Expenditure Calculator](https://gettoolskaro.com/tools/expenditure-calculator/): Add up everything you spend — item by item — and see your total, category totals and average spend.
+- [Health Checker](https://gettoolskaro.com/tools/health-checker/): One quick check for the numbers that matter: BMI, healthy weight, daily calories, water, heart-rate zones and body fat — all from a few simple measurements.
+- [House Budget Maker](https://gettoolskaro.com/tools/house-budget/): Plan your monthly household budget: set your income and spending for each part of home life, and see your balance and savings at a glance.
+- [Loan EMI Calculator](https://gettoolskaro.com/tools/loan-calculator/): Work out your monthly loan payment before you sign anything. Enter the loan amount, interest rate and tenure to see your EMI, total payment and total interest.
+- [Log Calculator](https://gettoolskaro.com/tools/log-calculator/): Calculate logarithms in any base — common log (base 10), natural log (base e), binary log (base 2) or your own custom base.
+- [Percentage Calculator](https://gettoolskaro.com/tools/percentage-calculator/): Three percentage calculations in one tool: percentage of a number, one number as a percent of another, and percentage increase or decrease.
+- [Profit Calculator](https://gettoolskaro.com/tools/profit-calculator/): Work out the profit on anything you sell — total profit, profit margin, markup and break-even — from your cost and selling prices.
+- [Root Calculator](https://gettoolskaro.com/tools/root-calculator/): Find the square root, cube root or any nth root of a number — instantly, with the answer checked by raising it back to the power.
+- [Step Counter](https://gettoolskaro.com/tools/step-counter/): Count your steps live with your phone — no app to install — or convert any step total into distance and calories.
+
+### Converters & Text (16)
+
+Unit and weather converters, word counter, case converter, password generator, Morse code, JSON-CSV and more.
+
+- [Bionic Reading Converter](https://gettoolskaro.com/tools/bionic-reading/): Paste any text and this converter bolds the beginning of every word — the bionic reading method that guides your eyes and can make reading feel faster and lighter.
+- [Case Converter](https://gettoolskaro.com/tools/case-converter/): Accidentally typed in caps, or need a headline in Title Case? Convert your text between cases instantly — no retyping.
+- [Currency Converter](https://gettoolskaro.com/tools/currency-converter/): Convert between 160+ world currencies with live exchange rates — dollars to rupees, euros to pounds, and everything in between.
+- [JSON ↔ CSV Converter](https://gettoolskaro.com/tools/json-csv-converter/): Convert data both ways: JSON arrays become spreadsheet-ready CSV, and CSV tables become clean JSON.
+- [Line Break Remover](https://gettoolskaro.com/tools/line-break-remover/): Clean up pasted text in one click: remove line breaks, join lines with spaces, turn paragraphs into single lines, and strip extra spaces.
+- [Morse Code Translator](https://gettoolskaro.com/tools/morse-code/): Translate text into morse code — dots and dashes — and decode morse back into readable text.
+- [Online Notepad](https://gettoolskaro.com/tools/online-notepad/): A simple notepad that lives in your browser: write, and your notes save automatically on this device.
+- [Password Generator](https://gettoolskaro.com/tools/password-generator/): Generate strong, random passwords in one click. Passwords are created securely on your own device — they never leave your browser.
+- [Text to Bytes Converter](https://gettoolskaro.com/tools/text-to-bytes/): See exactly how text is stored: convert any text into its UTF-8 bytes (decimal and hex), or turn a list of bytes back into readable text.
+- [Text to Handwriting](https://gettoolskaro.com/tools/text-to-handwriting/): Turn typed text into a handwritten page. Pick a handwriting style and ink colour, preview your notes, and download the page as an image.
+- [URL Encoder / Decoder](https://gettoolskaro.com/tools/url-encoder/): Encode special characters in a URL so links work everywhere — or decode a percent-encoded URL back into readable text.
+- [Unit Converter](https://gettoolskaro.com/tools/unit-converter/): Convert between metric and imperial units: length, weight, area and temperature.
+- [Weather Converter](https://gettoolskaro.com/tools/weather-converter/): Convert the units in any weather forecast: temperature, wind speed, air pressure and rainfall — plus a plain-English guide to how the temperature actually feels.
+- [Word Counter](https://gettoolskaro.com/tools/word-counter/): Count words, characters, sentences and paragraphs in any text — and check reading time plus keyword density for SEO. Results update as you type.
+- [Worldwide Dictionary](https://gettoolskaro.com/tools/worldwide-dictionary/): Look up any English word — clear meanings, how to pronounce it (with audio), example sentences and synonyms.
+- [Worldwide Translator](https://gettoolskaro.com/tools/worldwide-translator/): Translate words and sentences between 50+ languages — English, Urdu, Hindi, Arabic, Spanish, French, German, Chinese and many more.
+
+### Image Tools (7)
+
+Compress, resize, convert, lighten/darken, invert colours, colour picker and thumbnail grabber.
+
+- [Image Color Picker](https://gettoolskaro.com/tools/image-color-picker/): Upload an image and click anywhere on it to get the exact colour at that point — HEX and RGB codes you can copy straight into your design or code.
+- [Image Compressor](https://gettoolskaro.com/tools/image-compressor/): Make image files smaller without uploading them anywhere. Pick a photo, choose a quality level, and download the compressed JPG — privately, in your browser.
+- [Image Converter](https://gettoolskaro.com/tools/image-converter/): Convert images between JPG, PNG and WebP formats — for forms that demand JPG, logos that need PNG transparency, or websites that want WebP speed.
+- [Image Resizer](https://gettoolskaro.com/tools/image-resizer/): Resize any image to exact pixel dimensions — for online forms, websites and social media — right in your browser.
+- [Invert Image Colors](https://gettoolskaro.com/tools/invert-image-colors/): Turn any image into its colour negative — every colour becomes its opposite.
+- [Lighten / Darken Image](https://gettoolskaro.com/tools/lighten-darken-image/): Lighten & Darken Image online — too dark or too bright? Slide to lighten or darken any photo, preview the result instantly, and download the fixed image.
+- [Video Thumbnail Grabber](https://gettoolskaro.com/tools/video-thumbnail/): Save any frame of a video as a picture — the fastest way to make a thumbnail or capture a moment from your own clips.
+
+### File Tools (2)
+
+Combine files into a ZIP and extract ZIP files online.
+
+- [Files to ZIP](https://gettoolskaro.com/tools/files-to-zip/): Sending ten attachments is a mess. Pack documents, photos and any other files into a single ZIP and share one tidy file instead.
+- [Unzip Files Online](https://gettoolskaro.com/tools/unzip-files/): Open a ZIP archive right in your browser: see every file inside it and download the ones you need — no software to install, nothing uploaded.
+
+### Safety & Downloads (3)
+
+Check if a website is a scam, download images from a link, extract audio from video.
+
+- [Image Downloader](https://gettoolskaro.com/tools/image-downloader/): Paste a direct image link and save the picture to your device — great for your own images hosted online, stock photos and direct file links.
+- [Scam Checker](https://gettoolskaro.com/tools/scam-checker/): Got a suspicious link or app? Check it before you trust it. Paste a website address for an instant red-flag report, or run the app checklist below.
+- [Video Audio Extractor](https://gettoolskaro.com/tools/video-audio-extractor/): Pull the complete audio track out of any video — a song from a clip, a voice note from a recording, a lecture from a screen capture.
+
+### YouTube & Social (4)
+
+YouTube thumbnail downloader, tag generator, description generator and hashtag generator.
+
+- [Hashtag Generator](https://gettoolskaro.com/tools/hashtag-generator/): Generate ready-to-copy hashtags for TikTok, Instagram, Facebook and X from a single topic — formatted correctly for each platform.
+- [YouTube Description Generator](https://gettoolskaro.com/tools/youtube-description-generator/): Build a professional YouTube description — about section, chapters, links and hashtags — from a simple form, ready to copy and paste.
+- [YouTube Tag Generator](https://gettoolskaro.com/tools/youtube-tag-generator/): Enter your video's topic and get a ready-to-paste set of YouTube tags — with variations, how-to versions and a live 500-character check.
+- [YouTube Thumbnail Downloader](https://gettoolskaro.com/tools/youtube-thumbnail/): Paste any YouTube video link and download its thumbnail in HD, SD or HQ quality — for Shorts, live streams and regular videos.
+
+### SEO & Web Tools (5)
+
+Meta tag generator, robots.txt generator, DNS lookup, Whois lookup and link shortener.
+
+- [DNS Lookup](https://gettoolskaro.com/tools/dns-lookup/): Check any domain's DNS records — A, MX, TXT, NS and more — using Google's public DNS-over-HTTPS service.
+- [Link Shortener](https://gettoolskaro.com/tools/link-shortener/): Paste a long link and get a short one you can share anywhere.
+- [Meta Tag Generator](https://gettoolskaro.com/tools/meta-tag-generator/): Create copy-ready SEO and social meta tags for any web page — with live character counts so your title and description fit Google perfectly.
+- [Robots.txt Generator](https://gettoolskaro.com/tools/robots-generator/): Create a correct robots.txt for your website in seconds — control what search engines may crawl, block private folders, and point to your sitemap.
+- [Whois & Domain Age Checker](https://gettoolskaro.com/tools/whois-lookup/): Look up any domain's registration details: who registered it (the registrar), when it was created, when it expires, its nameservers — and exactly how old it is.
+
+### Jobs & Career (3)
+
+Find jobs, generate tailored cover letters and build a CV.
+
+- [Auto Job Apply Assistant](https://gettoolskaro.com/tools/auto-job-apply/): Save your profile once. Then paste any job post and get a tailored cover letter and application email in one click — and track every application in one place.
+- [CV Builder](https://gettoolskaro.com/tools/cv-builder/): Build a polished, professional CV in minutes: fill the form, watch the live A4 preview, switch between 3 templates, and download a print-ready PDF.
+- [Job Finder](https://gettoolskaro.com/tools/job-finder/): Search fresh job listings from real employers. Filter by keyword, tick “remote only” if you want work-from-home roles, and apply on the employer's own page.
 
 ## Guides
 
-- [ToolKaro Blog](https://gettoolskaro.com/blog/)
-- [How to Compress a PDF](https://gettoolskaro.com/blog/how-to-compress-pdf/)
+Practical how-to guides from the ToolKaro blog. Each guide explains the method behind a tool, gives a worked example and answers common questions.
+
+- [10 Best Free Browser Extensions for Everyone](https://gettoolskaro.com/blog/best-browser-extensions/)
+- [BMI Chart: Find Your Healthy Weight Range](https://gettoolskaro.com/blog/bmi-chart-healthy-weight-range/)
+- [Best Hashtags for Instagram, TikTok, YouTube](https://gettoolskaro.com/blog/best-hashtags-instagram-tiktok-youtube/)
+- [Case Converter: Change Text Case in Seconds](https://gettoolskaro.com/blog/case-converter-guide/)
+- [Compress an Image Without Losing Quality](https://gettoolskaro.com/blog/compress-image-without-losing-quality/)
+- [Convert Excel to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-excel-to-pdf/)
+- [Convert Image to PDF on Mobile & PC](https://gettoolskaro.com/blog/how-to-convert-image-to-pdf/)
+- [Convert PDF to Excel Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-excel/)
+- [Convert PDF to PDF/A Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-pdfa/)
+- [Convert PDF to PowerPoint Online](https://gettoolskaro.com/blog/how-to-convert-pdf-to-powerpoint/)
+- [Convert Weather Units Online Free](https://gettoolskaro.com/blog/how-to-convert-temperature-wind-and-pressure/)
+- [Convert Word to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-word-to-pdf/)
+- [Create a Strong Password You Will Remember](https://gettoolskaro.com/blog/strong-password-guide/)
+- [HTML to PDF Converter Free Online](https://gettoolskaro.com/blog/how-to-convert-html-to-pdf/)
+- [How Long Should It Be? A Word Count Guide](https://gettoolskaro.com/blog/word-count-guide/)
+- [How to Add Page Numbers to PDF](https://gettoolskaro.com/blog/how-to-add-page-numbers-to-pdf/)
+- [How to Add Watermark to PDF Online Free](https://gettoolskaro.com/blog/how-to-add-watermark-to-pdf/)
+- [How to Auto Apply for Jobs Online](https://gettoolskaro.com/blog/how-to-auto-apply-for-jobs-online/)
+- [How to Calculate Age for Official Documents](https://gettoolskaro.com/blog/how-to-calculate-age-for-official-documents/)
+- [How to Calculate Audiobook Listening Time](https://gettoolskaro.com/blog/how-to-calculate-audiobook-listening-time/)
+- [How to Calculate Days Between Two Dates](https://gettoolskaro.com/blog/how-to-calculate-days-between-two-dates/)
+- [How to Calculate Home Loan EMI](https://gettoolskaro.com/blog/how-to-calculate-home-loan-emi/)
+- [How to Calculate Percentage in Seconds](https://gettoolskaro.com/blog/how-to-calculate-percentage/)
+- [How to Calculate Profit Margin](https://gettoolskaro.com/blog/how-to-calculate-profit-margin/)
+- [How to Calculate Square Root Online](https://gettoolskaro.com/blog/how-to-calculate-square-root-online/)
 - [How to Calculate Your Exact Age](https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/)
+- [How to Check BMI, Calories and Water Intake](https://gettoolskaro.com/blog/how-to-check-bmi-calories-and-water-intake/)
+- [How to Check DNS Records Online](https://gettoolskaro.com/blog/how-to-check-dns-records-online/)
+- [How to Check Who Owns a Domain & Its Age](https://gettoolskaro.com/blog/whois-lookup-domain-age/)
+- [How to Check if a Website Is a Scam](https://gettoolskaro.com/blog/how-to-check-if-a-website-is-a-scam/)
+- [How to Compare PDF Files Online Free](https://gettoolskaro.com/blog/how-to-compare-pdf-files/)
+- [How to Compress Images for WhatsApp](https://gettoolskaro.com/blog/how-to-compress-images-for-whatsapp/)
+- [How to Compress PDF Online Free](https://gettoolskaro.com/blog/how-to-compress-pdf/)
+- [How to Convert PDF to JPG Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-jpg/)
+- [How to Convert PDF to Markdown](https://gettoolskaro.com/blog/how-to-convert-pdf-to-markdown/)
+- [How to Convert PDF to Word for Free](https://gettoolskaro.com/blog/pdf-to-word-without-losing-formatting/)
+- [How to Convert Scanned PDF to Word](https://gettoolskaro.com/blog/how-to-convert-scanned-pdf-to-word/)
+- [How to Convert Text to Bytes Online](https://gettoolskaro.com/blog/how-to-convert-text-to-bytes/)
+- [How to Convert Text to Handwriting](https://gettoolskaro.com/blog/how-to-convert-text-to-handwriting/)
+- [How to Convert Text to Morse Code](https://gettoolskaro.com/blog/how-to-convert-text-to-morse-code/)
+- [How to Convert Text to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-text-to-pdf-online-free/)
+- [How to Count Steps With Your Phone](https://gettoolskaro.com/blog/how-to-count-steps-with-your-phone/)
+- [How to Crop PDF Online Free](https://gettoolskaro.com/blog/how-to-crop-pdf/)
+- [How to Download Images from a Link](https://gettoolskaro.com/blog/how-to-download-images-from-a-link/)
+- [How to Edit a PDF Online Free](https://gettoolskaro.com/blog/how-to-edit-pdf-online/)
+- [How to Encode a URL Online Free](https://gettoolskaro.com/blog/how-to-encode-a-url-online/)
+- [How to Estimate Building Construction Cost](https://gettoolskaro.com/blog/how-to-estimate-building-construction-cost/)
+- [How to Extract Audio From Video Free](https://gettoolskaro.com/blog/how-to-extract-audio-from-video/)
+- [How to Extract Text From an Image (OCR)](https://gettoolskaro.com/blog/how-to-extract-text-from-image/)
+- [How to Fill PDF Forms Online Free](https://gettoolskaro.com/blog/how-to-fill-pdf-forms/)
+- [How to Find Jobs Online Free](https://gettoolskaro.com/blog/how-to-find-jobs-online-free/)
+- [How to Grab a Thumbnail From Any Video](https://gettoolskaro.com/blog/how-to-download-youtube-video-thumbnails/)
+- [How to Invert Image Colors Online Free](https://gettoolskaro.com/blog/how-to-invert-image-colors-online/)
+- [How to Lighten or Darken an Image](https://gettoolskaro.com/blog/how-to-lighten-or-darken-an-image/)
+- [How to Make a Professional CV in 10 Minutes](https://gettoolskaro.com/blog/how-to-make-professional-cv/)
+- [How to Merge Multiple PDFs Into One File](https://gettoolskaro.com/blog/how-to-merge-pdf-files/)
+- [How to OCR PDF Online Free](https://gettoolskaro.com/blog/how-to-ocr-pdf/)
+- [How to Organize PDF Pages Online](https://gettoolskaro.com/blog/how-to-organize-pdf-pages/)
+- [How to Pick a Color from an Image](https://gettoolskaro.com/blog/how-to-pick-a-color-from-an-image/)
+- [How to Plan Your House Budget](https://gettoolskaro.com/blog/how-to-plan-your-house-budget/)
+- [How to Read Faster with Bionic Reading](https://gettoolskaro.com/blog/how-to-read-faster-with-bionic-reading/)
+- [How to Redact a PDF Online Free](https://gettoolskaro.com/blog/how-to-redact-pdf/)
+- [How to Remove Line Breaks From Text](https://gettoolskaro.com/blog/how-to-remove-line-breaks-from-text/)
+- [How to Remove Pages From PDF](https://gettoolskaro.com/blog/how-to-remove-pages-from-pdf/)
+- [How to Resize an Image for Social Media](https://gettoolskaro.com/blog/how-to-resize-image-for-social-media/)
+- [How to Rotate PDF Online Free](https://gettoolskaro.com/blog/how-to-rotate-pdf/)
+- [How to Scan to PDF Online Free](https://gettoolskaro.com/blog/how-to-scan-to-pdf/)
+- [How to Shorten a Long Link for Free](https://gettoolskaro.com/blog/how-to-shorten-a-link/)
+- [How to Sign PDF Online Free](https://gettoolskaro.com/blog/how-to-sign-pdf-online/)
+- [How to Split a PDF Into Separate Pages](https://gettoolskaro.com/blog/how-to-split-pdf/)
+- [How to Track Monthly Expenditure](https://gettoolskaro.com/blog/how-to-track-monthly-expenditure/)
+- [How to Translate Text Online Free](https://gettoolskaro.com/blog/how-to-translate-text-online-free/)
+- [How to Unzip Files Online on Phone & PC](https://gettoolskaro.com/blog/how-to-unzip-files-online/)
+- [How to Use a Log Calculator](https://gettoolskaro.com/blog/how-to-use-a-log-calculator/)
+- [How to Use an Online Dictionary](https://gettoolskaro.com/blog/how-to-use-an-online-dictionary/)
+- [How to Use an Online Notepad](https://gettoolskaro.com/blog/how-to-use-an-online-notepad/)
+- [How to Write a YouTube Description](https://gettoolskaro.com/blog/how-to-write-youtube-description/)
+- [How to ZIP Files Online Without Installing](https://gettoolskaro.com/blog/how-to-zip-files-online/)
+- [JPG to PNG, PNG to WebP: Image Converter](https://gettoolskaro.com/blog/image-converter-jpg-png-webp/)
+- [JSON to CSV Converter: How to Convert Data](https://gettoolskaro.com/blog/json-to-csv-converter-guide/)
+- [Loan EMI Calculator: How to Calculate EMI](https://gettoolskaro.com/blog/how-to-calculate-loan-emi/)
+- [Meta Tag Generator: Free SEO Meta Tags](https://gettoolskaro.com/blog/meta-tag-generator-guide/)
+- [USD to PKR Currency Converter: Live Rates](https://gettoolskaro.com/blog/usd-to-pkr-currency-converter/)
+- [USD to PKR for Freelancers: Get Paid More](https://gettoolskaro.com/blog/usd-to-pkr-for-freelancers/)
+- [Unit Converter Guide: Length, Weight & More](https://gettoolskaro.com/blog/unit-converter-guide/)
 - [What Is BMI and How Do You Calculate It?](https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/)
-- [How to Create a Strong Password](https://gettoolskaro.com/blog/strong-password-guide/)
-- [How to Compress an Image Without Losing Quality](https://gettoolskaro.com/blog/compress-image-without-losing-quality/)
-
-## About
-
-- [About ToolKaro](https://gettoolskaro.com/about/)
-- [Privacy Policy](https://gettoolskaro.com/privacy-policy/)
-- [Contact](https://gettoolskaro.com/contact/)
-- [Sitemap](https://gettoolskaro.com/sitemap.xml)
+- [What Is Robots.txt and How to Create One](https://gettoolskaro.com/blog/what-is-robots-txt/)
+- [YouTube Tag Generator: Tags That Get Views](https://gettoolskaro.com/blog/youtube-tag-generator-guide/)
+- [YouTube Thumbnail Downloader: Save in HD](https://gettoolskaro.com/blog/youtube-thumbnail-downloader-guide/)
