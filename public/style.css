@@ -980,3 +980,13 @@ section.block .postcard h3 a{color:#d42a24}
 /* Contrast: small white-on-red buttons -> #d42a24 background (was #e5322d, 4.35:1). */
 .top-cta,.btn,.sb-cta,.primary-v6,.searchbar-v6 button,.tk-chat-btn,.tk-chat-head{background:#d42a24}
 .cta{background:#d42a24;border-color:#d42a24}
+
+/* ===== UI v18 — professional navy header nav (Dec 2026) ===== */
+/* Header nav (Home, Merge PDF, Split PDF, Compress PDF, ...) in deep professional
+   navy for a clear, high-contrast look on white; brand red kept for hover/active. */
+header.site nav.main a{color:#1e3a5f;font-weight:700}
+header.site nav.main a:hover{color:var(--red)}
+nav.main a.active{color:var(--red)}
+nav.main .nav-drop summary{color:#1e3a5f}
+nav.main .nav-drop summary:hover{color:var(--red)}
+.nav-menu .nav-col b{color:#334155}
