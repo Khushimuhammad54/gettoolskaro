@@ -9,7 +9,7 @@ document.querySelectorAll('.share').forEach(box=>{
   box.innerHTML='<span>Share:</span>'+
   '<a target="_blank" rel="noopener" href="https://wa.me/?text='+title+'%20'+url+'">WhatsApp</a>'+
   '<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+url+'">Facebook</a>'+
-  '<a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text='+title+'&url='+url+'">X</a>'+
+  '<a target="_blank" rel="noopener" href="https://x.com/intent/tweet?text='+title+'&url='+url+'">X</a>'+
   '<button type="button" class="share-copy">Copy link</button>';
   box.querySelector('.share-copy').onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(location.href);this.textContent='Link copied ✓'};
 });
