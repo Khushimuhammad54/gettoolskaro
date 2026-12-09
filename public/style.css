@@ -1026,3 +1026,10 @@ body.home section.block.tk-tools .grid{padding-top:.5rem}
    cannot have one-line headings at a readable size. 4 cols -> ~316px cards, 17px titles fit all. ---- */
 @media(min-width:1101px){body.home section.block.tk-tools .grid{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:768px){body.home section.block.tk-tools .card h2{font-size:16px}body.home section.block.tk-tools .card{padding-left:1rem;padding-right:1rem}}
+
+/* ---- Homepage hero: H1 + filter pills on one line (user request, 9 Dec 2026) ----
+   H1 needs 1354px at 42px font; hero was capped at 1100px. Widen hero to wrap width
+   + fluid H1 (max 39px). Pills total 1409px at 14.4px font; compact to 13.6px/.65rem
+   padding so all 10 fit one row on desktop (>=1280px). Mobile/tablet unchanged. ---- */
+@media(min-width:768px){body.home .tk-hero{max-width:84rem;padding-left:0;padding-right:0}body.home .tk-hero .home-h1{font-size:clamp(2rem,2.9vw,2.375rem);max-width:none}}
+@media(min-width:1280px){body.home .tk-hero-pills{flex-wrap:nowrap;gap:.4rem}body.home .tk-hero .hp-pill{padding:.55rem .65rem;font-size:.85rem}}
