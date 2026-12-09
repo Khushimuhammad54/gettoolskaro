@@ -673,7 +673,7 @@ body.home .sidebar{display:none}
 body.home #tk-burger{display:none}
 body.home header.site,body.home footer.site,body.home .shell{margin-left:0}
 body.home header.site .logo{display:inline-flex}
-body.home .page-main .wrap{max-width:72rem}
+body.home .page-main .wrap{max-width:84rem}
 
 /* Filter pills must work outside .tk-hero too (the /tools/ page). */
 .tk-hero-pills .hp-pill{background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;font-weight:700;font-size:.9rem;color:var(--ink);cursor:pointer;font-family:inherit}
@@ -1020,3 +1020,6 @@ h1.page.tk-blog-h1{font-size:clamp(1.25rem,2.4vw,2rem);line-height:1.25}
 /* ---- Homepage: tighten the gap between filter pills and the tool grid (user request, 9 Dec 2026) ---- */
 body.home section.block.tk-tools{margin-top:0;padding-top:0}
 body.home section.block.tk-tools .grid{padding-top:.5rem}
+
+/* ---- Homepage tools: 7 per line on wide desktop, same card size (user request, 9 Dec 2026) ---- */
+@media(min-width:1340px){body.home section.block.tk-tools .grid{grid-template-columns:repeat(7,1fr)}}
