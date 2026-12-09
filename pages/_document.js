@@ -1,6 +1,7 @@
 import { Html, Head, Main, NextScript } from 'next/document';
 
-export default function Document() {
+export default function Document({ __NEXT_DATA__ }) {
+  const isHome = __NEXT_DATA__ && __NEXT_DATA__.page === '/';
   return (
     <Html lang="en">
       <Head>
@@ -15,7 +16,7 @@ export default function Document() {
         <link rel="apple-touch-icon" href="/icons/icon-192.png" />
         <script dangerouslySetInnerHTML={{ __html: "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-HYYRKF9ZKZ');window.addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-HYYRKF9ZKZ';document.head.appendChild(s);});" }} />
       </Head>
-      <body>
+      <body className={isHome ? 'home' : undefined}>
         <Main />
         <NextScript />
       </body>
