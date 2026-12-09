@@ -1021,5 +1021,8 @@ h1.page.tk-blog-h1{font-size:clamp(1.25rem,2.4vw,2rem);line-height:1.25}
 body.home section.block.tk-tools{margin-top:0;padding-top:0}
 body.home section.block.tk-tools .grid{padding-top:.5rem}
 
-/* ---- Homepage tools: 7 per line on wide desktop, same card size (user request, 9 Dec 2026) ---- */
-@media(min-width:1340px){body.home section.block.tk-tools .grid{grid-template-columns:repeat(7,1fr)}}
+/* ---- Homepage tools: 4 per line, bigger cards, one-line headings (user request, 9 Dec 2026) ----
+   Longest title needs 318px at 20px font; a 6-col card only fits ~162px of text, so 6 per line
+   cannot have one-line headings at a readable size. 4 cols -> ~316px cards, 17px titles fit all. ---- */
+@media(min-width:1101px){body.home section.block.tk-tools .grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:768px){body.home section.block.tk-tools .card h2{font-size:16px}body.home section.block.tk-tools .card{padding-left:1rem;padding-right:1rem}}
