@@ -2,6 +2,9 @@
 function $(id){return document.getElementById(id)}
 function show(el){if(el)el.classList.add('show')}
 
+/* ---------- Reset registry (Dec 2026): per-tool reset hooks register here ---------- */
+var TK_RESET_HOOKS={};
+
 /* ---------- Word Counter ---------- */
 if($('wc-input')){
   const inp=$('wc-input');
@@ -731,6 +734,7 @@ function tkRate(n){return n>=1?tkFmt(n):String(parseFloat(n.toPrecision(4)));}
     if(!n||a<=0){out.innerHTML='<span class="bad">Enter what you spent on and an amount.</span>';show(out);return;}
     items.unshift({n:n,a:a,c:c});document.getElementById('exp-name').value='';document.getElementById('exp-amt').value='';render();});
   document.getElementById('exp-clear').addEventListener('click',()=>{items=[];render();});
+  if(window.TK_RESET_HOOKS)TK_RESET_HOOKS['exp-add']=function(){items=[];render();};
   render();
 })();
 (function(){const btn=document.getElementById('pf-btn');if(!btn)return;const out=document.getElementById('pf-out');
@@ -1178,3 +1182,72 @@ if($('wh-go')){$('wh-go').onclick=async()=>{const o=$('wh-out');show(o);const d=
  }catch(e){o.textContent='No registry data found for '+d+' — the registry for this extension may not publish RDAP data, or the domain may not be registered.';}};}
 })();
 
+/* ---------- Reset button (Dec 2026): one Reset on every tool ----------
+   Every tool page has a .toolbox with the inputs + a .result. This adds a
+   Reset button after the last action button and restores the tool to its
+   fresh state: inputs back to their initial values, results cleared,
+   canvases/previews cleared, saved drafts removed. Tools with internal
+   state register a hook in TK_RESET_HOOKS; page-level tools (CV Builder)
+   define window.tkToolReset. */
+(function(){
+  var DEFAULTS={'cur-from':'USD','cur-to':'PKR'}; /* async-populated selects */
+  var STORAGE={
+    'np-in':{keys:['tk-notepad'],clear:['np-in']},
+    'ls-url':{keys:['tk-short-history'],clear:[]},
+    'ja-name':{keys:['tk-job-profile','tk-job-tracker'],clear:['ja-name','ja-email','ja-phone','ja-skills','ja-exp']},
+    'cv-name':{keys:['tk-cv-draft'],clear:[]}
+  };
+  var CLEAR_IDS=['exp-list','uz-list','ls-history'];
+  function resetBox(box){
+    var fields=box.querySelectorAll('input,select,textarea');
+    /* 1. restore fields to their initial values */
+    fields.forEach(function(el){
+      if(el.type==='file'){el.value='';return;}
+      var s=el._tkInit; if(!s)return;
+      if(el.type==='checkbox'||el.type==='radio'){el.checked=!!s.c;return;}
+      if(el.tagName==='SELECT'){
+        if(DEFAULTS[el.id]&&el.querySelector('option[value="'+DEFAULTS[el.id]+'"]')){el.value=DEFAULTS[el.id];return;}
+        if(s.i>=0&&s.i<el.options.length){el.selectedIndex=s.i;return;}
+        el.value=s.v;return;
+      }
+      el.value=s.v;
+    });
+    /* 2. storage-backed tools: clear saved data + force-clear their fields */
+    Object.keys(STORAGE).forEach(function(marker){
+      if(!box.querySelector('#'+marker))return;
+      var cfg=STORAGE[marker];
+      cfg.keys.forEach(function(k){try{localStorage.removeItem(k);}catch(e){}});
+      cfg.clear.forEach(function(id){var n=document.getElementById(id);if(n)n.value='';});
+    });
+    /* 3. refresh live tools (word counts, converters) before wiping results */
+    fields.forEach(function(el){
+      if(el.type==='file')return;
+      try{el.dispatchEvent(new Event('input',{bubbles:true}));}catch(e){}
+      try{el.dispatchEvent(new Event('change',{bubbles:true}));}catch(e){}
+    });
+    /* 4. wipe results, canvases, previews, dynamic lists */
+    box.querySelectorAll('.result').forEach(function(r){r.innerHTML='';r.classList.remove('show');});
+    box.querySelectorAll('canvas').forEach(function(cv){try{var x=cv.getContext('2d');if(x)x.clearRect(0,0,cv.width,cv.height);}catch(e){}});
+    CLEAR_IDS.forEach(function(id){var n=document.getElementById(id);if(n&&box.contains(n))n.innerHTML='';});
+    box.querySelectorAll('img.preview').forEach(function(im){im.removeAttribute('src');im.style.display='none';});
+    box.querySelectorAll('video').forEach(function(v){try{v.pause();}catch(e){}v.removeAttribute('src');try{v.load();}catch(e){}});
+    /* 5. per-tool hooks (registered in tools.js, or window.tkToolReset from the page) */
+    Object.keys(TK_RESET_HOOKS).forEach(function(k){
+      if(box.querySelector('#'+k)){try{TK_RESET_HOOKS[k]();}catch(e){}}
+    });
+    if(typeof window.tkToolReset==='function'){try{window.tkToolReset();}catch(e){}}
+  }
+  document.querySelectorAll('.toolbox').forEach(function(box){
+    box.querySelectorAll('input,select,textarea').forEach(function(el){
+      if(el.type==='checkbox'||el.type==='radio')el._tkInit={c:el.checked};
+      else if(el.tagName==='SELECT')el._tkInit={v:el.value,i:el.selectedIndex};
+      else el._tkInit={v:el.value};
+    });
+    if(box.querySelector('.tk-reset'))return;
+    var b=document.createElement('button');
+    b.type='button';b.className='btn ghost tk-reset';b.textContent='Reset';
+    b.addEventListener('click',function(){resetBox(box);});
+    var btns=box.querySelectorAll('.btn');
+    if(btns.length)btns[btns.length-1].after(b);else box.appendChild(b);
+  });
+})();
