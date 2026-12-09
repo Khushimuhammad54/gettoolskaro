@@ -1013,3 +1013,6 @@ nav.main .nav-menu a:hover{color:var(--red)}
 .nav-menu .nav-col b{color:#cbd5e1}
 nav.main .nav-menu a{color:#fff}
 nav.main .nav-menu a:hover{color:#ffd166}
+
+/* ---- Blog index H1: smaller so the full title fits on one line (user request, 9 Dec 2026) ---- */
+h1.page.tk-blog-h1{font-size:clamp(1.25rem,2.4vw,2rem);line-height:1.25}
