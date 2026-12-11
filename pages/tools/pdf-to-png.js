@@ -70,7 +70,7 @@ export default function Page() {
       <Head>
         <title>Convert PDF to PNG Online Free | GetToolKaro</title>
         <meta name="description" content={"Convert PDF to PNG free online — turn every PDF page into a sharp PNG image in seconds. No sign-up, no uploads, your files stay private."} />
-        <meta <meta name="keywords" content={"convert pdf to png, pdf to png converter, pdf to image, convert pdf pages to png, pdf to png online"} />
+        <meta name="keywords" content={"convert pdf to png, pdf to png converter, pdf to image, convert pdf pages to png, pdf to png online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-png/"} />
         <meta property="og:type" content={"website"} />

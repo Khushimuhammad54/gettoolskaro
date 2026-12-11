@@ -26,7 +26,7 @@ export default function Page() {
       <Head>
         <title>USD to PKR — Dollar Rate in Pakistan Today | GetToolKaro</title>
         <meta name="description" content={"Convert USD to PKR with today's live dollar rate in Pakistan. Free USD to PKR converter — 1 dollar to Pakistani rupees, updated daily, no sign-up."} />
-        <meta <meta name="keywords" content={"usd to pkr, usd pkr, dollar to pkr, dollar to pakistani rupees, usd to pkr today, dollar rate in pakistan today, usd pkr converter, 1 usd to pkr"} />
+        <meta name="keywords" content={"usd to pkr, usd pkr, dollar to pkr, dollar to pakistani rupees, usd to pkr today, dollar rate in pakistan today, usd pkr converter, 1 usd to pkr"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/usd-to-pkr/"} />
         <meta property="og:type" content={"website"} />
