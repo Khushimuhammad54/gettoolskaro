@@ -1,5 +1,6 @@
 import Script from 'next/script';
 import { useRouter } from 'next/router';
+import AdBanner728 from '../components/AdBanner728';
 
 
 const HEADER = [
@@ -34,6 +35,7 @@ export default function App({ Component, pageProps }) {
     <>
       <a href="#main-content" style={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)', whiteSpace: 'nowrap' }} onFocus={(e) => { e.currentTarget.style.cssText = 'position:fixed;top:10px;left:10px;z-index:10000;background:#e5322d;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;'; }} onBlur={(e) => { e.currentTarget.style.cssText = 'position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;'; }}>Skip to content</a>
       <div dangerouslySetInnerHTML={{ __html: HEADER }} />
+      <AdBanner728 />
       <div className="shell">
         <main className="page-main" id="main-content">
           <Component {...pageProps} />
