@@ -650,7 +650,7 @@ function tkRate(n){return n>=1?tkFmt(n):String(parseFloat(n.toPrecision(4)));}
     out.innerHTML='<span class="big">'+tkFmt(amt)+' '+from.value+' = '+tkFmt(res)+' '+to.value+'</span><br>1 '+from.value+' = '+tkRate(rates[to.value]/rates[from.value])+' '+to.value+' &middot; 1 '+to.value+' = '+tkRate(rates[from.value]/rates[to.value])+' '+from.value;show(out);}
   fetch('https://open.er-api.com/v6/latest/USD').then(r=>r.json()).then(d=>{if(d.result!=='success')throw 0;rates=d.rates;
     const codes=Object.keys(rates).sort();const ordered=COMMON.filter(c=>rates[c]).concat(codes.filter(c=>!COMMON.includes(c)));
-    const opts=ordered.map(c=>'<option value="'+c+'">'+c+'</option>').join('');from.innerHTML=opts;to.innerHTML=opts;from.value='USD';to.value='PKR';
+    const opts=ordered.map(c=>'<option value="'+c+'">'+c+'</option>').join('');from.innerHTML=opts;to.innerHTML=opts;from.value=from.dataset.def||'USD';to.value=to.dataset.def||'PKR';
     note.textContent='Rates: live mid-market rates via the free ExchangeRate-API service, last updated '+d.time_last_update_utc+'. Banks and money changers offer slightly lower rates.';convert();
   }).catch(()=>{out.innerHTML='<span class="bad">Could not load live rates — check your internet connection and reload the page.</span>';show(out);});
   document.getElementById('cur-btn').addEventListener('click',convert);

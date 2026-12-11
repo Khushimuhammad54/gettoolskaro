@@ -1,26 +1,26 @@
 # GetToolKaro
 
-> GetToolKaro is a free collection of 82 online tools that run entirely in your browser — no sign-up, no uploads, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolKaro blog.
+> GetToolKaro is a free collection of 90 online tools that run entirely in your browser — no sign-up, no uploads, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolKaro blog.
 
 ## About GetToolKaro
 
 - [About GetToolKaro](https://gettoolskaro.com/about/): what GetToolKaro is, who built it and how your privacy is protected — every tool runs on your own device, nothing is uploaded.
 - [Contact GetToolKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Lahore, Punjab, Pakistan.
-- [All 82 Free Online Tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
-- [GetToolKaro Blog](https://gettoolskaro.com/blog/): 89 practical guides that explain how each tool works, with examples and answers to common questions.
+- [All 90 Free Online Tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
+- [GetToolKaro Blog](https://gettoolskaro.com/blog/): 97 practical guides that explain how each tool works, with examples and answers to common questions.
 - [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
 
 ## Key facts
 
-- 82 free online tools in 9 categories: 28 PDF tools, 14 calculators, 16 converters and text tools, 7 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 5 SEO and web tools, 3 jobs and career tools.
-- 89 how-to guides on the GetToolKaro blog, one for almost every tool, each with worked examples and a FAQ section.
+- 90 free online tools in 9 categories: 31 PDF tools, 14 calculators, 18 converters and text tools, 10 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 5 SEO and web tools, 3 jobs and career tools.
+- 97 how-to guides on the GetToolKaro blog, one for almost every tool, each with worked examples and a FAQ section.
 - No sign-up, no uploads, no watermarks and no usage limits on any tool.
 - Privacy: all calculations and file processing happen inside the visitor’s own browser. Text, images and files never leave their device.
 - Founded in December 2026 by Khushi Muhammad, Lahore, Punjab, Pakistan. Last updated 11 December 2026.
 
 ## Tools
 
-### PDF Tools (28)
+### PDF Tools (31)
 
 Merge, split, compress, rotate, watermark, sign, redact, OCR and convert PDF files.
 
@@ -33,6 +33,7 @@ Merge, split, compress, rotate, watermark, sign, redact, OCR and convert PDF fil
 - [HTML to PDF](https://gettoolskaro.com/tools/html-to-pdf/): Use this HTML to PDF converter free online: paste your HTML code below and download it as a PDF — no sign-up, no website URL needed, and your code never …
 - [Image to PDF](https://gettoolskaro.com/tools/image-to-pdf/): Combine your photos and images into one tidy PDF — one image per page.
 - [Image to Text (OCR)](https://gettoolskaro.com/tools/image-to-text/): Turn a photo of a document, a screenshot or a page from a book into editable text — no typing it out by hand.
+- [JPG to PDF](https://gettoolskaro.com/tools/jpg-to-pdf/): Convert JPG to PDF free online: turn one or more JPG photos into a single PDF file — one photo per page — free, with no sign-up and no uploads.
 - [Merge PDF](https://gettoolskaro.com/tools/pdf-merger/): Join two or more PDF files into a single document — contracts, forms, certificates and chapters, in the order you pick them.
 - [OCR PDF](https://gettoolskaro.com/tools/ocr-pdf/): OCR PDF files in your browser — read the text out of scanned pages and rebuild the PDF with a searchable text layer you can copy and find.
 - [Organize PDF](https://gettoolskaro.com/tools/organize-pdf/): Organize PDF online — reorder, delete and add pages the way you want, then download one tidy PDF. Free, with no sign-up and no uploads.
@@ -41,6 +42,8 @@ Merge, split, compress, rotate, watermark, sign, redact, OCR and convert PDF fil
 - [PDF to JPG](https://gettoolskaro.com/tools/pdf-to-jpg/): Convert PDF to JPG and turn every page of your PDF into a JPG image — free, online, with no sign-up and no uploads. Your document never leaves your browser.
 - [PDF to Markdown](https://gettoolskaro.com/tools/pdf-to-markdown/): Convert PDF to markdown free online: turn any text-based PDF into clean Markdown (.md) — one heading per page, paragraphs in order — ready for GitHub, …
 - [PDF to PDF/A](https://gettoolskaro.com/tools/pdf-to-pdfa/): Convert PDF to PDFA for long-term archiving — your file is re-saved with embedded metadata (title, author and creation date) so it stays readable for years.
+- [PDF to PNG](https://gettoolskaro.com/tools/pdf-to-png/): Convert PDF to PNG free online: turn every page of your PDF into a sharp PNG image — free, with no sign-up and no uploads.
+- [PDF to TXT](https://gettoolskaro.com/tools/pdf-to-txt/): Convert PDF to TXT free online: extract the text from any PDF as a plain .txt file — free, with no sign-up and no uploads.
 - [PDF to PowerPoint](https://gettoolskaro.com/tools/pdf-to-powerpoint/): Convert PDF to PowerPoint free online: each page of your PDF becomes a full slide in a real PowerPoint (.pptx) file — ready to open in PowerPoint or Google …
 - [PDF to Word](https://gettoolskaro.com/tools/pdf-to-word/): Turn a PDF into an editable Word document (.docx). The text is extracted and rebuilt as clean paragraphs — free, private, and with no file upload.
 - [Redact PDF](https://gettoolskaro.com/tools/redact-pdf/): Redact PDF files in your browser — drag a box over anything sensitive, or type a word to black out everywhere, then download the redacted PDF.
@@ -72,13 +75,14 @@ Age, BMI, percentage, loan EMI, days between dates, health, steps and household 
 - [Root Calculator](https://gettoolskaro.com/tools/root-calculator/): Find the square root, cube root or any nth root of a number — instantly, with the answer checked by raising it back to the power.
 - [Step Counter](https://gettoolskaro.com/tools/step-counter/): Count your steps live with your phone — no app to install — or convert any step total into distance and calories.
 
-### Converters & Text (16)
+### Converters & Text (18)
 
 Unit and weather converters, word counter, case converter, password generator, Morse code, JSON-CSV and more.
 
 - [Bionic Reading Converter](https://gettoolskaro.com/tools/bionic-reading/): Paste any text and this converter bolds the beginning of every word — the bionic reading method that guides your eyes and can make reading feel faster and lighter.
 - [Case Converter](https://gettoolskaro.com/tools/case-converter/): Accidentally typed in caps, or need a headline in Title Case? Convert your text between cases instantly — no retyping.
 - [Currency Converter](https://gettoolskaro.com/tools/currency-converter/): Convert between 160+ world currencies with live exchange rates — dollars to rupees, euros to pounds, and everything in between.
+- [GBP to PKR](https://gettoolskaro.com/tools/gbp-to-pkr/): Convert GBP to PKR with today's live pound to Pakistani rupees rate — free, with no sign-up.
 - [JSON ↔ CSV Converter](https://gettoolskaro.com/tools/json-csv-converter/): Convert data both ways: JSON arrays become spreadsheet-ready CSV, and CSV tables become clean JSON.
 - [Line Break Remover](https://gettoolskaro.com/tools/line-break-remover/): Clean up pasted text in one click: remove line breaks, join lines with spaces, turn paragraphs into single lines, and strip extra spaces.
 - [Morse Code Translator](https://gettoolskaro.com/tools/morse-code/): Translate text into morse code — dots and dashes — and decode morse back into readable text.
@@ -87,22 +91,26 @@ Unit and weather converters, word counter, case converter, password generator, M
 - [Text to Bytes Converter](https://gettoolskaro.com/tools/text-to-bytes/): See exactly how text is stored: convert any text into its UTF-8 bytes (decimal and hex), or turn a list of bytes back into readable text.
 - [Text to Handwriting](https://gettoolskaro.com/tools/text-to-handwriting/): Turn typed text into a handwritten page. Pick a handwriting style and ink colour, preview your notes, and download the page as an image.
 - [URL Encoder / Decoder](https://gettoolskaro.com/tools/url-encoder/): Encode special characters in a URL so links work everywhere — or decode a percent-encoded URL back into readable text.
+- [USD to PKR](https://gettoolskaro.com/tools/usd-to-pkr/): Convert USD to PKR with today's live dollar rate in Pakistan — free, with no sign-up.
 - [Unit Converter](https://gettoolskaro.com/tools/unit-converter/): Convert between metric and imperial units: length, weight, area and temperature.
 - [Weather Converter](https://gettoolskaro.com/tools/weather-converter/): Convert the units in any weather forecast: temperature, wind speed, air pressure and rainfall — plus a plain-English guide to how the temperature actually feels.
 - [Word Counter](https://gettoolskaro.com/tools/word-counter/): Count words, characters, sentences and paragraphs in any text — and check reading time plus keyword density for SEO. Results update as you type.
 - [Worldwide Dictionary](https://gettoolskaro.com/tools/worldwide-dictionary/): Look up any English word — clear meanings, how to pronounce it (with audio), example sentences and synonyms.
 - [Worldwide Translator](https://gettoolskaro.com/tools/worldwide-translator/): Translate words and sentences between 50+ languages — English, Urdu, Hindi, Arabic, Spanish, French, German, Chinese and many more.
 
-### Image Tools (7)
+### Image Tools (10)
 
 Compress, resize, convert, lighten/darken, invert colours, colour picker and thumbnail grabber.
 
 - [Image Color Picker](https://gettoolskaro.com/tools/image-color-picker/): Upload an image and click anywhere on it to get the exact colour at that point — HEX and RGB codes you can copy straight into your design or code.
 - [Image Compressor](https://gettoolskaro.com/tools/image-compressor/): Make image files smaller without uploading them anywhere. Pick a photo, choose a quality level, and download the compressed JPG — privately, in your browser.
 - [Image Converter](https://gettoolskaro.com/tools/image-converter/): Convert images between JPG, PNG and WebP formats — for forms that demand JPG, logos that need PNG transparency, or websites that want WebP speed.
+- [Image to JPG](https://gettoolskaro.com/tools/image-to-jpg/): Convert any image to JPG free online: PNG, WebP and more become a JPG in seconds — free, with no sign-up and no uploads.
 - [Image Resizer](https://gettoolskaro.com/tools/image-resizer/): Resize any image to exact pixel dimensions — for online forms, websites and social media — right in your browser.
 - [Invert Image Colors](https://gettoolskaro.com/tools/invert-image-colors/): Turn any image into its colour negative — every colour becomes its opposite.
+- [JPG to PNG](https://gettoolskaro.com/tools/jpg-to-png/): Convert JPG to PNG free online: turn JPG photos into sharp, lossless PNG images — free, with no sign-up and no uploads.
 - [Lighten / Darken Image](https://gettoolskaro.com/tools/lighten-darken-image/): Lighten & Darken Image online — too dark or too bright? Slide to lighten or darken any photo, preview the result instantly, and download the fixed image.
+- [PNG to JPG](https://gettoolskaro.com/tools/png-to-jpg/): Convert PNG to JPG free online: turn PNG images into smaller JPG files in seconds — free, with no sign-up and no uploads.
 - [Video Thumbnail Grabber](https://gettoolskaro.com/tools/video-thumbnail/): Save any frame of a video as a picture — the fastest way to make a thumbnail or capture a moment from your own clips.
 
 ### File Tools (2)
@@ -157,6 +165,8 @@ Practical how-to guides from the GetToolKaro blog. Each guide explains the metho
 - [Case Converter: Change Text Case in Seconds](https://gettoolskaro.com/blog/case-converter-guide/)
 - [Compress an Image Without Losing Quality](https://gettoolskaro.com/blog/compress-image-without-losing-quality/)
 - [Convert Excel to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-excel-to-pdf/)
+- [How to Convert GBP to PKR (Pound Rate Today)](https://gettoolskaro.com/blog/how-to-convert-gbp-to-pkr/)
+- [How to Convert Image to JPG Online Free](https://gettoolskaro.com/blog/how-to-convert-image-to-jpg/)
 - [Convert Image to PDF on Mobile & PC](https://gettoolskaro.com/blog/how-to-convert-image-to-pdf/)
 - [Convert PDF to Excel Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-excel/)
 - [Convert PDF to PDF/A Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-pdfa/)
@@ -184,7 +194,11 @@ Practical how-to guides from the GetToolKaro blog. Each guide explains the metho
 - [How to Compare PDF Files Online Free](https://gettoolskaro.com/blog/how-to-compare-pdf-files/)
 - [How to Compress Images for WhatsApp](https://gettoolskaro.com/blog/how-to-compress-images-for-whatsapp/)
 - [How to Compress PDF Online Free](https://gettoolskaro.com/blog/how-to-compress-pdf/)
+- [How to Convert JPG to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-jpg-to-pdf/)
+- [How to Convert JPG to PNG Online Free](https://gettoolskaro.com/blog/how-to-convert-jpg-to-png/)
 - [How to Convert PDF to JPG Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-jpg/)
+- [How to Convert PDF to PNG Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-png/)
+- [How to Convert PDF to TXT Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-txt/)
 - [How to Convert PDF to Markdown](https://gettoolskaro.com/blog/how-to-convert-pdf-to-markdown/)
 - [How to Convert PDF to Word for Free](https://gettoolskaro.com/blog/pdf-to-word-without-losing-formatting/)
 - [How to Convert Scanned PDF to Word](https://gettoolskaro.com/blog/how-to-convert-scanned-pdf-to-word/)
@@ -192,6 +206,7 @@ Practical how-to guides from the GetToolKaro blog. Each guide explains the metho
 - [How to Convert Text to Handwriting](https://gettoolskaro.com/blog/how-to-convert-text-to-handwriting/)
 - [How to Convert Text to Morse Code](https://gettoolskaro.com/blog/how-to-convert-text-to-morse-code/)
 - [How to Convert Text to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-text-to-pdf-online-free/)
+- [How to Convert USD to PKR (Dollar Rate Today)](https://gettoolskaro.com/blog/how-to-convert-usd-to-pkr/)
 - [How to Count Steps With Your Phone](https://gettoolskaro.com/blog/how-to-count-steps-with-your-phone/)
 - [How to Crop PDF Online Free](https://gettoolskaro.com/blog/how-to-crop-pdf/)
 - [How to Download Images from a Link](https://gettoolskaro.com/blog/how-to-download-images-from-a-link/)
