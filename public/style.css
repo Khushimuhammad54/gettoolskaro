@@ -653,7 +653,7 @@ footer.site{background:#1f2937;color:#d1d5db;padding:0 0 1.25rem}
 footer.site a{color:#d1d5db}
 footer.site a:hover{color:#fff}
 .foot-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.25rem;max-width:91.25rem;margin:0 auto;padding:1.75rem 1.125rem .5rem}
-.foot-cols h2{color:#fff;font-size:.95rem;margin-bottom:.5rem}
+.foot-cols .foot-h{color:#fff;font-size:.95rem;margin-bottom:.5rem}
 .foot-cols ul{list-style:none}
 .foot-cols li{margin-bottom:.3rem;font-size:.875rem}
 .foot-bar{color:#d1d5db}
@@ -714,7 +714,7 @@ header.site nav.main .nav-drop summary{font-size:.85rem;letter-spacing:.03em}
 /* Footer: iLovePDF exact — main #292931 (from live ilovepdf.com CSS .footer-main),
    white uppercase titles, white links; light bottom bar #f5f5fa with #161616 text. */
 footer.site{background:#292931;padding-bottom:0}
-footer.site .foot-cols h2{color:#fff;font-size:1rem;font-weight:600;text-transform:uppercase;padding-bottom:1rem;margin-bottom:0}
+footer.site .foot-cols .foot-h{color:#fff;font-size:1rem;font-weight:600;text-transform:uppercase;padding-bottom:1rem;margin-bottom:0}
 .foot-cols li{padding-bottom:1rem;margin-bottom:0}
 .foot-cols li a{color:#fff;font-size:.875rem;line-height:1.125rem}
 .foot-cols li a:hover{color:#fff;text-decoration:underline}
@@ -838,7 +838,7 @@ article.post>ol>li::before{content:counter(tkstep);position:absolute;left:0;top:
    borders #d6d6df; card hover border #292931, h3 #161616; footer #292931 /
    #f5f5fa (already exact, untouched). Font stack kept (Inter/system —
    iLovePDF's Graphik is a commercial font, not available). Body line-height
-   kept 1.6 (iLovePDF's 20px/16px is too tight for ToolKaro's long text).
+   kept 1.6 (iLovePDF's 20px/16px is too tight for GetToolKaro's long text).
    CSS only: no text, URL, title, meta, H1 or sitemap change. Pills, grid,
    header v16 and blog v15 format untouched. */
 :root{--ink:#33333b;--mut:#47474f;--blue:#e5322d;--teal:#e5322d;--line:#d6d6df;--bg:#fff}
@@ -1036,3 +1036,6 @@ body.home section.block.tk-tools .grid{padding-top:.5rem}
 
 /* Reset button on tool pages (Dec 2026) */
 .toolbox .tk-reset{margin-left:.5rem}
+
+/* Card titles demoted h2 -> h3 (SEO heading fix, 11 Dec 2026): keep the same size */
+.tk-grid .card h3,body.home section.block.tk-tools .card h3{font-size:16px;line-height:20px}

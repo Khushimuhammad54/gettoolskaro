@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Whois Lookup & Domain Age Checker Free Online | ToolKaro</title>
+        <title>Whois Lookup & Domain Age Checker Free Online | GetToolKaro</title>
         <meta name="description" content={"Free whois lookup. Find any domain's registrar, registration date, expiry date, nameservers and exact age — using the official RDAP registry service."} />
         <meta name="keywords" content={"whois lookup, domain age checker, domain registrar lookup, when was a domain registered, domain expiry checker, whois & domain age checker online, free whois & domain age checker online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/whois-lookup/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Whois & Domain Age Checker — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"Whois & Domain Age Checker — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free whois lookup. Find any domain's registrar, registration date, expiry date, nameservers and exact age — using the official RDAP registry service."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/whois-lookup/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Whois & Domain Age Checker — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"Whois & Domain Age Checker — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free whois lookup. Find any domain's registrar, registration date, expiry date, nameservers and exact age — using the official RDAP registry service."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Whois & Domain Age Checker\",\"url\":\"https://gettoolskaro.com/tools/whois-lookup/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

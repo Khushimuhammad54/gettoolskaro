@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>DNS Lookup — Check A, MX, TXT, NS & All Records | ToolKaro</title>
+        <title>DNS Lookup — Check A, MX, TXT, NS & All Records | GetToolKaro</title>
         <meta name="description" content={"Free DNS lookup tool. Check any domain's A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly using public DNS-over-HTTPS."} />
         <meta name="keywords" content={"dns lookup, dns checker, mx lookup, txt record lookup, ns lookup, ptr lookup, check dns records, dns lookup online, free dns lookup online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/dns-lookup/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"DNS Lookup — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"DNS Lookup — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free DNS lookup tool. Check any domain's A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly using public DNS-over-HTTPS."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/dns-lookup/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"DNS Lookup — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"DNS Lookup — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free DNS lookup tool. Check any domain's A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly using public DNS-over-HTTPS."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"DNS Lookup\",\"url\":\"https://gettoolskaro.com/tools/dns-lookup/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

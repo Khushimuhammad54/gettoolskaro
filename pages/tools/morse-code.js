@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Morse Code Translator — Text to Morse & Back | ToolKaro</title>
+        <title>Morse Code Translator — Text to Morse & Back | GetToolKaro</title>
         <meta name="description" content={"Free morse code translator. Convert text to morse code (dots and dashes) and decode morse back to text, instantly in your browser."} />
         <meta name="keywords" content={"morse code translator, morse code converter, text to morse, morse to text, sos morse, morse code translator online, free morse code translator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/morse-code/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Morse Code Translator — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"Morse Code Translator — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free morse code translator. Convert text to morse code (dots and dashes) and decode morse back to text, instantly in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/morse-code/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Morse Code Translator — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"Morse Code Translator — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free morse code translator. Convert text to morse code (dots and dashes) and decode morse back to text, instantly in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Morse Code Translator\",\"url\":\"https://gettoolskaro.com/tools/morse-code/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

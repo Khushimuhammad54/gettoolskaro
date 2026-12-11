@@ -1,4 +1,4 @@
-/* ToolKaro service worker — makes the PWA installable and usable offline.
+/* GetToolKaro service worker — makes the PWA installable and usable offline.
    Version: toolkaro-v2. Code files (JS/CSS/pages) are network-first so fixes
    reach visitors immediately; only images are cache-first. */
 const CACHE_NAME = 'toolkaro-v2';

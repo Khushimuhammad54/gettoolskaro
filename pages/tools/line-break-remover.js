@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Line Break Remover — Remove Line Breaks & Spaces | ToolKaro</title>
+        <title>Line Break Remover — Remove Line Breaks & Spaces | GetToolKaro</title>
         <meta name="description" content={"Free line break remover. Remove line breaks from text, join paragraphs into one line, or keep paragraph breaks. Instant, in your browser."} />
         <meta name="keywords" content={"line break remover, remove line breaks, paragraph to line, remove extra spaces, text cleaner, line break remover online, free line break remover online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/line-break-remover/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Line Break Remover — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"Line Break Remover — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free line break remover. Remove line breaks from text, join paragraphs into one line, or keep paragraph breaks — with extra-space cleanup. Instant, in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/line-break-remover/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Line Break Remover — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"Line Break Remover — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free line break remover. Remove line breaks from text, join paragraphs into one line, or keep paragraph breaks — with extra-space cleanup. Instant, in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Line Break Remover\",\"url\":\"https://gettoolskaro.com/tools/line-break-remover/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

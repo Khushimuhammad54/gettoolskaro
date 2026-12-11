@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Resizer — Resize Images to Exact Pixels | ToolKaro</title>
+        <title>Image Resizer — Resize Images to Exact Pixels | GetToolKaro</title>
         <meta name="description" content={"Free image resizer. Resize any image to exact pixel width and height for websites, application forms and social media. Works privately in your browser."} />
         <meta name="keywords" content={"image resizer, resize image online, resize photo, image size changer, resize image to pixels, photo resizer"} />
         <meta name="robots" content={"index, follow"} />

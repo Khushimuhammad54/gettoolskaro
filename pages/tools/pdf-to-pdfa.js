@@ -1,7 +1,7 @@
 import Head from 'next/head';
 import { useEffect } from 'react';
 
-const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › PDF to PDF/A</div>\n<h1 class=\"page\">Convert PDF to PDFA — Archival Format</h1>\n<p class=\"lede\">Convert PDF to PDFA for long-term archiving — your file is re-saved with embedded metadata (title, author and creation date) so it stays readable for years.</p>\n<div class=\"toolbox\">\n<label for=\"pa-file\">Choose a PDF file</label>\n<input type=\"file\" id=\"pa-file\" accept=\"application/pdf,.pdf\">\n<label for=\"pa-title\">Document title (saved in the metadata)</label>\n<input type=\"text\" id=\"pa-title\" value=\"My Document\">\n<label for=\"pa-author\">Author (saved in the metadata)</label>\n<input type=\"text\" id=\"pa-author\" value=\"ToolKaro\">\n<button class=\"btn\" id=\"tk-process\" type=\"button\">Convert to PDF/A</button>\n<div class=\"result\" id=\"tk-out\"></div>\n</div>\n<section class=\"block\">\n<h2>How to Convert PDF to PDFA</h2>\n<p>Choose your PDF, check the title and author that will be stored with it, then press Convert to PDF/A. ToolKaro re-saves the file as PDF/A (also written PDFA) with an embedded XMP metadata packet — Dublin Core title and creator, plus document information — so archives and libraries can catalogue it properly. The pages themselves are unchanged. Everything happens on your own device — your file is never uploaded to a server.</p>\n<p><b>Please note:</b> this produces an archival-ready PDF with embedded metadata. It is not a certified PDF/A conformance level — full PDF/A certification also requires embedded fonts and a colour profile, which this free browser tool does not add.</p>\n</section>\n<section class=\"block\">\n<h2>Convert PDF to PDFA — Frequently Asked Questions</h2>\n<div class=\"faq\"><h3>Is this a certified PDF/A file?</h3><p>No. This tool re-saves your PDF with embedded XMP metadata (title, author, creation date) for long-term archiving. Certified PDF/A conformance also needs embedded fonts and a colour profile, which this browser tool does not add.</p></div>\n<div class=\"faq\"><h3>What changes in my PDF?</h3><p>Only the metadata: the title, author, creator and dates are stored in the file, and an XMP metadata packet is embedded. The pages, text and images are unchanged.</p></div>\n<div class=\"faq\"><h3>Is my PDF uploaded to a server?</h3><p>No. The conversion happens entirely inside your browser on your own device. Your document never leaves your phone or computer. Password-protected PDFs cannot be converted.</p></div>\n</section>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-merger/\">Merge PDF</a><a href=\"/tools/compress-pdf/\">Compress PDF</a><a href=\"/tools/pdf-to-word/\">PDF to Word</a><a href=\"/tools/pdf-splitter/\">Split PDF</a><a href=\"/blog/how-to-convert-pdf-to-pdfa/\">How to Convert PDF to PDF/A</a></div>\n</section>\n</div>";
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › PDF to PDF/A</div>\n<h1 class=\"page\">Convert PDF to PDFA — Archival Format</h1>\n<p class=\"lede\">Convert PDF to PDFA for long-term archiving — your file is re-saved with embedded metadata (title, author and creation date) so it stays readable for years.</p>\n<div class=\"toolbox\">\n<label for=\"pa-file\">Choose a PDF file</label>\n<input type=\"file\" id=\"pa-file\" accept=\"application/pdf,.pdf\">\n<label for=\"pa-title\">Document title (saved in the metadata)</label>\n<input type=\"text\" id=\"pa-title\" value=\"My Document\">\n<label for=\"pa-author\">Author (saved in the metadata)</label>\n<input type=\"text\" id=\"pa-author\" value=\"GetToolKaro\">\n<button class=\"btn\" id=\"tk-process\" type=\"button\">Convert to PDF/A</button>\n<div class=\"result\" id=\"tk-out\"></div>\n</div>\n<section class=\"block\">\n<h2>How to Convert PDF to PDFA</h2>\n<p>Choose your PDF, check the title and author that will be stored with it, then press Convert to PDF/A. GetToolKaro re-saves the file as PDF/A (also written PDFA) with an embedded XMP metadata packet — Dublin Core title and creator, plus document information — so archives and libraries can catalogue it properly. The pages themselves are unchanged. Everything happens on your own device — your file is never uploaded to a server.</p>\n<p><b>Please note:</b> this produces an archival-ready PDF with embedded metadata. It is not a certified PDF/A conformance level — full PDF/A certification also requires embedded fonts and a colour profile, which this free browser tool does not add.</p>\n</section>\n<section class=\"block\">\n<h2>Convert PDF to PDFA — Frequently Asked Questions</h2>\n<div class=\"faq\"><h3>Is this a certified PDF/A file?</h3><p>No. This tool re-saves your PDF with embedded XMP metadata (title, author, creation date) for long-term archiving. Certified PDF/A conformance also needs embedded fonts and a colour profile, which this browser tool does not add.</p></div>\n<div class=\"faq\"><h3>What changes in my PDF?</h3><p>Only the metadata: the title, author, creator and dates are stored in the file, and an XMP metadata packet is embedded. The pages, text and images are unchanged.</p></div>\n<div class=\"faq\"><h3>Is my PDF uploaded to a server?</h3><p>No. The conversion happens entirely inside your browser on your own device. Your document never leaves your phone or computer. Password-protected PDFs cannot be converted.</p></div>\n</section>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-merger/\">Merge PDF</a><a href=\"/tools/compress-pdf/\">Compress PDF</a><a href=\"/tools/pdf-to-word/\">PDF to Word</a><a href=\"/tools/pdf-splitter/\">Split PDF</a><a href=\"/blog/how-to-convert-pdf-to-pdfa/\">How to Convert PDF to PDF/A</a></div>\n</section>\n</div>";
 const SCRIPTS = [{"src":"https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"}];
 const BODY_CLASS = "";
 
@@ -57,24 +57,24 @@ export default function Page() {
         if (!pdfBytes) { say('Please choose a PDF file first.'); return; }
         if (!window.PDFLib) { say('The PDF engine is still loading — please wait a few seconds and try again.'); return; }
         const title = $('pa-title').value || 'My Document';
-        const author = $('pa-author').value || 'ToolKaro';
+        const author = $('pa-author').value || 'GetToolKaro';
         say('Converting to archival PDF…');
         try {
           const doc = await window.PDFLib.PDFDocument.load(pdfBytes.slice(0));
           const now = new Date();
           doc.setTitle(title);
           doc.setAuthor(author);
-          doc.setCreator('ToolKaro');
-          doc.setProducer('ToolKaro PDF to PDF/A');
+          doc.setCreator('GetToolKaro');
+          doc.setProducer('GetToolKaro PDF to PDF/A');
           doc.setCreationDate(now);
           doc.setModificationDate(now);
           const xmp = '<?xpacket begin="\uFEFF" id="W5M0MpCehiHzreSzNTczkc9d"?>\n' +
-            '<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="ToolKaro">\n' +
+            '<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="GetToolKaro">\n' +
             '<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">\n' +
             '<rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xmp="http://ns.adobe.com/xap/1.0/">\n' +
             '<dc:title><rdf:Alt><rdf:li xml:lang="x-default">' + escXml(title) + '</rdf:li></rdf:Alt></dc:title>\n' +
             '<dc:creator><rdf:Seq><rdf:li>' + escXml(author) + '</rdf:li></rdf:Seq></dc:creator>\n' +
-            '<xmp:CreatorTool>ToolKaro</xmp:CreatorTool>\n' +
+            '<xmp:CreatorTool>GetToolKaro</xmp:CreatorTool>\n' +
             '<xmp:CreateDate>' + now.toISOString() + '</xmp:CreateDate>\n' +
             '</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n<?xpacket end="w"?>';
           const stream = doc.context.flateStream(xmp, {
@@ -99,7 +99,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Convert PDF to PDFA Online — Archival PDF | ToolKaro</title>
+        <title>Convert PDF to PDFA Online — Archival PDF | GetToolKaro</title>
         <meta name="description" content={"Convert PDF to PDFA free online: re-save your PDF with embedded XMP metadata for long-term archiving. No sign-up, no uploads — private in your browser."} />
         <meta name="keywords" content={"convert pdf to pdfa, pdf to pdf/a, pdf/a converter, archival pdf, pdfa online free"} />
         <meta name="robots" content={"index, follow"} />

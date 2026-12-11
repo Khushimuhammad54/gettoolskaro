@@ -1,6 +1,6 @@
 # gettoolskaro
 
-**ToolKaro** — 60 free daily-use online tools (calculators, converters, image & PDF tools, SEO utilities, job tools and a professional CV Builder). This is the React + **Next.js** version of the ToolKaro website: every page is statically exported, all tools run entirely in the visitor's browser, and no data is uploaded.
+**GetToolKaro** — 60 free daily-use online tools (calculators, converters, image & PDF tools, SEO utilities, job tools and a professional CV Builder). This is the React + **Next.js** version of the GetToolKaro website: every page is statically exported, all tools run entirely in the visitor's browser, and no data is uploaded.
 
 ## Run locally
 

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>YouTube Description Generator — Pro Descriptions | ToolKaro</title>
+        <title>YouTube Description Generator — Pro Descriptions | GetToolKaro</title>
         <meta name="description" content={"Free YouTube description generator: build a professional video description with about section, chapters, links and hashtags from a simple form. Copy and paste."} />
         <meta name="keywords" content={"youtube description generator, video description maker, youtube description template, description for youtube video, youtube description generator online, free youtube description generator online"} />
         <meta name="robots" content={"index, follow"} />

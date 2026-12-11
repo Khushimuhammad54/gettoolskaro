@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Root Calculator — Square, Cube & Nth Root | ToolKaro</title>
+        <title>Root Calculator — Square, Cube & Nth Root | GetToolKaro</title>
         <meta name="description" content={"Free online root calculator. Find square roots, cube roots and any nth root of a number instantly, with the checking power shown."} />
         <meta name="keywords" content={"root calculator, square root calculator, cube root calculator, nth root, sqrt calculator, root calculator online, free root calculator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/root-calculator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Root Calculator — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"Root Calculator — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free online root calculator. Find square roots, cube roots and any nth root of a number instantly, with the checking power shown."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/root-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Root Calculator — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"Root Calculator — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free online root calculator. Find square roots, cube roots and any nth root of a number instantly, with the checking power shown."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Root Calculator\",\"url\":\"https://gettoolskaro.com/tools/root-calculator/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

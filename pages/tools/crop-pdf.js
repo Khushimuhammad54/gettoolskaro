@@ -73,7 +73,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Crop PDF Online Free — Trim PDF Margins | ToolKaro</title>
+        <title>Crop PDF Online Free — Trim PDF Margins | GetToolKaro</title>
         <meta name="description" content={"Crop PDF online free — trim the margins of every page by the amount you choose. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"crop pdf online, crop pdf pages, trim pdf margins, pdf cropper, cut pdf edges"} />
         <meta name="robots" content={"index, follow"} />

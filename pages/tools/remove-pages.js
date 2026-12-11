@@ -87,7 +87,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Remove Pages from PDF Online Free | ToolKaro</title>
+        <title>Remove Pages from PDF Online Free | GetToolKaro</title>
         <meta name="description" content={"Remove pages from PDF free online — delete the pages you do not need in seconds. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"remove pages from pdf, delete pdf pages, remove pdf pages online, delete pages from pdf free"} />
         <meta name="robots" content={"index, follow"} />

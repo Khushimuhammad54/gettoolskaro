@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Color Picker — Pick HEX & RGB Colors | ToolKaro</title>
+        <title>Image Color Picker — Pick HEX & RGB Colors | GetToolKaro</title>
         <meta name="description" content={"Free image color picker. Upload an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
         <meta name="keywords" content={"image color picker, color picker from image, hex color from image, eyedropper tool online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-color-picker/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Image Color Picker — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"Image Color Picker — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free image color picker. Upload an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-color-picker/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Image Color Picker — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"Image Color Picker — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free image color picker. Upload an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Image Color Picker\",\"url\":\"https://gettoolskaro.com/tools/image-color-picker/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

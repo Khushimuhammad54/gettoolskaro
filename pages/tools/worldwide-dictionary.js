@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Worldwide Dictionary — Meanings & Pronunciation | ToolKaro</title>
+        <title>Worldwide Dictionary — Meanings & Pronunciation | GetToolKaro</title>
         <meta name="description" content={"Free online English dictionary: meanings, phonetic pronunciation with audio, example sentences and synonyms for any English word. Instant results."} />
         <meta name="keywords" content={"dictionary, english dictionary, word meaning, definition, pronunciation, synonyms, vocabulary, worldwide dictionary online, free worldwide dictionary online"} />
         <meta name="robots" content={"index, follow"} />

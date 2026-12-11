@@ -1,8 +1,8 @@
 User-agent: *
 Allow: /
 
-# AI search and answer engines are welcome on ToolKaro.
-# ToolKaro publishes llms.txt (https://gettoolskaro.com/llms.txt) so AI
+# AI search and answer engines are welcome on GetToolKaro.
+# GetToolKaro publishes llms.txt (https://gettoolskaro.com/llms.txt) so AI
 # crawlers can understand the site. No AI crawler is blocked.
 User-agent: GPTBot
 Allow: /

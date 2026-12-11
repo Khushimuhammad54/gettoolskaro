@@ -1,4 +1,4 @@
-// ToolKaro — AI Help Assistant. Lazy-loaded on demand by the stub in /site.js
+// GetToolKaro — AI Help Assistant. Lazy-loaded on demand by the stub in /site.js
 // (it creates the .tk-chat-btn button); if loaded directly, this file creates
 // the button itself. Data + answer rules stay in this file so /site.js stays lean.
 /* ================= AI Help Assistant (smart, site-trained) ================= */
@@ -41,14 +41,14 @@ function tkAnswer(qRaw){
   const q=tkNorm(qRaw);
   const has=(...ws)=>ws.some(w=>q.includes(w));
   if(has('all tools','show tools','list tools','show all','list all','sab tools','saare tools','sare tools','tools list','what tools','which tools','kya kya','82 tools','saare','menu dikhao','tools dikhao'))
-    return {text:'Here is the full ToolKaro toolbox — all 82 free tools, grouped by category. Tap any tool to open it:', html:tkAllList(), slug:'dashboard/', label:'Open the Dashboard'};
+    return {text:'Here is the full GetToolKaro toolbox — all 82 free tools, grouped by category. Tap any tool to open it:', html:tkAllList(), slug:'dashboard/', label:'Open the Dashboard'};
   const CATMAP=[['Image Tools',['image tools','photo tools','tasveer tools','image ke tools']],['File Tools',['pdf tools','file tools','pdf ke tools']],['Calculators',['calculators','calculator tools','hisab tools']],['Converters, Text & Language',['converter tools','text tools','converters']],['Jobs & Career',['job tools','career tools','naukri tools']],['SEO & Web Tools',['seo tools','web tools','website tools']],['YouTube & Social',['youtube tools','social tools','social media tools']],['Safety & Downloads',['safety tools','download tools']]];
   for(const [cat,phrases] of CATMAP){
     if(phrases.some(p=>q.includes(' '+p+' '))||phrases.some(p=>q.includes(p)))
       return {text:'These are all our '+cat.toLowerCase()+':', html:tkCatList(cat), slug:'dashboard/', label:'Open the Dashboard'};
   }
   if(has('who are you','your name','what can you do','kya kar sakte','tum kon','aap kon','help me','madad','bot ho','assistant'))
-    return {text:'I am the ToolKaro assistant and I know all 82 tools on this site — calculators, converters, image and PDF tools, YouTube and SEO tools, a scam checker, translator, dictionary, CV builder and job tools. Ask me in your own words, in English or Roman Urdu — for example "photo chhota karna hai", "merge pdf" or "BMI check karna hai" — and I will point you to the exact tool.', slug:'dashboard/', label:'Browse All 82 Tools'};
+    return {text:'I am the GetToolKaro assistant and I know all 82 tools on this site — calculators, converters, image and PDF tools, YouTube and SEO tools, a scam checker, translator, dictionary, CV builder and job tools. Ask me in your own words, in English or Roman Urdu — for example "photo chhota karna hai", "merge pdf" or "BMI check karna hai" — and I will point you to the exact tool.', slug:'dashboard/', label:'Browse All 82 Tools'};
   if((has('youtube','facebook','tiktok','instagram')&&has('download')&&has('video'))||has('download video','video download','video utaro','video utaaro'))
     return tkAnswerRules(qRaw);
   const hits=tkSearch(qRaw);
@@ -58,7 +58,7 @@ function tkAnswer(qRaw){
   if(r&&!r.miss)return r;
   if(hits.length&&hits[0].sc>=4)
     return {text:'I could not find an exact match, but these tools look closest to what you asked:', links:hits.slice(0,3).map(h=>({slug:h.t.s+'/',label:h.t.n})), slug:'dashboard/', label:'Browse All 82 Tools'};
-  return {text:'I could not match that exactly — I can help with anything about ToolKaro\u2019s 82 free tools. Try asking in different words, or browse by category:', html:tkAllList(), slug:'dashboard/', label:'Open the Dashboard'};
+  return {text:'I could not match that exactly — I can help with anything about GetToolKaro\u2019s 82 free tools. Try asking in different words, or browse by category:', html:tkAllList(), slug:'dashboard/', label:'Open the Dashboard'};
 }
 function tkAnswerRules(qRaw){
   const q=' '+qRaw.toLowerCase()+' ';
@@ -130,13 +130,13 @@ function tkAnswerRules(qRaw){
   if(has('unit','convert','kg','pound','feet','metre','meter','litre','gallon','gb','mb'))return A('The Unit Converter covers length, weight, area, temperature, volume, speed, time and data storage (KB, MB, GB) — pick a category and convert instantly.','tools/unit-converter/','Open Unit Converter');
   if(has('dashboard','favourite','favorite','all tools','list','kya kya','sab tools'))return A('The Tools Dashboard lists all 82 tools with search, category filters, favourites (star) and your recently used tools.','dashboard/','Open the Dashboard');
   if(has('privacy','private','data','upload','safe','mera data','security'))return A('Your files stay on your device — images, PDFs and text files are processed entirely inside your browser and never uploaded. Three tools fetch public data online: the Currency Converter (live rates), the Dictionary (definitions), and the Translator, which sends the text you type to a free translation service. The site only uses Google Analytics to count anonymous visits (how many people, from which countries), as explained in the Privacy Policy.','privacy-policy/','Read the Privacy Policy');
-  if(has('free','price','cost','paisa','charges','fees'))return A('Everything on ToolKaro is completely free — no sign-up, no watermarks, no usage limits.');
-  if(has('blog','article','guide','parhna'))return A('The ToolKaro blog has plain-English guides: image compression, exact age, BMI, strong passwords and word counts — each one links to the matching tool.','blog/','Read the Blog');
-  if(has('contact','message bhejo','send message','email karo','rabta','baat karni'))return A('You can message the ToolKaro team from the Contact page — help with a tool, a problem to report, or a suggestion for a new tool. We usually reply within two working days.','contact/','Contact Us');
-  if(has('about','contact','who made','owner','kis ne banaya'))return A('ToolKaro is a free toolbox built on one principle: your data stays on your device. You can read more on the About page.','about/','About ToolKaro');
-  if(has('thank','shukriya','great','nice','acha'))return A('You are welcome! If a tool helped you, sharing ToolKaro with a friend is the best way to support the site. Anything else I can find for you?');
-  if(has(' hello ',' hi ',' salam ',' aoa ',' hey ',' assalam '))return A('Hello! I am the ToolKaro assistant. Ask me things like "convert PDF to Word", "compress image", "check a scam link" — or tap a suggestion below.');
-  const _fb=A('I could not match that to a tool yet — but here is the full picture: ToolKaro has 82 free tools (calculators, converters, image tools, PDF tools — merge, split, OCR and ZIP included — YouTube and SEO tools, a scam checker, a translator, a dictionary, budget and profit tools). The dashboard is the fastest way to find the right one. Try asking, for example, "PDF to Word" or "BMI".','dashboard/','Browse All 82 Tools'); _fb.miss=true; return _fb;
+  if(has('free','price','cost','paisa','charges','fees'))return A('Everything on GetToolKaro is completely free — no sign-up, no watermarks, no usage limits.');
+  if(has('blog','article','guide','parhna'))return A('The GetToolKaro blog has plain-English guides: image compression, exact age, BMI, strong passwords and word counts — each one links to the matching tool.','blog/','Read the Blog');
+  if(has('contact','message bhejo','send message','email karo','rabta','baat karni'))return A('You can message the GetToolKaro team from the Contact page — help with a tool, a problem to report, or a suggestion for a new tool. We usually reply within two working days.','contact/','Contact Us');
+  if(has('about','contact','who made','owner','kis ne banaya'))return A('GetToolKaro is a free toolbox built on one principle: your data stays on your device. You can read more on the About page.','about/','About GetToolKaro');
+  if(has('thank','shukriya','great','nice','acha'))return A('You are welcome! If a tool helped you, sharing GetToolKaro with a friend is the best way to support the site. Anything else I can find for you?');
+  if(has(' hello ',' hi ',' salam ',' aoa ',' hey ',' assalam '))return A('Hello! I am the GetToolKaro assistant. Ask me things like "convert PDF to Word", "compress image", "check a scam link" — or tap a suggestion below.');
+  const _fb=A('I could not match that to a tool yet — but here is the full picture: GetToolKaro has 82 free tools (calculators, converters, image tools, PDF tools — merge, split, OCR and ZIP included — YouTube and SEO tools, a scam checker, a translator, a dictionary, budget and profit tools). The dashboard is the fastest way to find the right one. Try asking, for example, "PDF to Word" or "BMI".','dashboard/','Browse All 82 Tools'); _fb.miss=true; return _fb;
 }
 (function(){
   if(!document.body)return;
@@ -146,11 +146,11 @@ function tkAnswerRules(qRaw){
   if(!btn){
     btn=document.createElement('button');
     btn.className='tk-chat-btn'; btn.type='button'; btn.innerHTML='💬 AI Help';
-    btn.setAttribute('aria-label','Open the ToolKaro help assistant');
+    btn.setAttribute('aria-label','Open the GetToolKaro help assistant');
   }
   const panel=document.createElement('div');
   panel.className='tk-chat-panel';
-  panel.innerHTML='<div class="tk-chat-head"><img src="'+prefix+'logo.png" alt=""><div><b>ToolKaro Assistant</b><span>Ask about any tool — instant answers</span></div><button type="button" class="tk-chat-x" aria-label="Close">✕</button></div>'+
+  panel.innerHTML='<div class="tk-chat-head"><img src="'+prefix+'logo.png" alt=""><div><b>GetToolKaro Assistant</b><span>Ask about any tool — instant answers</span></div><button type="button" class="tk-chat-x" aria-label="Close">✕</button></div>'+
   '<div class="tk-chat-body"></div>'+
   '<div class="tk-chips"><button type="button" class="tk-chip">Show all 82 tools</button><button type="button" class="tk-chip">Convert PDF to Word</button><button type="button" class="tk-chip">Compress an image</button><button type="button" class="tk-chip">Check a scam link</button><button type="button" class="tk-chip">Is my data uploaded?</button></div>'+
   '<form class="tk-chat-form"><input type="text" placeholder="Type your question…" autocomplete="off"><button type="submit">Send</button></form>';
@@ -181,7 +181,7 @@ function tkAnswerRules(qRaw){
   const toggle=force=>{
     const open=force!==undefined?force:!panel.classList.contains('open');
     panel.classList.toggle('open',open);
-    if(open&&!greeted){greeted=true;addMsg('Hello! I am the ToolKaro assistant. I know all 82 ToolKaro tools. Ask me anything in your own words — "photo chhota karna hai", "merge PDF", "BMI check" — or tap "Show all 82 tools" below.','bot')}
+    if(open&&!greeted){greeted=true;addMsg('Hello! I am the GetToolKaro assistant. I know all 82 GetToolKaro tools. Ask me anything in your own words — "photo chhota karna hai", "merge PDF", "BMI check" — or tap "Show all 82 tools" below.','bot')}
     if(open)input.focus();
   };
   btn.addEventListener('click',()=>toggle());

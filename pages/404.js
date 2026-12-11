@@ -4,7 +4,7 @@ export default function NotFound() {
   return (
     <>
       <Head>
-        <title>Page Not Found | ToolKaro</title>
+        <title>Page Not Found | GetToolKaro</title>
         <meta name="robots" content="noindex" />
       </Head>
       <div className="wrap">

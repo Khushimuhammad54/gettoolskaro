@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Converter — Convert PNG, JPG & WebP | ToolKaro</title>
+        <title>Image Converter — Convert PNG, JPG & WebP | GetToolKaro</title>
         <meta name="description" content={"Free image converter. Convert images between JPG, PNG and WebP formats instantly in your browser — no upload, no watermark, no sign-up."} />
         <meta name="keywords" content={"image converter, png to jpg, jpg to png, webp converter, convert image online, image format converter"} />
         <meta name="robots" content={"index, follow"} />

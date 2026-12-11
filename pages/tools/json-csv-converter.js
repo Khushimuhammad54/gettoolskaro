@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>JSON to CSV & CSV to JSON Converter Free Online | ToolKaro</title>
+        <title>JSON to CSV & CSV to JSON Converter Free Online | GetToolKaro</title>
         <meta name="description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
         <meta name="keywords" content={"json to csv, csv to json, json csv converter, convert json online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/json-csv-converter/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"JSON ↔ CSV Converter — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"JSON ↔ CSV Converter — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/json-csv-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"JSON ↔ CSV Converter — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"JSON ↔ CSV Converter — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"JSON ↔ CSV Converter\",\"url\":\"https://gettoolskaro.com/tools/json-csv-converter/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

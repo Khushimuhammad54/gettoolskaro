@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Case Converter — Change Text Case Instantly | ToolKaro</title>
+        <title>Case Converter — Change Text Case Instantly | GetToolKaro</title>
         <meta name="description" content={"Free case converter. Convert text to UPPERCASE, lowercase, Title Case or Sentence case instantly, remove extra spaces and copy with one click."} />
         <meta name="keywords" content={"case converter, uppercase to lowercase, title case converter, sentence case, text converter, change text case online"} />
         <meta name="robots" content={"index, follow"} />

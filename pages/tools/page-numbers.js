@@ -72,7 +72,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Add Page Numbers to PDF Online Free | ToolKaro</title>
+        <title>Add Page Numbers to PDF Online Free | GetToolKaro</title>
         <meta name="description" content={"Add page numbers to PDF free online — stamp Page N of M on every page, top or bottom. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"add page numbers to pdf, number pdf pages, pdf page numbering, insert page numbers pdf"} />
         <meta name="robots" content={"index, follow"} />

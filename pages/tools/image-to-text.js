@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image to Text (OCR) — Extract Text from Photos | ToolKaro</title>
+        <title>Image to Text (OCR) — Extract Text from Photos | GetToolKaro</title>
         <meta name="description" content={"Extract text from images free with OCR: turn photos of documents, screenshots and notes into editable text in English and Urdu. Images never leave your device."} />
         <meta name="keywords" content={"image to text, ocr online free, extract text from image, photo to text, image to text converter, urdu ocr"} />
         <meta name="robots" content={"index, follow"} />

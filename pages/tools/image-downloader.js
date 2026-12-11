@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Downloader — Save Images from a Link | ToolKaro</title>
+        <title>Image Downloader — Save Images from a Link | GetToolKaro</title>
         <meta name="description" content={"Free image downloader: paste a direct image URL and save the JPG, PNG or WebP file to your device. No sign-up."} />
         <meta name="keywords" content={"image downloader, download image from url, save image from link, photo downloader online"} />
         <meta name="robots" content={"index, follow"} />

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Worldwide Translator — Translate 50+ Languages | ToolKaro</title>
+        <title>Worldwide Translator — Translate 50+ Languages | GetToolKaro</title>
         <meta name="description" content={"Free online translator for 50+ languages: English, Urdu, Hindi, Arabic, Spanish, French, German, Chinese and many more. Translate words and sentences instantly."} />
         <meta name="keywords" content={"translator, translate, english to urdu, urdu to english, language translator, online translation, tarjuma"} />
         <meta name="robots" content={"index, follow"} />

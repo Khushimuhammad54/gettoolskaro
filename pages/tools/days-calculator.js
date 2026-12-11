@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Days Calculator — Count Days Between Two Dates | ToolKaro</title>
+        <title>Days Calculator — Count Days Between Two Dates | GetToolKaro</title>
         <meta name="description" content={"Free days calculator. Count the exact number of days between two dates, shown in days, weeks, months and years. Perfect for deadlines, projects and countdowns."} />
         <meta name="keywords" content={"days calculator, days between dates, date calculator, how many days between, countdown calculator, date difference calculator, days calculator online, free days calculator online"} />
         <meta name="robots" content={"index, follow"} />

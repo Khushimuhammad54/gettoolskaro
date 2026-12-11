@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Profit Calculator — Profit, Margin & Markup | ToolKaro</title>
+        <title>Profit Calculator — Profit, Margin & Markup | GetToolKaro</title>
         <meta name="description" content={"Free profit calculator: enter cost price, selling price, quantity and extra expenses to get total profit, profit margin, markup and break-even units instantly."} />
         <meta name="keywords" content={"profit calculator, profit margin calculator, markup calculator, business profit, munafa calculator, break even calculator, profit calculator online, free profit calculator online"} />
         <meta name="robots" content={"index, follow"} />

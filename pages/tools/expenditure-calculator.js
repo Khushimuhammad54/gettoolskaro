@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Expenditure Calculator — Track Daily Expenses | ToolKaro</title>
+        <title>Expenditure Calculator — Track Daily Expenses | GetToolKaro</title>
         <meta name="description" content={"Free expenditure calculator: add your daily expenses item by item, see totals by category and your average spend. Saved in your browser, private and instant."} />
         <meta name="keywords" content={"expenditure calculator, expense calculator, daily expense tracker, kharcha calculator, spending tracker, expense total, expenditure calculator online, free expenditure calculator online"} />
         <meta name="robots" content={"index, follow"} />

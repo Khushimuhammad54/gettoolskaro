@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Video Thumbnail Grabber — Capture Any Frame | ToolKaro</title>
+        <title>Video Thumbnail Grabber — Capture Any Frame | GetToolKaro</title>
         <meta name="description" content={"Grab a thumbnail from any video free online: pick a second and save that frame as a high-quality JPG image. Perfect for YouTube thumbnails."} />
         <meta name="keywords" content={"video thumbnail grabber, capture frame from video, video to image, get thumbnail from video, video screenshot tool, video thumbnail grabber online, free video thumbnail grabber online"} />
         <meta name="robots" content={"index, follow"} />

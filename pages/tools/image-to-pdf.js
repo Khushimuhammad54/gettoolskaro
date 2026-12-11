@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image to PDF Converter — JPG & PNG into One PDF | ToolKaro</title>
+        <title>Image to PDF Converter — JPG & PNG into One PDF | GetToolKaro</title>
         <meta name="description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
         <meta name="keywords" content={"image to pdf, jpg to pdf, png to pdf, combine images into pdf, photo to pdf converter, image to pdf online, free image to pdf online"} />
         <meta name="robots" content={"index, follow"} />

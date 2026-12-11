@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Word Counter — Words, Characters & Reading Time | ToolKaro</title>
+        <title>Word Counter — Words, Characters & Reading Time | GetToolKaro</title>
         <meta name="description" content={"Free online word counter: count words, characters, sentences and paragraphs, check reading time and keyword density for SEO. Instant, no sign-up."} />
         <meta name="keywords" content={"word counter, character counter, count words online, reading time calculator, keyword density checker, word count tool"} />
         <meta name="robots" content={"index, follow"} />

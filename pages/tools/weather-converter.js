@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Weather Converter — Temperature, Wind & Pressure | ToolKaro</title>
+        <title>Weather Converter — Temperature, Wind & Pressure | GetToolKaro</title>
         <meta name="description" content={"Free weather unit converter: Celsius to Fahrenheit, wind speed km/h to mph and knots, pressure hPa to inHg, rainfall mm to inches."} />
         <meta name="keywords" content={"weather converter, celsius to fahrenheit, wind speed converter, kmh to mph, pressure converter hpa to inhg, rainfall converter, weather converter online, free weather converter online"} />
         <meta name="robots" content={"index, follow"} />

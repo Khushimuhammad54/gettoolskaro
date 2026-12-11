@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Robots.txt Generator — Create a robots.txt File | ToolKaro</title>
+        <title>Robots.txt Generator — Create a robots.txt File | GetToolKaro</title>
         <meta name="description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt file for your website."} />
         <meta name="keywords" content={"robots.txt generator, create robots txt, robots file maker, seo robots, crawl control, robots.txt generator online, free robots.txt generator online"} />
         <meta name="robots" content={"index, follow"} />

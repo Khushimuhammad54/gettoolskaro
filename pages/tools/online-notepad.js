@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Online Notepad — Free Notepad That Saves | ToolKaro</title>
+        <title>Online Notepad — Free Notepad That Saves | GetToolKaro</title>
         <meta name="description" content={"Free online notepad. Write notes in your browser with automatic saving, a live word count, and one-click download as a text file. No sign-up."} />
         <meta name="keywords" content={"online notepad, free notepad, notepad online, write notes online, browser notepad"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/online-notepad/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Online Notepad — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"Online Notepad — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free online notepad. Write notes in your browser with automatic saving, a live word count, and one-click download as a text file. No sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/online-notepad/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Online Notepad — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"Online Notepad — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free online notepad. Write notes in your browser with automatic saving, a live word count, and one-click download as a text file. No sign-up."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Online Notepad\",\"url\":\"https://gettoolskaro.com/tools/online-notepad/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

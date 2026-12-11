@@ -1,5 +1,5 @@
-// ToolKaro — site chrome only (dashboard, share, theme). Tool logic lives in /tools.js, loaded only on /tools/* pages. The AI Help Assistant lives in /assistant.js and is lazy-loaded by the stub below.
-// ToolKaro — all tool logic runs 100% in the browser. No data leaves the device.
+// GetToolKaro — site chrome only (dashboard, share, theme). Tool logic lives in /tools.js, loaded only on /tools/* pages. The AI Help Assistant lives in /assistant.js and is lazy-loaded by the stub below.
+// GetToolKaro — all tool logic runs 100% in the browser. No data leaves the device.
 function $(id){return document.getElementById(id)}
 function show(el){if(el)el.classList.add('show')}
 
@@ -72,7 +72,7 @@ if($('dash-grid')){
   if(!document.body)return;
   const btn=document.createElement('button');
   btn.className='tk-chat-btn'; btn.type='button'; btn.innerHTML='💬 AI Help';
-  btn.setAttribute('aria-label','Open the ToolKaro help assistant');
+  btn.setAttribute('aria-label','Open the GetToolKaro help assistant');
   document.body.appendChild(btn);
   let loading=false, loaded=false;
   function loadScript(openOnLoad){

@@ -134,7 +134,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>OCR PDF Online — Make Scanned PDF Searchable | ToolKaro</title>
+        <title>OCR PDF Online — Make Scanned PDF Searchable | GetToolKaro</title>
         <meta name="description" content={"OCR PDF online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
         <meta name="keywords" content={"ocr pdf, ocr pdf online, make pdf searchable, scanned pdf to searchable pdf, pdf ocr free"} />
         <meta name="robots" content={"index, follow"} />

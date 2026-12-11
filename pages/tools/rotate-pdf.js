@@ -63,7 +63,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Rotate PDF Online Free — Turn PDF Pages | ToolKaro</title>
+        <title>Rotate PDF Online Free — Turn PDF Pages | GetToolKaro</title>
         <meta name="description" content={"Rotate PDF online free — turn all pages of your PDF 90, 180 or 270 degrees in seconds. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"rotate pdf online free, rotate pdf pages, turn pdf sideways, rotate pdf 90 degrees, flip pdf pages"} />
         <meta name="robots" content={"index, follow"} />

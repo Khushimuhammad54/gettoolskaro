@@ -1,4 +1,4 @@
-// ToolKaro — all tool logic runs 100% in the browser. No data leaves the device.
+// GetToolKaro — all tool logic runs 100% in the browser. No data leaves the device.
 function $(id){return document.getElementById(id)}
 function show(el){if(el)el.classList.add('show')}
 
@@ -919,7 +919,7 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
   document.getElementById('ocr-sample').addEventListener('click',()=>{
     const c=document.createElement('canvas');c.width=900;c.height=220;const x=c.getContext('2d');
     x.fillStyle='#ffffff';x.fillRect(0,0,900,220);x.fillStyle='#111111';x.font='bold 72px Arial';x.textBaseline='middle';
-    x.fillText('Hello ToolKaro 12345',40,110);
+    x.fillText('Hello GetToolKaro 12345',40,110);
     c.toBlob(b=>runOcr(b),'image/png');
   });
   document.getElementById('ocr-copy').addEventListener('click',function(){if(!txt.value.trim()){out.innerHTML='There is no extracted text to copy yet.';show(out);return}tkCopy(txt.value,this);});

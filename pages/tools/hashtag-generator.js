@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Hashtag Generator — TikTok, Instagram & Facebook | ToolKaro</title>
+        <title>Hashtag Generator — TikTok, Instagram & Facebook | GetToolKaro</title>
         <meta name="description" content={"Free hashtag generator for TikTok, Instagram, Facebook and X: enter a topic and get ready-to-copy hashtags in the right format for each platform."} />
         <meta name="keywords" content={"hashtag generator, tiktok hashtags, instagram hashtags, generate hashtags, social media tags, fyp hashtags, hashtag generator online, free hashtag generator online"} />
         <meta name="robots" content={"index, follow"} />

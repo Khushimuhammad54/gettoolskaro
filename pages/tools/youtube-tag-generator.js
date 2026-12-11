@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>YouTube Tag Generator — SEO Tags for Your Videos | ToolKaro</title>
+        <title>YouTube Tag Generator — SEO Tags for Your Videos | GetToolKaro</title>
         <meta name="description" content={"Free YouTube tag generator: enter your video topic and get ready-to-paste SEO tags with a 500-character counter, variations, how-to and language versions."} />
         <meta name="keywords" content={"youtube tag generator, youtube tags, video tags generator, youtube seo tags, tags for youtube videos, youtube tag generator online, free youtube tag generator online"} />
         <meta name="robots" content={"index, follow"} />

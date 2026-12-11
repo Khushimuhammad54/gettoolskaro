@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Percentage Calculator — Calculate Percentages | ToolKaro</title>
+        <title>Percentage Calculator — Calculate Percentages | GetToolKaro</title>
         <meta name="description" content={"Free percentage calculator. Find what is X% of a number, what percent one number is of another, and percentage increase or decrease. Instant."} />
         <meta name="keywords" content={"percentage calculator, percent calculator, percentage increase calculator, what is x percent of, percentage change, calculate percentage, percentage calculator online, free percentage calculator online"} />
         <meta name="robots" content={"index, follow"} />

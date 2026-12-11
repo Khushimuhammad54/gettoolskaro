@@ -1,22 +1,22 @@
-# ToolKaro
+# GetToolKaro
 
-> ToolKaro is a free collection of 82 online tools that run entirely in your browser — no sign-up, no uploads, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the ToolKaro blog.
+> GetToolKaro is a free collection of 82 online tools that run entirely in your browser — no sign-up, no uploads, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolKaro blog.
 
-## About ToolKaro
+## About GetToolKaro
 
-- [About ToolKaro](https://gettoolskaro.com/about/): what ToolKaro is, who built it and how your privacy is protected — every tool runs on your own device, nothing is uploaded.
-- [Contact ToolKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Lahore, Punjab, Pakistan.
+- [About GetToolKaro](https://gettoolskaro.com/about/): what GetToolKaro is, who built it and how your privacy is protected — every tool runs on your own device, nothing is uploaded.
+- [Contact GetToolKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Lahore, Punjab, Pakistan.
 - [All 82 Free Online Tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
-- [ToolKaro Blog](https://gettoolskaro.com/blog/): 89 practical guides that explain how each tool works, with examples and answers to common questions.
+- [GetToolKaro Blog](https://gettoolskaro.com/blog/): 89 practical guides that explain how each tool works, with examples and answers to common questions.
 - [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
 
 ## Key facts
 
 - 82 free online tools in 9 categories: 28 PDF tools, 14 calculators, 16 converters and text tools, 7 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 5 SEO and web tools, 3 jobs and career tools.
-- 89 how-to guides on the ToolKaro blog, one for almost every tool, each with worked examples and a FAQ section.
+- 89 how-to guides on the GetToolKaro blog, one for almost every tool, each with worked examples and a FAQ section.
 - No sign-up, no uploads, no watermarks and no usage limits on any tool.
 - Privacy: all calculations and file processing happen inside the visitor’s own browser. Text, images and files never leave their device.
-- Founded in December 2026 by Khushi Muhammad, Lahore, Punjab, Pakistan. Last updated 6 December 2026.
+- Founded in December 2026 by Khushi Muhammad, Lahore, Punjab, Pakistan. Last updated 11 December 2026.
 
 ## Tools
 
@@ -46,8 +46,8 @@ Merge, split, compress, rotate, watermark, sign, redact, OCR and convert PDF fil
 - [Redact PDF](https://gettoolskaro.com/tools/redact-pdf/): Redact PDF files in your browser — drag a box over anything sensitive, or type a word to black out everywhere, then download the redacted PDF.
 - [Remove Pages](https://gettoolskaro.com/tools/remove-pages/): Remove pages from PDF files in seconds — delete blank, wrong or unwanted pages and download a clean PDF. Free, with no sign-up and no uploads.
 - [Rotate PDF](https://gettoolskaro.com/tools/rotate-pdf/): Rotate PDF online free and turn sideways or upside-down pages the right way up in seconds — no sign-up, no uploads. Your document never leaves your browser.
-- [Scan to PDF](https://gettoolskaro.com/tools/scan-to-pdf/): Scan to PDF with your phone or computer — snap pages with your camera or pick photos, and ToolKaro turns each image into a page of one tidy PDF.
-- [Sign PDF](https://gettoolskaro.com/tools/sign-pdf/): Sign PDF online free: type your name or draw your signature with your mouse or finger, and ToolKaro places it on the last page of your PDF — ready to …
+- [Scan to PDF](https://gettoolskaro.com/tools/scan-to-pdf/): Scan to PDF with your phone or computer — snap pages with your camera or pick photos, and GetToolKaro turns each image into a page of one tidy PDF.
+- [Sign PDF](https://gettoolskaro.com/tools/sign-pdf/): Sign PDF online free: type your name or draw your signature with your mouse or finger, and GetToolKaro places it on the last page of your PDF — ready to …
 - [Split PDF](https://gettoolskaro.com/tools/pdf-splitter/): Pull a page range out of a big PDF, or split a document into one file per page — handy for forms, chapters and single-page sharing.
 - [Text to PDF](https://gettoolskaro.com/tools/text-to-pdf/): Type or paste your text and download it as a proper PDF document — notes, letters and essays, ready to share or print.
 - [Watermark PDF](https://gettoolskaro.com/tools/watermark-pdf/): Add watermark to PDF files in seconds — stamp your name, brand or “Confidential” across every page, with the opacity you choose. Free, with no uploads.
@@ -149,7 +149,7 @@ Find jobs, generate tailored cover letters and build a CV.
 
 ## Guides
 
-Practical how-to guides from the ToolKaro blog. Each guide explains the method behind a tool, gives a worked example and answers common questions.
+Practical how-to guides from the GetToolKaro blog. Each guide explains the method behind a tool, gives a worked example and answers common questions.
 
 - [10 Best Free Browser Extensions for Everyone](https://gettoolskaro.com/blog/best-browser-extensions/)
 - [BMI Chart: Find Your Healthy Weight Range](https://gettoolskaro.com/blog/bmi-chart-healthy-weight-range/)

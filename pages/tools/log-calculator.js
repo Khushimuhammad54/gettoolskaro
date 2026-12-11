@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Log Calculator — Logarithm in Any Base | ToolKaro</title>
+        <title>Log Calculator — Logarithm in Any Base | GetToolKaro</title>
         <meta name="description" content={"Free online log calculator. Calculate logarithms in base 10, base 2, base e (natural log) or any custom base, instantly and accurately."} />
         <meta name="keywords" content={"log calculator, logarithm calculator, natural log calculator, log base 2, ln calculator, log calculator online, free log calculator online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/log-calculator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Log Calculator — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"Log Calculator — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free online log calculator. Calculate logarithms in base 10, base 2, base e (natural log) or any custom base, instantly and accurately."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/log-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Log Calculator — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"Log Calculator — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free online log calculator. Calculate logarithms in base 10, base 2, base e (natural log) or any custom base, instantly and accurately."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Log Calculator\",\"url\":\"https://gettoolskaro.com/tools/log-calculator/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

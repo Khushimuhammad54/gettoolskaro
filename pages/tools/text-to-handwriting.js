@@ -24,18 +24,18 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Text to Handwriting — Typed Text to Handwriting | ToolKaro</title>
+        <title>Text to Handwriting — Typed Text to Handwriting | GetToolKaro</title>
         <meta name="description" content={"Free text to handwriting converter: turn typed text into realistic handwritten notes in several styles and ink colours, then download the page as an image."} />
         <meta name="keywords" content={"text to handwriting, handwriting converter, typed to handwritten, handwriting generator, notes maker, text to handwriting online, free text to handwriting online"} />
         <meta name="robots" content={"index, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-handwriting/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Text to Handwriting — Free Online Tool | ToolKaro"} />
+        <meta property="og:title" content={"Text to Handwriting — Free Online Tool | GetToolKaro"} />
         <meta property="og:description" content={"Free text to handwriting converter. Turn typed text into realistic handwritten notes in several handwriting styles and ink colours, then download the page as an image."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/text-to-handwriting/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Text to Handwriting — Free Online Tool | ToolKaro"} />
+        <meta name="twitter:title" content={"Text to Handwriting — Free Online Tool | GetToolKaro"} />
         <meta name="twitter:description" content={"Free text to handwriting converter. Turn typed text into realistic handwritten notes in several handwriting styles and ink colours, then download the page as an image."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Text to Handwriting\",\"url\":\"https://gettoolskaro.com/tools/text-to-handwriting/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

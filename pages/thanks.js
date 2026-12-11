@@ -1,7 +1,7 @@
 import Head from 'next/head';
 import { useEffect } from 'react';
 
-const BODY = "<div class=\"wrap\">\n<h1 class=\"page\" style=\"margin-top:34px\">Thank You — Message Sent ✅</h1>\n<p class=\"lede\">Your message is on its way to the ToolKaro team. We usually reply within two working days. Meanwhile, feel free to keep using the tools:</p>\n<p><a class=\"btn\" href=\"/dashboard/\" style=\"display:inline-block;color:#fff\">Open the Tools Dashboard</a></p>\n</div>";
+const BODY = "<div class=\"wrap\">\n<h1 class=\"page\" style=\"margin-top:34px\">Thank You — Message Sent ✅</h1>\n<p class=\"lede\">Your message is on its way to the GetToolKaro team. We usually reply within two working days. Meanwhile, feel free to keep using the tools:</p>\n<p><a class=\"btn\" href=\"/dashboard/\" style=\"display:inline-block;color:#fff\">Open the Tools Dashboard</a></p>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
@@ -24,8 +24,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Message Sent — Thank You | ToolKaro</title>
-        <meta name="description" content={"Thank you — your message has been sent to the ToolKaro team."} />
+        <title>Message Sent — Thank You | GetToolKaro</title>
+        <meta name="description" content={"Thank you — your message has been sent to the GetToolKaro team."} />
         <meta name="robots" content={"noindex, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/thanks/"} />
       </Head>

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Currency Converter — Live Exchange Rates | ToolKaro</title>
+        <title>Currency Converter — Live Exchange Rates | GetToolKaro</title>
         <meta name="description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
         <meta name="keywords" content={"currency converter, exchange rate, usd to pkr, dollar rate today, money converter, forex converter, currency converter online, free currency converter online"} />
         <meta name="robots" content={"index, follow"} />
