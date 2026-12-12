@@ -7,7 +7,7 @@ function show(el){if(el)el.classList.add('show')}
 document.querySelectorAll('.share').forEach(box=>{
   const url=encodeURIComponent(location.href), title=encodeURIComponent(document.title);
   box.innerHTML='<span>Share:</span>'+
-  '<a target="_blank" rel="noopener" href="https://wa.me/?text='+title+'%20'+url+'">WhatsApp</a>'+
+  '<a target="_blank" rel="noopener" href="https://api.whatsapp.com/send?text='+title+'%20'+url+'">WhatsApp</a>'+
   '<a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+url+'">Facebook</a>'+
   '<a target="_blank" rel="noopener" href="https://x.com/intent/tweet?text='+title+'&url='+url+'">X</a>'+
   '<button type="button" class="share-copy">Copy link</button>';
