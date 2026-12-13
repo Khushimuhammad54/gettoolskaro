@@ -9,6 +9,9 @@ export default function Document({ __NEXT_DATA__ }) {
         
         
         
+        <link rel="preconnect" href="https://cdn.woopsocial.com" />
+        <link rel="preconnect" href="https://www.googletagmanager.com" />
+        <link rel="preload" href="/inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="stylesheet" href="/style.css" />
         <link rel="icon" type="image/png" href="/logo.png" />
         <link rel="manifest" href="/manifest.webmanifest" />
