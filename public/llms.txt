@@ -16,13 +16,19 @@
 - [GetToolKaro Blog](https://gettoolskaro.com/blog/): 103 practical guides that explain how each tool works, with examples and answers to common questions.
 - [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
 
+## Author
+
+- Khushi Muhammad — Founder, GetToolKaro (https://gettoolskaro.com/about/)
+- Khushi Muhammad is the founder of GetToolKaro, a free online tools website with 90 tools — PDF converters, calculators and image tools, no sign-up needed. She publishes daily trending ideas and easy tool guides for a worldwide audience.
+- Profiles: Indie Hackers https://www.indiehackers.com/product/gettoolkaro, Peerlist https://peerlist.io/khushimuhammad/project/gettoolkaro, Pinterest https://www.pinterest.com/GetToolsKaro/, YouTube https://www.youtube.com/@GetToolKaro, GitHub https://github.com/Khushimuhammad54
+
 ## Key facts
 
 - 90 free online tools in 9 categories: 31 PDF tools, 14 calculators, 18 converters and text tools, 10 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 5 SEO and web tools, 3 jobs and career tools.
-- 100 how-to guides on the GetToolKaro blog, one for almost every tool, each with worked examples and a FAQ section.
+- 103 how-to guides on the GetToolKaro blog, one for almost every tool, each with worked examples and a FAQ section.
 - No sign-up, no uploads, no watermarks and no usage limits on any tool.
 - Privacy: all calculations and file processing happen inside the visitor’s own browser. Text, images and files never leave their device.
-- Founded in December 2026 by Khushi Muhammad, Lahore, Punjab, Pakistan. Last updated 12 December 2026.
+- Founded in December 2026 by Khushi Muhammad, Lahore, Punjab, Pakistan. Last updated 13 December 2026.
 
 ## Tools
 
