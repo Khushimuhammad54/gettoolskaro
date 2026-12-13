@@ -35,6 +35,7 @@ export default function Page() {
         <meta property="og:description" content={"Christmas dinner ideas — easy menu, make-ahead sides, prep timeline and a free recipe unit converter."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/christmas-dinner-ideas/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/205641947619000320/original"} />
+        <meta property="og:image:alt" content={"Christmas Dinner Ideas: Easy Menu, Sides and Prep Timeline — GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Christmas Dinner Ideas: Easy Menu, Sides and Prep Timeline"} />
         <meta name="twitter:description" content={"Christmas dinner ideas — easy menu, make-ahead sides, prep timeline and a free recipe unit converter."} />

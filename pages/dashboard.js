@@ -38,6 +38,9 @@ export default function Page() {
         <meta name="twitter:description" content={"Search, filter and favourite all 90 free GetToolKaro tools."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image:alt" content={"Tools Dashboard — Search, Filter &amp; Favourites — GetToolKaro"} />
+        <meta property="og:image:width" content={"1200"} />
+        <meta property="og:image:height" content={"630"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

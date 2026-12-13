@@ -6,6 +6,12 @@ export default function NotFound() {
       <Head>
         <title>Page Not Found | GetToolKaro</title>
         <meta name="robots" content="noindex" />
+        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image:alt" content={"Page Not Found — GetToolKaro"} />
+        <meta property="og:image:width" content={"1200"} />
+        <meta property="og:image:height" content={"630"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
       </Head>
       <div className="wrap">
         <div className="nf">

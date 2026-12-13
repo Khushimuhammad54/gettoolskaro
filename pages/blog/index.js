@@ -34,6 +34,9 @@ export default function Page() {
         <meta property="og:description" content={"Step-by-step guides for everyday tasks, with free tools to do them instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image:alt" content={"Blog — Practical Guides for Everyday Tools — GetToolKaro"} />
+        <meta property="og:image:width" content={"1200"} />
+        <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"GetToolKaro Blog — Practical Guides"} />
         <meta name="twitter:description" content={"Step-by-step guides for everyday tasks, with free tools to do them instantly."} />

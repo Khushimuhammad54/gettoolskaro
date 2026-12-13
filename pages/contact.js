@@ -34,6 +34,9 @@ export default function Page() {
         <meta property="og:description" content={"Ask for help, report a problem or suggest a new tool."} />
         <meta property="og:url" content={"https://gettoolskaro.com/contact/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image:alt" content={"Contact Us — GetToolKaro — GetToolKaro"} />
+        <meta property="og:image:width" content={"1200"} />
+        <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Contact Us — GetToolKaro"} />
         <meta name="twitter:description" content={"Ask for help, report a problem or suggest a new tool."} />

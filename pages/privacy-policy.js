@@ -34,6 +34,9 @@ export default function Page() {
         <meta property="og:description" content={"GetToolKaro privacy policy: all tools run in your browser. We do not collect, upload or store your text, images, dates or generated passwords."} />
         <meta property="og:url" content={"https://gettoolskaro.com/privacy-policy/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image:alt" content={"Privacy Policy — GetToolKaro"} />
+        <meta property="og:image:width" content={"1200"} />
+        <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Privacy Policy"} />
         <meta name="twitter:description" content={"GetToolKaro privacy policy: all tools run in your browser. We do not collect, upload or store your text, images, dates or generated passwords."} />

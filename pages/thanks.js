@@ -28,6 +28,12 @@ export default function Page() {
         <meta name="description" content={"Thank you — your message has been sent to the GetToolKaro team."} />
         <meta name="robots" content={"noindex, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/thanks/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image:alt" content={"Message Sent — Thank You — GetToolKaro"} />
+        <meta property="og:image:width" content={"1200"} />
+        <meta property="og:image:height" content={"630"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

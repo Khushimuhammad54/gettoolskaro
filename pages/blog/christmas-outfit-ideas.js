@@ -35,6 +35,7 @@ export default function Page() {
         <meta property="og:description" content={"Cozy Christmas outfit ideas to copy — knits, plaid, festive colors and a free color-matching trick."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/christmas-outfit-ideas/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/205371574608461824/original"} />
+        <meta property="og:image:alt" content={"Christmas Outfit Ideas: Cozy Winter Looks to Copy — GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Christmas Outfit Ideas: Cozy Winter Looks to Copy"} />
         <meta name="twitter:description" content={"Cozy Christmas outfit ideas to copy — knits, plaid, festive colors and a free color-matching trick."} />
