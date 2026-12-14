@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Job Finder — Search Live Jobs & Apply Online Free | GetToolKaro</title>
+        <title>Job Finder — Search Live Jobs Free | GetToolKaro</title>
         <meta name="description" content={"Free job finder. Search fresh job listings from real employers worldwide — filter by keyword and remote-only, then apply on the employer's own page."} />
         <meta name="keywords" content={"job finder, find jobs online, remote jobs, job search, latest jobs, apply for jobs"} />
         <meta name="robots" content={"index, follow"} />

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>New Year Nails Ideas: Gold, Silver and Red Looks for the Party | GetToolKaro Blog</title>
+        <title>New Year Nails Ideas: Gold & Silver | GetToolKaro</title>
         <meta name="description" content={"New Year nails ideas for New Year's Eve: gold glitter, silver chrome, black French tips and deep red, plus a free color picker to match your outfit shade."} />
         <meta name="keywords" content={"new year nails ideas, new years eve nails, gold glitter nails, silver chrome nails, party nail ideas"} />
         <meta name="author" content={"Khushi Muhammad"} />

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Line Break Remover — Remove Line Breaks & Spaces | GetToolKaro</title>
+        <title>Line Break Remover Free Online | GetToolKaro</title>
         <meta name="description" content={"Free line break remover. Remove line breaks from text, join paragraphs into one line, or keep paragraph breaks. Instant, in your browser."} />
         <meta name="keywords" content={"line break remover, remove line breaks, paragraph to line, remove extra spaces, text cleaner, line break remover online, free line break remover online"} />
         <meta name="robots" content={"index, follow"} />

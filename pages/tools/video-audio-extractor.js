@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Video Audio Extractor — Extract Audio from Any Video | GetToolKaro</title>
+        <title>Video Audio Extractor Free Online | GetToolKaro</title>
         <meta name="description" content={"Extract the audio from MP4 and other videos free online — the full sound track as a high-quality WAV file. Private, in your browser; no uploads, no sign-up."} />
         <meta name="keywords" content={"extract audio from video, video to audio, extract audio from video, video audio extractor, mp4 to wav, video audio extractor online, free video audio extractor online"} />
         <meta name="robots" content={"index, follow"} />

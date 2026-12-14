@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>How to Make a Professional CV in 10 Minutes | GetToolKaro Blog</title>
+        <title>How to Make a Professional CV | GetToolKaro</title>
         <meta name="description" content={"Make a professional CV in 10 minutes with a free CV builder: what to include, the right length, and the common mistakes that get CVs rejected."} />
         <meta name="keywords" content={"how to make a professional cv, how to make a professional cv, cv builder online free, make cv in 10 minutes, professional cv template"} />
         <meta name="author" content={"Khushi Muhammad"} />

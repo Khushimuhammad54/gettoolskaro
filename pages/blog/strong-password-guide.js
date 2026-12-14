@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Create a Strong Password You Will Remember | GetToolKaro Blog</title>
+        <title>Create a Strong Password Guide | GetToolKaro</title>
         <meta name="description" content={"Create a strong password you will remember: length, uniqueness, the passphrase trick, and when to use a password generator."} />
         <meta name="keywords" content={"strong password, how to create a strong password, password tips, passphrase, password security, secure password ideas"} />
         <meta name="author" content={"Khushi Muhammad"} />

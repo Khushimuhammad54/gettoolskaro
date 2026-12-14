@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>How to Check BMI, Calories and Water Intake | GetToolKaro Blog</title>
+        <title>Check BMI, Calories & Water Intake | GetToolKaro</title>
         <meta name="description" content={"Learn how to check BMI, calories and water intake in one place: get your BMI, healthy weight, daily calories and water needs from your age and size."} />
         <meta name="keywords" content={"bmi, calories and water intake, health checker, bmi calories water intake calculator, daily calorie calculator, how much water should I drink"} />
         <meta name="author" content={"Khushi Muhammad"} />

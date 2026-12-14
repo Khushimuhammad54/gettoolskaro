@@ -1,0 +1,63 @@
+#!/usr/bin/env node
+// Permanent audit guard for GetToolKaro (added 14 Dec 2026 after repeated audit reports).
+// Fails (exit 1) if: any <title> > 60 chars, any internal href points to a missing
+// page or lacks a trailing slash, or any external href returns 4xx/5xx/redirect.
+// Run before every push:  npm run check-links
+// Note: Facebook/X share endpoints redirect by design (official endpoints) and
+// bot-protected authorities (Adobe/Britannica/CDC) may 403 to scripts while
+// working in browsers; those are reported as warnings, not failures.
+const fs = require('fs');
+const path = require('path');
+const root = path.join(__dirname, '..');
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+  e.isDirectory() && !['node_modules', 'out', '.next'].includes(e.name)
+    ? walk(path.join(d, e.name))
+    : e.isFile() && /\.(js|xml|txt)$/.test(e.name) ? [path.join(d, e.name)] : []);
+const files = [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'public'))];
+const pages = new Set();
+for (const f of walk(path.join(root, 'pages'))) {
+  const rel = path.relative(path.join(root, 'pages'), f).replace(/\.js$/, '');
+  if (path.basename(rel).startsWith('_')) continue;
+  pages.add('/' + (rel === 'index' ? '' : rel.replace(/\/index$/, '') + '/'));
+}
+let failures = 0;
+const external = new Map();
+for (const f of files) {
+  const t = fs.readFileSync(f, 'utf8');
+  const rel = path.relative(root, f);
+  for (const m of t.matchAll(/<title>([^<]+)<\/title>/g)) {
+    if (m[1].length > 60) { console.log(`TITLE >60 (${m[1].length}) ${rel}: ${m[1]}`); failures++; }
+  }
+  for (const m of t.matchAll(/href=\\?"([^"\\]+)\\?"/g)) {
+    const u = m[1];
+    if (u.startsWith('/')) {
+      const base = u.split('#')[0].split('?')[0];
+      if (base && !base.endsWith('/') && !base.split('/').pop().includes('.')) {
+        console.log(`INTERNAL NO TRAILING SLASH ${rel}: ${u}`); failures++;
+      }
+      if (/^\/(tools|blog)\//.test(base) && !base.includes('<') && !pages.has(base)) {
+        console.log(`INTERNAL MISSING PAGE ${rel}: ${u}`); failures++;
+      }
+    } else if (/^https?:\/\//.test(u) && !u.includes('gettoolskaro.com') && !u.includes("'")) {
+      if (!external.has(u)) external.set(u, rel);
+    }
+  }
+}
+const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
+(async () => {
+  for (const [u, rel] of external) {
+    try {
+      const r = await fetch(u, { redirect: 'manual', signal: AbortSignal.timeout(15000),
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; GetToolKaroLinkCheck/1.0)' } });
+      if (r.status >= 300) {
+        const line = `EXTERNAL ${r.status} ${u} (in ${rel})${r.headers.get('location') ? ' -> ' + r.headers.get('location') : ''}`;
+        if (warnOnly.test(u)) console.log('WARN ' + line); else { console.log(line); failures++; }
+      }
+    } catch (e) {
+      const line = `EXTERNAL ERROR ${u} (in ${rel}): ${e.message}`;
+      if (warnOnly.test(u)) console.log('WARN ' + line); else { console.log(line); failures++; }
+    }
+  }
+  console.log(failures ? `\nFAIL: ${failures} issue(s)` : '\nOK: titles, internal and external links clean');
+  process.exit(failures ? 1 : 0);
+})();

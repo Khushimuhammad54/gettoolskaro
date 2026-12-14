@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Gift Wrapping Ideas: Simple Ways to Make Presents Look Expensive | GetToolKaro Blog</title>
+        <title>Gift Wrapping Ideas That Look Expensive | GetToolKaro</title>
         <meta name="description" content={"Gift wrapping ideas that look premium on any budget: kraft paper, ribbon, greenery and handwritten tags, plus a free text-to-handwriting tool for gift tags."} />
         <meta name="keywords" content={"gift wrapping ideas, christmas gift wrapping, how to wrap gifts, gift tag ideas, kraft paper wrapping"} />
         <meta name="author" content={"Khushi Muhammad"} />

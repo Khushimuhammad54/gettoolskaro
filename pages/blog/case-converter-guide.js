@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Case Converter: Change Text Case in Seconds | GetToolKaro Blog</title>
+        <title>Case Converter Guide: Change Text Case | GetToolKaro</title>
         <meta name="description" content={"Learn how to use a case converter online: change text to uppercase, lowercase, title case and sentence case in seconds, free with no sign-up."} />
         <meta name="keywords" content={"case converter online, uppercase lowercase converter, title case converter, change text case, sentence case converter"} />
         <meta name="author" content={"Khushi Muhammad"} />

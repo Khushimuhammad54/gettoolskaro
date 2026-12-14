@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>JSON to CSV & CSV to JSON Converter Free Online | GetToolKaro</title>
+        <title>JSON to CSV Converter Free Online | GetToolKaro</title>
         <meta name="description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
         <meta name="keywords" content={"json to csv, csv to json, json csv converter, convert json online"} />
         <meta name="robots" content={"index, follow"} />

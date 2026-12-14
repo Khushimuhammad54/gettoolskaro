@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Unit Converter Guide: Length, Weight & More | GetToolKaro Blog</title>
+        <title>Unit Converter Guide: Length & Weight | GetToolKaro</title>
         <meta name="description" content={"Use a free unit converter online for length, weight, temperature and more: how conversions work, worked examples, and the mistakes to avoid."} />
         <meta name="keywords" content={"unit converter online, convert length weight temperature, online unit converter, metric to imperial converter, unit conversion guide"} />
         <meta name="author" content={"Khushi Muhammad"} />

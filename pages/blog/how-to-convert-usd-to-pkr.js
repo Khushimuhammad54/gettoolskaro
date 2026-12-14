@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>How to Convert USD to PKR (Dollar Rate Today) | GetToolKaro Blog</title>
+        <title>How to Convert USD to PKR Today | GetToolKaro</title>
         <meta name="description" content={"Learn how to convert USD to PKR online: check today's dollar rate in Pakistan and convert any amount to Pakistani rupees — free, no sign-up."} />
         <meta name="keywords" content={"how to convert usd to pkr, usd to pkr, dollar to pkr, dollar rate in pakistan today, convert usd to pkr online"} />
         <meta name="author" content={"Khushi Muhammad"} />

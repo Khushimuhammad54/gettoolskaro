@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>YouTube Tag Generator: Tags That Get Views | GetToolKaro Blog</title>
+        <title>YouTube Tag Generator Guide | GetToolKaro</title>
         <meta name="description" content={"Find tags that actually get views with a free YouTube tag generator: how tags work, how to pick them, and the mistakes that waste them — plus a worked example."} />
         <meta name="keywords" content={"youtube tag generator, youtube tags that get views, how to find youtube tags, best tags for youtube, youtube tag ideas"} />
         <meta name="author" content={"Khushi Muhammad"} />

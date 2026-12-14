@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>How to Calculate Age for Official Documents | GetToolKaro Blog</title>
+        <title>Calculate Age for Official Documents | GetToolKaro</title>
         <meta name="description" content={"How to calculate age for official documents: exact age in years, months and days for CNIC, passport and job forms, with proof and common mistakes."} />
         <meta name="keywords" content={"age for official documents, calculate age for cnic, age for passport form, exact age for school admission, age on cut-off date"} />
         <meta name="author" content={"Khushi Muhammad"} />

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>About GetToolKaro — Free Online Tools That Respect Your Privacy</title>
+        <title>About GetToolKaro — Free Online Tools</title>
         <meta name="description" content={"About GetToolKaro: free online calculators, converters, PDF tools, a word counter and image tools that run in your browser — no sign-up, no uploads."} />
         <meta name="keywords" content={"about toolkaro, free online tools, private online tools, browser tools"} />
         <meta name="robots" content={"index, follow"} />

@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>How to Estimate Building Construction Cost | GetToolKaro Blog</title>
+        <title>Estimate Building Construction Cost | GetToolKaro</title>
         <meta name="description" content={"Learn how to estimate building construction cost from plot size, floors and finishing — get a realistic budget in rupees before you start building."} />
         <meta name="keywords" content={"estimate building construction cost, building construction cost estimator, construction cost per sq ft, house construction cost Pakistan, building estimator"} />
         <meta name="author" content={"Khushi Muhammad"} />
