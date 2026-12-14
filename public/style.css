@@ -1049,3 +1049,7 @@ img{max-width:100%}
  .tk-blogcard img,.postcard img.post-img{aspect-ratio:16/10}
  .tk-relcard img{aspect-ratio:16/10}
 }
+
+/* Navbar sticky fix 2026-12-15: header wrapper div height = header only, sticky could not travel */
+#__next>div:has(>header.site){display:contents}
+header.site{position:sticky;top:0;z-index:999;background:#fff}
