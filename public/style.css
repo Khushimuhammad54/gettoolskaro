@@ -1053,3 +1053,15 @@ img{max-width:100%}
 /* Navbar sticky fix 2026-12-15: header wrapper div height = header only, sticky could not travel */
 #__next>div:has(>header.site){display:contents}
 header.site{position:sticky;top:0;z-index:999;background:#fff}
+
+/* Mobile horizontal overflow fix 2026-12-15 */
+html,body{overflow-x:clip;max-width:100%}
+img,video,iframe,canvas,svg{max-width:100%}
+pre,code{max-width:100%;overflow-x:auto}
+.nav-menu{max-width:calc(100vw - 2rem)}
+@media(max-width:760px){
+  table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .wrap,header.site .wrap{max-width:100%;box-sizing:border-box}
+  *{box-sizing:border-box}
+  p,li,h1,h2,h3,a{overflow-wrap:break-word}
+}
