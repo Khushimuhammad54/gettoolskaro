@@ -1085,3 +1085,23 @@ html{scroll-padding-top:70px}
   .shell,.wrap,main{max-width:100%}
   .grid{grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),1fr))}
 }
+
+/* Mobile compact 2-row navbar 2026-12-15 (Khushi: 3 rows too big, mobile only).
+   10 items fit 2 rows at 360-390px: 11px font, tight padding/gap, smaller logo.
+   Desktop/tablet untouched; header stays fixed, body offset reduced to match. */
+@media(max-width:760px){
+  body{padding-top:100px}
+  html{scroll-padding-top:106px}
+  header.site .wrap{padding:.45rem .75rem .4rem;row-gap:.35rem;column-gap:.5rem}
+  header.site .logo{font-size:1.2rem;gap:.45rem}
+  header.site .logo-img{width:1.75rem;height:1.75rem;border-radius:.45rem}
+  header.site nav.main{padding:.35rem .45rem;gap:.15rem;justify-content:center;border-radius:.65rem}
+  header.site nav.main a{font-size:.6875rem;line-height:1.2;padding:.3rem .32rem;letter-spacing:0;white-space:nowrap}
+  header.site nav.main .nav-drop summary{font-size:.6875rem;line-height:1.2;padding:.3rem .32rem;letter-spacing:0;white-space:nowrap}
+  header.site nav.main .nav-menu{margin-top:.3rem;z-index:1000}
+  header.site nav.main .nav-menu a{font-size:.85rem;line-height:1.35;padding:.3rem .2rem;white-space:normal}
+}
+@media(max-width:760px) and (min-width:560px){
+  body{padding-top:84px}
+  html{scroll-padding-top:90px}
+}
