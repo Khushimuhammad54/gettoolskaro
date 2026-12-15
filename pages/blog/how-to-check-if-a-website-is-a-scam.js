@@ -32,7 +32,7 @@
 //     </article>
 //     <div class="share"> — Share: X / Facebook / WhatsApp / Copy link
 //       (share URLs use the URL-encoded canonical + og:title; keep &amp;)
-//     <section class="block"><h2>Related Tools</h2><div class="related"> pills </div></section>
+//     <section class="block"><p>Check any link in seconds with our free <a href=\"/tools/scam-checker/\">scam checker</a> before you pay or sign up.</p>\n<h2>Related Tools</h2><div class="related"> pills </div></section>
 //     <section class="block tk-related"><h2>Related Guides</h2><div class="tk-relgrid">
 //       <a class="tk-relcard" href="/blog/<slug>/"><img src="<that post's hero img>" alt="" loading="lazy">
 //       <span><b>Related post title (verbatim)</b></span></a>  (>= 2 cards)
