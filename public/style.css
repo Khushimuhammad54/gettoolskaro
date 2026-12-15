@@ -1171,3 +1171,18 @@ html{scroll-padding-top:140px}
 @media(max-width:1279px){body{padding-top:174px}html{scroll-padding-top:182px}}
 @media(max-width:760px){body{padding-top:114px}html{scroll-padding-top:122px}}
 @media(max-width:760px) and (min-width:560px){body{padding-top:92px}html{scroll-padding-top:100px}}
+
+/* H1 ROOT fix 2026-12-15 (Khushi Chrome screenshot: H1 still blank after
+   offset fix 4888f53). Root cause class: header was position:fixed and
+   body padding-top was a guessed pixel offset for its height. Any
+   difference (browser zoom, font scaling, nav wrapping, cached CSS)
+   puts page content under the fixed header. Sticky header occupies
+   real flow space, so content can never slide under it, at any width
+   or zoom, and it still stays pinned while scrolling (wrapper div is
+   display:contents above, so sticky can travel the full page).
+   Navbar/cards alignment and mobile compact navbar unchanged. */
+header.site{position:sticky!important;top:0;left:auto;right:auto;width:100%;z-index:999}
+body{padding-top:0!important}
+html{scroll-padding-top:150px}
+@media(max-width:1279px){html{scroll-padding-top:190px}}
+@media(max-width:760px){html{scroll-padding-top:130px}}
