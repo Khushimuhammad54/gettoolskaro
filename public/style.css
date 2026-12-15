@@ -1117,3 +1117,28 @@ header.site .wrap{max-width:84rem;padding-left:1.125rem;padding-right:1.125rem;b
 @media(max-width:760px){
   header.site .wrap{max-width:100%;padding-left:.75rem;padding-right:.75rem}
 }
+
+/* Navbar/cards alignment ROOT fix 2026-12-15 (Khushi 2nd screenshot: logo left,
+   navy bar shifted right past cards, first cards cut on left).
+   Root causes: (1) nav was shrink-to-fit with margin-left:auto, so its left
+   edge never matched the cards and at some widths/zoom it ran past the right
+   edge; (2) .shell (93.75rem) and content wrap (84rem) and header wrap were
+   three different containers; (3) grid columns repeat(4,1fr) = minmax(auto,1fr)
+   so card min-content could force the grid wider than its container (cut cards);
+   (4) hero pills nowrap row wider than container, centred overflow both sides.
+   Fix: ONE container everywhere on desktop (84rem, same side padding),
+   nav bar = full container row (left edge = logo/cards left, right = cards
+   right), grid columns minmax(0,1fr) + cards min-width:0, pills wrap.
+   Mobile <=760px compact 2-row navbar + fixed header untouched. */
+@media(min-width:761px){
+  .shell{max-width:84rem;width:100%;margin-left:auto;margin-right:auto}
+  header.site .wrap,body.home .page-main .wrap{max-width:84rem;width:100%;margin-left:auto;margin-right:auto;padding-left:1.125rem;padding-right:1.125rem;box-sizing:border-box}
+  header.site nav.main{flex:1 1 100%;width:100%;max-width:100%;margin-left:0;margin-right:0;justify-content:space-between;box-sizing:border-box}
+  body.home .tk-hero{max-width:100%}
+  body.home .tk-hero-pills{flex-wrap:wrap;max-width:100%}
+}
+@media(max-width:760px){.grid{grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),1fr))}}
+@media(min-width:1101px){body.home section.block.tk-tools .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.grid>*{min-width:0}
+.card{min-width:0;overflow-wrap:break-word}
+html,body{overflow-x:clip}
