@@ -51,7 +51,10 @@ const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britan
         headers: { 'User-Agent': 'Mozilla/5.0 (compatible; GetToolKaroLinkCheck/1.0)' } });
       if (r.status >= 300) {
         const line = `EXTERNAL ${r.status} ${u} (in ${rel})${r.headers.get('location') ? ' -> ' + r.headers.get('location') : ''}`;
-        if (warnOnly.test(u)) console.log('WARN ' + line); else { console.log(line); failures++; }
+        // Google bot-blocks scripted checks with a /sorry/ redirect; the
+        // support.google.com links themselves are valid in a browser.
+        const botBlocked = (r.headers.get('location') || '').includes('google.com/sorry');
+        if (warnOnly.test(u) || botBlocked) console.log('WARN ' + line); else { console.log(line); failures++; }
       }
     } catch (e) {
       const line = `EXTERNAL ERROR ${u} (in ${rel}): ${e.message}`;
