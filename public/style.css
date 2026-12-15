@@ -1142,3 +1142,19 @@ header.site .wrap{max-width:84rem;padding-left:1.125rem;padding-right:1.125rem;b
 .grid>*{min-width:0}
 .card{min-width:0;overflow-wrap:break-word}
 html,body{overflow-x:clip}
+
+/* Navbar = cards alignment FINAL 2026-12-15 (Khushi 3rd screenshot 15:53,
+   measured: navy bar and cards same width but header shifted right, cards
+   shifted left). Legacy sidebar-era rules still offset the fixed header
+   (margin-left) and the flex .shell, so the two 84rem containers never
+   shared an origin. Force ONE origin: header margin 0, shell block (not
+   flex), both containers identical width/padding/margin auto. Nav outer
+   edge = header wrap inner edge = cards outer edge, both sides.
+   Nothing else changes; mobile <=760px untouched. */
+@media(min-width:761px){
+  header.site{margin-left:0!important;margin-right:0!important;left:0!important;right:0!important;width:100%!important}
+  .shell{display:block!important;margin-left:auto!important;margin-right:auto!important;max-width:84rem!important;width:100%!important}
+  .page-main{width:100%!important;min-width:0}
+  header.site .wrap,body.home .page-main .wrap{max-width:84rem!important;width:100%!important;margin-left:auto!important;margin-right:auto!important;padding-left:1.125rem!important;padding-right:1.125rem!important;box-sizing:border-box!important}
+  header.site nav.main{flex:1 1 100%!important;width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box!important}
+}
