@@ -1105,3 +1105,15 @@ html{scroll-padding-top:70px}
   body{padding-top:84px}
   html{scroll-padding-top:90px}
 }
+
+/* Navbar width align 2026-12-15 (Khushi screenshot, green lines):
+   header wrap was 91.25rem while homepage content/cards are 84rem, so the
+   dark nav bar stuck out past the cards. Match header container to the
+   content container (same max-width + side padding): logo left edge =
+   cards left edge, nav right edge = cards right edge. Mobile compact
+   2-row navbar (<=760px) unchanged. */
+header.site .wrap{max-width:84rem;padding-left:1.125rem;padding-right:1.125rem;box-sizing:border-box}
+@media(min-width:761px){header.site nav.main{margin-left:auto}}
+@media(max-width:760px){
+  header.site .wrap{max-width:100%;padding-left:.75rem;padding-right:.75rem}
+}
