@@ -59,7 +59,7 @@ export default function Page() {
         <title>Convert PDF to Excel Free Online | GetToolKaro</title>
         <meta name="description" content={"Convert PDF to Excel free online: turn PDF tables and text into a real .xlsx spreadsheet, one row per line. No sign-up, no uploads."} />
         <meta name="keywords" content={"convert pdf to excel, pdf to excel, pdf to xlsx, pdf to spreadsheet"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-excel/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Convert PDF to Excel Free Online | GetToolKaro"} />

@@ -137,7 +137,7 @@ export default function Page() {
         <title>OCR PDF Online — Make Scanned PDF Searchable | GetToolKaro</title>
         <meta name="description" content={"OCR PDF online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
         <meta name="keywords" content={"ocr pdf, ocr pdf online, make pdf searchable, scanned pdf to searchable pdf, pdf ocr free"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/ocr-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"OCR PDF Online — Make Scanned PDF Searchable"} />

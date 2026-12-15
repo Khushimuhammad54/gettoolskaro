@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"How to separate pages in PDF free: split PDF pages into separate files or extract only the pages you need. No sign-up, files stay in your browser."} />
         <meta name="keywords" content={"split pdf online, split a pdf, extract pages from pdf, split pdf into separate files, pdf splitter"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-split-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Separate Pages in PDF Free"} />

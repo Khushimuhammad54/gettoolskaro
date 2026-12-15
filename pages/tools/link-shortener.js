@@ -27,7 +27,7 @@ export default function Page() {
         <title>Link Shortener — Shorten Long URLs, No Sign-Up | GetToolKaro</title>
         <meta name="description" content={"Free link shortener. Paste any long URL and get a short, clean link for WhatsApp, social media and messages — with your recent links saved on your device."} />
         <meta name="keywords" content={"link shortener, url shortener, shorten url, short link maker, tiny url alternative, link shortener online, free link shortener online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/link-shortener/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Link Shortener — Free Online Tool | GetToolKaro"} />

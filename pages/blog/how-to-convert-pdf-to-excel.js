@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert PDF to Excel in minutes: extract tables from a PDF into a spreadsheet you can sort and calculate with — free, no sign-up."} />
         <meta name="keywords" content={"convert pdf to excel, pdf to excel online free, pdf to xls, pdf to spreadsheet, extract table from pdf"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-pdf-to-excel/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Convert PDF to Excel Online Free"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Use a free unit converter online for length, weight, temperature and more: how conversions work, worked examples, and the mistakes to avoid."} />
         <meta name="keywords" content={"unit converter online, convert length weight temperature, online unit converter, metric to imperial converter, unit conversion guide"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/unit-converter-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Unit Converter Guide: Length, Weight & More"} />

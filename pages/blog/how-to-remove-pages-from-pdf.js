@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to remove pages from PDF: delete the pages you do not need, keep the rest, and use a free online tool with no sign-up."} />
         <meta name="keywords" content={"remove pages from pdf, delete pdf pages, remove pdf pages online, delete pages pdf free, pdf page remover"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-remove-pages-from-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Remove Pages From PDF"} />

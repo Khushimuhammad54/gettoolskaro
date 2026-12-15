@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to check BMI, calories and water intake in one place: get your BMI, healthy weight, daily calories and water needs from your age and size."} />
         <meta name="keywords" content={"bmi, calories and water intake, health checker, bmi calories water intake calculator, daily calorie calculator, how much water should I drink"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-check-bmi-calories-and-water-intake/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Check BMI, Calories and Water Intake"} />

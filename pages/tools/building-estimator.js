@@ -27,7 +27,7 @@ export default function Page() {
         <title>Building Estimator — Construction Cost | GetToolKaro</title>
         <meta name="description" content={"Building structure estimator: estimate house construction cost from plot size, floors and construction type — grey structure or complete."} />
         <meta name="keywords" content={"building structure estimator, house construction cost, building estimator, grey structure cost, cost per square foot, makaan banane ka kharcha, building structure estimator online, free building structure estimator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/building-estimator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Building Structure Estimator — Construction Cost"} />

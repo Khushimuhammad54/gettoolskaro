@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to use a JSON to CSV converter: turn JSON data into a spreadsheet-ready CSV file in one click, free with no sign-up and no install."} />
         <meta name="keywords" content={"json to csv converter, convert json to csv online, json to csv free, json to spreadsheet, json to excel csv"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/json-to-csv-converter-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"JSON to CSV Converter: How to Convert Data"} />

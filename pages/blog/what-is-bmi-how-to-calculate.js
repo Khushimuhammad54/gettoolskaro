@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"BMI explained in plain words: the Body Mass Index formula, the healthy range, worked examples and where BMI can mislead you — plus a free BMI calculator."} />
         <meta name="keywords" content={"what is bmi, how to calculate bmi, body mass index formula, healthy bmi range, bmi explained"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"What Is BMI and How Do You Calculate It?"} />

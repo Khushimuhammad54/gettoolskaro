@@ -27,7 +27,7 @@ export default function Page() {
         <title>PDF to Word Converter — Free Online, No Upload | GetToolKaro</title>
         <meta name="description" content={"Convert PDF to Word (.docx) free online. Extracts the text from text-based PDFs and builds a real Word file — privately in your browser, no uploads, no sign-up."} />
         <meta name="keywords" content={"pdf to word, pdf to word converter, convert pdf to word free, pdf to word online, pdf text extractor, pdf to word free no sign up"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-word/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"PDF to Word Converter — Free Online, No Upload | GetToolKaro"} />

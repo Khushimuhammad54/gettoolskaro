@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Calculate home loan EMI with a worked example: Rs 50 lakh at 14% for 20 years — monthly EMI, total interest, and how a shorter tenure saves lakhs."} />
         <meta name="keywords" content={"home loan EMI, calculate home loan EMI, home loan EMI calculator, home loan monthly payment, home loan interest calculation"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-calculate-home-loan-emi/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Calculate Home Loan EMI"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"New Year's Eve outfit ideas for every party: sequin dresses, satin sets, cozy house-party looks and a free percentage calculator to check sale discounts fast."} />
         <meta name="keywords" content={"new years eve outfit ideas, nye outfit, new year party outfit, sequin dress outfit, what to wear new years eve"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/new-years-eve-outfit-ideas/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"New Year's Eve Outfit Ideas: Sparkly Looks for Every Party"} />

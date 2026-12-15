@@ -27,7 +27,7 @@ export default function Page() {
         <title>Merge PDF — Combine PDF Files into One | GetToolKaro</title>
         <meta name="description" content={"Merge PDF files free online: combine two or more PDFs into a single document, in the order you choose. No sign-up, no uploads."} />
         <meta name="keywords" content={"merge pdf, combine pdf, join pdf files, pdf merger online free, merge pdf files into one"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-merger/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Merge PDF — Combine PDF Files into One"} />

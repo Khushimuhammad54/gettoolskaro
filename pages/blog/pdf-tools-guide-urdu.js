@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"PDF tools guide Urdu mein: merge, split, compress, convert aur edit PDF free online, baghair sign-up ke \u2014 har kaam ka sahi tool aur guide."} />
         <meta name="keywords" content={"pdf tools guide urdu, pdf merge urdu, pdf compress, jpg to pdf, pdf to word free"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/pdf-tools-guide-urdu/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"PDF Tools Guide Urdu: Free PDF Tools"} />

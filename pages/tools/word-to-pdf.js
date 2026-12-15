@@ -60,7 +60,7 @@ export default function Page() {
         <title>Convert Word to PDF Free Online | GetToolKaro</title>
         <meta name="description" content={"Convert Word to PDF free online: turn a .docx document into a PDF in seconds. Text-only conversion — layout and images are not kept. No uploads."} />
         <meta name="keywords" content={"convert word to pdf, word to pdf, docx to pdf, doc to pdf online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/word-to-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Convert Word to PDF Free Online | GetToolKaro"} />

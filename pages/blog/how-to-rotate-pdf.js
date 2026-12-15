@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to rotate PDF online free: fix sideways or upside-down pages in seconds, rotate one page or the whole file, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"rotate pdf online free, rotate pdf pages, rotate pdf 90 degrees, fix sideways pdf, rotate pdf file"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-rotate-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Rotate PDF Online Free"} />

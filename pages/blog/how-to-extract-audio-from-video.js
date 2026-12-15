@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to extract audio from video online free: pull the full sound track from any MP4 clip and save it as a high-quality WAV file — no sign-up."} />
         <meta name="keywords" content={"extract audio from video, video to audio, mp4 to audio, extract audio online, video audio extractor"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-extract-audio-from-video/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Extract Audio From Video Free"} />

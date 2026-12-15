@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to count steps with your phone: start the free live step counter, track steps, distance and calories, and convert any step total in seconds."} />
         <meta name="keywords" content={"count steps with your phone, phone step counter, live step counter, steps to km, steps to calories"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-count-steps-with-your-phone/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Count Steps With Your Phone"} />

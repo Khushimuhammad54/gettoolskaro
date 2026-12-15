@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Christmas outfit ideas you can copy today: cozy knits, plaid scarves, party looks and color-matching tips, plus a free tool to match colors from any photo."} />
         <meta name="keywords" content={"christmas outfit ideas, cozy winter outfits, christmas party outfit, holiday outfit ideas, winter outfit ideas, christmas outfit colors"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/christmas-outfit-ideas/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Christmas Outfit Ideas: Cozy Winter Looks to Copy"} />

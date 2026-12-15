@@ -27,7 +27,7 @@ export default function Page() {
         <title>Files to ZIP — Pack Files into One ZIP | GetToolKaro</title>
         <meta name="description" content={"Pack files into a ZIP free online: select documents, photos and more and download them as one ZIP archive. No sign-up, no uploads."} />
         <meta name="keywords" content={"files to zip, create zip file online, zip files free, make zip archive, compress files into zip"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/files-to-zip/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Files to ZIP — Pack Files into One ZIP"} />

@@ -65,7 +65,7 @@ export default function Page() {
         <title>Compare PDF Files Free Online | GetToolKaro</title>
         <meta name="description" content={"Compare PDF files free online: see lines only in the first PDF, only in the second, and what changed. No sign-up, files stay in your browser."} />
         <meta name="keywords" content={"compare pdf files, compare pdf, pdf diff, compare two pdf files online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/compare-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Compare PDF Files Online Free | GetToolKaro"} />

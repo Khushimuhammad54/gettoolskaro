@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to download images from a link: paste the image URL, download the JPG, PNG or WebP file to your device, and use it in your own posts."} />
         <meta name="keywords" content={"download images from a link, image downloader, download image from url, save image from link, image downloader online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-download-images-from-a-link/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Download Images from a Link"} />

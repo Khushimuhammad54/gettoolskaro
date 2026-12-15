@@ -27,7 +27,7 @@ export default function Page() {
         <title>YouTube Description Generator Free | GetToolKaro</title>
         <meta name="description" content={"Free YouTube description generator: build a professional video description with about section, chapters, links and hashtags from a simple form. Copy and paste."} />
         <meta name="keywords" content={"youtube description generator, video description maker, youtube description template, description for youtube video, youtube description generator online, free youtube description generator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/youtube-description-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"YouTube Description Generator — Pro Descriptions"} />

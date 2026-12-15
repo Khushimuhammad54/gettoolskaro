@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to remove line breaks from text free: paste copied text, pick a mode, and copy clean text ready to paste anywhere — no sign-up."} />
         <meta name="keywords" content={"remove line breaks from text, remove line breaks online, text line break remover, clean up text formatting, remove paragraph breaks"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-remove-line-breaks-from-text/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Remove Line Breaks From Text"} />

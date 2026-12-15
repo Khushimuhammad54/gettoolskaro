@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to calculate square root online free: find square, cube and nth roots in seconds, with worked examples and common mistakes."} />
         <meta name="keywords" content={"calculate square root online, square root calculator, root calculator online, cube root calculator, find square root"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-calculate-square-root-online/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Calculate Square Root Online"} />

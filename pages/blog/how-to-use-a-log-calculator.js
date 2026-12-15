@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to use a log calculator: find log base 10, natural log (ln) or any custom base in seconds, with a worked example and common mistakes."} />
         <meta name="keywords" content={"log calculator, logarithm calculator online, log base 10 calculator, natural log calculator, calculate log online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-use-a-log-calculator/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Use a Log Calculator"} />

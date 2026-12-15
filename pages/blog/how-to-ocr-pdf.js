@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to OCR PDF online free in minutes: turn a scanned PDF into a searchable file you can copy text from and search — no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"ocr pdf, ocr pdf online free, make pdf searchable, scanned pdf to searchable pdf, ocr scanned pdf"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-ocr-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to OCR PDF Online Free"} />

@@ -67,7 +67,7 @@ export default function Page() {
         <title>Sign PDF Online Free — Add Signature | GetToolKaro</title>
         <meta name="description" content={"Sign PDF online free: type your name or draw your signature and place it on the last page of your PDF. No sign-up, files never leave your browser."} />
         <meta name="keywords" content={"sign pdf online, sign pdf free, add signature to pdf, electronic signature pdf"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/sign-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Sign PDF Online Free — Add Signature | GetToolKaro"} />

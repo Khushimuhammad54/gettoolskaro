@@ -76,7 +76,7 @@ export default function Page() {
         <title>Crop PDF Online Free — Trim PDF Margins | GetToolKaro</title>
         <meta name="description" content={"Crop PDF online free — trim the margins of every page by the amount you choose. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"crop pdf online, crop pdf pages, trim pdf margins, pdf cropper, cut pdf edges"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/crop-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Crop PDF Online Free — Trim PDF Margins"} />

@@ -66,7 +66,7 @@ export default function Page() {
         <title>Rotate PDF Online Free — Turn PDF Pages | GetToolKaro</title>
         <meta name="description" content={"Rotate PDF online free — turn all pages of your PDF 90, 180 or 270 degrees in seconds. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"rotate pdf online free, rotate pdf pages, turn pdf sideways, rotate pdf 90 degrees, flip pdf pages"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/rotate-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Rotate PDF Online Free — Turn PDF Pages"} />

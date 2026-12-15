@@ -123,7 +123,7 @@ export default function Page() {
         <title>Scan to PDF — Turn Photos into PDF Free | GetToolKaro</title>
         <meta name="description" content={"Scan to PDF free online: turn phone photos or camera scans into one PDF, one page per image. No app, no sign-up — your images never leave your device."} />
         <meta name="keywords" content={"scan to pdf, photo to pdf, camera to pdf, scan document to pdf, scan to pdf online free"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/scan-to-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Scan to PDF — Turn Photos into PDF Free"} />

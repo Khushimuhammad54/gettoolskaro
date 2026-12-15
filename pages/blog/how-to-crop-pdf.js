@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to crop PDF online free: cut off extra margins and borders, keep only the part you need, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"crop pdf online, crop pdf free, pdf cropper, trim pdf margins, cut pdf pages"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-crop-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Crop PDF Online Free"} />

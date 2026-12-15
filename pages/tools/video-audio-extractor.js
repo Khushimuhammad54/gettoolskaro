@@ -27,7 +27,7 @@ export default function Page() {
         <title>Video Audio Extractor Free Online | GetToolKaro</title>
         <meta name="description" content={"Extract the audio from MP4 and other videos free online — the full sound track as a high-quality WAV file. Private, in your browser; no uploads, no sign-up."} />
         <meta name="keywords" content={"extract audio from video, video to audio, extract audio from video, video audio extractor, mp4 to wav, video audio extractor online, free video audio extractor online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/video-audio-extractor/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Video Audio Extractor — Extract Audio from Any Video"} />

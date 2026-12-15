@@ -27,7 +27,7 @@ export default function Page() {
         <title>Text to PDF Converter — Turn Text into a PDF | GetToolKaro</title>
         <meta name="description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
         <meta name="keywords" content={"text to pdf, txt to pdf, type and save as pdf, text to pdf converter online free"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Text to PDF Converter — Turn Text into a PDF"} />

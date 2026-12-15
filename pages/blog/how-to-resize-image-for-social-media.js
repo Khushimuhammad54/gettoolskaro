@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Resize images online for WhatsApp, Instagram and Facebook with a free image resizer online: pick the right size, keep quality, and download in seconds."} />
         <meta name="keywords" content={"image resizer online, resize image online, resize image for instagram, resize image for whatsapp, resize photo online free"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-resize-image-for-social-media/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Resize an Image for Social Media"} />

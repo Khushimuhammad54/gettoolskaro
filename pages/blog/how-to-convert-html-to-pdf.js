@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Use a free HTML to PDF converter online: paste your HTML, preview it, and download a clean PDF in minutes — no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"html to pdf converter, convert html to pdf, html to pdf online free, html to pdf, paste html to pdf"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-html-to-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"HTML to PDF Converter Free Online"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Use a free pdf to word converter online to convert PDF to Word without losing formatting. Upload, download an editable Word file, and fix tables fast."} />
         <meta name="keywords" content={"pdf to word converter online, convert pdf to word online, pdf to word free, convert pdf to editable word, pdf to docx converter"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/pdf-to-word-without-losing-formatting/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert PDF to Word for Free"} />

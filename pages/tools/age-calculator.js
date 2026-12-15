@@ -27,7 +27,7 @@ export default function Page() {
         <title>Age Calculator — Exact Age in Years | GetToolKaro</title>
         <meta name="description" content={"Free age calculator. Enter your date of birth to find your exact age in years, months and days, plus total days and weeks lived. Instant and private."} />
         <meta name="keywords" content={"age calculator, calculate age from date of birth, how old am I, exact age calculator, dob calculator, age in days, age calculator online, free age calculator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/age-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Age Calculator — Your Exact Age in Years, Months & Days"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Write a YouTube description that ranks with a free YouTube description generator: first lines, timestamps, links and the mistakes to avoid — with examples."} />
         <meta name="keywords" content={"how to write a youtube description, how to write youtube description, youtube description that ranks, youtube description tips, video description generator"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-write-youtube-description/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Write a YouTube Description"} />

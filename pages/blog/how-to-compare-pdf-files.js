@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to compare PDF files: spot the differences between two versions side by side, and use a free online tool with no sign-up."} />
         <meta name="keywords" content={"compare pdf files, compare two pdfs, pdf difference checker, compare pdf documents, pdf compare online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-compare-pdf-files/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Compare PDF Files Online Free"} />

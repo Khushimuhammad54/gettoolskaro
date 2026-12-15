@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"How to extract text from an image for free with image to text OCR: upload a photo or screenshot, get the text in seconds, and copy it anywhere."} />
         <meta name="keywords" content={"image to text ocr, extract text from image, ocr online free, photo to text, image to text converter"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-extract-text-from-image/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Extract Text From an Image (OCR)"} />

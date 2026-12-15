@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Cozy Christmas wallpaper ideas for phone and desktop: warm tree, fireplace and snowy village looks, plus a free image resizer to fit your screen perfectly."} />
         <meta name="keywords" content={"cozy christmas wallpaper, christmas wallpaper aesthetic, christmas phone wallpaper, cozy christmas background, christmas wallpaper ideas"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/cozy-christmas-wallpaper/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Cozy Christmas Wallpaper Ideas for Phone and Desktop"} />

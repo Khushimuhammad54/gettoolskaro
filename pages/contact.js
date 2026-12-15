@@ -27,7 +27,7 @@ export default function Page() {
         <title>Contact Us — GetToolKaro</title>
         <meta name="description" content={"Contact the GetToolKaro team: ask for help with a tool, report a problem, or suggest a new free tool. We usually reply within two working days."} />
         <meta name="keywords" content={"contact toolkaro, toolkaro support, suggest a tool, report a problem"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/contact/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Contact Us — GetToolKaro"} />

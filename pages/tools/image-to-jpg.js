@@ -27,7 +27,7 @@ export default function Page() {
         <title>Image to JPG — Convert Images to JPG Free | GetToolKaro</title>
         <meta name="description" content={"Convert any image to JPG free online: turn PNG, WebP or GIF pictures into a small JPG photo. No sign-up, no uploads — private, in your browser."} />
         <meta name="keywords" content={"image to jpg, convert image to jpg, image to jpg online, png to jpg, webp to jpg, picture to jpg"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-jpg/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image to JPG — Convert Images to JPG Free"} />

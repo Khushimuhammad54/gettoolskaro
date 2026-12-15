@@ -27,7 +27,7 @@ export default function Page() {
         <title>Weather Converter Free — Temp & Wind | GetToolKaro</title>
         <meta name="description" content={"Weather converter free online: Celsius to Fahrenheit, wind km/h to mph, pressure hPa to inHg and rainfall mm to inches. Instant, no sign-up."} />
         <meta name="keywords" content={"weather converter, celsius to fahrenheit, wind speed converter, kmh to mph, pressure converter hpa to inhg, rainfall converter, weather converter online, free weather converter online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/weather-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Weather Converter — Temperature, Wind & Pressure"} />

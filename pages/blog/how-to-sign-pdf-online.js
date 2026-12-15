@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to sign PDF online free: draw, type or upload your signature, place it on the page, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"sign pdf online, sign pdf free, electronic signature pdf, digital signature pdf, sign pdf document"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-sign-pdf-online/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Sign PDF Online Free"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to compress JPG and PNG images without losing visible quality: the right quality settings for web, print and forms, plus a free private compressor."} />
         <meta name="keywords" content={"compress image without losing quality, how to compress image, reduce image size, image compression quality settings, compress jpg online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/compress-image-without-losing-quality/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Compress an Image Without Losing Quality"} />

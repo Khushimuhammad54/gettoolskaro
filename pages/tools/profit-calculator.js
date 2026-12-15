@@ -27,7 +27,7 @@ export default function Page() {
         <title>Free Profit Calculator — Margin & Markup | GetToolKaro</title>
         <meta name="description" content={"Profit calculator free online: enter cost and selling price to get profit, margin, markup and break-even in seconds. No sign-up, runs in your browser."} />
         <meta name="keywords" content={"profit calculator, profit margin calculator, markup calculator, business profit, munafa calculator, break even calculator, profit calculator online, free profit calculator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/profit-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Free Profit Calculator — Margin & Markup"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to organize PDF pages online: reorder, delete and add pages in any PDF, arrange them the way you want, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"organize pdf, organize pdf pages, reorder pdf pages, sort pdf pages, rearrange pdf"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-organize-pdf-pages/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Organize PDF Pages Online"} />

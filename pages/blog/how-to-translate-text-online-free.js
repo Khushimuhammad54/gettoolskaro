@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to translate text online free: translate words and sentences between 50+ languages in seconds — English, Urdu, Hindi, Arabic and more."} />
         <meta name="keywords" content={"translate text online, translate text online free, online translator, english to urdu translator, translate between languages"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-translate-text-online-free/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Translate Text Online Free"} />

@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to find jobs online free: search live jobs by title, skill or company, filter remote roles, and apply on the employer's site."} />
         <meta name="keywords" content={"find jobs online free, job search online, search jobs online, apply for jobs online, free job finder"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-find-jobs-online-free/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Find Jobs Online Free"} />

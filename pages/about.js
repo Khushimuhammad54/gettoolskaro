@@ -27,7 +27,7 @@ export default function Page() {
         <title>About GetToolKaro — Free Online Tools</title>
         <meta name="description" content={"About GetToolKaro: free online calculators, converters, PDF tools, a word counter and image tools that run in your browser — no sign-up, no uploads."} />
         <meta name="keywords" content={"about toolkaro, free online tools, private online tools, browser tools"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/about/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"About GetToolKaro — Free Online Tools That Respect Your Privacy"} />

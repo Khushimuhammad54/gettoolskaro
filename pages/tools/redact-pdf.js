@@ -229,7 +229,7 @@ export default function Page() {
         <title>Redact PDF Online — Black Out Text Free | GetToolKaro</title>
         <meta name="description" content={"Redact PDF online free: black out names, numbers and sensitive text on any page. Draw boxes or redact by word — private, in your browser, no uploads."} />
         <meta name="keywords" content={"redact pdf, black out pdf text, pdf redaction online, hide text in pdf, redact pdf free"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/redact-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Redact PDF Online — Black Out Text Free"} />

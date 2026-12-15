@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Cozy Christmas mantle decor ideas with garland, fairy lights, candles and stockings — plus how to resize your room photos to 1000x1500 for Pinterest free."} />
         <meta name="keywords" content={"cozy christmas mantle decor ideas, christmas mantle decor, garland on mantle, christmas home decor, cozy christmas decor, mantle stockings ideas"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/cozy-christmas-mantle-decor-ideas/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Cozy Christmas Mantle Decor Ideas with Garland & Stockings"} />

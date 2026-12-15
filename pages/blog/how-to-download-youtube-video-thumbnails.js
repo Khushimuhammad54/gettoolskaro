@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to grab a thumbnail from any video: load your own clip, pick the exact second, and save the frame as a sharp JPG for YouTube, Vimeo or Dailymotion."} />
         <meta name="keywords" content={"grab a thumbnail from any video, video thumbnail grabber, capture video frame, make youtube thumbnail, video frame to jpg"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-download-youtube-video-thumbnails/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Grab a Thumbnail From Any Video"} />

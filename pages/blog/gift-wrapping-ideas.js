@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Gift wrapping ideas that look premium on any budget: kraft paper, ribbon, greenery and handwritten tags, plus a free text-to-handwriting tool for gift tags."} />
         <meta name="keywords" content={"gift wrapping ideas, christmas gift wrapping, how to wrap gifts, gift tag ideas, kraft paper wrapping"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/gift-wrapping-ideas/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Gift Wrapping Ideas: Simple Ways to Make Presents Look Expensive"} />

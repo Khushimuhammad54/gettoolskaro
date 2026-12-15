@@ -27,7 +27,7 @@ export default function Page() {
         <title>Image Converter — Convert PNG, JPG & WebP | GetToolKaro</title>
         <meta name="description" content={"Free image converter. Convert images between JPG, PNG and WebP formats instantly in your browser — no upload, no watermark, no sign-up."} />
         <meta name="keywords" content={"image converter, png to jpg, jpg to png, webp converter, convert image online, image format converter"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image Converter — JPG, PNG & WebP"} />

@@ -27,7 +27,7 @@ export default function Page() {
         <title>Bionic Reading — Read Faster with Bold Starts | GetToolKaro</title>
         <meta name="description" content={"Free bionic reading converter. Paste any text and the start of each word is bolded, guiding your eyes so you can read faster with less effort."} />
         <meta name="keywords" content={"bionic reading, bionic reading converter, speed reading tool, bold text reader, bionic reading converter online, free bionic reading converter online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/bionic-reading/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Bionic Reading Converter — Free Online Tool | GetToolKaro"} />

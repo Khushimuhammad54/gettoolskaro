@@ -27,7 +27,7 @@ export default function Page() {
         <title>Image Color Picker — Pick HEX & RGB Colors | GetToolKaro</title>
         <meta name="description" content={"Free image color picker. Upload an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
         <meta name="keywords" content={"image color picker, color picker from image, hex color from image, eyedropper tool online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-color-picker/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image Color Picker — Free Online Tool | GetToolKaro"} />

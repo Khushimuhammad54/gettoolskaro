@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"How to calculate your exact age in years, months and days for forms and applications: the simple manual method, worked examples, and a free age calculator."} />
         <meta name="keywords" content={"how to calculate exact age, age in years months days, calculate age manually, age for application form, exact age calculation"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Calculate Your Exact Age"} />

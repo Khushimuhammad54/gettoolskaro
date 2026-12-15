@@ -27,7 +27,7 @@ export default function Page() {
         <title>World Translate Free — 50+ Languages | GetToolKaro</title>
         <meta name="description" content={"World translate free online: translate text between 50+ languages — English, Urdu, Hindi, Arabic, Spanish and more. Instant, no sign-up needed."} />
         <meta name="keywords" content={"translator, translate, english to urdu, urdu to english, language translator, online translation, tarjuma"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/worldwide-translator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"World Translate Free — 50+ Languages"} />

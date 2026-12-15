@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert text to bytes online: see UTF-8 decimal and hex bytes for any text, turn bytes back into words, and check the real size of a message."} />
         <meta name="keywords" content={"convert text to bytes, text to bytes converter, text to hex, bytes to text, utf-8 bytes"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-text-to-bytes/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert Text to Bytes Online"} />

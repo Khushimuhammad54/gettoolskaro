@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert PDF to PowerPoint in minutes: turn each PDF page into a slide and download a free presentation — no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"convert pdf to powerpoint, pdf to ppt, pdf to powerpoint online free, pdf to pptx, convert pdf to slides"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-pdf-to-powerpoint/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Convert PDF to PowerPoint Online"} />

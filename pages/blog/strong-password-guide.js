@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Create a strong password you will remember: length, uniqueness, the passphrase trick, and when to use a password generator."} />
         <meta name="keywords" content={"strong password, how to create a strong password, password tips, passphrase, password security, secure password ideas"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/strong-password-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Create a Strong Password You Will Remember"} />

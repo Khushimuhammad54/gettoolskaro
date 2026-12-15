@@ -27,7 +27,7 @@ export default function Page() {
         <title>YouTube Thumbnail Downloader in HD | GetToolKaro</title>
         <meta name="description" content={"Free YouTube thumbnail downloader: paste any YouTube video link to view and download its thumbnail in HD (1280x720), SD and HQ quality instantly."} />
         <meta name="keywords" content={"youtube thumbnail downloader, download youtube thumbnail, youtube thumbnail grabber, yt thumbnail hd, video thumbnail download, youtube thumbnail downloader online, free youtube thumbnail downloader online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/youtube-thumbnail/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"YouTube Thumbnail Downloader — Thumbnails in HD"} />

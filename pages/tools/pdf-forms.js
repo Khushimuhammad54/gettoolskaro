@@ -140,7 +140,7 @@ export default function Page() {
         <title>Fill PDF Forms Online — Free PDF Form Filler | GetToolKaro</title>
         <meta name="description" content={"Fill PDF forms online free: complete fillable AcroForm fields in your browser, or create a simple filled form PDF. No sign-up, no uploads, fully private."} />
         <meta name="keywords" content={"pdf forms, fill pdf form online, pdf form filler, fillable pdf, fill pdf online free"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-forms/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Fill PDF Forms Online — Free PDF Form Filler"} />

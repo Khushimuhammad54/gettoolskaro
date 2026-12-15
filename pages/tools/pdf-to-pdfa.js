@@ -102,7 +102,7 @@ export default function Page() {
         <title>Convert PDF to PDFA Online — Archival PDF | GetToolKaro</title>
         <meta name="description" content={"Convert PDF to PDFA free online: re-save your PDF with embedded XMP metadata for long-term archiving. No sign-up, no uploads — private in your browser."} />
         <meta name="keywords" content={"convert pdf to pdfa, pdf to pdf/a, pdf/a converter, archival pdf, pdfa online free"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-pdfa/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Convert PDF to PDFA Online — Archival PDF"} />

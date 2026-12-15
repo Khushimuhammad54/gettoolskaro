@@ -69,7 +69,7 @@ export default function Page() {
         <title>Convert PDF to TXT Online Free | GetToolKaro</title>
         <meta name="description" content={"Convert PDF to TXT free online — extract the text from any PDF into a plain text file. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"convert pdf to txt, pdf to txt, pdf to text, extract text from pdf, pdf to txt online, pdf to text converter"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-txt/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Convert PDF to TXT Online Free"} />

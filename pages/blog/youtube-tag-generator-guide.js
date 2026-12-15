@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Find tags that actually get views with a free YouTube tag generator: how tags work, how to pick them, and the mistakes that waste them — plus a worked example."} />
         <meta name="keywords" content={"youtube tag generator, youtube tags that get views, how to find youtube tags, best tags for youtube, youtube tag ideas"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/youtube-tag-generator-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"YouTube Tag Generator: Tags That Get Views"} />

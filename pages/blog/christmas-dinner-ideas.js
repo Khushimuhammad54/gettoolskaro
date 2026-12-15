@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Christmas dinner ideas made easy: a simple festive menu, make-ahead sides, a prep timeline and a free unit converter for cups, grams and oven temperatures."} />
         <meta name="keywords" content={"christmas dinner ideas, christmas dinner menu, easy christmas dinner, christmas side dishes, christmas dinner prep"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/christmas-dinner-ideas/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Christmas Dinner Ideas: Easy Menu, Sides and Prep Timeline"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to calculate audiobook listening time at 1.25x, 1.5x and 2x speed — work out exactly how long a book takes before you press play."} />
         <meta name="keywords" content={"calculate audiobook listening time, audiobook speed calculator, audiobook listening time at 2x, how long will this audiobook take, playback speed calculator"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-calculate-audiobook-listening-time/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Calculate Audiobook Listening Time"} />

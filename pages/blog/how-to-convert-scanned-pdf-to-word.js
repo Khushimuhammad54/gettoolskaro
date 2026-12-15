@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Convert a scanned PDF to Word with OCR: how to tell if a PDF is scanned, run OCR, convert to editable Word, and fix the errors OCR leaves behind."} />
         <meta name="keywords" content={"scanned PDF to Word, convert scanned PDF to Word, OCR PDF to Word, scanned PDF to editable Word, image PDF to Word"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-scanned-pdf-to-word/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert Scanned PDF to Word"} />

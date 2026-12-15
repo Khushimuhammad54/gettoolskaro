@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"How to check who owns a domain and how old it is: use a free whois lookup to see the owner, registration date, expiry date and name servers."} />
         <meta name="keywords" content={"how to check who owns a domain, check domain owner, domain age checker, who owns a domain, domain registration lookup"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/whois-lookup-domain-age/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Check Who Owns a Domain & Its Age"} />

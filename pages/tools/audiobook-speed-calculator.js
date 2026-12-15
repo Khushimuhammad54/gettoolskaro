@@ -27,7 +27,7 @@ export default function Page() {
         <title>Audiobook Speed Calculator — Listening Time | GetToolKaro</title>
         <meta name="description" content={"Free audiobook speed calculator. Enter a book's length and a playback speed to see the real listening time and how much time you save."} />
         <meta name="keywords" content={"audiobook speed calculator, listening time calculator, playback speed calculator, audiobook time, audiobook speed calculator online, free audiobook speed calculator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/audiobook-speed-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Audiobook Speed Calculator — Free Online Tool | GetToolKaro"} />

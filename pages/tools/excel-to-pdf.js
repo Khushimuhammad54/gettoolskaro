@@ -68,7 +68,7 @@ export default function Page() {
         <title>Convert Excel to PDF Free Online | GetToolKaro</title>
         <meta name="description" content={"Convert Excel to PDF free online: turn your spreadsheet's first sheet into a clean PDF. No sign-up, no uploads — converted in your browser."} />
         <meta name="keywords" content={"convert excel to pdf, excel to pdf, xlsx to pdf, spreadsheet to pdf"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/excel-to-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Convert Excel to PDF Free Online | GetToolKaro"} />

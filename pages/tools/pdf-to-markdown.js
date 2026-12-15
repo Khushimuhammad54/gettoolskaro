@@ -62,7 +62,7 @@ export default function Page() {
         <title>Convert PDF to Markdown Free Online | GetToolKaro</title>
         <meta name="description" content={"Convert PDF to Markdown free online. Extract clean Markdown from any text PDF, headings and paragraphs in order. No sign-up, no uploads."} />
         <meta name="keywords" content={"convert pdf to markdown, pdf to md, pdf to markdown converter, pdf to markdown free"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-markdown/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Convert PDF to Markdown Free Online | GetToolKaro"} />

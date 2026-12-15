@@ -27,7 +27,7 @@ export default function Page() {
         <title>Image Downloader — Save Images from a Link | GetToolKaro</title>
         <meta name="description" content={"Free image downloader: paste a direct image URL and save the JPG, PNG or WebP file to your device. No sign-up."} />
         <meta name="keywords" content={"image downloader, download image from url, save image from link, photo downloader online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-downloader/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image Downloader — Save Images from a Link"} />

@@ -27,7 +27,7 @@ export default function Page() {
         <title>Robots.txt Generator Free Online | GetToolKaro</title>
         <meta name="description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt file for your website."} />
         <meta name="keywords" content={"robots.txt generator, create robots txt, robots file maker, seo robots, crawl control, robots.txt generator online, free robots.txt generator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/robots-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Robots.txt Generator — Create a robots.txt File"} />

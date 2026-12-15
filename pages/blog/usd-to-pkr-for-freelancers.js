@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"USD to PKR for freelancers: how to get paid from abroad, compare banks, Payoneer and Wise, find the best rate, and keep more of every invoice."} />
         <meta name="keywords" content={"USD to PKR for freelancers, freelance payment Pakistan, Payoneer USD to PKR, USD to PKR remittance, best USD to PKR rate"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/usd-to-pkr-for-freelancers/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"USD to PKR for Freelancers: Get Paid More"} />

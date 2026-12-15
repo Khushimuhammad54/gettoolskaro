@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Permanent audit guard for GetToolKaro (added 14 Dec 2026 after repeated audit reports).
 // Fails (exit 1) if: any <title> > 60 chars, any internal href points to a missing
-// page or lacks a trailing slash, or any external href returns 4xx/5xx/redirect.
+// page or lacks a trailing slash, any external href returns 4xx/5xx/redirect, or
+// any indexable page lacks max-image-preview:large (Google Discover large image).
 // Run before every push:  npm run check-links
 // Note: Facebook/X share endpoints redirect by design (official endpoints) and
 // bot-protected authorities (Adobe/Britannica/CDC) may 403 to scripts while
@@ -27,6 +28,13 @@ for (const f of files) {
   const rel = path.relative(root, f);
   for (const m of t.matchAll(/<title>([^<]+)<\/title>/g)) {
     if (m[1].length > 60) { console.log(`TITLE >60 (${m[1].length}) ${rel}: ${m[1]}`); failures++; }
+  }
+  if (rel.startsWith('pages/') && !path.basename(rel).startsWith('_')) {
+    for (const m of t.matchAll(/<meta name="robots" content=\{"([^"]+)"\} \/>/g)) {
+      if (m[1].includes('index') && !m[1].includes('noindex') && !m[1].includes('max-image-preview:large')) {
+        console.log(`ROBOTS missing max-image-preview:large ${rel}: ${m[1]}`); failures++;
+      }
+    }
   }
   for (const m of t.matchAll(/href=\\?"([^"\\]+)\\?"/g)) {
     const u = m[1];

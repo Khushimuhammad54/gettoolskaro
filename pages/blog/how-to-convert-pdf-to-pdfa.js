@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert PDF to PDF/A in minutes — convert pdf to pdfa and make a basic archival PDF for long-term storage, free with no sign-up."} />
         <meta name="keywords" content={"convert pdf to pdf/a, pdf to pdf/a, pdf/a converter, archival pdf, convert pdf to pdfa online free"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-pdf-to-pdfa/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Convert PDF to PDF/A Online Free"} />

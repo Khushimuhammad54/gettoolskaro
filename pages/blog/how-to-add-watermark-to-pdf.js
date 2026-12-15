@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to add watermark to PDF: stamp text or a logo on every page, set the opacity, and use a free online tool with no sign-up."} />
         <meta name="keywords" content={"add watermark to pdf, watermark pdf online, pdf watermark, add watermark pdf free, stamp pdf"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-add-watermark-to-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Add Watermark to PDF Online Free"} />

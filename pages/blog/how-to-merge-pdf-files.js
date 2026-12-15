@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to merge PDF online free in minutes: combine multiple PDFs into one file, keep the pages in order, and use a free Merge PDF tool with no sign-up."} />
         <meta name="keywords" content={"merge pdf online free, merge pdf online, combine pdf files, merge multiple pdfs, join pdf files"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-merge-pdf-files/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Merge Multiple PDFs Into One File"} />

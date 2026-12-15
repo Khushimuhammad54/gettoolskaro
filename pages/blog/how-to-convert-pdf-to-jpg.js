@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert PDF to JPG online free: turn PDF pages into JPG images in seconds, keep the quality high, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"convert pdf to jpg, pdf to jpg online free, pdf to image, convert pdf pages to jpg, pdf to jpeg"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-pdf-to-jpg/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert PDF to JPG Online Free"} />

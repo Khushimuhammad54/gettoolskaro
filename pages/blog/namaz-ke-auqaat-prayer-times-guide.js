@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Namaz ke auqaat (prayer times) kaise maloom karein: Fajr, Dhuhr, Asr, Maghrib aur Isha ke waqt, calculation methods aur apne sheher ka sahi timetable."} />
         <meta name="keywords" content={"namaz ke auqaat, prayer times, fajr time, maghrib time, namaz timetable, prayer calendar"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/namaz-ke-auqaat-prayer-times-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Namaz Ke Auqaat: Prayer Times Guide"} />

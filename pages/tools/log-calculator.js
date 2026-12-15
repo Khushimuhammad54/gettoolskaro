@@ -27,7 +27,7 @@ export default function Page() {
         <title>Log Calculator — Logarithm in Any Base | GetToolKaro</title>
         <meta name="description" content={"Free online log calculator. Calculate logarithms in base 10, base 2, base e (natural log) or any custom base, instantly and accurately."} />
         <meta name="keywords" content={"log calculator, logarithm calculator, natural log calculator, log base 2, ln calculator, log calculator online, free log calculator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/log-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Log Calculator — Free Online Tool | GetToolKaro"} />

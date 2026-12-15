@@ -27,7 +27,7 @@ export default function Page() {
         <title>Case Converter — Change Text Case Instantly | GetToolKaro</title>
         <meta name="description" content={"Free case converter. Convert text to UPPERCASE, lowercase, Title Case or Sentence case instantly, remove extra spaces and copy with one click."} />
         <meta name="keywords" content={"case converter, uppercase to lowercase, title case converter, sentence case, text converter, change text case online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/case-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Case Converter — Change Text Case Instantly"} />

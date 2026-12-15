@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Christmas appetizer ideas that are easy and fast: cranberry brie bites, caprese skewers, stuffed mushrooms and more, plus a free recipe unit converter."} />
         <meta name="keywords" content={"christmas appetizer ideas, easy christmas appetizers, christmas party food, cranberry brie bites, christmas finger food"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/christmas-appetizer-ideas/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Christmas Appetizer Ideas: 5 Easy Bites Ready in 15 Minutes"} />

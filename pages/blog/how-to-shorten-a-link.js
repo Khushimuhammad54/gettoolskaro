@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"How to shorten a long link for free with a link shortener: paste your URL, get a short link in seconds, and share it anywhere — no sign-up needed."} />
         <meta name="keywords" content={"link shortener, shorten a link free, short url, free url shortener, shorten long link"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-shorten-a-link/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Shorten a Long Link for Free"} />

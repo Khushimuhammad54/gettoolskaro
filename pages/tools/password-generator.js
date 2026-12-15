@@ -27,7 +27,7 @@ export default function Page() {
         <title>Password Generator — Create Strong Passwords | GetToolKaro</title>
         <meta name="description" content={"Free password generator. Create strong, random passwords with letters, numbers and symbols — generated securely on your own device, never sent anywhere."} />
         <meta name="keywords" content={"password generator, strong password generator, random password generator, secure password, create password online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/password-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Password Generator — Strong & Random"} />

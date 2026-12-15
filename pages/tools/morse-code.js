@@ -27,7 +27,7 @@ export default function Page() {
         <title>Morse Code Translator — Text to Morse & Back | GetToolKaro</title>
         <meta name="description" content={"Free morse code translator. Convert text to morse code (dots and dashes) and decode morse back to text, instantly in your browser."} />
         <meta name="keywords" content={"morse code translator, morse code converter, text to morse, morse to text, sos morse, morse code translator online, free morse code translator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/morse-code/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Morse Code Translator — Free Online Tool | GetToolKaro"} />

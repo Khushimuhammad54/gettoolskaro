@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Best free browser extensions for 2026: ad blocking, passwords, grammar, screenshots and dark mode. See what each browser extension does before you install."} />
         <meta name="keywords" content={"best browser extensions, chrome extensions, free extensions, browser add ons, useful extensions"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/best-browser-extensions/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"10 Best Free Browser Extensions for Everyone"} />

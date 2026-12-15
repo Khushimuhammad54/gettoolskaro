@@ -56,7 +56,7 @@ export default function Page() {
         <title>Convert PDF to PowerPoint Free | GetToolKaro</title>
         <meta name="description" content={"Convert PDF to PowerPoint free online: every PDF page becomes a slide in a real .pptx file. No sign-up, no uploads — converted in your browser."} />
         <meta name="keywords" content={"convert pdf to powerpoint, pdf to ppt, pdf to pptx, pdf to powerpoint converter"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-powerpoint/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Convert PDF to PowerPoint Free | GetToolKaro"} />

@@ -27,7 +27,7 @@ export default function Page() {
         <title>Worldwide Dictionary — Meanings Free | GetToolKaro</title>
         <meta name="description" content={"Free online English dictionary: meanings, phonetic pronunciation with audio, example sentences and synonyms for any English word. Instant results."} />
         <meta name="keywords" content={"dictionary, english dictionary, word meaning, definition, pronunciation, synonyms, vocabulary, worldwide dictionary online, free worldwide dictionary online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/worldwide-dictionary/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Worldwide Dictionary — Meanings & Pronunciation"} />

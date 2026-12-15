@@ -79,7 +79,7 @@ export default function Page() {
         <title>Add Watermark to PDF Online Free | GetToolKaro</title>
         <meta name="description" content={"Add watermark to PDF free online — stamp your text on every page with the opacity you choose. No sign-up, no uploads, files stay private."} />
         <meta name="keywords" content={"add watermark to pdf, watermark pdf online, stamp pdf, pdf watermark free, confidential watermark pdf"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/watermark-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Add Watermark to PDF Online Free"} />

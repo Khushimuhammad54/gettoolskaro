@@ -120,7 +120,7 @@ export default function Page() {
         <title>Edit PDF Online — Add Text to Any PDF Free | GetToolKaro</title>
         <meta name="description" content={"Edit PDF online free: add your own text to any PDF page, choose the position and size, and download the edited PDF. No sign-up, no uploads."} />
         <meta name="keywords" content={"edit pdf online, edit pdf free, add text to pdf, pdf editor online free, write on pdf"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/edit-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Edit PDF Online — Add Text to Any PDF Free"} />

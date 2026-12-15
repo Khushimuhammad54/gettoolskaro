@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to plan your house budget: put your income against rent, groceries, bills and savings, and see what is left before the month begins."} />
         <meta name="keywords" content={"plan your house budget, house budget planner, monthly household budget, family budget plan, household budget maker"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-plan-your-house-budget/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Plan Your House Budget"} />

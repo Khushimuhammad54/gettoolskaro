@@ -27,7 +27,7 @@ export default function Page() {
         <title>Online Notepad — Free Notepad That Saves | GetToolKaro</title>
         <meta name="description" content={"Free online notepad. Write notes in your browser with automatic saving, a live word count, and one-click download as a text file. No sign-up."} />
         <meta name="keywords" content={"online notepad, free notepad, notepad online, write notes online, browser notepad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/online-notepad/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Online Notepad — Free Online Tool | GetToolKaro"} />

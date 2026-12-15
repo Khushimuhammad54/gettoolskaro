@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to lighten or darken an image online free: adjust brightness with a slider, preview the result, and download it as a PNG."} />
         <meta name="keywords" content={"lighten or darken an image, brighten image online, darken photo online, adjust image brightness, photo brightness editor"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-lighten-or-darken-an-image/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Lighten or Darken an Image"} />

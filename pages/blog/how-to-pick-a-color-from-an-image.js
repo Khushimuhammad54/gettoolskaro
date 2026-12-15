@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to pick a color from an image: upload a photo, click any point, and copy the exact HEX and RGB code for your design."} />
         <meta name="keywords" content={"pick a color from an image, image color picker, pick color from image online, get hex code from image, color picker from photo"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-pick-a-color-from-an-image/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Pick a Color from an Image"} />

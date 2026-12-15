@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to ZIP files online for free: combine documents, photos and folders into one ZIP file without installing software, with no sign-up."} />
         <meta name="keywords" content={"files to zip online, zip files online free, create zip file online, compress files online, zip folder online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-zip-files-online/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to ZIP Files Online Without Installing"} />

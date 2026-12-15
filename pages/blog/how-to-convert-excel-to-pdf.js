@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert Excel to PDF in minutes: turn a spreadsheet into a clean, shareable PDF anyone can open — free, no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"convert excel to pdf, excel to pdf online free, xlsx to pdf, spreadsheet to pdf, convert xls to pdf"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-excel-to-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Convert Excel to PDF Online Free"} />

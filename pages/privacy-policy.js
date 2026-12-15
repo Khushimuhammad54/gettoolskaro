@@ -27,7 +27,7 @@ export default function Page() {
         <title>Privacy Policy | GetToolKaro</title>
         <meta name="description" content={"GetToolKaro privacy policy: all tools run in your browser. We do not collect, upload or store your text, images, dates or generated passwords."} />
         <meta name="keywords" content={"privacy policy, toolkaro privacy policy, data privacy"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/privacy-policy/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Privacy Policy"} />

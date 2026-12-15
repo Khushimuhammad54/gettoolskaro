@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert text to handwriting online free: pick a handwriting style and ink colour, preview your page, and download it as a PNG image."} />
         <meta name="keywords" content={"convert text to handwriting, text to handwriting, handwriting generator, handwritten notes, text to handwriting image"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-text-to-handwriting/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert Text to Handwriting"} />

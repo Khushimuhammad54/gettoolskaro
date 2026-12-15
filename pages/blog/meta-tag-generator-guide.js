@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Write title and description tags that get clicks with a free meta tag generator: the right lengths, a worked example, and the mistakes to avoid."} />
         <meta name="keywords" content={"meta tag generator, how to write meta tags, title tag and description tag, meta description generator, seo title tag"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/meta-tag-generator-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Meta Tag Generator: Free SEO Meta Tags"} />

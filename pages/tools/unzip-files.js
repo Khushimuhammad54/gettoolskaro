@@ -27,7 +27,7 @@ export default function Page() {
         <title>Unzip Files — Extract ZIP Archives in Browser | GetToolKaro</title>
         <meta name="description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
         <meta name="keywords" content={"unzip files online, extract zip, open zip file, zip extractor online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/unzip-files/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Unzip Files Online — Free Online Tool | GetToolKaro"} />

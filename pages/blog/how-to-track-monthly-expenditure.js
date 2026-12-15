@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to track monthly expenditure: record every expense by category, see totals and your average spend, and find where your money actually goes."} />
         <meta name="keywords" content={"track monthly expenditure, monthly expenditure calculator, track monthly expenses, expense tracker online, monthly spending tracker"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-track-monthly-expenditure/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Track Monthly Expenditure"} />

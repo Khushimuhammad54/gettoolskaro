@@ -109,7 +109,7 @@ export default function Page() {
         <title>Organize PDF Online — Reorder and Sort Pages | GetToolKaro</title>
         <meta name="description" content={"Organize PDF free online — reorder, delete and add pages to your PDF in seconds. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"organize pdf, reorder pdf pages, sort pdf pages, rearrange pdf, organize pdf pages online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/organize-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Organize PDF Online — Reorder and Sort Pages"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to unzip files online on your phone or PC: open ZIP files, see what is inside, and extract only the files you need, free with no sign-up."} />
         <meta name="keywords" content={"unzip files online, open zip file online, extract zip online free, unzip zip file, how to unzip files"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-unzip-files-online/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Unzip Files Online on Phone & PC"} />

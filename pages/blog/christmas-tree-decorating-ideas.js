@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Christmas tree decorating ideas that look expensive on any budget: 3-color themes, ornament layering order, ribbon tricks and a free tool to match exact colors."} />
         <meta name="keywords" content={"christmas tree decorating ideas, christmas tree themes, how to decorate a christmas tree, red and gold christmas tree, christmas tree color scheme"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/christmas-tree-decorating-ideas/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Christmas Tree Decorating Ideas: Simple Themes That Look Expensive"} />

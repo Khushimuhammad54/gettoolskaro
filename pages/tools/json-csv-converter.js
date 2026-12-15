@@ -27,7 +27,7 @@ export default function Page() {
         <title>JSON to CSV Converter Free Online | GetToolKaro</title>
         <meta name="description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
         <meta name="keywords" content={"json to csv, csv to json, json csv converter, convert json online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/json-csv-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"JSON ↔ CSV Converter — Free Online Tool | GetToolKaro"} />

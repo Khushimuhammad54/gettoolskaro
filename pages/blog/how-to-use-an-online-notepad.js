@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to use an online notepad free: type quick notes that save automatically in your browser, then download them as a .txt file."} />
         <meta name="keywords" content={"online notepad, free online notepad, notepad online no download, quick notes online, write notes online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-use-an-online-notepad/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Use an Online Notepad"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to read faster with bionic reading: bold the first letters of words so your eyes glide through text and finish articles in less time."} />
         <meta name="keywords" content={"read faster with bionic reading, bionic reading converter, bionic reading online, speed reading technique, read faster online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-read-faster-with-bionic-reading/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Read Faster with Bionic Reading"} />

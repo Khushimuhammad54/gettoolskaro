@@ -30,7 +30,7 @@ export default function Page() {
         <meta name="google-site-verification" content={"k7ZhhCW7gsrzH6NSc-ZCB0meegzozj8mXume0Zb-xGU"} />
         <meta name="description" content={"90 free online tools: convert a PDF page to Word, tools for JPG & PNG images, age calculator, text & file converter. No sign-up, runs in your browser."} />
         <meta name="keywords" content={"free online tools, word counter, age calculator, bmi calculator, percentage calculator, emi calculator, unit converter, image compressor, image resizer, password generator, online calculator, free online tools 2026, best free online tools, online calculator, pdf to word converter online, image compressor online, word counter online, ai cv builder, online translator, password generator online, bmi calculator online, compress pdf online, merge pdf, split pdf, pdf to jpg"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Free Online Tools: PDF, Image, Calculator | GetToolKaro"} />

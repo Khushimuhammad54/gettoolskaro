@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Word count guide: ideal word counts for essays, blog posts, speeches and cover letters, plus reading time tips. Check your text free, no sign-up."} />
         <meta name="keywords" content={"word count guide, how long should a blog post be, essay word count, speech length words, ideal word count"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/word-count-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Word Count Guide — Ideal Lengths"} />

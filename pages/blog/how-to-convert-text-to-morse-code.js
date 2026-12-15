@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert text to Morse code free: type any message, get dots and dashes instantly, and decode Morse back to text — no sign-up."} />
         <meta name="keywords" content={"convert text to morse code, text to morse code translator, morse code converter, morse code translator online, morse code generator"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-text-to-morse-code/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert Text to Morse Code"} />

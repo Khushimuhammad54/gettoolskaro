@@ -27,7 +27,7 @@ export default function Page() {
         <title>Currency Converter — Live Exchange Rates | GetToolKaro</title>
         <meta name="description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
         <meta name="keywords" content={"currency converter, exchange rate, usd to pkr, dollar rate today, money converter, forex converter, currency converter online, free currency converter online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/currency-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Currency Converter — Live Exchange Rates"} />

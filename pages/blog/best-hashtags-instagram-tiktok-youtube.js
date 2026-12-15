@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Find the best hashtags for Instagram, TikTok and YouTube with a free hashtag generator: how to pick a mix that fits your post and avoids the usual mistakes."} />
         <meta name="keywords" content={"best hashtags for instagram, best hashtags for instagram, hashtags for tiktok, youtube hashtags, how to find hashtags"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/best-hashtags-instagram-tiktok-youtube/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Best Hashtags for Instagram, TikTok, YouTube"} />

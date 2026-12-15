@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to scan to PDF free in minutes: photograph your documents with your phone and turn them into one clean PDF — no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"scan to pdf, scan to pdf free, scan documents to pdf, phone camera to pdf, scan paper to pdf"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-scan-to-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Scan to PDF Online Free"} />

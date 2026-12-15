@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to redact PDF online free in minutes: black out private names, numbers, and addresses before you share a file — no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"redact pdf, redact pdf online free, black out text in pdf, hide text in pdf, pdf redactor"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-redact-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Redact a PDF Online Free"} />

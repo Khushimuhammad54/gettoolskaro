@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Use a percentage calculator to find percentages in seconds: 25% of 200, a score out of a total, and percentage increase — with worked examples you can check."} />
         <meta name="keywords" content={"percentage calculator, calculate percentage, how to calculate percentage, percent of a number, percentage increase"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-calculate-percentage/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Calculate Percentage in Seconds"} />

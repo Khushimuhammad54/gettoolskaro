@@ -27,7 +27,7 @@ export default function Page() {
         <title>Scam Checker Free — Is This Site Safe? | GetToolKaro</title>
         <meta name="description" content={"Scam checker free online: paste a website link for an instant red-flag report before you pay or sign up. No sign-up, check in seconds."} />
         <meta name="keywords" content={"scam checker, is this website a scam, scam website checker, check website safety, fake website checker, app scam check, scam checker online, free scam checker online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/scam-checker/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Scam Checker Free — Is This Site Safe?"} />

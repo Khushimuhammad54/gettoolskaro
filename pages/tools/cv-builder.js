@@ -28,7 +28,7 @@ export default function Page() {
         <title>CV Builder — Professional CV & Resume Maker | GetToolKaro</title>
         <meta name="description" content={"Free professional CV builder: fill one form, pick from 3 templates, see a live A4 preview and download a print-ready PDF. No sign-up."} />
         <meta name="keywords" content={"cv builder, resume builder, create cv online free, professional cv maker, cv template, resume maker"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/cv-builder/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"CV Builder — Free Online Tool | GetToolKaro"} />

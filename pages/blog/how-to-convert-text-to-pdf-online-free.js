@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert text to PDF online free: paste your notes, letters or essays and download a clean PDF in seconds — no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"convert text to pdf, text to pdf online free, text to pdf converter, turn text into pdf, create pdf from text"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-text-to-pdf-online-free/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert Text to PDF Online Free"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert PDF to PNG online free: turn PDF pages into PNG images in seconds, keep the quality high, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"convert pdf to png, pdf to png online free, pdf to png converter, pdf to image png, convert pdf pages to png"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-pdf-to-png/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert PDF to PNG Online Free"} />

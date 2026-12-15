@@ -27,7 +27,7 @@ export default function Page() {
         <title>Expenditure Calculator Free Online | GetToolKaro</title>
         <meta name="description" content={"Expenditure calculator free online: add daily expenses, see category totals and average spend, and find where your money goes. Private, no sign-up."} />
         <meta name="keywords" content={"expenditure calculator, expense calculator, daily expense tracker, kharcha calculator, spending tracker, expense total, expenditure calculator online, free expenditure calculator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/expenditure-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Expenditure Calculator Free Online"} />

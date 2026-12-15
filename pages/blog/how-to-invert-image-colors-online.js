@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to invert image colors online free: turn any photo into a negative in seconds, download it as a PNG, and keep your image private."} />
         <meta name="keywords" content={"invert image colors online, invert image colours, negative image online, invert photo colors free, reverse image colors"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-invert-image-colors-online/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Invert Image Colors Online Free"} />

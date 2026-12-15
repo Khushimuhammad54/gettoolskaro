@@ -71,7 +71,7 @@ export default function Page() {
         <title>Convert PDF to JPG Online Free | GetToolKaro</title>
         <meta name="description" content={"Convert PDF to JPG free online — turn every PDF page into a sharp JPG image in seconds. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"convert pdf to jpg, pdf to jpg converter, pdf to image, convert pdf pages to jpg, pdf to jpeg online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-jpg/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Convert PDF to JPG Online Free"} />

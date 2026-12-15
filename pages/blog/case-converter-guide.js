@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to use a case converter online: change text to uppercase, lowercase, title case and sentence case in seconds, free with no sign-up."} />
         <meta name="keywords" content={"case converter online, uppercase lowercase converter, title case converter, change text case, sentence case converter"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/case-converter-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Case Converter: Change Text Case in Seconds"} />

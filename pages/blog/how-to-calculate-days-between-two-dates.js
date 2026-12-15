@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Count days between two dates free: pick a start and end date to get exact days, weeks and months. Includes the end-date rule and a worked example."} />
         <meta name="keywords" content={"calculate days between two dates, days between dates calculator, how many days until, date difference calculator, count days between dates"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-calculate-days-between-two-dates/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Count Days Between Two Dates Free"} />

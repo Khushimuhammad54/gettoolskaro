@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert weather units: temperature, wind and pressure — Celsius to Fahrenheit, km/h to mph, hPa to inHg — free."} />
         <meta name="keywords" content={"convert weather units, weather converter, celsius to fahrenheit, kmh to mph, hpa to inhg"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-temperature-wind-and-pressure/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Convert Weather Units Online Free"} />

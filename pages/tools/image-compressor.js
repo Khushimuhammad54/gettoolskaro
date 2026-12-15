@@ -27,7 +27,7 @@ export default function Page() {
         <title>Image Compressor — Compress JPG & PNG Free | GetToolKaro</title>
         <meta name="description" content={"Free image compressor. Reduce JPG and PNG file size by up to 80% without uploading your images anywhere — compression happens privately in your browser."} />
         <meta name="keywords" content={"image compressor, compress image online, reduce image size, compress jpg, compress png, image size reducer, shrink photo"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-compressor/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image Compressor — Compress JPG & PNG Free"} />

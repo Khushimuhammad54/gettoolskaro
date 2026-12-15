@@ -27,7 +27,7 @@ export default function Page() {
         <title>Split PDF Free — Separate PDF Pages | GetToolKaro</title>
         <meta name="description" content={"Split PDF free online: separate PDF pages into one file per page, or extract a page range. No sign-up, no uploads, runs in your browser."} />
         <meta name="keywords" content={"split pdf, extract pdf pages, separate pdf pages, pdf splitter online free, split pdf into pages"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-splitter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Split PDF Free — Separate PDF Pages"} />

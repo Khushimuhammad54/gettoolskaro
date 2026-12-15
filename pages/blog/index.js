@@ -27,7 +27,7 @@ export default function Page() {
         <title>Blog — Practical Guides for Everyday Tools | GetToolKaro</title>
         <meta name="description" content={"GetToolKaro blog: practical guides to everyday tools — compress images, calculate your exact age, check BMI, create strong passwords and pick the word count."} />
         <meta name="keywords" content={"toolkaro blog, how to guides, compress image guide, age calculator guide, bmi guide, password guide, word count guide"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"GetToolKaro Blog — Practical Guides"} />

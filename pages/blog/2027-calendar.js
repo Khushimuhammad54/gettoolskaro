@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"2027 calendar guide: key dates, monthly planning tips and a free days calculator to count days between any two dates in 2027. Plan your year in minutes."} />
         <meta name="keywords" content={"2027 calendar, 2027 monthly calendar, 2027 planner, calendar 2027, 2027 key dates"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/2027-calendar/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"2027 Calendar: Key Dates and a Simple Planning Guide"} />

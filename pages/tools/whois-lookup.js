@@ -27,7 +27,7 @@ export default function Page() {
         <title>Whois Lookup & Domain Age Checker Free Online | GetToolKaro</title>
         <meta name="description" content={"Free whois lookup. Find any domain's registrar, registration date, expiry date, nameservers and exact age — using the official RDAP registry service."} />
         <meta name="keywords" content={"whois lookup, domain age checker, domain registrar lookup, when was a domain registered, domain expiry checker, whois & domain age checker online, free whois & domain age checker online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/whois-lookup/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Whois & Domain Age Checker — Free Online Tool | GetToolKaro"} />

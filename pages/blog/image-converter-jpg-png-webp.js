@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Use a free image converter online to change JPG to PNG, PNG to WebP and more: pick the right format, keep the quality, and convert in seconds."} />
         <meta name="keywords" content={"image converter online, convert jpg to png online, png to webp converter, jpg to webp converter, convert image format online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/image-converter-jpg-png-webp/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"JPG to PNG, PNG to WebP: Image Converter"} />

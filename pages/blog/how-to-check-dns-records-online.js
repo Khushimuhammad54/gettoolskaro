@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to check DNS records online: look up A, MX, TXT, NS, CNAME and more for any domain in seconds, free with no sign-up."} />
         <meta name="keywords" content={"check dns records online, dns lookup, dns records checker, check mx records, dns lookup tool"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-check-dns-records-online/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Check DNS Records Online"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert Word to PDF in minutes: turn a Word document into a PDF that looks the same everywhere — free, no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"convert word to pdf, word to pdf online free, doc to pdf, docx to pdf, convert doc to pdf"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-word-to-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Convert Word to PDF Online Free"} />

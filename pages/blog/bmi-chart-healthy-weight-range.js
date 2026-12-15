@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Use a BMI chart to find your healthy weight range: adult ranges by height, BMI charts for teens and kids, what each range means, and what to do in each range."} />
         <meta name="keywords" content={"BMI chart, healthy weight range, BMI chart for adults, BMI ranges by age, healthy BMI weight range"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/bmi-chart-healthy-weight-range/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"BMI Chart: Find Your Healthy Weight Range"} />

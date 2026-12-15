@@ -57,7 +57,7 @@ export default function Page() {
         <title>HTML to PDF Converter Free Online | GetToolKaro</title>
         <meta name="description" content={"HTML to PDF converter free online: paste your HTML code and download it as a PDF. No sign-up, no uploads — your code never leaves your browser."} />
         <meta name="keywords" content={"html to pdf converter, html to pdf, convert html to pdf online, html code to pdf"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/html-to-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"HTML to PDF Converter Free Online | GetToolKaro"} />

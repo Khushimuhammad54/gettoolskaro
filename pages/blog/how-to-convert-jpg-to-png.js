@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert JPG to PNG online free: turn JPG photos into high-quality PNG images in seconds and keep the detail sharp — no sign-up."} />
         <meta name="keywords" content={"convert jpg to png, jpg to png online free, jpg to png converter, jpeg to png, jpg to png free"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-jpg-to-png/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert JPG to PNG Online Free"} />

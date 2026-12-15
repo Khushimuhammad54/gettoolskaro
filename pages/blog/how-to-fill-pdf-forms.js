@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to fill PDF forms online free in minutes: type your answers into any PDF form and download the completed file — no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"pdf forms, fill pdf forms, fill pdf form online free, fillable pdf, complete pdf form online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-fill-pdf-forms/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Fill PDF Forms Online Free"} />

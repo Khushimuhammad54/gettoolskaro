@@ -27,7 +27,7 @@ export default function Page() {
         <title>YouTube Tags Generator Free Online | GetToolKaro</title>
         <meta name="description" content={"YouTube tags generator free online: enter your video topic and get ready-to-paste SEO tags with a 500-character counter. No sign-up needed."} />
         <meta name="keywords" content={"youtube tag generator, youtube tags, video tags generator, youtube seo tags, tags for youtube videos, youtube tag generator online, free youtube tag generator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/youtube-tag-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"YouTube Tag Generator — SEO Tags for Your Videos"} />

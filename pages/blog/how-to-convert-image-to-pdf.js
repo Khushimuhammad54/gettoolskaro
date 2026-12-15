@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Convert images to PDF on mobile and PC with a free image to pdf converter: combine photos into one PDF, pick A4 or Letter, and share it fast."} />
         <meta name="keywords" content={"image to pdf converter, convert image to pdf online, jpg to pdf converter, photos to pdf free, image to pdf mobile"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-image-to-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Convert Image to PDF on Mobile & PC"} />

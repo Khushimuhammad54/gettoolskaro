@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to edit PDF online free in minutes: add text to a PDF, fix a small mistake, and download the edited file — no sign-up, nothing uploaded."} />
         <meta name="keywords" content={"edit pdf online, edit pdf online free, edit pdf, add text to pdf, pdf editor online free"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-edit-pdf-online/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Edit a PDF Online Free"} />

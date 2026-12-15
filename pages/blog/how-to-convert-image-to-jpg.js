@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert image to JPG online free: turn PNG, WebP or any image into a JPG in seconds, keep the quality high, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"convert image to jpg, image to jpg online free, image to jpg converter, png to jpg, webp to jpg"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-image-to-jpg/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert Image to JPG Online Free"} />

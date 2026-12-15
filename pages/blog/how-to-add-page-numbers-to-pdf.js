@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to add page numbers to PDF: stamp numbers on every page, choose the position and style, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"add page numbers to pdf, pdf page numbers, number pdf pages, add page numbers pdf online, insert page numbers pdf"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-add-page-numbers-to-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Add Page Numbers to PDF"} />

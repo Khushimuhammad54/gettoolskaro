@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Use an EMI calculator online to work out your monthly loan EMI before you borrow: principal, interest rate and tenure explained, with a worked example."} />
         <meta name="keywords" content={"emi calculator online, emi calculator, loan emi calculation, calculate monthly emi, loan emi calculator"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-calculate-loan-emi/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Loan EMI Calculator: How to Calculate EMI"} />

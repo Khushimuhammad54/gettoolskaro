@@ -27,7 +27,7 @@ export default function Page() {
         <title>Days Between Two Dates Calculator | GetToolKaro</title>
         <meta name="description" content={"Days between two dates calculator free: count exact days, weeks, months and years between any two dates. Instant result, no sign-up needed."} />
         <meta name="keywords" content={"days calculator, days between dates, date calculator, how many days between, countdown calculator, date difference calculator, days calculator online, free days calculator online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/days-calculator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Days Calculator — Days Between Two Dates"} />

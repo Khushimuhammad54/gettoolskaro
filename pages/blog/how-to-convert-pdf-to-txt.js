@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert PDF to TXT online free: extract the text from any PDF in seconds, copy it or download it as a .txt file, with no sign-up."} />
         <meta name="keywords" content={"convert pdf to txt, pdf to txt online free, pdf to text, extract text from pdf, pdf to txt converter"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-pdf-to-txt/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert PDF to TXT Online Free"} />

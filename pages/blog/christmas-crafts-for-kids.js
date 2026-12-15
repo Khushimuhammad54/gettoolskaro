@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Christmas crafts for kids made easy: paper ornaments, glitter stars and felt trees with simple steps, safety tips, and a free way to save craft photos as PDF."} />
         <meta name="keywords" content={"christmas crafts for kids, kids christmas crafts, paper ornaments, easy christmas crafts, holiday crafts for kids, diy christmas decorations kids"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/christmas-crafts-for-kids/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"Christmas Crafts for Kids: Easy Paper Ornaments to Make"} />

@@ -27,7 +27,7 @@ export default function Page() {
         <title>Job Finder — Search Live Jobs Free | GetToolKaro</title>
         <meta name="description" content={"Free job finder. Search fresh job listings from real employers worldwide — filter by keyword and remote-only, then apply on the employer's own page."} />
         <meta name="keywords" content={"job finder, find jobs online, remote jobs, job search, latest jobs, apply for jobs"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/job-finder/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Job Finder — Free Online Tool | GetToolKaro"} />

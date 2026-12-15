@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to compress images for WhatsApp: size limits, the right quality settings, and how to keep photos sharp while making files small."} />
         <meta name="keywords" content={"compress images for WhatsApp, compress photo for WhatsApp, reduce image size for WhatsApp, WhatsApp image size limit, compress image online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-compress-images-for-whatsapp/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Compress Images for WhatsApp"} />

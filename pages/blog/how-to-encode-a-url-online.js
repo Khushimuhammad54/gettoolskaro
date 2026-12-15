@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to encode a URL online: turn spaces and symbols into safe percent-encoding, decode messy links back to readable text, and fix broken links."} />
         <meta name="keywords" content={"encode a url, url encoder, url encode online, percent encoding, decode url"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-encode-a-url-online/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Encode a URL Online Free"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert PDF to Markdown: turn a PDF into clean .md text for notes and docs, keep headings and lists, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"convert pdf to markdown, pdf to markdown, pdf to md, pdf to markdown converter, pdf to text markdown"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-pdf-to-markdown/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert PDF to Markdown"} />

@@ -27,7 +27,7 @@ export default function Page() {
         <title>Text to Handwriting Converter Free | GetToolKaro</title>
         <meta name="description" content={"Free text to handwriting converter: turn typed text into realistic handwritten notes in several styles and ink colours, then download the page as an image."} />
         <meta name="keywords" content={"text to handwriting, handwriting converter, typed to handwritten, handwriting generator, notes maker, text to handwriting online, free text to handwriting online"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-handwriting/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Text to Handwriting — Free Online Tool | GetToolKaro"} />

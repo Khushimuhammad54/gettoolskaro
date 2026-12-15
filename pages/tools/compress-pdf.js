@@ -66,7 +66,7 @@ export default function Page() {
         <title>Compress PDF — Reduce PDF File Size Free | GetToolKaro</title>
         <meta name="description" content={"Compress PDF online free — shrink your PDF file size in seconds, right in your browser. No sign-up, no uploads, your files stay private."} />
         <meta name="keywords" content={"compress pdf online, reduce pdf size, compress pdf free, shrink pdf file size, pdf compressor"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/compress-pdf/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Compress PDF — Reduce PDF File Size Free"} />

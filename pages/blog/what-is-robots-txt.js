@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"What is robots.txt and how do you create one? Use a free robots.txt generator to tell search engines which pages to crawl and which to skip."} />
         <meta name="keywords" content={"what is robots.txt, what is robots.txt, create robots.txt, robots.txt file, robots.txt example"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/what-is-robots-txt/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"What Is Robots.txt and How to Create One"} />

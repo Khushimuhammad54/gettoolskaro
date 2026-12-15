@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to calculate profit margin free: enter cost and selling price, get profit, margin, markup and break-even — with a worked example."} />
         <meta name="keywords" content={"calculate profit margin, profit margin calculator, profit margin formula, markup calculator, business profit calculator"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-calculate-profit-margin/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Calculate Profit Margin"} />

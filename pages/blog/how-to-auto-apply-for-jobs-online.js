@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to auto apply for jobs online: generate a tailored cover letter and application email in minutes, then track every application you send."} />
         <meta name="keywords" content={"auto apply for jobs online, auto job apply, cover letter generator, job application email, apply for jobs faster"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-auto-apply-for-jobs-online/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Auto Apply for Jobs Online"} />

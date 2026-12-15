@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Use a free YouTube thumbnail downloader to save any thumbnail in HD in seconds: how it works, the right sizes, and how to use thumbnails legally."} />
         <meta name="keywords" content={"youtube thumbnail downloader, download youtube thumbnail hd, save youtube thumbnail, youtube thumbnail size, get youtube thumbnail"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/youtube-thumbnail-downloader-guide/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"YouTube Thumbnail Downloader: Save in HD"} />

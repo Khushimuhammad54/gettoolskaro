@@ -27,7 +27,7 @@ export default function Page() {
         <title>Step Counter — Live Phone Step Counter & KM | GetToolKaro</title>
         <meta name="description" content={"Free step counter: count steps live with your phone’s motion sensor, and convert steps to kilometres, miles and calories. No app install, no sign-up."} />
         <meta name="keywords" content={"step counter, pedometer online, steps to km, steps to calories, how many steps in a km, walk counter"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/step-counter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Step Counter — Live Phone Step Counter & KM"} />

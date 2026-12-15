@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to use an online dictionary: look up meanings, hear pronunciations, read example sentences and find synonyms — free, with no sign-up."} />
         <meta name="keywords" content={"use an online dictionary, online dictionary, english dictionary online, word meanings, dictionary with pronunciation"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-use-an-online-dictionary/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Use an Online Dictionary"} />

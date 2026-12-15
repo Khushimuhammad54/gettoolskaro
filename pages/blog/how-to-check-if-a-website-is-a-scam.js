@@ -110,7 +110,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to check if a website is a scam free: paste the link, spot the warning signs, and check suspicious apps too — before you pay or sign up."} />
         <meta name="keywords" content={"check if a website is a scam, scam website checker, is this website safe, check website legitimacy, online scam checker"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-check-if-a-website-is-a-scam/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Check if a Website Is a Scam"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to convert GBP to PKR online: check today's pound rate in Pakistan, convert any amount to Pakistani rupees, and get the best value — free, no sign-up."} />
         <meta name="keywords" content={"how to convert gbp to pkr, gbp to pkr, pound to pkr, pound rate in pakistan, convert gbp to pkr online"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-convert-gbp-to-pkr/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Convert GBP to PKR (Pound Rate Today)"} />

@@ -28,7 +28,7 @@ export default function Page() {
         <meta name="description" content={"Learn how to compress PDF online free: shrink a large PDF to a smaller size in seconds, keep the quality, and use a free tool with no sign-up."} />
         <meta name="keywords" content={"compress pdf online, compress pdf free, reduce pdf file size, shrink pdf, pdf compressor"} />
         <meta name="author" content={"Khushi Muhammad"} />
-        <meta name="robots" content={"index, follow"} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/how-to-compress-pdf/"} />
         <meta property="og:type" content={"article"} />
         <meta property="og:title" content={"How to Compress PDF Online Free"} />
