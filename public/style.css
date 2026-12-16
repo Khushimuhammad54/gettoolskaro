@@ -1211,3 +1211,28 @@ html{scroll-padding-top:150px}
  .wrap:has(>.toolbox)>.toolbox{padding:.875rem}
  .toolbox .btn{width:100%}
 }
+/* Calculator layout 2026-12-17 (Khushi, Calculator.net-style layout lesson,
+   own design): inputs left, Results right with green header, related
+   tools in side column; stacks on tablet/mobile, nothing cut. */
+.toolbox.calc-layout{max-width:64rem;display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr) minmax(0,13.5rem);gap:1rem;align-items:start;background:transparent;border:0;box-shadow:none;padding:0}
+.calc-inputs,.calc-results,.calc-related{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem;box-shadow:0 8px 26px rgba(80,60,180,.07);min-width:0;box-sizing:border-box}
+.calc-results-head{background:#2e7d32;color:#fff;font-weight:700;font-size:1rem;margin:-1rem -1rem .75rem;padding:.65rem 1rem;border-radius:1rem 1rem 0 0}
+.calc-placeholder{color:#64748b;font-size:.9rem;margin:.25rem 0}
+.calc-results:has(.result.show) .calc-placeholder,.calc-results:has(.result[style*="block"]) .calc-placeholder{display:none}
+.calc-results .result{margin-top:0}
+.calc-bar{height:.65rem;background:#e2e8f0;border-radius:999px;overflow:hidden;margin-top:.75rem;display:none}
+.calc-bar-fill{height:100%;background:#2e7d32;border-radius:999px;transition:width .3s}
+.calc-related h2{font-size:1rem;margin:0 0 .5rem}
+.calc-related .related{display:flex;flex-direction:column;gap:.35rem}
+.calc-related .related a{display:block;padding:.45rem .6rem;border:1px solid var(--line);border-radius:.5rem;text-decoration:none;overflow-wrap:break-word}
+.calc-clear{background:transparent;color:inherit;border:1px solid #cbd5e1;margin-left:.5rem}
+@media(max-width:1023px){
+ .toolbox.calc-layout{grid-template-columns:minmax(0,19rem) minmax(0,1fr)}
+ .calc-related{grid-column:1/-1}
+ .calc-related .related{flex-direction:row;flex-wrap:wrap}
+}
+@media(max-width:640px){
+ .toolbox.calc-layout{grid-template-columns:minmax(0,1fr)}
+ .calc-clear{margin-left:0}
+}
+

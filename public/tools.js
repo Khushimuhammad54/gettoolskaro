@@ -13,6 +13,43 @@ function show(el){if(el)el.classList.add('show')}
 /* ---------- Reset registry (Dec 2026): per-tool reset hooks register here ---------- */
 var TK_RESET_HOOKS={};
 
+
+/* Calculator layout (Khushi 2026-12-17): inputs left, Results right,
+   related tools side; stacks on mobile. Layout only, logic unchanged. */
+(function(){try{
+ var calcs=['age-calculator','bmi-calculator','percentage-calculator','loan-calculator','profit-calculator','days-calculator','step-counter','building-estimator','house-budget','expenditure-calculator','root-calculator','log-calculator','audiobook-speed-calculator','health-checker','currency-converter','usd-to-pkr','gbp-to-pkr','unit-converter','weather-converter'];
+ var slug=(location.pathname.match(/\/tools\/([^\/]+)\//)||[])[1];
+ if(calcs.indexOf(slug)===-1)return;
+ var box=document.querySelector('.toolbox');if(!box||box.classList.contains('calc-layout'))return;
+ var result=box.querySelector('.result');
+ var inputs=document.createElement('div');inputs.className='calc-inputs';
+ Array.prototype.slice.call(box.childNodes).forEach(function(n){if(n!==result)inputs.appendChild(n);});
+ var results=document.createElement('div');results.className='calc-results';
+ results.innerHTML='<div class="calc-results-head">Results</div><p class="calc-placeholder">Enter your values and press Calculate. Your result will appear here.</p>';
+ if(result)results.appendChild(result);
+ var bar=document.createElement('div');bar.className='calc-bar';bar.innerHTML='<div class="calc-bar-fill"></div>';results.appendChild(bar);
+ box.appendChild(inputs);box.appendChild(results);
+ if(!inputs.querySelector('.calc-clear')&&!document.getElementById('pf-clear')){
+   var clear=document.createElement('button');clear.type='button';clear.className='btn calc-clear';clear.textContent='Clear';
+   clear.addEventListener('click',function(){
+     inputs.querySelectorAll('input,textarea').forEach(function(el){var t=(el.getAttribute('type')||'text').toLowerCase();if(['hidden','file','checkbox','radio','color','range'].indexOf(t)===-1&&!el.readOnly)el.value='';});
+     if(result){result.innerHTML='';result.classList.remove('show');result.style.display='none';}
+     bar.style.display='none';
+   });
+   inputs.appendChild(clear);
+ }
+ var rel=null;
+ document.querySelectorAll('section.block').forEach(function(s){var h=s.querySelector('h2');if(h&&h.textContent.trim()==='Related Tools')rel=s;});
+ if(rel){rel.classList.add('calc-related');box.appendChild(rel);}
+ box.classList.add('calc-layout');
+ if(result&&window.MutationObserver){
+   new MutationObserver(function(){
+     var m=(result.textContent||'').match(/(\d+(?:\.\d+)?)\s*%/);
+     if(m){var v=Math.max(0,Math.min(100,parseFloat(m[1])));bar.style.display='block';bar.firstChild.style.width=v+'%';}
+   }).observe(result,{childList:true,characterData:true,subtree:true});
+ }
+}catch(e){}})();
+
 /* ---------- Word Counter ---------- */
 if($('wc-input')){
   const inp=$('wc-input');
