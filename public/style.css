@@ -1236,3 +1236,23 @@ html{scroll-padding-top:150px}
  .calc-clear{margin-left:0}
 }
 
+
+/* Mobile hamburger + sidebar 2026-12-17 (Khushi: hamburger menu sirf
+   mobile user ke liye, sidebar khule). Desktop >760px bilkul unchanged:
+   burger hidden, navy nav bar waisa hi. Mobile <=760px: logo + burger
+   row, nav.main left sidebar ban jata hai jo tap par slide-in hota hai,
+   backdrop par tap / link / Escape se band. Kuch cut nahi: sidebar
+   width min(82vw,300px), dropdown menus sidebar ke andar static. */
+header.site #tk-burger{display:none!important}
+@media(max-width:760px){
+  header.site #tk-burger{display:inline-flex!important;align-items:center;justify-content:center;margin-left:auto;width:2.75rem;height:2.75rem;flex:0 0 auto;background:#1e3a5f;color:#fff;border:0;border-radius:.65rem;font-size:1.35rem;line-height:1;cursor:pointer}
+  header.site nav.main{position:fixed!important;top:0;left:0;bottom:0;height:100dvh;width:min(82vw,300px)!important;max-width:min(82vw,300px)!important;flex:none!important;flex-direction:column;flex-wrap:nowrap!important;align-items:stretch;justify-content:flex-start;gap:.15rem;overflow-y:auto;overflow-x:hidden;white-space:normal!important;background:#1e3a5f;border-radius:0 1rem 1rem 0;padding:1.25rem 1rem 1.5rem;box-sizing:border-box;transform:translateX(-105%);transition:transform .25s ease;z-index:1001;visibility:hidden}
+  body.nav-open header.site nav.main{transform:none;visibility:visible;box-shadow:0 0 70px rgba(20,10,60,.35)}
+  header.site nav.main a{font-size:.95rem;line-height:1.35;padding:.65rem .5rem;white-space:normal;text-align:left;border-bottom:1px solid rgba(255,255,255,.12)}
+  header.site nav.main .nav-drop summary{font-size:.95rem;line-height:1.35;padding:.65rem .5rem;white-space:normal;border-bottom:1px solid rgba(255,255,255,.12)}
+  header.site nav.main .nav-menu{position:static;left:auto;right:auto;min-width:0;max-width:100%;max-height:none;overflow:visible;box-shadow:none;border:0;border-radius:0;padding:.25rem 0 .6rem .8rem;flex-direction:column;gap:.6rem}
+  header.site nav.main .nav-menu .nav-col{min-width:0}
+  header.site nav.main .nav-menu a{font-size:.9rem;padding:.4rem .2rem;border-bottom:0;white-space:normal}
+  body.nav-open .tk-backdrop{display:block;position:fixed;inset:0;background:rgba(18,10,45,.48);z-index:998}
+  body.nav-open{overflow:hidden}
+}

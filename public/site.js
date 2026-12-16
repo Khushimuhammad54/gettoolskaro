@@ -102,9 +102,11 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
 /* Sidebar (UI v3): burger toggle for mobile */
 document.addEventListener('click',function(e){
   if(!e.target.closest)return;
-  if(e.target.closest('#tk-burger')){document.body.classList.toggle('nav-open');}
-  else if(e.target.closest('.tk-backdrop')){document.body.classList.remove('nav-open');}
-  else if(e.target.closest('.sidebar a')){document.body.classList.remove('nav-open');}
+  var burger=document.getElementById('tk-burger');
+  function setNav(open){document.body.classList.toggle('nav-open',open);if(burger){burger.setAttribute('aria-expanded',open?'true':'false');burger.setAttribute('aria-label',open?'Close menu':'Open menu');burger.textContent=open?'\u2715':'\u2630';}}
+  if(e.target.closest('#tk-burger')){setNav(!document.body.classList.contains('nav-open'));}
+  else if(e.target.closest('.tk-backdrop')){setNav(false);}
+  else if(e.target.closest('nav.main a')){setNav(false);}
 });
 
 
@@ -126,5 +128,5 @@ document.addEventListener('click',function(e){
   document.querySelectorAll('.nav-drop[open]').forEach(function(d){d.open=false});
 });
 document.addEventListener('keydown',function(e){
-  if(e.key==='Escape'){document.querySelectorAll('.nav-drop[open]').forEach(function(d){d.open=false})}
+  if(e.key==='Escape'){document.querySelectorAll('.nav-drop[open]').forEach(function(d){d.open=false});document.body.classList.remove('nav-open');var b=document.getElementById('tk-burger');if(b){b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');b.textContent='\u2630';}}
 });

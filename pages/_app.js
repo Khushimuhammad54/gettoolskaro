@@ -5,7 +5,8 @@ import { useRouter } from 'next/router';
 const HEADER = [
   '<header class="site"><div class="wrap">',
   '<a class="logo" href="/"><img class="logo-img" src="/logo.webp" alt="GetToolKaro logo" width="36" height="36">Get<span>ToolKaro</span></a>',
-  '<nav class="main">',
+  '<button id="tk-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tk-main-nav">\u2630</button>',
+  '<nav class="main" id="tk-main-nav" aria-label="Main menu">',
   '<a href="/">Home</a>' +
   '<a href="/tools/pdf-merger/">Merge PDF</a><a href="/tools/pdf-splitter/">Split PDF</a>' +
   '<a href="/tools/compress-pdf/">Compress PDF</a><a href="/tools/pdf-to-word/">PDF to Word</a>' +
@@ -40,7 +41,7 @@ export default function App({ Component, pageProps }) {
         </main>
       </div>
       <div dangerouslySetInnerHTML={{ __html: FOOTER }} />
-      <Script src="/site.js" strategy="afterInteractive" />
+      <Script src="/site.js?v=20261217c" strategy="afterInteractive" />
       {isToolPage && <Script src="/tools.js" strategy="afterInteractive" />}
     </>
   );
