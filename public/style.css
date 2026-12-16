@@ -1274,3 +1274,14 @@ header.site #tk-burger{display:none!important}
 @media(max-width:760px){
   .tk-hero .home-h1{font-size:20px;line-height:26px}
 }
+
+/* Mobile homepage H1 two lines 2026-12-17 (Khushi: heading 3 line
+   mein aa rahi hai, is ko one ya two line mein cover karo).
+   Mobile <=760px only: font screen width ke hisaab se scale hota
+   hai (390px par ~17.5px, 360px par ~16px) taake poori heading
+   2 lines mein aa jaye, letter-spacing thora tight, hero side
+   padding kam taake text ko zyada width mile. Desktop unchanged. */
+@media(max-width:760px){
+  .tk-hero{padding-left:1rem;padding-right:1rem}
+  .tk-hero .home-h1{font-size:clamp(14.5px,4.5vw,17.5px);line-height:1.3;letter-spacing:-.02em;text-wrap:balance}
+}
