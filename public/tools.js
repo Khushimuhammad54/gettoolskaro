@@ -1,6 +1,14 @@
 // GetToolKaro — all tool logic runs 100% in the browser. No data leaves the device.
 function $(id){return document.getElementById(id)}
 function show(el){if(el)el.classList.add('show')}
+/* No default values (Khushi 2026-12-17): tool fields open empty,
+   the user enters their own value. Selects and toggles keep theirs. */
+(function(){try{document.querySelectorAll('.toolbox input,.toolbox textarea').forEach(function(el){
+  var t=(el.getAttribute('type')||'text').toLowerCase();
+  if(el.readOnly||['hidden','file','checkbox','radio','color','range','submit','button'].indexOf(t)>-1)return;
+  el.value='';
+});}catch(e){}})();
+
 
 /* ---------- Reset registry (Dec 2026): per-tool reset hooks register here ---------- */
 var TK_RESET_HOOKS={};
