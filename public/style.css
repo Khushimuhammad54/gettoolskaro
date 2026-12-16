@@ -1266,3 +1266,11 @@ header.site #tk-burger{display:none!important}
   header.site #tk-burger{order:1;margin-left:0;margin-right:0}
   header.site .logo{order:2;margin-left:0;margin-right:auto}
 }
+
+/* Mobile homepage H1 smaller 2026-12-17 (Khushi: uper heading
+   "90 Free Online Tools — PDF Converter, Image, Text & Calculator"
+   ka size kam kar do mobile user ke liye). Mobile <=760px only:
+   24px -> 20px, line-height 26px. Desktop bilkul unchanged. */
+@media(max-width:760px){
+  .tk-hero .home-h1{font-size:20px;line-height:26px}
+}
