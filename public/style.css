@@ -1256,3 +1256,13 @@ header.site #tk-burger{display:none!important}
   body.nav-open .tk-backdrop{display:block;position:fixed;inset:0;background:rgba(18,10,45,.48);z-index:998}
   body.nav-open{overflow:hidden}
 }
+
+/* Mobile header left group 2026-12-17 (Khushi: hamburger menu aur logo
+   aur website ka naam left side mein kar do). Mobile <=760px only:
+   burger sab se left, us ke foran saath logo + GetToolKaro naam,
+   dono left side par ek saath. Desktop >760px bilkul unchanged. */
+@media(max-width:760px){
+  header.site .wrap{justify-content:flex-start}
+  header.site #tk-burger{order:1;margin-left:0;margin-right:0}
+  header.site .logo{order:2;margin-left:0;margin-right:auto}
+}
