@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/og-image.png",
+      "destination": "https://cdn.woopsocial.com/IMAGE/206856845157990400/original",
+      "permanent": false
+    },
+    {
       "source": "/blog/umar-kaise-nikalein-age-calculator/",
       "destination": "/blog/how-to-calculate-age-for-official-documents/",
       "permanent": true
