@@ -42,6 +42,7 @@ export default function App({ Component, pageProps }) {
       </div>
       <div dangerouslySetInnerHTML={{ __html: FOOTER }} />
       <Script src="/site.js?v=20261217c" strategy="afterInteractive" />
+      <Script src="/premium-ui.js?v=1" strategy="afterInteractive" />
       {isToolPage && <Script src="/tools.js" strategy="afterInteractive" />}
     </>
   );
