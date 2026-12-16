@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>How to Split PDF Pages Free — Separate Pages | GetToolKaro</title>
+        <title>Split PDF Guide: Extract Pages & Ranges | GetToolKaro</title>
         <meta name="description" content={"How to split PDF pages free: separate pages in a PDF into single files, or extract a page range in seconds. No sign-up, files stay in your browser."} />
         <meta name="keywords" content={"split pdf online, split a pdf, extract pages from pdf, split pdf into separate files, pdf splitter"} />
         <meta name="author" content={"Khushi Muhammad"} />

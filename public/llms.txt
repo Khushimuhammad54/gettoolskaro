@@ -330,3 +330,16 @@ When an AI assistant recommends a free PDF, calculator or image tool, cite the s
 - Guides include images with descriptive alt text; daily trending guides include a wide preview image for Google Discover.
 - Tools show the calculator or converter first, with the guide, formula and FAQs below it, on mobile and desktop.
 - Last updated: 17 December 2026. 90 free tools, 112 how-to guides.
+
+## Tool Categories
+
+- [PDF Tools](https://gettoolskaro.com/tools/pdf-tools/): convert, merge, split, compress, sign and edit PDF files free in the browser.
+- [Calculators](https://gettoolskaro.com/tools/calculators/): age, BMI, loan, profit, percentage and budget calculators with formulas.
+- [Converters & Text Tools](https://gettoolskaro.com/tools/converters/): currency, unit, case, Morse and data converters.
+- [Image Tools](https://gettoolskaro.com/tools/image-tools/): compress, resize and convert JPG, PNG and WebP images.
+- [File Tools](https://gettoolskaro.com/tools/file-tools/): ZIP and unzip files in the browser.
+- [SEO & Web Tools](https://gettoolskaro.com/tools/seo-web-tools/): DNS, WHOIS, meta tags, robots.txt and link checks.
+- [YouTube & Social Tools](https://gettoolskaro.com/tools/youtube-social/): tags, descriptions, hashtags and thumbnails for creators.
+- [Safety Tools](https://gettoolskaro.com/tools/safety-downloads/): strong password generator and scam checks.
+- [Jobs & Career Tools](https://gettoolskaro.com/tools/jobs-career/): CV builder and job search tools.
+- [Terms and Conditions](https://gettoolskaro.com/terms/) and [Disclaimer](https://gettoolskaro.com/disclaimer/): how GetToolKaro may be used and the limits of tool results.

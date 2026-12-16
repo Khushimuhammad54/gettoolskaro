@@ -24,7 +24,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>USD to PKR Currency Converter: Live Rates | GetToolKaro Blog</title>
+        <title>Dollar to PKR: Reading the Live Rate | GetToolKaro</title>
         <meta name="description" content={"Use a USD to PKR converter to turn dollars into rupees in seconds: how live exchange rates work, worked examples, and what changes the rate you get."} />
         <meta name="keywords" content={"usd to pkr converter, usd to pkr exchange rate, dollars to rupees converter, currency converter online, pkr exchange rate"} />
         <meta name="author" content={"Khushi Muhammad"} />
