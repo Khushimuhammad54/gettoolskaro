@@ -1329,3 +1329,31 @@ section.block:has(>.related) .related{justify-content:center}
 @media(max-width:640px){
   section.block:has(>.related){padding:1.25rem .9rem}
 }
+
+/* Tool input fields professional colour (Khushi 2026-12-17):
+   halka blue-teal border, soft background, focus par wazeh.
+   Saare tools (.toolbox ke andar sab inputs/select/textarea). */
+.toolbox input,.toolbox select,.toolbox textarea{
+  background:linear-gradient(180deg,#f0f9ff 0%,#f0fdfa 100%);
+  border:1.5px solid #a8d8ea;
+  color:var(--ink);
+  transition:border-color .15s ease,box-shadow .15s ease,background .15s ease;
+}
+.toolbox input::placeholder,.toolbox textarea::placeholder{color:#7a8aa0}
+.toolbox input:hover,.toolbox select:hover,.toolbox textarea:hover{border-color:#5fb8cc}
+.toolbox input:focus,.toolbox select:focus,.toolbox textarea:focus{
+  outline:none;border-color:#0ea5b7;background:#fff;
+  box-shadow:0 0 0 3px rgba(20,184,166,.20),0 4px 14px rgba(37,99,235,.10);
+}
+.toolbox input[type=file]{cursor:pointer}
+.toolbox input[type=file]::file-selector-button{
+  background:linear-gradient(90deg,#2563eb,#0d9488);color:#fff;border:0;
+  border-radius:.5rem;padding:.4rem .8rem;margin-right:.6rem;
+  font:inherit;font-weight:600;cursor:pointer;
+}
+.toolbox input[type=checkbox],.toolbox input[type=radio],.toolbox input[type=range]{
+  accent-color:#0d9488;background:transparent;border:0;box-shadow:none;
+}
+.toolbox input[type=checkbox]:focus,.toolbox input[type=radio]:focus,.toolbox input[type=range]:focus{
+  box-shadow:0 0 0 3px rgba(20,184,166,.25);
+}
