@@ -698,9 +698,11 @@ if($('stc-btn')){
 if($('stl-start')){
   let counting=false, steps=0, lastPeak=0, lastMag=0, gotMotion=false, noMotionTimer=null, wakeLock=null;
   const info=t=>{$('stl-info').textContent=t};
-  const update=()=>{const h=parseFloat($('st-height')?.value)||170; const w=parseFloat($('st-weight')?.value)||70; const stride=h*0.415/100; const km=steps*stride/1000;
+  const update=()=>{const h=parseFloat($('st-height')?.value)||170; const w=parseFloat($('st-weight')?.value)||70; const stride=h*0.415/100; const km=steps*stride/1000; const kcal=km*w*1.036;
     $('stl-count').textContent=steps.toLocaleString();
-    $('stl-dist').textContent=km.toFixed(2)+' km \u00b7 ~'+Math.round(km*w*1.036)+' kcal';};
+    $('stl-dist').textContent=km.toFixed(2)+' km \u00b7 ~'+Math.round(kcal)+' kcal';
+    if($('st-steps'))$('st-steps').value=steps;
+    if($('stc-out')){$('stc-out').innerHTML=steps.toLocaleString()+' steps \u2248 <b>'+km.toFixed(2)+' km</b> ('+(km*0.621371).toFixed(2)+' miles) and about <b>'+Math.round(kcal)+' calories</b> burned.<br><span style="color:var(--mut)">Live result \u2014 updates automatically as you walk, based on your height ('+Math.round(stride*100)+' cm stride) and weight.</span>';show($('stc-out'));}};
   const stopCounting=(msg)=>{
     counting=false;window.removeEventListener('devicemotion',onMotion);
     if(noMotionTimer){clearTimeout(noMotionTimer);noMotionTimer=null}
@@ -731,9 +733,10 @@ if($('stl-start')){
       if(counting&&!gotMotion)stopCounting('No motion sensor data received \u2014 live counting works on phones, not on a computer/laptop. Open this page on your phone and press Start, or type your steps in the converter above.');
     },4000);
   };
+  ['st-height','st-weight'].forEach(id=>{if($(id))$(id).addEventListener('input',()=>{if(counting||steps>0)update()})});
   $('stl-stop').onclick=()=>{
     const finalSteps=steps;
-    stopCounting('Stopped. Final count: '+finalSteps.toLocaleString()+' steps \u2014 nice work! It is filled in the converter above, press Convert Steps for distance and calories.');
+    stopCounting('Stopped. Final count: '+finalSteps.toLocaleString()+' steps \u2014 nice work! Distance and calories result is shown in the converter above.');
     if(finalSteps>0&&$('st-steps'))$('st-steps').value=finalSteps;
   };
 }
