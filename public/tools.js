@@ -244,7 +244,7 @@ if($('ir-file')){
 /* Image Converter */
 if($('iv-file')){
   let cur=null;
-  $('iv-file').onchange=e=>{cur=e.target.files[0]||null;if(cur)$('iv-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size)};
+  $('iv-file').onchange=e=>{cur=e.target.files[0]||null;if(cur){$('iv-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size);if(location.pathname.indexOf('webp-to-jpg')>-1)$('iv-btn').click();}};
   $('iv-btn').onclick=()=>{
     if(!cur){$('iv-out').innerHTML='Please choose an image first.';show($('iv-out'));return;}
     $('iv-out').innerHTML='Converting…';show($('iv-out'));
@@ -1348,7 +1348,7 @@ if($('ck-file')){
 /* HEIC to JPG */
 if($('heic-file')){
   let cur=null;
-  $('heic-file').onchange=e=>{cur=e.target.files[0]||null;if(cur)$('heic-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size)};
+  $('heic-file').onchange=e=>{cur=e.target.files[0]||null;if(cur){$('heic-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size);$('heic-btn').click();}};
   $('heic-btn').onclick=()=>{
     if(!cur){$('heic-out').innerHTML='Please choose a HEIC photo first.';show($('heic-out'));return;}
     $('heic-out').innerHTML='Converting… big photos can take a few seconds.';show($('heic-out'));
@@ -1359,7 +1359,13 @@ if($('heic-file')){
     };
     const fail=()=>{$('heic-out').innerHTML='Sorry, this file could not be converted. Please check it is a real HEIC photo and try again.';show($('heic-out'));};
     const run=()=>{
-      if(window.heic2any){
+      if(/\.(jpe?g|png|webp|gif|bmp)$/i.test(cur.name)||/^image\/(jpeg|png|webp|gif|bmp)$/.test(cur.type||'')){
+        loadImg(cur,img=>{
+          const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+          const ctx=c.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0);
+          c.toBlob(b=>b?done(b):fail(),'image/jpeg',0.92);
+        },fail);
+      }else if(window.heic2any){
         window.heic2any({blob:cur,toType:'image/jpeg',quality:0.92}).then(r=>done(Array.isArray(r)?r[0]:r)).catch(fail);
       }else{
         /* Safari can decode HEIC natively */
