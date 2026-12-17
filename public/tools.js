@@ -211,15 +211,40 @@ if($('pw-btn')){
 const tkImgCache=new WeakMap();
 function tkNativeImg(blob){return new Promise((res,rej)=>{const url=URL.createObjectURL(blob);const img=new Image();const t=setTimeout(()=>{URL.revokeObjectURL(url);rej(new Error('timeout'))},20000);img.onload=()=>{clearTimeout(t);res([img,url])};img.onerror=()=>{clearTimeout(t);URL.revokeObjectURL(url);rej(new Error('decode'))};img.src=url;});}
 function tkLoadHeicLib(){return new Promise((res,rej)=>{if(window.heic2any)return res();const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js';sc.onload=()=>window.heic2any?res():rej(new Error('heic lib'));sc.onerror=rej;document.body.appendChild(sc);});}
+function tkSniffType(file){
+  return file.slice(0,16).arrayBuffer().then(function(buf){
+    var b=new Uint8Array(buf);
+    if(b[0]===0xFF&&b[1]===0xD8&&b[2]===0xFF)return 'image/jpeg';
+    if(b[0]===0x89&&b[1]===0x50&&b[2]===0x4E&&b[3]===0x47)return 'image/png';
+    if(b[0]===0x47&&b[1]===0x49&&b[2]===0x46)return 'image/gif';
+    if(b[0]===0x42&&b[1]===0x4D)return 'image/bmp';
+    if(b[0]===0x52&&b[1]===0x49&&b[2]===0x46&&b[3]===0x46&&b[8]===0x57&&b[9]===0x45&&b[10]===0x42&&b[11]===0x50)return 'image/webp';
+    return file.type||'';
+  }).catch(function(){return file.type||'';});
+}
+function tkDataUrlImg(file){return new Promise(function(res,rej){
+  var r=new FileReader();
+  r.onload=function(){var img=new Image();img.onload=function(){res([img,r.result]);};img.onerror=rej;img.src=r.result;};
+  r.onerror=rej;r.readAsDataURL(file);
+});}
 function loadImg(file,cb,err){
   const fail=()=>{if(err)err(new Error('This image could not be read.'))};
   if(!file){fail();return;}
   const hit=tkImgCache.get(file); if(hit){cb(hit[0],hit[1]);return;}
   (async()=>{
-    try{const r=await tkNativeImg(file);tkImgCache.set(file,r);cb(r[0],r[1]);return;}catch(e){}
+    /* Some JPEG/PNG files arrive with an empty or wrong type (WhatsApp,
+       Windows, renamed files) and the browser then refuses the blob.
+       Sniff the real type from the file bytes and re-wrap the blob. */
+    let blob=file;
+    try{
+      const sniffed=await tkSniffType(file);
+      if(sniffed&&sniffed!==file.type)blob=new Blob([file],{type:sniffed});
+    }catch(e){}
+    try{const r=await tkNativeImg(blob);tkImgCache.set(file,r);cb(r[0],r[1]);return;}catch(e){}
+    try{const r=await tkDataUrlImg(blob);tkImgCache.set(file,r);cb(r[0],r[1]);return;}catch(e){}
     try{
       if(window.createImageBitmap){
-        const bmp=await createImageBitmap(file);
+        const bmp=await createImageBitmap(blob);
         const c=document.createElement('canvas');c.width=bmp.width;c.height=bmp.height;
         c.getContext('2d').drawImage(bmp,0,0);
         const url=c.toDataURL('image/png');
@@ -230,8 +255,8 @@ function loadImg(file,cb,err){
     try{
       await tkLoadHeicLib();
       const r=await window.heic2any({blob:file,toType:'image/jpeg',quality:0.92});
-      const blob=Array.isArray(r)?r[0]:r;
-      const out=await tkNativeImg(blob);tkImgCache.set(file,out);cb(out[0],out[1]);return;
+      const hb=Array.isArray(r)?r[0]:r;
+      const out=await tkNativeImg(hb);tkImgCache.set(file,out);cb(out[0],out[1]);return;
     }catch(e){}
     fail();
   })();
@@ -280,24 +305,33 @@ if($('ir-file')){
   };
 }
 
-/* Image Converter */
+/* Image Converter — every image type in (JPG/JPEG, PNG, WebP, HEIC, GIF, BMP) */
 if($('iv-file')){
   let cur=null;
-  $('iv-file').onchange=e=>{cur=e.target.files[0]||null;if(cur){$('iv-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size);$('iv-btn').click();}};
-  $('iv-btn').onclick=()=>{
+  const run=()=>{
     if(!cur){$('iv-out').innerHTML='Please choose an image first.';show($('iv-out'));return;}
-    $('iv-out').innerHTML='Converting…';show($('iv-out'));
+    $('iv-out').innerHTML='⏳ Converting…';show($('iv-out'));
     const type=$('iv-type').value, ext=type.split('/')[1].replace('jpeg','jpg');
     loadImg(cur,img=>{
-      const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
-      const ctx=c.getContext('2d');
-      if(type==='image/jpeg'){ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height)}
-      ctx.drawImage(img,0,0);
-      $('iv-out').innerHTML='<b>Converted to '+ext.toUpperCase()+'.</b> ';show($('iv-out'));
-      const a=document.createElement('a');a.download='converted-image.'+ext;a.href=c.toDataURL(type,0.92);a.textContent='⬇ Download converted image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
-      $('iv-out').appendChild(a);
+      try{
+        const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+        const ctx=c.getContext('2d');
+        if(type==='image/jpeg'){ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height)}
+        ctx.drawImage(img,0,0);
+        c.toBlob(b=>{
+          if(!b){$('iv-out').innerHTML=TK_IMG_ERR;show($('iv-out'));return;}
+          $('iv-out').innerHTML='<b>✅ Converted to '+ext.toUpperCase()+'.</b> '+img.naturalWidth+' × '+img.naturalHeight+' px · '+fmtSize(b.size)+'<br>';show($('iv-out'));
+          const prev=document.createElement('img');prev.src=URL.createObjectURL(b);prev.alt='Converted image preview';prev.style.cssText='max-width:100%;max-height:320px;border-radius:8px;margin-top:10px;display:block';
+          $('iv-out').appendChild(prev);
+          const a=document.createElement('a');a.download=(cur.name.replace(/\.[^.]+$/,'')||'converted-image')+'.'+ext;a.href=URL.createObjectURL(b);a.textContent='⬇ Download '+ext.toUpperCase()+' image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';a.style.fontSize='1.05rem';
+          $('iv-out').appendChild(a);
+        },type,0.92);
+      }catch(e){$('iv-out').innerHTML=TK_IMG_ERR;show($('iv-out'));}
     },()=>{$('iv-out').innerHTML=TK_IMG_ERR;show($('iv-out'));});
   };
+  $('iv-file').onchange=e=>{cur=e.target.files[0]||null;if(cur){$('iv-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size);run();}};
+  if($('iv-type'))$('iv-type').onchange=()=>{if(cur)run();};
+  $('iv-btn').onclick=run;
 }
 
 /* ================= FILE TOOLS ENGINE ================= */
