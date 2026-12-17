@@ -1395,3 +1395,40 @@ section.block:has(>.related) .related{justify-content:center}
   .foot-social{justify-content:center}
   .foot-bar .foot-fine{line-height:1.55}
 }
+
+/* Desktop navbar one row (Khushi 2026-12-17: desktop-site mode mein
+   All Tools / Contact neeche gir rahe thay, navbar ek hi row mein karo).
+   Root cause: nav links kept the old pill padding (.5rem .875rem each)
+   plus 1rem gaps, so the 10 uppercase items needed ~1120px and wrapped
+   inside the 84rem container at narrower desktop widths (~980px
+   desktop-site viewport). Fix desktop only (>=761px): nav never wraps,
+   link padding/gap tightened, font scales down smoothly at narrower
+   widths so all 10 items stay on ONE line. Nav bar width still equals
+   the cards container (84rem, same side padding, both edges aligned),
+   header stays sticky at top, mobile hamburger (<=760px) untouched. */
+@media(min-width:761px){
+  header.site nav.main{
+    flex-wrap:nowrap!important;
+    gap:.3rem;
+    padding:.45rem .6rem;
+    justify-content:space-between;
+  }
+  header.site nav.main>a,
+  header.site nav.main .nav-drop{flex:0 1 auto;min-width:0}
+  header.site nav.main a{
+    font-size:clamp(.64rem,1.22vw,.85rem);
+    letter-spacing:.015em;
+    padding:.35rem .25rem;
+    white-space:nowrap;
+  }
+  header.site nav.main .nav-drop summary{
+    font-size:clamp(.64rem,1.22vw,.85rem);
+    letter-spacing:.015em;
+    padding:.35rem .25rem;
+    white-space:nowrap;
+  }
+  /* Dropdown panel links keep their normal readable size. */
+  header.site nav.main .nav-menu a{
+    font-size:.9rem;padding:.3rem .2rem;white-space:normal;
+  }
+}
