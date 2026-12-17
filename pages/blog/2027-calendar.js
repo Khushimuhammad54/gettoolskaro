@@ -35,6 +35,8 @@ export default function Page() {
         <meta property="og:description" content={"2027 calendar key dates and simple monthly planning tips, plus a free days calculator."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/2027-calendar/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/206433962329899008/original"} />
+        <meta property="og:image:width" content={"1000"} />
+        <meta property="og:image:height" content={"1500"} />
         <meta property="og:image:alt" content={"2027 Calendar: Key Dates and a Simple Planning Guide \u2014 GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"2027 Calendar: Key Dates and a Simple Planning Guide"} />

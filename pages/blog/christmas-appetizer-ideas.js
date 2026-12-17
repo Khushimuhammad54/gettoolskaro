@@ -35,6 +35,8 @@ export default function Page() {
         <meta property="og:description" content={"Christmas appetizer ideas — 5 easy party bites ready in 15 minutes, with make-ahead tips."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/christmas-appetizer-ideas/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/206005365999927296/original"} />
+        <meta property="og:image:width" content={"1000"} />
+        <meta property="og:image:height" content={"1500"} />
         <meta property="og:image:alt" content={"Christmas Appetizer Ideas: 5 Easy Bites Ready in 15 Minutes — GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Christmas Appetizer Ideas: 5 Easy Bites Ready in 15 Minutes"} />

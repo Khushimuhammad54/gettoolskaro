@@ -35,6 +35,8 @@ export default function Page() {
         <meta property="og:description" content={"Cozy Christmas wallpaper ideas for phone and desktop, plus a free resizer to fit your screen."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/cozy-christmas-wallpaper/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/206433634222080000/original"} />
+        <meta property="og:image:width" content={"1000"} />
+        <meta property="og:image:height" content={"1500"} />
         <meta property="og:image:alt" content={"Cozy Christmas Wallpaper Ideas for Phone and Desktop \u2014 GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Cozy Christmas Wallpaper Ideas for Phone and Desktop"} />

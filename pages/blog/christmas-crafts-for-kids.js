@@ -35,6 +35,8 @@ export default function Page() {
         <meta property="og:description" content={"Easy Christmas crafts for kids — paper ornaments, glitter stars and a free keepsake PDF idea."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/christmas-crafts-for-kids/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/205371691033952256/original"} />
+        <meta property="og:image:width" content={"1000"} />
+        <meta property="og:image:height" content={"1500"} />
         <meta property="og:image:alt" content={"Christmas Crafts for Kids: Paper Ornaments — GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Christmas Crafts for Kids: Easy Paper Ornaments to Make"} />

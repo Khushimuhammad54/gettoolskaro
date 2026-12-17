@@ -35,6 +35,8 @@ export default function Page() {
         <meta property="og:description" content={"New Year's Eve outfit ideas — one sparkle piece, easy formulas for every party, plus a sale-discount trick."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/new-years-eve-outfit-ideas/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/205641889011990528/original"} />
+        <meta property="og:image:width" content={"1000"} />
+        <meta property="og:image:height" content={"1500"} />
         <meta property="og:image:alt" content={"New Year&#x27;s Eve Outfit Ideas: Sparkly Looks for Every Party — GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"New Year's Eve Outfit Ideas: Sparkly Looks for Every Party"} />

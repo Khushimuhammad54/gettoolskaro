@@ -35,6 +35,8 @@ export default function Page() {
         <meta property="og:description" content={"New Year nails ideas — gold glitter, silver chrome, black tips and deep red looks matched to your outfit."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/new-year-nails-ideas/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/206005815218274304/original"} />
+        <meta property="og:image:width" content={"1000"} />
+        <meta property="og:image:height" content={"1500"} />
         <meta property="og:image:alt" content={"New Year Nails Ideas: Gold, Silver and Red Looks for the Party — GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"New Year Nails Ideas: Gold, Silver and Red Looks for the Party"} />

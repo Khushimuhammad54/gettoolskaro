@@ -35,6 +35,8 @@ export default function Page() {
         <meta property="og:description" content={"Gift wrapping ideas — kraft paper, ribbon, greenery and handwritten tags that make any present look expensive."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/gift-wrapping-ideas/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/206005548678643712/original"} />
+        <meta property="og:image:width" content={"1000"} />
+        <meta property="og:image:height" content={"1500"} />
         <meta property="og:image:alt" content={"Gift Wrapping Ideas: Simple Ways to Make Presents Look Expensive — GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Gift Wrapping Ideas: Simple Ways to Make Presents Look Expensive"} />

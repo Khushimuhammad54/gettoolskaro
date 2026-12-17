@@ -35,6 +35,8 @@ export default function Page() {
         <meta property="og:description" content={"Cozy Christmas mantle decor ideas — garland, fairy lights, candles, stockings and a photo tip."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/cozy-christmas-mantle-decor-ideas/"} />
         <meta property="og:image" content={"https://cdn.woopsocial.com/IMAGE/205371765583511552/original"} />
+        <meta property="og:image:width" content={"1000"} />
+        <meta property="og:image:height" content={"1500"} />
         <meta property="og:image:alt" content={"Cozy Christmas Mantle Decor Ideas — GetToolKaro"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Cozy Christmas Mantle Decor Ideas with Garland & Stockings"} />

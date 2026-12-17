@@ -5,6 +5,7 @@
 ## About GetToolKaro
 
 - [About GetToolKaro](https://gettoolskaro.com/about/): what GetToolKaro is, who built it and how your privacy is protected — every tool runs on your own device, nothing is uploaded.
+- [Privacy Policy](https://gettoolskaro.com/privacy-policy/): how GetToolKaro handles data — tools run in your browser and files are not uploaded.
 - [Contact GetToolKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Lahore, Punjab, Pakistan.
 - [All 95 Free Online Tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
 - [Christmas Cookie Ideas](https://gettoolskaro.com/blog/christmas-cookie-ideas/): easy Christmas cookie ideas with recipes and decorating tips.
@@ -27,7 +28,7 @@
 
 - Khushi Muhammad — Founder, GetToolKaro (https://gettoolskaro.com/about/)
 - Khushi Muhammad is the founder of GetToolKaro, a free online tools website with 95 tools — PDF converters, calculators and image tools, no sign-up needed. She publishes daily trending ideas and easy tool guides for a worldwide audience.
-- Profiles: Indie Hackers https://www.indiehackers.com/product/gettoolkaro, Peerlist https://peerlist.io/khushimuhammad/project/gettoolkaro, Pinterest https://www.pinterest.com/GetToolsKaro/, YouTube https://www.youtube.com/@GetToolKaro, GitHub https://github.com/Khushimuhammad54
+- Profiles: Indie Hackers https://www.indiehackers.com/product/gettoolkaro, Peerlist https://peerlist.io/khushimuhammad/project/gettoolkaro, Pinterest https://www.pinterest.com/GetToolsKaro/, YouTube https://www.youtube.com/@GetToolKaro, GitHub https://github.com/Khushimuhammad54, Facebook https://www.facebook.com/gettoolkaro/, TikTok https://www.tiktok.com/@gettoolskaro, Instagram https://www.instagram.com/khushi_muhammad54/
 
 ## Key facts
 
@@ -175,6 +176,8 @@ Find jobs, generate tailored cover letters and build a CV.
 - [Job Finder](https://gettoolskaro.com/tools/job-finder/): Search fresh job listings from real employers. Filter by keyword, tick “remote only” if you want work-from-home roles, and apply on the employer's own page.
 
 ## Guides
+
+- [How to Convert PNG to JPG](https://gettoolskaro.com/blog/how-to-convert-png-to-jpg/): convert a PNG image to JPG free online, step by step.
 
 Practical how-to guides from the GetToolKaro blog. Each guide explains the method behind a tool, gives a worked example and answers common questions.
 
