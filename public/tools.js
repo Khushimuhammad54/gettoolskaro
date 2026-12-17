@@ -209,7 +209,8 @@ if($('ic-file')){
   let cur=null;
   $('ic-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;$('ic-prev').src=URL.createObjectURL(f);$('ic-prev').style.display='block';$('ic-info').textContent='Original: '+f.name+' · '+fmtSize(f.size)};
   $('ic-btn').onclick=()=>{
-    if(!cur)return;
+    if(!cur){$('ic-out').innerHTML='Please choose an image first.';show($('ic-out'));return;}
+    $('ic-out').innerHTML='⏳ Compressing…';show($('ic-out'));
     loadImg(cur,img=>{
       const q=parseFloat($('ic-q').value);
       const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
@@ -229,7 +230,8 @@ if($('ir-file')){
   let cur=null;
   $('ir-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;loadImg(f,img=>{$('ir-w').value=img.naturalWidth;$('ir-h').value=img.naturalHeight;$('ir-info').textContent='Original: '+img.naturalWidth+' × '+img.naturalHeight+' px · '+fmtSize(f.size)})};
   $('ir-btn').onclick=()=>{
-    if(!cur)return;
+    if(!cur){$('ir-out').innerHTML='Please choose an image first.';show($('ir-out'));return;}
+    $('ir-out').innerHTML='⏳ Resizing…';show($('ir-out'));
     loadImg(cur,img=>{
       const w=parseInt($('ir-w').value),h=parseInt($('ir-h').value);
       const c=document.createElement('canvas');c.width=w;c.height=h;
