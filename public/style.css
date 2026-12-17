@@ -1214,7 +1214,9 @@ html{scroll-padding-top:150px}
 /* Calculator layout 2026-12-17 (Khushi, Calculator.net-style layout lesson,
    own design): inputs left, Results right with green header, related
    tools in side column; stacks on tablet/mobile, nothing cut. */
-.toolbox.calc-layout{max-width:64rem;display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr) minmax(0,13.5rem);gap:1rem;align-items:start;background:transparent;border:0;box-shadow:none;padding:0}
+.toolbox.calc-layout{width:100%;max-width:64rem!important;display:grid;grid-template-columns:minmax(15rem,19rem) minmax(15rem,1fr) minmax(11rem,13.5rem);gap:1rem;align-items:start;background:transparent;border:0;box-shadow:none;padding:0;box-sizing:border-box}
+.calc-inputs,.calc-results,.calc-related{overflow-wrap:normal;word-break:normal}
+.calc-results .result,.calc-placeholder{overflow-wrap:break-word;word-break:normal}
 .calc-inputs,.calc-results,.calc-related{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem;box-shadow:0 8px 26px rgba(80,60,180,.07);min-width:0;box-sizing:border-box}
 .calc-results-head{background:#2e7d32;color:#fff;font-weight:700;font-size:1rem;margin:-1rem -1rem .75rem;padding:.65rem 1rem;border-radius:1rem 1rem 0 0}
 .calc-placeholder{color:#64748b;font-size:.9rem;margin:.25rem 0}
@@ -1226,13 +1228,13 @@ html{scroll-padding-top:150px}
 .calc-related .related{display:flex;flex-direction:column;gap:.35rem}
 .calc-related .related a{display:block;padding:.45rem .6rem;border:1px solid var(--line);border-radius:.5rem;text-decoration:none;overflow-wrap:break-word}
 .calc-clear{background:transparent;color:inherit;border:1px solid #cbd5e1;margin-left:.5rem}
-@media(max-width:1023px){
- .toolbox.calc-layout{grid-template-columns:minmax(0,19rem) minmax(0,1fr)}
+@media(max-width:1100px){
+ .toolbox.calc-layout{grid-template-columns:minmax(14rem,19rem) minmax(14rem,1fr)}
  .calc-related{grid-column:1/-1}
  .calc-related .related{flex-direction:row;flex-wrap:wrap}
 }
 @media(max-width:640px){
- .toolbox.calc-layout{grid-template-columns:minmax(0,1fr)}
+ .toolbox.calc-layout{grid-template-columns:minmax(0,1fr)!important}
  .calc-clear{margin-left:0}
 }
 
