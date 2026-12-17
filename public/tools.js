@@ -17,7 +17,7 @@ var TK_RESET_HOOKS={};
 /* Calculator layout (Khushi 2026-12-17): inputs left, Results right,
    related tools side; stacks on mobile. Layout only, logic unchanged. */
 (function(){try{
- var calcs=['age-calculator','bmi-calculator','percentage-calculator','loan-calculator','profit-calculator','days-calculator','step-counter','building-estimator','house-budget','expenditure-calculator','root-calculator','log-calculator','audiobook-speed-calculator','health-checker','currency-converter','usd-to-pkr','gbp-to-pkr','unit-converter','weather-converter'];
+ var calcs=['age-calculator','bmi-calculator','percentage-calculator','loan-calculator','profit-calculator','days-calculator','step-counter','building-estimator','house-budget','expenditure-calculator','root-calculator','log-calculator','audiobook-speed-calculator','health-checker','currency-converter','usd-to-pkr','gbp-to-pkr','unit-converter','weather-converter','discount-calculator'];
  var slug=(location.pathname.match(/\/tools\/([^\/]+)\//)||[])[1];
  if(calcs.indexOf(slug)===-1)return;
  var box=document.querySelector('.toolbox');if(!box||box.classList.contains('calc-layout'))return;
@@ -1295,4 +1295,376 @@ if($('wh-go')){$('wh-go').onclick=async()=>{const o=$('wh-out');show(o);const d=
     var btns=box.querySelectorAll('.btn');
     if(btns.length)btns[btns.length-1].after(b);else box.appendChild(b);
   });
+})();
+
+/* ---------- Gap tools (17 Dec 2026): compress to KB, HEIC, QR, discount ---------- */
+/* Compress Image to 100KB (target size) */
+if($('ck-file')){
+  let cur=null;
+  $('ck-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;$('ck-prev').src=URL.createObjectURL(f);$('ck-prev').style.display='block';$('ck-info').textContent='Original: '+f.name+' · '+fmtSize(f.size)};
+  $('ck-btn').onclick=()=>{
+    if(!cur){$('ck-out').innerHTML='Please choose an image first.';show($('ck-out'));return;}
+    const target=parseInt($('ck-target').value,10)*1024;
+    loadImg(cur,img=>{
+      const tryScale=(scale,done)=>{
+        const c=document.createElement('canvas');
+        c.width=Math.max(1,Math.round(img.naturalWidth*scale));c.height=Math.max(1,Math.round(img.naturalHeight*scale));
+        const ctx=c.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);
+        let lo=0.05,hi=0.95,best=null,tries=0;
+        const step=()=>{
+          const q=(lo+hi)/2;
+          c.toBlob(b=>{
+            tries++;
+            if(b.size<=target){best=b;lo=q;}else{hi=q;}
+            if(tries<12&&hi-lo>0.02){step();}
+            else if(best){done(best);}
+            else{c.toBlob(b2=>done(b2.size<=target?b2:null),'image/jpeg',0.05);}
+          },'image/jpeg',q);
+        };step();
+      };
+      const finish=b=>{
+        if(!b){$('ck-out').innerHTML='Could not reach that size. Please try a larger target.';show($('ck-out'));return;}
+        $('ck-out').innerHTML='<b>Compressed size:</b> '+fmtSize(b.size)+' (target '+$('ck-target').value+' KB, saved '+Math.max(0,100-b.size/cur.size*100).toFixed(0)+'%)';
+        show($('ck-out'));
+        const a=document.createElement('a');a.download='compressed-'+$('ck-target').value+'kb-'+cur.name.replace(/\.[^.]+$/,'')+'.jpg';a.href=URL.createObjectURL(b);a.textContent='⬇ Download compressed image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
+        $('ck-out').appendChild(document.createElement('br'));$('ck-out').appendChild(a);
+      };
+      tryScale(1,b=>{ if(b){finish(b);} else { tryScale(0.7,b2=>{ if(b2){finish(b2);} else { tryScale(0.5,finish); } }); } });
+    });
+  };
+}
+
+/* HEIC to JPG */
+if($('heic-file')){
+  let cur=null;
+  $('heic-file').onchange=e=>{cur=e.target.files[0]||null;if(cur)$('heic-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size)};
+  $('heic-btn').onclick=()=>{
+    if(!cur){$('heic-out').innerHTML='Please choose a HEIC photo first.';show($('heic-out'));return;}
+    $('heic-out').innerHTML='Converting… big photos can take a few seconds.';show($('heic-out'));
+    const done=blob=>{
+      $('heic-out').innerHTML='<b>Converted to JPG.</b> '+fmtSize(blob.size)+' ';
+      const a=document.createElement('a');a.download=cur.name.replace(/\.[^.]+$/,'')+'.jpg';a.href=URL.createObjectURL(blob);a.textContent='⬇ Download JPG';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
+      $('heic-out').appendChild(a);
+    };
+    const fail=()=>{$('heic-out').innerHTML='Sorry, this file could not be converted. Please check it is a real HEIC photo and try again.';show($('heic-out'));};
+    const run=()=>{
+      if(window.heic2any){
+        window.heic2any({blob:cur,toType:'image/jpeg',quality:0.92}).then(r=>done(Array.isArray(r)?r[0]:r)).catch(fail);
+      }else{
+        /* Safari can decode HEIC natively */
+        loadImg(cur,img=>{
+          const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+          const ctx=c.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0);
+          c.toBlob(b=>b?done(b):fail(),'image/jpeg',0.92);
+        });
+        setTimeout(()=>{if($('heic-out').textContent.indexOf('Converting')===0)fail();},15000);
+      }
+    };
+    if(window.heic2any){run();}
+    else{
+      const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js';
+      s.onload=run;s.onerror=run;document.body.appendChild(s);
+    }
+  };
+}
+
+/* QR Code Generator */
+if($('qr-btn')){
+  $('qr-btn').onclick=()=>{
+    const text=($('qr-text').value||'').trim();
+    if(!text){$('qr-out').innerHTML='Please type a link or text first.';show($('qr-out'));return;}
+    const make=()=>{
+      try{
+        const qr=qrcode(0,'M');qr.addData(text);qr.make();
+        const size=parseInt($('qr-size').value,10),count=qr.getModuleCount(),cell=Math.floor(size/(count+8)),dim=cell*(count+8);
+        const c=document.createElement('canvas');c.width=dim;c.height=dim;
+        const ctx=c.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,dim,dim);ctx.fillStyle='#000000';
+        for(let r=0;r<count;r++)for(let col=0;col<count;col++)if(qr.isDark(r,col))ctx.fillRect((col+4)*cell,(r+4)*cell,cell,cell);
+        $('qr-out').innerHTML='<b>Your QR code is ready.</b><br>';
+        c.style.maxWidth='100%';c.style.height='auto';$('qr-out').appendChild(c);
+        const a=document.createElement('a');a.download='qr-code.png';a.href=c.toDataURL('image/png');a.textContent='⬇ Download QR code PNG';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
+        $('qr-out').appendChild(document.createElement('br'));$('qr-out').appendChild(a);show($('qr-out'));
+      }catch(e){$('qr-out').innerHTML='That text is too long for one QR code. Please shorten it and try again.';show($('qr-out'));}
+    };
+    if(window.qrcode){make();}
+    else{
+      const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js';
+      s.onload=make;s.onerror=()=>{$('qr-out').innerHTML='QR library could not load. Please check your connection and try again.';show($('qr-out'));};
+      document.body.appendChild(s);
+    }
+  };
+}
+
+/* Discount Calculator */
+if($('dc-btn')){
+  const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+  const calc=()=>{
+    const price=parseFloat($('dc-price').value),off=parseFloat($('dc-off').value),tax=parseFloat($('dc-tax').value)||0;
+    if(!(price>0)||isNaN(off)){ $('dc-out').innerHTML='Enter the original price and discount percent first.';show($('dc-out'));return; }
+    const saved=price*off/100,sale=price-saved,taxAmt=sale*tax/100,total=sale+taxAmt;
+    $('dc-out').innerHTML='<span class="big">Sale price: '+fmt(sale)+'</span><br>You save: '+fmt(saved)+' ('+off+'% off '+fmt(price)+')'+(tax>0?'<br>Tax ('+tax+'%): '+fmt(taxAmt)+'<br><b>Final price with tax: '+fmt(total)+'</b>':'');
+    show($('dc-out'));
+  };
+  $('dc-btn').onclick=calc;
+  ['dc-price','dc-off','dc-tax'].forEach(id=>{$(id).addEventListener('input',()=>{if($('dc-price').value&&$('dc-off').value)calc();});});
+}
+
+/* ---------- PDF tools engine (tk-process) — restored 17 Dec 2026 ----------
+   These 24 tools had a button but no handler. All processing is in-browser. */
+(function(){
+  var btn=$('tk-process'); if(!btn) return;
+  var slug=(location.pathname.match(/\/tools\/([^\/]+)\//)||[])[1];
+  var out=$('tk-out');
+  function msg(t){out.innerHTML=t;show(out);}
+  function save(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.textContent='⬇ Download '+name;a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';out.appendChild(document.createElement('br'));out.appendChild(a);}
+  function waitLib(name,ms){return new Promise(function(res,rej){var t=0;var iv=setInterval(function(){if(window[name]){clearInterval(iv);res(window[name]);}else if((t+=200)>(ms||15000)){clearInterval(iv);rej(new Error(name+' did not load'))}},200);});}
+  function loadScript(src){return new Promise(function(res,rej){var s=document.createElement('script');s.src=src;s.onload=res;s.onerror=rej;document.body.appendChild(s);});}
+  function fileOf(id){var el=$(id);return el&&el.files&&el.files[0];}
+  function need(id){var f=fileOf(id);if(!f)throw new Error('Please choose a file first.');return f;}
+  async function pdfLib(){return waitLib('PDFLib');}
+  async function pdfJs(){var lib=await waitLib('pdfjsLib');lib.GlobalWorkerOptions.workerSrc='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';return lib;}
+  async function loadDoc(f){var L=await pdfLib();return L.PDFDocument.load(await f.arrayBuffer(),{ignoreEncryption:true});}
+  async function saveDoc(doc,name,note){var bytes=await doc.save({useObjectStreams:true});msg('<b>Done!</b> '+(note||''));save(new Blob([bytes],{type:'application/pdf'}),name);}
+  function base(f){return f.name.replace(/\.[^.]+$/,'');}
+  async function pdfText(f){var lib=await pdfJs();var doc=await lib.getDocument({data:await f.arrayBuffer()}).promise;var pages=[];
+    for(var i=1;i<=doc.numPages;i++){var page=await doc.getPage(i);var tc=await page.getTextContent();var lines={},order=[];
+      tc.items.forEach(function(it){var y=Math.round(it.transform[5]);if(!lines[y]){lines[y]=[];order.push(y);}lines[y].push(it.str);});
+      order.sort(function(a,b){return b-a;});pages.push(order.map(function(y){return lines[y].join(' ');}).join('\n'));}
+    return pages;}
+  async function renderPage(f,pno,scale){var lib=await pdfJs();var doc=await lib.getDocument({data:await f.arrayBuffer()}).promise;
+    var page=await doc.getPage(Math.min(Math.max(1,pno),doc.numPages));var vp=page.getViewport({scale:scale||1.5});
+    var c=document.createElement('canvas');c.width=vp.width;c.height=vp.height;
+    await page.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;return c;}
+
+  /* --- interactive previews / lists --- */
+  var ogOrder=null,ogDoc=null,spFiles=[],rdRects=[],rdScale=1,sgDrawn=false;
+  if(slug==='organize-pdf'&&$('og-file')){
+    var ogRender=function(){var el=$('og-list');if(!ogOrder){el.innerHTML='';return;}
+      el.innerHTML=ogOrder.map(function(p,i){return '<div style="display:flex;gap:6px;align-items:center;margin:4px 0"><span style="flex:1">Page '+(p+1)+'</span><button type="button" class="btn alt" data-og="up" data-i="'+i+'">↑</button><button type="button" class="btn alt" data-og="down" data-i="'+i+'">↓</button><button type="button" class="btn alt" data-og="del" data-i="'+i+'">✕</button></div>';}).join('');
+      el.querySelectorAll('button').forEach(function(b){b.onclick=function(){var i=+b.dataset.i;
+        if(b.dataset.og==='del')ogOrder.splice(i,1);
+        else if(b.dataset.og==='up'&&i>0){var t=ogOrder[i-1];ogOrder[i-1]=ogOrder[i];ogOrder[i]=t;}
+        else if(b.dataset.og==='down'&&i<ogOrder.length-1){var t2=ogOrder[i+1];ogOrder[i+1]=ogOrder[i];ogOrder[i]=t2;}
+        ogRender();};});};
+    $('og-file').onchange=async function(){var f=fileOf('og-file');if(!f)return;try{ogDoc=await loadDoc(f);ogOrder=ogDoc.getPageIndices();ogRender();}catch(e){msg('Could not read that PDF.');}};
+    $('og-add').onchange=async function(){var f=fileOf('og-add');if(!f||!ogDoc)return;try{var src=await loadDoc(f);var copied=await ogDoc.copyPages(src,src.getPageIndices());copied.forEach(function(p){ogDoc.addPage(p);});ogOrder=ogDoc.getPageIndices();ogRender();msg('Pages added. Reorder or delete, then press Organize PDF.');}catch(e){msg('Could not add pages from that PDF.');}};
+  }
+  if(slug==='scan-to-pdf'){
+    var spRender=function(){$('sp-list').textContent=spFiles.length?spFiles.length+' page(s) ready: '+spFiles.map(function(f){return f.name;}).join(', '):'No pages yet — add photos or take a scan.';};
+    var spAdd=function(files){Array.prototype.forEach.call(files,function(f){spFiles.push(f);});spRender();};
+    if($('sp-file'))$('sp-file').onchange=function(e){spAdd(e.target.files);};
+    if($('sp-camera'))$('sp-camera').onchange=function(e){spAdd(e.target.files);};
+    if($('sp-add'))$('sp-add').onclick=function(){$('sp-file').click();};
+  }
+  if(slug==='edit-pdf'&&$('ep-file')){$('ep-file').onchange=async function(){var f=fileOf('ep-file');if(!f)return;try{var c=await renderPage(f,1,1.2);var cv=$('ep-canvas');cv.width=c.width;cv.height=c.height;cv.getContext('2d').drawImage(c,0,0);cv.style.display='block';}catch(e){}};}
+  if(slug==='redact-pdf'){
+    var rdShow=async function(){var f=fileOf('rd-file');if(!f)return;try{var c=await renderPage(f,parseInt($('rd-page').value)||1,1.5);var cv=$('rd-canvas');cv.width=c.width;cv.height=c.height;cv.getContext('2d').drawImage(c,0,0);cv.style.display='block';$('rd-hint').style.display='block';}catch(e){msg('Could not preview that PDF.');}};
+    if($('rd-file'))$('rd-file').onchange=rdShow;
+    if($('rd-page'))$('rd-page').onchange=rdShow;
+    var cv2=$('rd-canvas'),drag=null;
+    if(cv2){
+      var pos=function(e){var r=cv2.getBoundingClientRect();return {x:(e.clientX-r.left)*cv2.width/r.width,y:(e.clientY-r.top)*cv2.height/r.height};};
+      cv2.addEventListener('pointerdown',function(e){drag=pos(e);});
+      cv2.addEventListener('pointerup',function(e){if(!drag)return;var p=pos(e);
+        var rect={page:parseInt($('rd-page').value)||1,x:Math.min(drag.x,p.x),y:Math.min(drag.y,p.y),w:Math.abs(p.x-drag.x),h:Math.abs(p.y-drag.y),cw:cv2.width,ch:cv2.height};
+        if(rect.w>5&&rect.h>5){rdRects.push(rect);var ctx=cv2.getContext('2d');ctx.fillStyle='#000';ctx.fillRect(rect.x,rect.y,rect.w,rect.h);
+          $('rd-count').textContent=rdRects.length+' area(s) marked.';}
+        drag=null;});
+    }
+    if($('rd-clear'))$('rd-clear').onclick=function(){rdRects=[];$('rd-count').textContent='No areas marked yet.';rdShow();};
+  }
+  if(slug==='sign-pdf'&&$('sg-canvas')){
+    var sc=$('sg-canvas'),sctx=sc.getContext('2d');if(!sctx)sctx={beginPath:function(){},moveTo:function(){},lineTo:function(){},stroke:function(){},clearRect:function(){}};sctx.lineWidth=2.5;sctx.lineCap='round';var drawing=false;
+    var spos=function(e){var r=sc.getBoundingClientRect();return {x:(e.clientX-r.left)*sc.width/r.width,y:(e.clientY-r.top)*sc.height/r.height};};
+    sc.addEventListener('pointerdown',function(e){drawing=true;var p=spos(e);sctx.beginPath();sctx.moveTo(p.x,p.y);});
+    sc.addEventListener('pointermove',function(e){if(!drawing)return;var p=spos(e);sctx.lineTo(p.x,p.y);sctx.stroke();sgDrawn=true;});
+    sc.addEventListener('pointerup',function(){drawing=false;});
+    if($('sg-clear'))$('sg-clear').onclick=function(){sctx.clearRect(0,0,sc.width,sc.height);sgDrawn=false;};
+  }
+  if(slug==='pdf-forms'&&$('pf-file')){
+    $('pf-file').onchange=async function(){var f=fileOf('pf-file');if(!f)return;
+      try{var doc=await loadDoc(f);var fields=doc.getForm().getFields();
+        if(!fields.length){$('pf-fields').innerHTML='No fillable fields found in this PDF.';$('pf-builtin').style.display='block';return;}
+        $('pf-builtin').style.display='none';
+        $('pf-fields').innerHTML=fields.map(function(fl,i){return '<label>'+fl.getName()+'</label><input type="text" data-pf="'+i+'" placeholder="Enter value">';}).join('');
+      }catch(e){$('pf-fields').textContent='Could not read that PDF form.';}};
+  }
+
+  btn.onclick=async function(){
+    btn.disabled=true;msg('Working… please wait.');
+    try{
+      var L,f,doc,pages,i;
+      switch(slug){
+      case 'compress-pdf': f=need('cmp-file');doc=await loadDoc(f);
+        doc.setTitle('');doc.setAuthor('');doc.setSubject('');doc.setProducer('GetToolKaro');doc.setCreator('GetToolKaro');
+        var bytes=await doc.save({useObjectStreams:true});
+        msg('<b>Done!</b> Original: '+fmtSize(f.size)+' → Compressed: '+fmtSize(bytes.length)+' (saved '+Math.max(0,100-bytes.length/f.size*100).toFixed(0)+'%).');
+        save(new Blob([bytes],{type:'application/pdf'}),base(f)+'-compressed.pdf');break;
+      case 'rotate-pdf': f=need('rt-file');doc=await loadDoc(f);L=await pdfLib();
+        doc.getPages().forEach(function(p){p.setRotation(L.degrees((p.getRotation().angle+parseInt($('rt-angle').value))%360));});
+        await saveDoc(doc,base(f)+'-rotated.pdf');break;
+      case 'remove-pages': f=need('rp-file');doc=await loadDoc(f);
+        var remove={};($('rp-pages').value||'').split(',').forEach(function(part){part=part.trim();var m=part.match(/^(\d+)\s*-\s*(\d+)$/);
+          if(m){for(var n=+m[1];n<=+m[2];n++)remove[n]=1;}else if(/^\d+$/.test(part))remove[+part]=1;});
+        var keep=doc.getPageIndices().filter(function(ix){return !remove[ix+1];});
+        if(!keep.length)throw new Error('That would remove every page. Please check the page numbers.');
+        var nd=await (await pdfLib()).PDFDocument.create();(await nd.copyPages(doc,keep)).forEach(function(p){nd.addPage(p);});
+        await saveDoc(nd,base(f)+'-pages-removed.pdf',keep.length+' page(s) kept.');break;
+      case 'crop-pdf': f=need('cr-file');doc=await loadDoc(f);
+        var T=parseFloat($('cr-top').value)||0,R=parseFloat($('cr-right').value)||0,B=parseFloat($('cr-bottom').value)||0,Lf=parseFloat($('cr-left').value)||0;
+        doc.getPages().forEach(function(p){var s=p.getSize();p.setCropBox(Lf,B,Math.max(10,s.width-Lf-R),Math.max(10,s.height-T-B));});
+        await saveDoc(doc,base(f)+'-cropped.pdf');break;
+      case 'page-numbers': f=need('pn-file');doc=await loadDoc(f);L=await pdfLib();
+        var font=await doc.embedFont(L.StandardFonts.Helvetica);var posv=$('pn-pos').value;
+        doc.getPages().forEach(function(p,ix){var s=p.getSize(),t=String(ix+1),w=font.widthOfTextAtSize(t,11);
+          var x=posv.indexOf('left')>-1?36:posv.indexOf('right')>-1?s.width-36-w:(s.width-w)/2;
+          var y=posv.indexOf('top')===0?s.height-30:24;
+          p.drawText(t,{x:x,y:y,size:11,font:font,color:L.rgb(0.2,0.2,0.2)});});
+        await saveDoc(doc,base(f)+'-numbered.pdf');break;
+      case 'watermark-pdf': f=need('wm-file');doc=await loadDoc(f);L=await pdfLib();
+        var wfont=await doc.embedFont(L.StandardFonts.HelveticaBold);var wt=$('wm-text').value||'GetToolKaro';
+        var op=parseFloat($('wm-opacity').value)||0.3,wpos=$('wm-pos').value;
+        doc.getPages().forEach(function(p){var s=p.getSize();var size=wpos==='center'||wpos==='diagonal'?48:16;
+          var w=wfont.widthOfTextAtSize(wt,size);var x=(s.width-w)/2,y=s.height/2,rot=0;
+          if(wpos==='diagonal')rot=35;else if(wpos==='top-left'){x=36;y=s.height-50;}else if(wpos==='top-right'){x=s.width-36-w;y=s.height-50;}
+          else if(wpos==='bottom-left'){x=36;y=36;}else if(wpos==='bottom-right'){x=s.width-36-w;y=36;}
+          p.drawText(wt,{x:x,y:y,size:size,font:wfont,color:L.rgb(0.5,0.5,0.5),opacity:op,rotate:L.degrees(rot)});});
+        await saveDoc(doc,base(f)+'-watermarked.pdf');break;
+      case 'edit-pdf': f=need('ep-file');doc=await loadDoc(f);L=await pdfLib();
+        var efont=await doc.embedFont(L.StandardFonts.Helvetica);
+        var pno=Math.min(Math.max(1,parseInt($('ep-page').value)||1),doc.getPageCount());
+        var pg=doc.getPages()[pno-1],ps=pg.getSize(),et=$('ep-text').value||'',es=parseFloat($('ep-size').value)||18;
+        var ew=efont.widthOfTextAtSize(et,es),epos=$('ep-pos').value,ex=36,ey=ps.height-50;
+        if(epos==='tr'){ex=ps.width-36-ew;}else if(epos==='bl'){ey=36;}else if(epos==='br'){ex=ps.width-36-ew;ey=36;}
+        else if(epos==='c'){ex=(ps.width-ew)/2;ey=ps.height/2;}
+        pg.drawText(et,{x:ex,y:ey,size:es,font:efont,color:L.rgb(0.1,0.1,0.1)});
+        await saveDoc(doc,base(f)+'-edited.pdf');break;
+      case 'sign-pdf': f=need('sg-file');doc=await loadDoc(f);L=await pdfLib();
+        var last=doc.getPages()[doc.getPageCount()-1],ls=last.getSize();
+        if(sgDrawn){var png=await doc.embedPng($('sg-canvas').toDataURL('image/png'));
+          last.drawImage(png,{x:ls.width-220,y:40,width:180,height:67});}
+        else{var sfont=await doc.embedFont(L.StandardFonts.HelveticaOblique);
+          last.drawText($('sg-name').value||'Signed',{x:ls.width-220,y:60,size:22,font:sfont,color:L.rgb(0.1,0.1,0.4)});}
+        await saveDoc(doc,base(f)+'-signed.pdf','Signature placed on the last page.');break;
+      case 'organize-pdf': if(!ogDoc||!ogOrder||!ogOrder.length)throw new Error('Please choose a PDF first.');
+        var od=await (await pdfLib()).PDFDocument.create();(await od.copyPages(ogDoc,ogOrder)).forEach(function(p){od.addPage(p);});
+        await saveDoc(od,'organized.pdf',ogOrder.length+' page(s) in your chosen order.');break;
+      case 'scan-to-pdf': if(!spFiles.length)throw new Error('Please add at least one photo first.');
+        L=await pdfLib();doc=await L.PDFDocument.create();
+        for(i=0;i<spFiles.length;i++){var img=await new Promise(function(res){loadImg(spFiles[i],res);});
+          var c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+          var cx=c.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,c.width,c.height);cx.drawImage(img,0,0);
+          var jpg=await doc.embedJpg(c.toDataURL('image/jpeg',0.9));
+          var pw=595,ph=pw*c.height/c.width;var page=doc.addPage([pw,ph]);page.drawImage(jpg,{x:0,y:0,width:pw,height:ph});}
+        await saveDoc(doc,'scan.pdf',spFiles.length+' page(s) created.');break;
+      case 'pdf-to-pdfa': f=need('pa-file');doc=await loadDoc(f);
+        if($('pa-title').value)doc.setTitle($('pa-title').value);
+        if($('pa-author').value)doc.setAuthor($('pa-author').value);
+        doc.setProducer('GetToolKaro PDF/A');doc.setCreator('GetToolKaro');
+        await saveDoc(doc,base(f)+'-pdfa.pdf','Saved with PDF/A-style metadata.');break;
+      case 'pdf-forms': f=need('pf-file');doc=await loadDoc(f);L=await pdfLib();
+        var form=doc.getForm(),fields=form.getFields();
+        if(fields.length){document.querySelectorAll('[data-pf]').forEach(function(inp){var fl=fields[+inp.dataset.pf];
+            try{if(fl.constructor.name==='PDFTextField')fl.setText(inp.value);}catch(e){}});
+          try{form.flatten();}catch(e){}
+          await saveDoc(doc,base(f)+'-filled.pdf');}
+        else{var ffont=await doc.embedFont(L.StandardFonts.Helvetica);var fp=doc.getPages()[0],fs=fp.getSize();
+          var lines=[['Full name: ', $('pf-name').value],['Date: ',$('pf-date').value],['Signature: ',$('pf-sign').value]];
+          lines.forEach(function(ln,ix){if(ln[1])fp.drawText(ln[0]+ln[1],{x:48,y:fs.height-70-ix*26,size:13,font:ffont});});
+          await saveDoc(doc,base(f)+'-filled.pdf');}
+        break;
+      case 'redact-pdf': f=need('rd-file');doc=await loadDoc(f);L=await pdfLib();
+        rdRects.forEach(function(r){var p=doc.getPages()[r.page-1];if(!p)return;var s=p.getSize();
+          p.drawRectangle({x:r.x/r.cw*s.width,y:s.height-(r.y+r.h)/r.ch*s.height,width:r.w/r.cw*s.width,height:r.h/r.ch*s.height,color:L.rgb(0,0,0)});});
+        var words=($('rd-words').value||'').split(',').map(function(w){return w.trim().toLowerCase();}).filter(Boolean);
+        if(words.length){var lib=await pdfJs();var jdoc=await lib.getDocument({data:await f.arrayBuffer()}).promise;
+          for(i=1;i<=jdoc.numPages;i++){var jp=await jdoc.getPage(i);var vp=jp.getViewport({scale:1});var tc=await jp.getTextContent();
+            var p2=doc.getPages()[i-1];
+            tc.items.forEach(function(it){var low=it.str.toLowerCase();
+              words.forEach(function(w){var ix=low.indexOf(w);if(ix<0)return;
+                var x=it.transform[4]+it.width*ix/Math.max(1,it.str.length);
+                p2.drawRectangle({x:x-1,y:it.transform[5]-2,width:it.width*w.length/Math.max(1,it.str.length)+2,height:(it.height||10)+4,color:L.rgb(0,0,0)});});});}}
+        if(!rdRects.length&&!words.length)throw new Error('Mark an area on the page or type words to redact first.');
+        await saveDoc(doc,base(f)+'-redacted.pdf');break;
+      case 'compare-pdf': var fa=need('cp-a'),fb=need('cp-b');
+        var ta=(await pdfText(fa)).join('\n'),tb=(await pdfText(fb)).join('\n');
+        var la=ta.split('\n').map(function(x){return x.trim();}).filter(Boolean),lb=tb.split('\n').map(function(x){return x.trim();}).filter(Boolean);
+        var setB={},setA={};lb.forEach(function(x){setB[x]=1;});la.forEach(function(x){setA[x]=1;});
+        var onlyA=la.filter(function(x){return !setB[x];}),onlyB=lb.filter(function(x){return !setA[x];});
+        msg('<b>Comparison done.</b> PDF 1: '+la.length+' text lines · PDF 2: '+lb.length+' text lines.<br>Lines only in PDF 1: '+onlyA.length+' · Lines only in PDF 2: '+onlyB.length+(onlyA.length||onlyB.length?'':'<br>The text of both PDFs is identical.'));
+        save(new Blob(['ONLY IN PDF 1 ('+fa.name+'):\n'+onlyA.join('\n')+'\n\nONLY IN PDF 2 ('+fb.name+'):\n'+onlyB.join('\n')],{type:'text/plain'}),'pdf-comparison.txt');break;
+      case 'pdf-to-txt': f=need('pt-file');pages=await pdfText(f);
+        msg('<b>Done!</b> Text extracted from '+pages.length+' page(s).');
+        save(new Blob([pages.join('\n\n--- Page break ---\n\n')],{type:'text/plain'}),base(f)+'.txt');break;
+      case 'pdf-to-markdown': f=need('pmd-file');pages=await pdfText(f);
+        var md=pages.map(function(pg,ix){return '## Page '+(ix+1)+'\n\n'+pg;}).join('\n\n');
+        msg('<b>Done!</b> Markdown created from '+pages.length+' page(s).');
+        save(new Blob([md],{type:'text/markdown'}),base(f)+'.md');break;
+      case 'pdf-to-jpg': case 'pdf-to-png': f=need(slug==='pdf-to-jpg'?'pj-file':'pp-file');
+        var lib2=await pdfJs();var jdoc2=await lib2.getDocument({data:await f.arrayBuffer()}).promise;
+        msg('<b>Done!</b> '+jdoc2.numPages+' page image(s) ready below.');
+        for(i=1;i<=jdoc2.numPages;i++){var cnv=await renderPage(f,i,2);
+          var blob=await new Promise(function(res){cnv.toBlob(res,slug==='pdf-to-jpg'?'image/jpeg':'image/png',0.92);});
+          save(blob,base(f)+'-page-'+i+(slug==='pdf-to-jpg'?'.jpg':'.png'));}
+        break;
+      case 'pdf-to-excel': f=need('pe-file');await waitLib('XLSX');pages=await pdfText(f);
+        var wb=XLSX.utils.book_new();
+        pages.forEach(function(pg,ix){var rows=pg.split('\n').map(function(line){return line.split(/\s{2,}|\t/);});
+          XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(rows),'Page '+(ix+1));});
+        msg('<b>Done!</b> Excel file created with one sheet per page.');
+        save(new Blob([XLSX.write(wb,{bookType:'xlsx',type:'array'})],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}),base(f)+'.xlsx');break;
+      case 'excel-to-pdf': f=need('ep-file');await waitLib('XLSX');L=await pdfLib();
+        var wb2=XLSX.read(await f.arrayBuffer());doc=await L.PDFDocument.create();
+        var xfont=await doc.embedFont(L.StandardFonts.Helvetica);
+        wb2.SheetNames.forEach(function(sn){var rows=XLSX.utils.sheet_to_json(wb2.Sheets[sn],{header:1});
+          var page=doc.addPage([595,842]),y=800;
+          page.drawText(sn,{x:40,y:y,size:14,font:xfont});y-=24;
+          rows.forEach(function(row){if(y<50){page=doc.addPage([595,842]);y=800;}
+            page.drawText(row.map(function(c){return String(c==null?'':c);}).join('  |  ').slice(0,110),{x:40,y:y,size:9,font:xfont});y-=15;});});
+        await saveDoc(doc,base(f)+'.pdf');break;
+      case 'word-to-pdf': f=need('wp-file');await waitLib('mammoth');L=await pdfLib();
+        var conv=await mammoth.extractRawText({arrayBuffer:await f.arrayBuffer()});
+        doc=await L.PDFDocument.create();var wfont2=await doc.embedFont(L.StandardFonts.Helvetica);
+        var wpage=doc.addPage([595,842]),wy=800;
+        conv.value.split('\n').forEach(function(para){
+          var words2=para.split(' '),line='';
+          var flush=function(){if(wy<50){wpage=doc.addPage([595,842]);wy=800;}wpage.drawText(line,{x:48,y:wy,size:11,font:wfont2});wy-=16;line='';};
+          words2.forEach(function(w){if((line+' '+w).length>95)flush();line=line?line+' '+w:w;});
+          flush();wy-=6;});
+        await saveDoc(doc,base(f)+'.pdf');break;
+      case 'html-to-pdf': var html=$('ht-input').value;if(!html.trim())throw new Error('Paste your HTML code first.');
+        await waitLib('html2canvas');await waitLib('jspdf');
+        var holder=document.createElement('div');holder.style.cssText='position:fixed;left:-9999px;top:0;width:794px;background:#fff;padding:24px;color:#000';
+        holder.innerHTML=html;document.body.appendChild(holder);
+        var shot=await html2canvas(holder,{scale:2});holder.remove();
+        var pdf=new jspdf.jsPDF('p','mm','a4');var imgW=210,imgH=shot.height*imgW/shot.width;
+        pdf.addImage(shot.toDataURL('image/jpeg',0.92),'JPEG',0,0,imgW,Math.min(imgH,297));
+        msg('<b>Done!</b> Your HTML is now a PDF.');
+        save(pdf.output('blob'),'html-to-pdf.pdf');break;
+      case 'pdf-to-powerpoint': f=need('pp-file');await waitLib('PptxGenJS');
+        var lib3=await pdfJs();var jdoc3=await lib3.getDocument({data:await f.arrayBuffer()}).promise;
+        var pptx=new PptxGenJS();
+        for(i=1;i<=jdoc3.numPages;i++){var cnv2=await renderPage(f,i,1.5);
+          var slide=pptx.addSlide();slide.addImage({data:cnv2.toDataURL('image/jpeg',0.85),x:0,y:0,w:10,h:5.63});}
+        msg('<b>Done!</b> '+jdoc3.numPages+' slide(s) created.');
+        var pptBlob=await pptx.write({outputType:'blob'});save(pptBlob,base(f)+'.pptx');break;
+      case 'ocr-pdf': f=need('oc-file');
+        if(!window.Tesseract)await loadScript('https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js');
+        var lib4=await pdfJs();var jdoc4=await lib4.getDocument({data:await f.arrayBuffer()}).promise;
+        var nPages=Math.min(5,jdoc4.numPages),allText='';
+        L=await pdfLib();doc=await L.PDFDocument.create();
+        for(i=1;i<=nPages;i++){msg('Reading page '+i+' of '+nPages+'…');
+          var cnv3=await renderPage(f,i,2);
+          var res=await Tesseract.recognize(cnv3,$('oc-lang').value);
+          allText+='\n\n--- Page '+i+' ---\n'+res.data.text;
+          var jpg2=await doc.embedJpg(cnv3.toDataURL('image/jpeg',0.85));
+          var pw2=595,ph2=pw2*cnv3.height/cnv3.width;var opage=doc.addPage([pw2,ph2]);
+          opage.drawImage(jpg2,{x:0,y:0,width:pw2,height:ph2});}
+        $('oc-text').value=allText.trim();
+        await saveDoc(doc,base(f)+'-ocr.pdf','Text from '+nPages+' page(s) is in the box below.');break;
+      default: throw new Error('This tool is not available right now.');
+      }
+    }catch(e){msg('⚠️ '+(e&&e.message?e.message:'Something went wrong. Please try again.'));}
+    btn.disabled=false;
+  };
 })();
