@@ -1,6 +1,11 @@
 // GetToolKaro — all tool logic runs 100% in the browser. No data leaves the device.
 function $(id){return document.getElementById(id)}
 function show(el){if(el){el.classList.add('show');el.style.display='block'}}
+/* Related Tools heading center (Khushi 2026-12-17) — tool pages only,
+   tools.js sirf tool pages par load hota hai. */
+(function(){try{document.querySelectorAll('h2').forEach(function(h){
+  if(h.textContent.trim()==='Related Tools')h.style.textAlign='center';
+});}catch(e){}})();
 /* No default values (Khushi 2026-12-17): tool fields open empty,
    the user enters their own value. Selects and toggles keep theirs. */
 (function(){try{document.querySelectorAll('.toolbox input,.toolbox textarea').forEach(function(el){
