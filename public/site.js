@@ -81,7 +81,7 @@ if($('dash-grid')){
     if(loading)return false;
     loading=true;
     const s=document.createElement('script');
-    s.src='/assistant.js'; s.async=true;
+    s.src='/assistant.js?v=20261217a'; s.async=true;
     s.onload=function(){loaded=true; loading=false;};
     s.onerror=function(){loading=false; window.__tkChatOpenOnLoad=false;};
     document.head.appendChild(s);
@@ -111,8 +111,8 @@ document.addEventListener('click',function(e){
 
 
 
-/* Lucide icons (pinned version) */
-(function(){var s=document.createElement('script');s.src='https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js';s.onload=function(){if(window.lucide)lucide.createIcons()};document.head.appendChild(s)})();
+/* Lucide icons (pinned version) — only on pages that actually use icons (home/dashboard); saves ~80 KB on every other page */
+(function(){if(!document.querySelector('[data-lucide]'))return;var s=document.createElement('script');s.src='https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js';s.onload=function(){if(window.lucide)lucide.createIcons()};document.head.appendChild(s)})();
 
 /* Sidebar active state follows the current page */
 (function(){try{var p=location.pathname;document.querySelectorAll('.sb-item').forEach(function(a){var h=a.getAttribute('href')||'';if(h.indexOf('#')>=0)return;var on=(h===p)||(h==='/dashboard/'&&p.indexOf('/dashboard')===0)||(h==='/blog/'&&p.indexOf('/blog')===0);if(on)a.classList.add('active');else a.classList.remove('active')})}catch(e){}})();
