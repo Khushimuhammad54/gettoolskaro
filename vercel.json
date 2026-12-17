@@ -1,6 +1,71 @@
 {
   "redirects": [
     {
+      "source": "/terms-and-conditions/",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/youtube-tags-generator/",
+      "destination": "/tools/youtube-tag-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/compress-pdf/",
+      "destination": "/tools/compress-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image/",
+      "destination": "/tools/image-compressor/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/remove-lines-from-pdf/",
+      "destination": "/tools/redact-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-split-pdf-pages/",
+      "destination": "/blog/how-to-split-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-to-word-converter/",
+      "destination": "/tools/pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/merge-pdf/",
+      "destination": "/blog/how-to-merge-pdf-files/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/remove-pages/",
+      "destination": "/blog/how-to-remove-pages-from-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/split-pdf/",
+      "destination": "/blog/how-to-split-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-splitter/",
+      "destination": "/blog/how-to-split-pdf/",
+      "permanent": true
+    },
+    {
       "source": "/blog/pdf-to-word-converter/",
       "destination": "/tools/pdf-to-word/",
       "permanent": true

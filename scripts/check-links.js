@@ -56,7 +56,7 @@ for (const f of files) {
 // known wrong slug is linked anywhere, if an absolute gettoolskaro.com
 // tool/blog href points to a missing page, or if a vercel.json redirect
 // destination is an internal page that does not exist.
-const wrongSlugs = ['/tools/split-pdf/', '/tools/remove-pdf-pages/', '/tools/merge-pdf/', '/tools/pdf-compare/', '/about-us/', '/blog/pdf-to-word-converter/'];
+const wrongSlugs = ['/tools/split-pdf/', '/tools/remove-pdf-pages/', '/tools/merge-pdf/', '/tools/pdf-compare/', '/about-us/', '/blog/pdf-to-word-converter/', '/blog/pdf-splitter/', '/blog/split-pdf/', '/blog/remove-pages/', '/blog/merge-pdf/', '/tools/pdf-to-word-converter/', '/tools/compress-image/', '/tools/youtube-tags-generator/', '/contact-us/', '/privacy/', '/terms-and-conditions/'];
 for (const f of files) {
   const t = fs.readFileSync(f, 'utf8');
   const rel = path.relative(root, f);
