@@ -200,14 +200,46 @@ if($('pw-btn')){
 }
 
 /* ---------- Image tools (shared) ---------- */
-function loadImg(file,cb,err){const url=URL.createObjectURL(file);const img=new Image();img.onload=()=>cb(img,url);img.onerror=()=>{if(err)err()};img.src=url}
+/* Universal image decoder: JPG/PNG/WebP/GIF/BMP/AVIF/SVG natively,
+   HEIC/HEIF (iPhone) via heic2any fallback, createImageBitmap as extra fallback.
+   Every image tool accepts every image type. */
+const tkImgCache=new WeakMap();
+function tkNativeImg(blob){return new Promise((res,rej)=>{const url=URL.createObjectURL(blob);const img=new Image();const t=setTimeout(()=>{URL.revokeObjectURL(url);rej(new Error('timeout'))},20000);img.onload=()=>{clearTimeout(t);res([img,url])};img.onerror=()=>{clearTimeout(t);URL.revokeObjectURL(url);rej(new Error('decode'))};img.src=url;});}
+function tkLoadHeicLib(){return new Promise((res,rej)=>{if(window.heic2any)return res();const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js';sc.onload=()=>window.heic2any?res():rej(new Error('heic lib'));sc.onerror=rej;document.body.appendChild(sc);});}
+function loadImg(file,cb,err){
+  const fail=()=>{if(err)err(new Error('This image could not be read.'))};
+  if(!file){fail();return;}
+  const hit=tkImgCache.get(file); if(hit){cb(hit[0],hit[1]);return;}
+  (async()=>{
+    try{const r=await tkNativeImg(file);tkImgCache.set(file,r);cb(r[0],r[1]);return;}catch(e){}
+    try{
+      if(window.createImageBitmap){
+        const bmp=await createImageBitmap(file);
+        const c=document.createElement('canvas');c.width=bmp.width;c.height=bmp.height;
+        c.getContext('2d').drawImage(bmp,0,0);
+        const url=c.toDataURL('image/png');
+        const img=new Image();await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=url;});
+        tkImgCache.set(file,[img,url]);cb(img,url);return;
+      }
+    }catch(e){}
+    try{
+      await tkLoadHeicLib();
+      const r=await window.heic2any({blob:file,toType:'image/jpeg',quality:0.92});
+      const blob=Array.isArray(r)?r[0]:r;
+      const out=await tkNativeImg(blob);tkImgCache.set(file,out);cb(out[0],out[1]);return;
+    }catch(e){}
+    fail();
+  })();
+}
+function tkPreview(file,el){if(!el)return;loadImg(file,img=>{el.src=img.src;el.style.display='block';},()=>{el.style.display='none';});}
+const TK_IMG_ERR='Sorry, this image could not be read. JPG, PNG, WebP, HEIC, GIF and BMP are all supported — please check the file is a real image and try again.';
 function dl(canvas,name){const a=document.createElement('a');a.download=name;a.href=canvas.toDataURL($('dl-type')?$('dl-type').value:'image/jpeg',0.92);a.click()}
 function fmtSize(b){return b>1048576?(b/1048576).toFixed(2)+' MB':(b/1024).toFixed(1)+' KB'}
 
 /* Image Compressor */
 if($('ic-file')){
   let cur=null;
-  $('ic-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;$('ic-prev').src=URL.createObjectURL(f);$('ic-prev').style.display='block';$('ic-info').textContent='Original: '+f.name+' · '+fmtSize(f.size)};
+  $('ic-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;tkPreview(f,$('ic-prev'));$('ic-info').textContent='Original: '+f.name+' · '+fmtSize(f.size);$('ic-btn').click();};
   $('ic-btn').onclick=()=>{
     if(!cur){$('ic-out').innerHTML='Please choose an image first.';show($('ic-out'));return;}
     $('ic-out').innerHTML='⏳ Compressing…';show($('ic-out'));
@@ -221,14 +253,14 @@ if($('ic-file')){
         const a=document.createElement('a');a.download='compressed-'+cur.name.replace(/\.[^.]+$/,'')+'.jpg';a.href=URL.createObjectURL(b);a.textContent='⬇ Download compressed image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
         $('ic-out').appendChild(document.createElement('br'));$('ic-out').appendChild(a);
       },'image/jpeg',q);
-    });
+    },()=>{$('ic-out').innerHTML=TK_IMG_ERR;show($('ic-out'));});
   };
 }
 
 /* Image Resizer */
 if($('ir-file')){
   let cur=null;
-  $('ir-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;loadImg(f,img=>{$('ir-w').value=img.naturalWidth;$('ir-h').value=img.naturalHeight;$('ir-info').textContent='Original: '+img.naturalWidth+' × '+img.naturalHeight+' px · '+fmtSize(f.size)})};
+  $('ir-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;loadImg(f,img=>{$('ir-w').value=img.naturalWidth;$('ir-h').value=img.naturalHeight;$('ir-info').textContent='Original: '+img.naturalWidth+' × '+img.naturalHeight+' px · '+fmtSize(f.size)},()=>{$('ir-info').textContent=TK_IMG_ERR;})};
   $('ir-btn').onclick=()=>{
     if(!cur){$('ir-out').innerHTML='Please choose an image first.';show($('ir-out'));return;}
     $('ir-out').innerHTML='⏳ Resizing…';show($('ir-out'));
@@ -239,14 +271,14 @@ if($('ir-file')){
       $('ir-out').innerHTML='<b>Resized to '+w+' × '+h+' px.</b> ';show($('ir-out'));
       const a=document.createElement('a');a.download='resized-image.png';a.href=c.toDataURL('image/png');a.textContent='⬇ Download resized image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
       $('ir-out').appendChild(a);
-    });
+    },()=>{$('ir-out').innerHTML=TK_IMG_ERR;show($('ir-out'));});
   };
 }
 
 /* Image Converter */
 if($('iv-file')){
   let cur=null;
-  $('iv-file').onchange=e=>{cur=e.target.files[0]||null;if(cur){$('iv-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size);if(location.pathname.indexOf('webp-to-jpg')>-1)$('iv-btn').click();}};
+  $('iv-file').onchange=e=>{cur=e.target.files[0]||null;if(cur){$('iv-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size);$('iv-btn').click();}};
   $('iv-btn').onclick=()=>{
     if(!cur){$('iv-out').innerHTML='Please choose an image first.';show($('iv-out'));return;}
     $('iv-out').innerHTML='Converting…';show($('iv-out'));
@@ -259,7 +291,7 @@ if($('iv-file')){
       $('iv-out').innerHTML='<b>Converted to '+ext.toUpperCase()+'.</b> ';show($('iv-out'));
       const a=document.createElement('a');a.download='converted-image.'+ext;a.href=c.toDataURL(type,0.92);a.textContent='⬇ Download converted image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
       $('iv-out').appendChild(a);
-    },()=>{$('iv-out').innerHTML='Sorry, this image could not be read. Please try another file.';show($('iv-out'));});
+    },()=>{$('iv-out').innerHTML=TK_IMG_ERR;show($('iv-out'));});
   };
 }
 
@@ -418,16 +450,18 @@ if($('i2p-file')){
     const files=[...$('i2p-file').files];
     if(!files.length){$('i2p-out').innerHTML='Please choose at least one image.';show($('i2p-out'));return}
     $('i2p-out').innerHTML='Building your PDF…';show($('i2p-out'));
-    const imgs=[];
-    for(const f of files){
-      const bmp=await createImageBitmap(f);
-      const c=document.createElement('canvas');c.width=bmp.width;c.height=bmp.height;
-      c.getContext('2d').drawImage(bmp,0,0);
-      const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',0.92));
-      imgs.push({bytes:new Uint8Array(await blob.arrayBuffer()),w:bmp.width,h:bmp.height});
-    }
-    saveBlob(makeImagesPdf(imgs),'images.pdf');
-    $('i2p-out').innerHTML='<b>Done!</b> '+imgs.length+' image(s) combined into one PDF — one page per image.';
+    try{
+      const imgs=[];
+      for(const f of files){
+        const img=await new Promise((res,rej)=>loadImg(f,res,rej));
+        const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+        const cx=c.getContext('2d');cx.fillStyle='#ffffff';cx.fillRect(0,0,c.width,c.height);cx.drawImage(img,0,0);
+        const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',0.92));
+        imgs.push({bytes:new Uint8Array(await blob.arrayBuffer()),w:c.width,h:c.height});
+      }
+      saveBlob(makeImagesPdf(imgs),'images.pdf');
+      $('i2p-out').innerHTML='<b>Done!</b> '+imgs.length+' image(s) combined into one PDF — one page per image.';
+    }catch(e){$('i2p-out').innerHTML=TK_IMG_ERR;show($('i2p-out'));}
   };
 }
 
@@ -962,7 +996,12 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
   btn.addEventListener('click',()=>{
     const f=document.getElementById('ocr-file').files[0];
     if(!f){out.innerHTML='Please choose an image first — or press “Try a sample image”.';show(out);return}
-    runOcr(f);
+    out.innerHTML='Opening your image…';show(out);
+    loadImg(f,img=>{
+      const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+      const cx=c.getContext('2d');cx.fillStyle='#ffffff';cx.fillRect(0,0,c.width,c.height);cx.drawImage(img,0,0);
+      c.toBlob(b=>b?runOcr(b):(out.innerHTML=TK_IMG_ERR),'image/png');
+    },()=>{out.innerHTML=TK_IMG_ERR;show(out);});
   });
   document.getElementById('ocr-sample').addEventListener('click',()=>{
     const c=document.createElement('canvas');c.width=900;c.height=220;const x=c.getContext('2d');
@@ -1173,16 +1212,16 @@ if($('np-in')){const ta=$('np-in');ta.value=localStorage.getItem('tk-notepad')||
 /* Lighten / darken image */
 if($('ld-file')){let img=null;const cv=$('ld-canvas');
  const draw=()=>{if(!img)return;const ctx=cv.getContext('2d');cv.width=img.naturalWidth;cv.height=img.naturalHeight;ctx.filter='brightness('+(1+$('ld-range').value/100)+')';ctx.drawImage(img,0,0);ctx.filter='none';};
- $('ld-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f);const i=new Image();i.onload=()=>{img=i;$('ld-range').value=0;$('ld-val').textContent='0';draw();show($('ld-out'));};i.src=u;});
+ $('ld-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;loadImg(f,i=>{img=i;$('ld-range').value=0;$('ld-val').textContent='0';draw();show($('ld-out'));},()=>{show($('ld-out'));$('ld-out').insertAdjacentHTML('afterbegin','<p>'+TK_IMG_ERR+'</p>');});});
  $('ld-range').addEventListener('input',()=>{$('ld-val').textContent=$('ld-range').value;draw();});
  $('ld-dl').onclick=()=>cv.toBlob(b=>saveBlob(b,'adjusted-image.png'),'image/png');}
 /* Invert image */
 if($('ii-file')){const cv=$('ii-canvas');
- $('ii-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f);const i=new Image();i.onload=()=>{const ctx=cv.getContext('2d');cv.width=i.naturalWidth;cv.height=i.naturalHeight;ctx.filter='invert(1)';ctx.drawImage(i,0,0);ctx.filter='none';show($('ii-out'));};i.src=u;});
+ $('ii-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;loadImg(f,i=>{const ctx=cv.getContext('2d');cv.width=i.naturalWidth;cv.height=i.naturalHeight;ctx.filter='invert(1)';ctx.drawImage(i,0,0);ctx.filter='none';show($('ii-out'));},()=>{show($('ii-out'));$('ii-out').insertAdjacentHTML('afterbegin','<p>'+TK_IMG_ERR+'</p>');});});
  $('ii-dl').onclick=()=>cv.toBlob(b=>saveBlob(b,'inverted-image.png'),'image/png');}
 /* Image color picker */
 if($('cp-file')){const cv=$('cp-canvas');let hex='';
- $('cp-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f);const i=new Image();i.onload=()=>{const ctx=cv.getContext('2d');cv.width=i.naturalWidth;cv.height=i.naturalHeight;ctx.drawImage(i,0,0);show($('cp-out'));};i.src=u;});
+ $('cp-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;loadImg(f,i=>{const ctx=cv.getContext('2d');cv.width=i.naturalWidth;cv.height=i.naturalHeight;ctx.drawImage(i,0,0);show($('cp-out'));},()=>{show($('cp-out'));$('cp-out').insertAdjacentHTML('afterbegin','<p>'+TK_IMG_ERR+'</p>');});});
  cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect();const x=Math.floor((e.clientX-r.left)*cv.width/r.width),y=Math.floor((e.clientY-r.top)*cv.height/r.height);
   const d=cv.getContext('2d').getImageData(x,y,1,1).data;hex='#'+[d[0],d[1],d[2]].map(v=>v.toString(16).padStart(2,'0')).join('');
   $('cp-swatch').style.background=hex;$('cp-hex').textContent=hex.toUpperCase();$('cp-rgb').textContent='rgb('+d[0]+', '+d[1]+', '+d[2]+')';});
@@ -1340,50 +1379,32 @@ if($('ck-file')){
         $('ck-out').scrollIntoView({behavior:'smooth',block:'nearest'});
       };
       tryScale(1,b=>{ if(b){finish(b);} else { tryScale(0.7,b2=>{ if(b2){finish(b2);} else { tryScale(0.5,finish); } }); } });
-    },()=>{done0();$('ck-out').innerHTML='Sorry, this image could not be read. Please try a JPG or PNG file.';show($('ck-out'));});
+    },()=>{done0();$('ck-out').innerHTML=TK_IMG_ERR;show($('ck-out'));});
   };
-  $('ck-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;$('ck-prev').src=URL.createObjectURL(f);$('ck-prev').style.display='block';$('ck-info').textContent='Original: '+f.name+' · '+fmtSize(f.size);run();};
+  $('ck-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;tkPreview(f,$('ck-prev'));$('ck-info').textContent='Original: '+f.name+' · '+fmtSize(f.size);run();};
   $('ck-target').onchange=()=>{if(cur)run();};
   $('ck-btn').onclick=run;
 }
 
-/* HEIC to JPG */
+/* HEIC to JPG — accepts HEIC/HEIF and every other image type */
 if($('heic-file')){
   let cur=null;
   $('heic-file').onchange=e=>{cur=e.target.files[0]||null;if(cur){$('heic-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size);$('heic-btn').click();}};
   $('heic-btn').onclick=()=>{
-    if(!cur){$('heic-out').innerHTML='Please choose a HEIC photo first.';show($('heic-out'));return;}
+    if(!cur){$('heic-out').innerHTML='Please choose a photo first (HEIC, JPG, PNG, WebP, GIF or BMP).';show($('heic-out'));return;}
     $('heic-out').innerHTML='Converting… big photos can take a few seconds.';show($('heic-out'));
-    const done=blob=>{
-      $('heic-out').innerHTML='<b>Converted to JPG.</b> '+fmtSize(blob.size)+' ';
-      const a=document.createElement('a');a.download=cur.name.replace(/\.[^.]+$/,'')+'.jpg';a.href=URL.createObjectURL(blob);a.textContent='⬇ Download JPG';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
-      $('heic-out').appendChild(a);
-    };
-    const fail=()=>{$('heic-out').innerHTML='Sorry, this file could not be converted. Please check it is a real HEIC photo and try again.';show($('heic-out'));};
-    const run=()=>{
-      if(/\.(jpe?g|png|webp|gif|bmp)$/i.test(cur.name)||/^image\/(jpeg|png|webp|gif|bmp)$/.test(cur.type||'')){
-        loadImg(cur,img=>{
-          const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
-          const ctx=c.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0);
-          c.toBlob(b=>b?done(b):fail(),'image/jpeg',0.92);
-        },fail);
-      }else if(window.heic2any){
-        window.heic2any({blob:cur,toType:'image/jpeg',quality:0.92}).then(r=>done(Array.isArray(r)?r[0]:r)).catch(fail);
-      }else{
-        /* Safari can decode HEIC natively */
-        loadImg(cur,img=>{
-          const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
-          const ctx=c.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0);
-          c.toBlob(b=>b?done(b):fail(),'image/jpeg',0.92);
-        });
-        setTimeout(()=>{if($('heic-out').textContent.indexOf('Converting')===0)fail();},15000);
-      }
-    };
-    if(window.heic2any){run();}
-    else{
-      const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js';
-      s.onload=run;s.onerror=run;document.body.appendChild(s);
-    }
+    loadImg(cur,img=>{
+      const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+      const ctx=c.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0);
+      c.toBlob(b=>{
+        if(!b){$('heic-out').innerHTML=TK_IMG_ERR;return;}
+        $('heic-out').innerHTML='<b>✅ Converted to JPG.</b> '+fmtSize(b.size)+'<br>';
+        const prev=document.createElement('img');prev.src=URL.createObjectURL(b);prev.alt='Converted JPG preview';prev.style.cssText='max-width:100%;max-height:320px;border-radius:8px;margin-top:10px;display:block';
+        $('heic-out').appendChild(prev);
+        const a=document.createElement('a');a.download=cur.name.replace(/\.[^.]+$/,'')+'.jpg';a.href=URL.createObjectURL(b);a.textContent='⬇ Download JPG';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';a.style.fontSize='1.05rem';
+        $('heic-out').appendChild(a);
+      },'image/jpeg',0.92);
+    },()=>{$('heic-out').innerHTML=TK_IMG_ERR;show($('heic-out'));});
   };
 }
 
@@ -1570,7 +1591,7 @@ if($('dc-btn')){
         await saveDoc(od,'organized.pdf',ogOrder.length+' page(s) in your chosen order.');break;
       case 'scan-to-pdf': if(!spFiles.length)throw new Error('Please add at least one photo first.');
         L=await pdfLib();doc=await L.PDFDocument.create();
-        for(i=0;i<spFiles.length;i++){var img=await new Promise(function(res){loadImg(spFiles[i],res);});
+        for(i=0;i<spFiles.length;i++){var img=await new Promise(function(res,rej){loadImg(spFiles[i],res,rej);});
           var c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
           var cx=c.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,c.width,c.height);cx.drawImage(img,0,0);
           var jpg=await doc.embedJpg(c.toDataURL('image/jpeg',0.9));
