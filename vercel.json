@@ -1,6 +1,271 @@
 {
   "redirects": [
     {
+      "source": "/image-tools/",
+      "destination": "/tools/image-tools/",
+      "permanent": true
+    },
+    {
+      "source": "/pdf-tools/",
+      "destination": "/tools/pdf-tools/",
+      "permanent": true
+    },
+    {
+      "source": "/calculators/",
+      "destination": "/tools/calculators/",
+      "permanent": true
+    },
+    {
+      "source": "/calculator/",
+      "destination": "/tools/calculators/",
+      "permanent": true
+    },
+    {
+      "source": "/categories/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/all/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tool/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/all-tools/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/translate/",
+      "destination": "/tools/worldwide-translator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/translator/",
+      "destination": "/tools/worldwide-translator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/url-shortener/",
+      "destination": "/tools/link-shortener/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/short-link/",
+      "destination": "/tools/link-shortener/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/cv-maker/",
+      "destination": "/tools/cv-builder/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/resume-builder/",
+      "destination": "/tools/cv-builder/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/dollar-to-pkr/",
+      "destination": "/tools/usd-to-pkr/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/currency/",
+      "destination": "/tools/currency-converter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/ocr/",
+      "destination": "/tools/image-to-text/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/image-to-text-ocr/",
+      "destination": "/tools/image-to-text/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/jpg-to-pdf-converter/",
+      "destination": "/tools/jpg-to-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/convert-pdf-to-word/",
+      "destination": "/tools/pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-split/",
+      "destination": "/tools/pdf-splitter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/split-pdf-pages/",
+      "destination": "/tools/pdf-splitter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/remove-page-from-pdf/",
+      "destination": "/tools/remove-pages/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/delete-pdf-pages/",
+      "destination": "/tools/remove-pages/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/reduce-pdf-size/",
+      "destination": "/tools/compress-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-compressor/",
+      "destination": "/tools/compress-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-images/",
+      "destination": "/tools/image-compressor/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/image-compress/",
+      "destination": "/tools/image-compressor/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/strong-password-generator/",
+      "destination": "/tools/password-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/password/",
+      "destination": "/tools/password-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/date-calculator/",
+      "destination": "/tools/days-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/days-between-two-dates/",
+      "destination": "/tools/days-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/days-between-dates/",
+      "destination": "/tools/days-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/loan-emi-calculator/",
+      "destination": "/tools/loan-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/bmi/",
+      "destination": "/tools/bmi-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/word-count/",
+      "destination": "/tools/word-counter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/age-calc/",
+      "destination": "/tools/age-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/webp-to-jpeg/",
+      "destination": "/tools/webp-to-jpg/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/webp-converter/",
+      "destination": "/tools/webp-to-jpg/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/discount/",
+      "destination": "/tools/discount-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/qr-code/",
+      "destination": "/tools/qr-code-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/qrcode-generator/",
+      "destination": "/tools/qr-code-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/qr-generator/",
+      "destination": "/tools/qr-code-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/heic-to-jpeg/",
+      "destination": "/tools/heic-to-jpg/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/heic-converter/",
+      "destination": "/tools/heic-to-jpg/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/image-compress-to-100kb/",
+      "destination": "/tools/compress-image-to-100kb/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-100-kb/",
+      "destination": "/tools/compress-image-to-100kb/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-merger-tool/",
+      "destination": "/tools/pdf-merger/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/merge-pdfs/",
+      "destination": "/tools/pdf-merger/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-merge/",
+      "destination": "/tools/pdf-merger/",
+      "permanent": true
+    },
+    {
       "source": "/terms-and-conditions/",
       "destination": "/terms/",
       "permanent": true
