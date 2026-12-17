@@ -1,6 +1,6 @@
 // GetToolKaro — all tool logic runs 100% in the browser. No data leaves the device.
 function $(id){return document.getElementById(id)}
-function show(el){if(el)el.classList.add('show')}
+function show(el){if(el){el.classList.add('show');el.style.display='block'}}
 /* No default values (Khushi 2026-12-17): tool fields open empty,
    the user enters their own value. Selects and toggles keep theirs. */
 (function(){try{document.querySelectorAll('.toolbox input,.toolbox textarea').forEach(function(el){
@@ -200,7 +200,7 @@ if($('pw-btn')){
 }
 
 /* ---------- Image tools (shared) ---------- */
-function loadImg(file,cb){const url=URL.createObjectURL(file);const img=new Image();img.onload=()=>cb(img,url);img.src=url}
+function loadImg(file,cb,err){const url=URL.createObjectURL(file);const img=new Image();img.onload=()=>cb(img,url);img.onerror=()=>{if(err)err()};img.src=url}
 function dl(canvas,name){const a=document.createElement('a');a.download=name;a.href=canvas.toDataURL($('dl-type')?$('dl-type').value:'image/jpeg',0.92);a.click()}
 function fmtSize(b){return b>1048576?(b/1048576).toFixed(2)+' MB':(b/1024).toFixed(1)+' KB'}
 
@@ -246,7 +246,8 @@ if($('iv-file')){
   let cur=null;
   $('iv-file').onchange=e=>{cur=e.target.files[0]||null;if(cur)$('iv-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size)};
   $('iv-btn').onclick=()=>{
-    if(!cur)return;
+    if(!cur){$('iv-out').innerHTML='Please choose an image first.';show($('iv-out'));return;}
+    $('iv-out').innerHTML='Converting…';show($('iv-out'));
     const type=$('iv-type').value, ext=type.split('/')[1].replace('jpeg','jpg');
     loadImg(cur,img=>{
       const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
@@ -256,7 +257,7 @@ if($('iv-file')){
       $('iv-out').innerHTML='<b>Converted to '+ext.toUpperCase()+'.</b> ';show($('iv-out'));
       const a=document.createElement('a');a.download='converted-image.'+ext;a.href=c.toDataURL(type,0.92);a.textContent='⬇ Download converted image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
       $('iv-out').appendChild(a);
-    });
+    },()=>{$('iv-out').innerHTML='Sorry, this image could not be read. Please try another file.';show($('iv-out'));});
   };
 }
 
@@ -1300,11 +1301,15 @@ if($('wh-go')){$('wh-go').onclick=async()=>{const o=$('wh-out');show(o);const d=
 /* ---------- Gap tools (17 Dec 2026): compress to KB, HEIC, QR, discount ---------- */
 /* Compress Image to 100KB (target size) */
 if($('ck-file')){
-  let cur=null;
-  $('ck-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;$('ck-prev').src=URL.createObjectURL(f);$('ck-prev').style.display='block';$('ck-info').textContent='Original: '+f.name+' · '+fmtSize(f.size)};
-  $('ck-btn').onclick=()=>{
+  let cur=null,busy=false;
+  const run=()=>{
     if(!cur){$('ck-out').innerHTML='Please choose an image first.';show($('ck-out'));return;}
+    if(busy)return; busy=true;
+    const btn=$('ck-btn'),label=btn.textContent;
+    btn.disabled=true;btn.textContent='Compressing…';
+    $('ck-out').innerHTML='⏳ Compressing your image…';show($('ck-out'));
     const target=parseInt($('ck-target').value,10)*1024;
+    const done0=()=>{busy=false;btn.disabled=false;btn.textContent=label;};
     loadImg(cur,img=>{
       const tryScale=(scale,done)=>{
         const c=document.createElement('canvas');
@@ -1314,24 +1319,30 @@ if($('ck-file')){
         const step=()=>{
           const q=(lo+hi)/2;
           c.toBlob(b=>{
+            if(!b){done(null);return;}
             tries++;
             if(b.size<=target){best=b;lo=q;}else{hi=q;}
-            if(tries<12&&hi-lo>0.02){step();}
+            if(tries<10&&hi-lo>0.02){step();}
             else if(best){done(best);}
-            else{c.toBlob(b2=>done(b2.size<=target?b2:null),'image/jpeg',0.05);}
+            else{c.toBlob(b2=>done(b2&&b2.size<=target?b2:null),'image/jpeg',0.05);}
           },'image/jpeg',q);
         };step();
       };
       const finish=b=>{
+        done0();
         if(!b){$('ck-out').innerHTML='Could not reach that size. Please try a larger target.';show($('ck-out'));return;}
-        $('ck-out').innerHTML='<b>Compressed size:</b> '+fmtSize(b.size)+' (target '+$('ck-target').value+' KB, saved '+Math.max(0,100-b.size/cur.size*100).toFixed(0)+'%)';
+        $('ck-out').innerHTML='<b>✅ Compressed size: '+fmtSize(b.size)+'</b> (target '+$('ck-target').value+' KB, saved '+Math.max(0,100-b.size/cur.size*100).toFixed(0)+'%)<br>';
         show($('ck-out'));
-        const a=document.createElement('a');a.download='compressed-'+$('ck-target').value+'kb-'+cur.name.replace(/\.[^.]+$/,'')+'.jpg';a.href=URL.createObjectURL(b);a.textContent='⬇ Download compressed image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
-        $('ck-out').appendChild(document.createElement('br'));$('ck-out').appendChild(a);
+        const a=document.createElement('a');a.download='compressed-'+$('ck-target').value+'kb-'+cur.name.replace(/\.[^.]+$/,'')+'.jpg';a.href=URL.createObjectURL(b);a.textContent='⬇ Download compressed image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';a.style.fontSize='1.05rem';
+        $('ck-out').appendChild(a);
+        $('ck-out').scrollIntoView({behavior:'smooth',block:'nearest'});
       };
       tryScale(1,b=>{ if(b){finish(b);} else { tryScale(0.7,b2=>{ if(b2){finish(b2);} else { tryScale(0.5,finish); } }); } });
-    });
+    },()=>{done0();$('ck-out').innerHTML='Sorry, this image could not be read. Please try a JPG or PNG file.';show($('ck-out'));});
   };
+  $('ck-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;$('ck-prev').src=URL.createObjectURL(f);$('ck-prev').style.display='block';$('ck-info').textContent='Original: '+f.name+' · '+fmtSize(f.size);run();};
+  $('ck-target').onchange=()=>{if(cur)run();};
+  $('ck-btn').onclick=run;
 }
 
 /* HEIC to JPG */
