@@ -43,6 +43,7 @@ export default function Page() {
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/tools/file-tools/\"}]}" }} />
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"name\": \"File Tools\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Files to ZIP\", \"item\": \"https://gettoolskaro.com/tools/files-to-zip/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Unzip Files\", \"item\": \"https://gettoolskaro.com/tools/unzip-files/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"Free File Tools \\u2014 ZIP & Unzip Online | GetToolKaro\", \"url\": \"https://gettoolskaro.com/tools/file-tools/\", \"dateModified\": \"2026-12-17\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"GetToolKaro\", \"url\": \"https://gettoolskaro.com/\"}}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>

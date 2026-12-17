@@ -42,6 +42,7 @@ export default function Page() {
         <meta name="twitter:description" content={"Ask for help, report a problem or suggest a new tool."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact Us\",\"item\":\"https://gettoolskaro.com/contact/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"Contact Us \\u2014 GetToolKaro\", \"url\": \"https://gettoolskaro.com/contact/\", \"dateModified\": \"2026-12-17\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"GetToolKaro\", \"url\": \"https://gettoolskaro.com/\"}}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
     </>
