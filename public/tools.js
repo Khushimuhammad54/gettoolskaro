@@ -22,7 +22,7 @@ var TK_RESET_HOOKS={};
 /* Calculator layout (Khushi 2026-12-17): inputs left, Results right,
    related tools side; stacks on mobile. Layout only, logic unchanged. */
 (function(){try{
- var calcs=['age-calculator','bmi-calculator','percentage-calculator','loan-calculator','profit-calculator','days-calculator','step-counter','building-estimator','house-budget','expenditure-calculator','root-calculator','log-calculator','audiobook-speed-calculator','health-checker','currency-converter','usd-to-pkr','gbp-to-pkr','unit-converter','weather-converter','discount-calculator'];
+ var calcs=['age-calculator','bmi-calculator','percentage-calculator','loan-calculator','profit-calculator','days-calculator','building-estimator','house-budget','expenditure-calculator','root-calculator','log-calculator','audiobook-speed-calculator','health-checker','currency-converter','usd-to-pkr','gbp-to-pkr','unit-converter','weather-converter','discount-calculator'];
  var slug=(location.pathname.match(/\/tools\/([^\/]+)\//)||[])[1];
  if(calcs.indexOf(slug)===-1)return;
  var box=document.querySelector('.toolbox');if(!box||box.classList.contains('calc-layout'))return;
@@ -696,14 +696,22 @@ if($('stc-btn')){
   };
 }
 if($('stl-start')){
-  let counting=false, steps=0, lastPeak=0, lastMag=0;
+  let counting=false, steps=0, lastPeak=0, lastMag=0, gotMotion=false, noMotionTimer=null, wakeLock=null;
   const info=t=>{$('stl-info').textContent=t};
-  const update=()=>{const h=parseFloat($('st-height')?.value)||170; const stride=h*0.415/100; const km=steps*stride/1000;
+  const update=()=>{const h=parseFloat($('st-height')?.value)||170; const w=parseFloat($('st-weight')?.value)||70; const stride=h*0.415/100; const km=steps*stride/1000;
     $('stl-count').textContent=steps.toLocaleString();
-    $('stl-dist').textContent=km.toFixed(2)+' km · ~'+Math.round(km*70*1.036)+' kcal';};
+    $('stl-dist').textContent=km.toFixed(2)+' km \u00b7 ~'+Math.round(km*w*1.036)+' kcal';};
+  const stopCounting=(msg)=>{
+    counting=false;window.removeEventListener('devicemotion',onMotion);
+    if(noMotionTimer){clearTimeout(noMotionTimer);noMotionTimer=null}
+    if(wakeLock){try{wakeLock.release()}catch(err){} wakeLock=null}
+    $('stl-start').disabled=false;$('stl-stop').disabled=true;
+    if(msg)info(msg);
+  };
   const onMotion=e=>{
     if(!counting)return;
-    const a=e.accelerationIncludingGravity; if(!a)return;
+    const a=e.accelerationIncludingGravity; if(!a||a.x===null||a.y===null||a.z===null)return;
+    gotMotion=true;
     const mag=Math.sqrt((a.x||0)**2+(a.y||0)**2+(a.z||0)**2);
     const now=Date.now();
     if(mag>12&&lastMag<=12&&now-lastPeak>300){steps++;lastPeak=now;update()}
@@ -711,21 +719,24 @@ if($('stl-start')){
   };
   $('stl-start').onclick=async()=>{
     if(typeof DeviceMotionEvent!=='undefined'&&typeof DeviceMotionEvent.requestPermission==='function'){
-      try{const p=await DeviceMotionEvent.requestPermission(); if(p!=='granted'){info('Motion permission was not granted — the live counter needs it. The converter above still works.');return}}catch(err){info('Motion permission could not be requested on this device.');return}
+      try{const p=await DeviceMotionEvent.requestPermission(); if(p!=='granted'){info('Motion permission was not granted \u2014 the live counter needs it. Allow it and press Start again, or use the converter above.');return}}catch(err){info('Motion permission could not be requested on this device. The converter above still works.');return}
     }
-    if(typeof DeviceMotionEvent==='undefined'){info('This device or browser does not share motion data — the live counter works on most phones. The converter above still works.');return}
-    steps=0;update();counting=true;
+    if(typeof DeviceMotionEvent==='undefined'){info('Live counting needs a phone motion sensor \u2014 this device or browser does not share motion data. Open this page on your phone, or use the converter above.');return}
+    steps=0;gotMotion=false;update();counting=true;
     window.addEventListener('devicemotion',onMotion);
-    info('Counting… walk with your phone in your hand or pocket and keep this page open.');
+    info('Counting\u2026 walk with your phone in your hand or pocket, keep this page open and the screen on.');
     $('stl-start').disabled=true;$('stl-stop').disabled=false;
+    try{if(navigator.wakeLock&&navigator.wakeLock.request)wakeLock=await navigator.wakeLock.request('screen')}catch(err){}
+    noMotionTimer=setTimeout(()=>{
+      if(counting&&!gotMotion)stopCounting('No motion sensor data received \u2014 live counting works on phones, not on a computer/laptop. Open this page on your phone and press Start, or type your steps in the converter above.');
+    },4000);
   };
   $('stl-stop').onclick=()=>{
-    counting=false;window.removeEventListener('devicemotion',onMotion);
-    info('Stopped. Final count: '+steps.toLocaleString()+' steps — nice work!');
-    $('stl-start').disabled=false;$('stl-stop').disabled=true;
+    const finalSteps=steps;
+    stopCounting('Stopped. Final count: '+finalSteps.toLocaleString()+' steps \u2014 nice work! It is filled in the converter above, press Convert Steps for distance and calories.');
+    if(finalSteps>0&&$('st-steps'))$('st-steps').value=finalSteps;
   };
 }
-
 /* ---------- Unit Converter: more categories ---------- */
 if($('uc-cat')){
   const extra={
