@@ -1357,3 +1357,16 @@ section.block:has(>.related) .related{justify-content:center}
 .toolbox input[type=checkbox]:focus,.toolbox input[type=radio]:focus,.toolbox input[type=range]:focus{
   box-shadow:0 0 0 3px rgba(20,184,166,.25);
 }
+
+/* Calculator 3-box top alignment (Khushi 2026-12-17 screenshot:
+   "ya 3no box uper sy barabr karo"). Related side box is a
+   section.block, so the Related panel rule gave it margin:1.5rem 0
+   and larger padding, pushing its top below the input/Results
+   boxes. All three grid boxes now start on the same top line on
+   desktop; mobile stacking unchanged. */
+.toolbox.calc-layout{align-items:start}
+.toolbox.calc-layout>.calc-inputs,
+.toolbox.calc-layout>.calc-results,
+.toolbox.calc-layout>section.block.calc-related{
+  margin:0!important;align-self:start;padding:1rem;
+}
