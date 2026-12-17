@@ -814,12 +814,26 @@ function tkRate(n){return n>=1?tkFmt(n):String(parseFloat(n.toPrecision(4)));}
   const LANGS=[['en','English'],['ur','Urdu'],['hi','Hindi'],['ar','Arabic'],['fa','Persian'],['ps','Pashto'],['pa','Punjabi'],['sd','Sindhi'],['bn','Bengali'],['es','Spanish'],['fr','French'],['de','German'],['it','Italian'],['pt','Portuguese'],['ru','Russian'],['tr','Turkish'],['zh-CN','Chinese'],['ja','Japanese'],['ko','Korean'],['id','Indonesian'],['ms','Malay'],['th','Thai'],['vi','Vietnamese'],['nl','Dutch'],['sv','Swedish'],['pl','Polish'],['uk','Ukrainian'],['el','Greek'],['he','Hebrew'],['ta','Tamil'],['te','Telugu'],['ml','Malayalam'],['mr','Marathi'],['gu','Gujarati'],['kn','Kannada'],['si','Sinhala'],['ne','Nepali'],['my','Burmese'],['km','Khmer'],['lo','Lao'],['fil','Filipino'],['sw','Swahili'],['ha','Hausa'],['yo','Yoruba'],['ig','Igbo'],['am','Amharic'],['az','Azerbaijani'],['kk','Kazakh'],['uz','Uzbek']];
   const opts=LANGS.map(l=>'<option value="'+l[0]+'">'+l[1]+'</option>').join('');from.innerHTML=opts;to.innerHTML=opts;from.value='en';to.value='ur';
   txt.addEventListener('input',()=>{cnt.textContent='('+txt.value.length+' / 1500 characters)';});
+  let chromeTr=null,chromePair='';
+  async function viaChrome(c){if(!('Translator' in self))throw 0;
+    const pair=from.value+'|'+to.value;
+    if(chromePair!==pair){const av=await Translator.availability({sourceLanguage:from.value,targetLanguage:to.value});
+      if(av==='unavailable')throw 0;
+      chromeTr=await Translator.create({sourceLanguage:from.value,targetLanguage:to.value});chromePair=pair;}
+    const t=await chromeTr.translate(c);if(!t)throw 0;return t;}
+  async function viaGoogle(c){const sl=from.value==='fil'?'tl':from.value,tl=to.value==='fil'?'tl':to.value;
+    const r=await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl='+sl+'&tl='+tl+'&dt=t&q='+encodeURIComponent(c));
+    if(!r.ok)throw 0;const d=await r.json();
+    const t=d&&d[0]&&d[0].map(x=>x&&x[0]||'').join('');if(!t)throw 0;return t;}
+  async function viaMyMemory(c){const r=await fetch('https://api.mymemory.translated.net/get?q='+encodeURIComponent(c)+'&langpair='+encodeURIComponent(from.value+'|'+to.value));
+    const d=await r.json();const t=d&&d.responseData&&d.responseData.translatedText;
+    if(!t||/MYMEMORY WARNING|QUOTA/i.test(t))throw new Error('limit');return t;}
   async function chunkTranslate(text){const chunks=[];let s=text;
     while(s.length>450){let cut=s.lastIndexOf('. ',450);if(cut<200)cut=s.lastIndexOf(' ',450);if(cut<200)cut=450;chunks.push(s.slice(0,cut+1));s=s.slice(cut+1);}
     if(s)chunks.push(s);let res='';
-    for(const c of chunks){const r=await fetch('https://api.mymemory.translated.net/get?q='+encodeURIComponent(c)+'&langpair='+encodeURIComponent(from.value+'|'+to.value));
-      const d=await r.json();const t=d&&d.responseData&&d.responseData.translatedText;
-      if(!t||/MYMEMORY WARNING|QUOTA/i.test(t))throw new Error('limit');res+=t+' ';}
+    for(const c of chunks){let t=null,lastErr=null;
+      for(const fn of [viaChrome,viaGoogle,viaMyMemory]){try{t=await fn(c);break;}catch(e){lastErr=e;}}
+      if(t==null)throw lastErr||new Error('fail');res+=t+' ';}
     return res.trim();}
   document.getElementById('tr-btn').addEventListener('click',async()=>{const text=txt.value.trim();
     if(!text){out.innerHTML='<span class="bad">Type some text first.</span>';show(out);return;}
