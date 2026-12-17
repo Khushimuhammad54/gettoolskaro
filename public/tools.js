@@ -1281,6 +1281,7 @@ if($('cp-file')){const cv=$('cp-canvas');let hex='';
  $('cp-copy').onclick=()=>{if(hex&&window.tkCopy)tkCopy(hex.toUpperCase());};}
 /* Unzip files */
 if($('uz-file')){$('uz-file').addEventListener('change',async e=>{const f=e.target.files[0];const out=$('uz-out'),list=$('uz-list');if(!f)return;show(out);
+ if(!window.JSZip){list.textContent='Loading the unzip library…';try{await new Promise((res,rej)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js';sc.onload=res;sc.onerror=rej;document.body.appendChild(sc);});}catch(_){}}
  if(!window.JSZip){list.textContent='The unzip library could not load — please check your connection and try again.';return;}
  list.textContent='Opening the ZIP…';
  try{const zip=await JSZip.loadAsync(f);const names=Object.keys(zip.files).filter(n=>!zip.files[n].dir);
@@ -1507,6 +1508,12 @@ if($('dc-btn')){
 (function(){
   var btn=$('tk-process'); if(!btn) return;
   var slug=(location.pathname.match(/\/tools\/([^\/]+)\//)||[])[1];
+  /* Audit 17 Dec 2026: these 16 pages wire their own tk-process handler
+     (addEventListener) and their own previews. Running this engine too
+     fired BOTH handlers on one click (double processing, output races,
+     OCR double-engine failure). Page handler owns these tools. */
+  var ownHandler=['compress-pdf','crop-pdf','organize-pdf','page-numbers','pdf-to-jpg','pdf-to-png','pdf-to-txt','remove-pages','rotate-pdf','watermark-pdf','edit-pdf','ocr-pdf','pdf-forms','pdf-to-pdfa','redact-pdf','scan-to-pdf'];
+  if(ownHandler.indexOf(slug)>-1) return;
   var out=$('tk-out');
   function msg(t){out.innerHTML=t;show(out);}
   function save(blob,name){var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.textContent='⬇ Download '+name;a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';out.appendChild(document.createElement('br'));out.appendChild(a);}
