@@ -1,5 +1,7 @@
 import Head from 'next/head';
 
+export const config = { unstable_runtimeJS: false };
+
 export default function NotFound() {
   return (
     <>

@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> \u203a <a href=\"/tools/\">Tools</a> \u203a Jobs & Career Tools</div>\n<h1 class=\"page\">Free Jobs & Career Tools \u2014 CV & Job Search</h1>\n<p class=\"lede\">Build a clean CV with live preview, search live jobs, and prepare applications faster. Practical career tools for students, fresh graduates and freelancers, free with no sign-up.</p>\n<section class=\"block\"><h2>Jobs & Career Tools on GetToolKaro</h2><div class=\"related\"><a href=\"/tools/cv-builder/\">CV Builder</a><a href=\"/tools/job-finder/\">Job Finder</a><a href=\"/tools/auto-job-apply/\">Auto Job Apply Assistant</a></div></section>\n<section class=\"block\"><h2>Who Uses These Tools?</h2><p>A clear one-page CV gets read; a messy three-page one gets skipped. Build yours here, download a print-ready PDF, then search current openings and tailor each application to the job.</p><p>Every tool is free, needs no sign-up, and runs in your browser. Read the matching how-to guides on the <a href=\"/blog/\">GetToolKaro blog</a>, or browse <a href=\"/tools/\">all 95 free tools</a>.</p></section>\n<section class=\"block\"><h2>Jobs & Career Tools \u2014 Common Questions</h2><h3>Is the CV builder free?</h3><p>Yes. Build, preview and download your CV as a PDF with no sign-up.</p><h3>Where do job listings come from?</h3><p>The Job Finder searches live public job listings for your keyword and city.</p><h3>Should I auto-apply to every job?</h3><p>No. Apply to jobs that fit you and tailor your CV. Quality beats quantity.</p></section>\n<section class=\"block\"><h2>Browse Other Categories</h2><p><a href=\"/tools/pdf-tools/\">PDF Tools</a> \u00b7 <a href=\"/tools/calculators/\">Calculators</a> \u00b7 <a href=\"/tools/converters/\">Converters & Text Tools</a> \u00b7 <a href=\"/tools/image-tools/\">Image Tools</a> \u00b7 <a href=\"/tools/file-tools/\">File Tools</a> \u00b7 <a href=\"/tools/seo-web-tools/\">SEO & Web Tools</a> \u00b7 <a href=\"/tools/youtube-social/\">YouTube & Social Tools</a> \u00b7 <a href=\"/tools/safety-downloads/\">Safety Tools</a> \u00b7 <a href=\"/tools/jobs-career/\">Jobs & Career Tools</a></p></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"Free Jobs & Career Tools \\u2014 CV & Job Search | GetToolKaro\", \"url\": \"https://gettoolskaro.com/tools/jobs-career/\", \"dateModified\": \"2026-12-17\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"GetToolKaro\", \"url\": \"https://gettoolskaro.com/\"}}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }
