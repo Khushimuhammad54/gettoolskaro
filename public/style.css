@@ -1291,3 +1291,41 @@ header.site #tk-burger{display:none!important}
 /* Related Tools heading center on tool pages (Khushi 2026-12-17) */
 .calc-related h2{text-align:center}
 section.block:has(>.related)>h2{text-align:center}
+
+/* Related Tools professional colour style (Khushi 2026-12-17):
+   brand blue -> teal gradient, matches logo/buttons. All tool pages. */
+section.block:has(>.related){
+  background:linear-gradient(135deg,#eff6ff 0%,#f0fdfa 100%);
+  border:1px solid #dbeafe;border-radius:1rem;
+  padding:1.5rem 1.25rem;margin:1.5rem 0;
+}
+section.block:has(>.related)>h2,.calc-related h2{
+  text-align:center;font-weight:800;letter-spacing:.2px;
+  background:linear-gradient(90deg,#1d4ed8,#0d9488);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:#1d4ed8;
+}
+section.block:has(>.related)>h2::after,.calc-related h2::after{
+  content:"";display:block;width:64px;height:4px;border-radius:99px;
+  margin:.5rem auto 0;background:linear-gradient(90deg,#2563eb,#14b8a6);
+}
+section.block:has(>.related) .related{justify-content:center}
+.related a{
+  background:#fff;border:1px solid #bfdbfe;color:#1e3a8a;
+  box-shadow:0 2px 8px rgba(37,99,235,.08);
+  transition:transform .15s ease,box-shadow .15s ease,background .15s ease,color .15s ease;
+}
+.related a:hover{
+  background:linear-gradient(90deg,#2563eb,#0d9488);color:#fff;
+  border-color:transparent;text-decoration:none;
+  transform:translateY(-2px);box-shadow:0 8px 18px rgba(13,148,136,.25);
+}
+.calc-related{
+  background:linear-gradient(180deg,#eff6ff 0%,#f0fdfa 100%);
+  border:1px solid #dbeafe;
+}
+.calc-related .related a{background:#fff;border:1px solid #bfdbfe;color:#1e3a8a;text-align:center}
+.calc-related .related a:hover{background:linear-gradient(90deg,#2563eb,#0d9488);color:#fff}
+@media(max-width:640px){
+  section.block:has(>.related){padding:1.25rem .9rem}
+}
