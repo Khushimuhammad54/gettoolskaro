@@ -1,6 +1,46 @@
 {
   "redirects": [
     {
+      "source": "/blog/pdf-to-word-converter/",
+      "destination": "/tools/pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-compare/",
+      "destination": "/tools/compare-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/merge-pdf/",
+      "destination": "/tools/pdf-merger/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/remove-pdf-pages",
+      "destination": "/tools/remove-pages/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/remove-pdf-pages/",
+      "destination": "/tools/remove-pages/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/split-pdf",
+      "destination": "/tools/pdf-splitter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/split-pdf/",
+      "destination": "/tools/pdf-splitter/",
+      "permanent": true
+    },
+    {
       "source": "/og-image.png",
       "destination": "https://cdn.woopsocial.com/IMAGE/206856845157990400/original",
       "permanent": false

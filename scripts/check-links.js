@@ -51,6 +51,32 @@ for (const f of files) {
     }
   }
 }
+// 404 guard (17 Dec 2026): GA showed "Page Not Found" views from wrong/old
+// slugs shared in social captions (split-pdf, remove-pdf-pages). Fail if a
+// known wrong slug is linked anywhere, if an absolute gettoolskaro.com
+// tool/blog href points to a missing page, or if a vercel.json redirect
+// destination is an internal page that does not exist.
+const wrongSlugs = ['/tools/split-pdf/', '/tools/remove-pdf-pages/', '/tools/merge-pdf/', '/tools/pdf-compare/', '/about-us/', '/blog/pdf-to-word-converter/'];
+for (const f of files) {
+  const t = fs.readFileSync(f, 'utf8');
+  const rel = path.relative(root, f);
+  for (const w of wrongSlugs) {
+    if (t.includes('href="' + w) || t.includes('href="https://gettoolskaro.com' + w)) {
+      console.log(`WRONG SLUG LINK ${rel}: ${w}`); failures++;
+    }
+  }
+  for (const m of t.matchAll(/href="https:\/\/gettoolskaro\.com(\/(?:tools|blog)\/[^"#?]*)/g)) {
+    if (!pages.has(m[1])) { console.log(`ABSOLUTE INTERNAL MISSING PAGE ${rel}: ${m[1]}`); failures++; }
+  }
+}
+try {
+  const vercel = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
+  for (const r of vercel.redirects || []) {
+    if (r.destination.startsWith('/') && !r.destination.includes(':') && !pages.has(r.destination)) {
+      console.log(`REDIRECT DESTINATION MISSING: ${r.source} -> ${r.destination}`); failures++;
+    }
+  }
+} catch (e) { console.log('REDIRECT CHECK ERROR: ' + e.message); failures++; }
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {
