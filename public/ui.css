@@ -1224,6 +1224,10 @@ html.tk-embed .wrap > .tk-calc-entry { display: none !important; }
 }
 .tk-hresults .tk-hall:hover { background: #f3f4f8; }
 
+/* Shared interface typography */
+body { font-family: Inter, "Inter Fallback", system-ui, sans-serif; }
+:where(button, input, select, textarea) { font-family: inherit; }
+
 /* Shared footer */
 footer.site {
   background: #111827;
@@ -1245,7 +1249,7 @@ footer.site .foot-intro {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 1rem 2rem;
-  padding-block: clamp(1.5rem, 4vw, 2.75rem);
+  padding-block: clamp(1rem, 2.5vw, 1.75rem);
 }
 footer.site .foot-brand { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; min-width: 0; color: #d0d8e5; }
 footer.site .foot-logo {
@@ -1278,8 +1282,8 @@ footer.site .foot-cols {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
-  gap: 1.5rem clamp(.75rem, 3vw, 2rem);
-  padding-block: clamp(1.5rem, 3vw, 2rem);
+  gap: 1rem clamp(.75rem, 3vw, 2rem);
+  padding-block: 1.125rem;
   border-top: 1px solid #344154;
 }
 footer.site .foot-col { min-width: 0; }
@@ -1310,7 +1314,7 @@ footer.site .foot-links a {
 }
 footer.site a:hover { color: #fff; text-decoration: underline; text-underline-offset: .2em; }
 footer.site .analytics-choice {
-  padding-block: .75rem;
+  padding-block: .125rem;
   border-top: 1px solid #344154;
   color: #d0d8e5;
 }
@@ -1321,8 +1325,8 @@ footer.site .foot-bar {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: .75rem 1.5rem;
-  padding-block: 1rem 1.5rem;
+  gap: .5rem 1rem;
+  padding-block: .625rem 1rem;
   background: transparent;
   border-top: 1px solid #344154;
   color: #d0d8e5;
@@ -1521,7 +1525,7 @@ html.tk-embed .guide-panel {display:none}
 .page-main .tk-bloggrid {grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 .page-main :is(.tk-blogcard,.tk-relcard,.tool-card) {min-width:0;overflow:hidden}
 .page-main .tk-blogcard[hidden] {display:none}
-.page-main .tk-blogcard img {width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.page-main .tk-blogcard > img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#eaf0f8}
 .page-main .tk-blogcard-body {padding:20px}
 .page-main .tk-blogcard-body h3 {font-size:1.12rem;line-height:1.35;margin:.45em 0}
 .page-main .tk-blogcard-body h3 a {color:#173251}

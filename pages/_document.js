@@ -11,9 +11,10 @@ export default function Document({ __NEXT_DATA__ }) {
         
         <link rel="preconnect" href="https://cdn.woopsocial.com" />
         <link rel="preload" href="/inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-        <link rel="stylesheet" href="/style.css?v=20261217f" />
-        <link rel="stylesheet" href="/ui.css?v=20261219a" />
-        <link rel="icon" type="image/png" href="/logo.png" />
+        <link rel="stylesheet" href="/style.css?v=20261220" />
+        <link rel="stylesheet" href="/ui.css?v=20261221" />
+        <link rel="icon" type="image/png" sizes="64x64" href="/logo.png?v=20261221" />
+        <link rel="icon" type="image/webp" sizes="128x128" href="/logo.webp?v=20261221" />
         <link rel="manifest" href="/manifest.webmanifest" />
         <meta name="theme-color" content="#d42a24" />
         <meta name="p:domain_verify" content="3773a44ebacaba073a7302e29fe969b0" />
