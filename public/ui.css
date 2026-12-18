@@ -1646,3 +1646,63 @@ body.home .tk-hero-pills .hp-pill{white-space:nowrap;flex:0 1 auto}
 .page-main .wrap:has(> .toolbox):has(textarea, .cv-preview, #cv-preview) {
   max-width: 1100px;
 }
+
+/* Related Tools beside the result/tool box 2026-12-18: on desktop the
+   Related Tools box sits at the side, same row and same height as the
+   tool/result box, not below after scrolling. Mobile stacks below. */
+@media (min-width: 1024px) {
+  .page-main .wrap.tk-has-toolbox:has(> section.block > .related),
+  .page-main .wrap:has(> .toolbox):has(> section.block > .related) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    column-gap: 20px;
+    align-items: start;
+  }
+  .page-main .wrap.tk-has-toolbox:has(> section.block > .related) > *,
+  .page-main .wrap:has(> .toolbox):has(> section.block > .related) > * {
+    grid-column: 1;
+    min-width: 0;
+  }
+  .page-main .wrap.tk-has-toolbox:has(> section.block > .related) > .crumbs,
+  .page-main .wrap.tk-has-toolbox:has(> section.block > .related) > h1.page,
+  .page-main .wrap.tk-has-toolbox:has(> section.block > .related) > .lede,
+  .page-main .wrap:has(> .toolbox):has(> section.block > .related) > .crumbs,
+  .page-main .wrap:has(> .toolbox):has(> section.block > .related) > h1.page,
+  .page-main .wrap:has(> .toolbox):has(> section.block > .related) > .lede {
+    grid-column: 1 / -1;
+  }
+  .page-main .wrap.tk-has-toolbox:has(> section.block > .related) > .toolbox,
+  .page-main .wrap.tk-has-toolbox:has(> section.block > .related) > .tk-calc-entry,
+  .page-main .wrap:has(> .toolbox):has(> section.block > .related) > .toolbox {
+    grid-column: 1;
+    grid-row: 4;
+    align-self: stretch;
+    margin-bottom: 0;
+  }
+  .page-main .wrap.tk-has-toolbox > section.block:has(> .related),
+  .page-main .wrap:has(> .toolbox) > section.block:has(> .related) {
+    grid-column: 2;
+    grid-row: 4;
+    align-self: stretch;
+    height: 100%;
+    margin: 0;
+    padding: 18px;
+    background: #fff;
+    border: 1px solid var(--tk-line);
+    border-radius: 16px;
+    box-shadow: 0 6px 22px #163b620b;
+    overflow-y: auto;
+    box-sizing: border-box;
+  }
+  .page-main .wrap.tk-has-toolbox > section.block:has(> .related) > h2,
+  .page-main .wrap:has(> .toolbox) > section.block:has(> .related) > h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+  }
+  .page-main .wrap.tk-has-toolbox > section.block > .related,
+  .page-main .wrap:has(> .toolbox) > section.block > .related {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+}
