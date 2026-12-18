@@ -1845,3 +1845,11 @@ body:has(.page-main .wrap > section.block.tk-tools) .tk-fb {
 @media(max-width:1100px){.page-main #dash-recent{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}}
 @media(max-width:820px){.page-main #dash-recent{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
 @media(max-width:340px){.page-main #dash-recent{grid-template-columns:minmax(0,1fr)!important}}
+
+/* My tools container truly homepage width 2026-12-18: homepage wrap is
+   84rem (style.css body.home .page-main .wrap, !important). The later
+   dashboard block above re-capped the dashboard at 1240px, so cards stayed
+   narrower than homepage. Final override: exact homepage container.
+   Recently Used rules above are untouched. */
+.page-main .wrap:has(#dash-grid){max-width:84rem!important}
+.page-main .wrap:has(#dash-grid)>section.block{padding-inline:0!important}
