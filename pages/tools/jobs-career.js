@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › Jobs & Career Tools</div>\n<h1 class=\"page\">Jobs and career</h1>\n\n<section class=\"block\"><h2 class=\"sr-only\">Choose a tool</h2><div class=\"related\"><a href=\"/tools/cv-builder/\">CV Builder</a><a href=\"/tools/job-finder/\">Job Finder</a><a href=\"/tools/auto-job-apply/\">Auto Job Apply Assistant</a></div></section>\n<details class=\"guide-panel\"><summary>Who Uses These Tools?</summary><p>A clear one-page CV gets read; a messy three-page one gets skipped. Build yours here, download a print-ready PDF, then search current openings and tailor each application to the job.</p><p>Every tool is free, needs no sign-up, and runs in your browser. Read the matching how-to guides on the <a href=\"/blog/\">GetToolKaro blog</a>, or browse <a href=\"/tools/\">all 95 free tools</a>.</p></details>\n<details class=\"guide-panel\"><summary>Jobs & Career Tools — Common Questions</summary><h3>Is the CV builder free?</h3><p>Yes. Build, preview and download your CV as a PDF with no sign-up.</p><h3>Where do job listings come from?</h3><p>The Job Finder searches live public job listings for your keyword and city.</p><h3>Should I auto-apply to every job?</h3><p>No. Apply to jobs that fit you and tailor your CV. Quality beats quantity.</p></details>\n<section class=\"block\"><h2>Browse Other Categories</h2><p><a href=\"/tools/pdf-tools/\">PDF Tools</a> · <a href=\"/tools/calculators/\">Calculators</a> · <a href=\"/tools/converters/\">Converters & Text Tools</a> · <a href=\"/tools/image-tools/\">Image Tools</a> · <a href=\"/tools/file-tools/\">File Tools</a> · <a href=\"/tools/seo-web-tools/\">SEO & Web Tools</a> · <a href=\"/tools/youtube-social/\">YouTube & Social Tools</a> · <a href=\"/tools/safety-downloads/\">Safety Tools</a> · <a href=\"/tools/jobs-career/\">Jobs & Career Tools</a></p></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -43,8 +29,10 @@ export default function Page() {
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/tools/jobs-career/\"}]}" }} />
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"name\": \"Jobs & Career Tools\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"CV Builder\", \"item\": \"https://gettoolskaro.com/tools/cv-builder/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Job Finder\", \"item\": \"https://gettoolskaro.com/tools/job-finder/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Auto Job Apply Assistant\", \"item\": \"https://gettoolskaro.com/tools/auto-job-apply/\"}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"Free Jobs & Career Tools \\u2014 CV & Job Search | GetToolKaro\", \"url\": \"https://gettoolskaro.com/tools/jobs-career/\", \"dateModified\": \"2026-12-17\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"GetToolKaro\", \"url\": \"https://gettoolskaro.com/\"}}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

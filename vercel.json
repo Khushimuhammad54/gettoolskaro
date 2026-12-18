@@ -6,8 +6,378 @@
       "permanent": true
     },
     {
+      "source": "/image-tools/",
+      "destination": "/tools/image-tools/",
+      "permanent": true
+    },
+    {
+      "source": "/pdf-tools/",
+      "destination": "/tools/pdf-tools/",
+      "permanent": true
+    },
+    {
+      "source": "/calculators/",
+      "destination": "/tools/calculators/",
+      "permanent": true
+    },
+    {
+      "source": "/calculator/",
+      "destination": "/tools/calculators/",
+      "permanent": true
+    },
+    {
+      "source": "/categories/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/all/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tool/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/all-tools/",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/translate/",
+      "destination": "/tools/worldwide-translator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/translator/",
+      "destination": "/tools/worldwide-translator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/url-shortener/",
+      "destination": "/tools/link-shortener/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/short-link/",
+      "destination": "/tools/link-shortener/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/cv-maker/",
+      "destination": "/tools/cv-builder/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/resume-builder/",
+      "destination": "/tools/cv-builder/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/dollar-to-pkr/",
+      "destination": "/tools/usd-to-pkr/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/currency/",
+      "destination": "/tools/currency-converter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/ocr/",
+      "destination": "/tools/image-to-text/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/image-to-text-ocr/",
+      "destination": "/tools/image-to-text/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/jpg-to-pdf-converter/",
+      "destination": "/tools/jpg-to-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/convert-pdf-to-word/",
+      "destination": "/tools/pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-split/",
+      "destination": "/tools/pdf-splitter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/split-pdf-pages/",
+      "destination": "/tools/pdf-splitter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/remove-page-from-pdf/",
+      "destination": "/tools/remove-pages/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/delete-pdf-pages/",
+      "destination": "/tools/remove-pages/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/reduce-pdf-size/",
+      "destination": "/tools/compress-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-compressor/",
+      "destination": "/tools/compress-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-images/",
+      "destination": "/tools/image-compressor/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/image-compress/",
+      "destination": "/tools/image-compressor/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/strong-password-generator/",
+      "destination": "/tools/password-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/password/",
+      "destination": "/tools/password-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/date-calculator/",
+      "destination": "/tools/days-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/days-between-two-dates/",
+      "destination": "/tools/days-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/days-between-dates/",
+      "destination": "/tools/days-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/loan-emi-calculator/",
+      "destination": "/tools/loan-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/bmi/",
+      "destination": "/tools/bmi-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/word-count/",
+      "destination": "/tools/word-counter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/age-calc/",
+      "destination": "/tools/age-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/webp-to-jpeg/",
+      "destination": "/tools/webp-to-jpg/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/webp-converter/",
+      "destination": "/tools/webp-to-jpg/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/discount/",
+      "destination": "/tools/discount-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/qr-code/",
+      "destination": "/tools/qr-code-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/qrcode-generator/",
+      "destination": "/tools/qr-code-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/qr-generator/",
+      "destination": "/tools/qr-code-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/heic-to-jpeg/",
+      "destination": "/tools/heic-to-jpg/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/heic-converter/",
+      "destination": "/tools/heic-to-jpg/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/image-compress-to-100kb/",
+      "destination": "/tools/compress-image-to-100kb/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-100-kb/",
+      "destination": "/tools/compress-image-to-100kb/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-merger-tool/",
+      "destination": "/tools/pdf-merger/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/merge-pdfs/",
+      "destination": "/tools/pdf-merger/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-merge/",
+      "destination": "/tools/pdf-merger/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions/",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/youtube-tags-generator/",
+      "destination": "/tools/youtube-tag-generator/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/compress-pdf/",
+      "destination": "/tools/compress-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image/",
+      "destination": "/tools/image-compressor/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/remove-lines-from-pdf/",
+      "destination": "/tools/redact-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-split-pdf-pages/",
+      "destination": "/blog/how-to-split-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-to-word-converter/",
+      "destination": "/tools/pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/merge-pdf/",
+      "destination": "/blog/how-to-merge-pdf-files/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/remove-pages/",
+      "destination": "/blog/how-to-remove-pages-from-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/split-pdf/",
+      "destination": "/blog/how-to-split-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-splitter/",
+      "destination": "/blog/how-to-split-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-to-word-converter/",
+      "destination": "/tools/pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-compare/",
+      "destination": "/tools/compare-pdf/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/merge-pdf/",
+      "destination": "/tools/pdf-merger/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/remove-pdf-pages",
+      "destination": "/tools/remove-pages/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/remove-pdf-pages/",
+      "destination": "/tools/remove-pages/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/split-pdf",
+      "destination": "/tools/pdf-splitter/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/split-pdf/",
+      "destination": "/tools/pdf-splitter/",
+      "permanent": true
+    },
+    {
       "source": "/og-image.png",
-      "destination": "https://cdn.woopsocial.com/IMAGE/206856845157990400/original",
+      "destination": "https://cdn.woopsocial.com/IMAGE/207205353853550592/original",
       "permanent": false
     },
     {
@@ -126,7 +496,7 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },
@@ -135,7 +505,7 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },
@@ -144,7 +514,7 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },
@@ -153,7 +523,7 @@
       "headers": [
         {
           "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
+          "value": "public, max-age=31536000, immutable"
         }
       ]
     },

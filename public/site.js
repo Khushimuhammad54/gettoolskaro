@@ -154,3 +154,31 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
     catch{status.textContent+=' for this page only';}
   });
 })();
+
+/* Main branch additions: nav search query + GA events (respect analytics opt-in via window.gtag) */
+;(function(){try{var q=new URLSearchParams(location.search).get("q");if(!q)return;q=q.trim();var inp=document.querySelector(".tk-navsearch input");if(inp)inp.value=q;if(location.pathname!=="/tools/")return;var needle=q.toLowerCase(),n=0;document.querySelectorAll("section.block.tk-tools .grid .card").forEach(function(c){var hit=c.textContent.toLowerCase().indexOf(needle)>-1;c.style.display=hit?"":"none";if(hit)n++});var h=document.querySelector(".tk-alltools .home-h1");if(h)h.textContent=n?("Search: "+q+" \u2014 "+n+" tool"+(n>1?"s":"")):("No tool found for \""+q+"\"");}catch(e){}})();
+/* GA key event: tool_use — fired once per tool page on first real interaction inside the tool box */
+(function(){try{var m=location.pathname.match(/^\/tools\/([^\/]+)\/?$/);if(!m)return;var hubs={'calculators':1,'converters':1,'image-tools':1,'pdf-tools':1,'file-tools':1,'safety-downloads':1,'youtube-social':1,'seo-web-tools':1,'jobs-career':1};if(hubs[m[1]])return;var box=document.querySelector('.toolbox');if(!box)return;var sent=false;function fire(){if(sent)return;sent=true;if(typeof window.gtag==='function'){window.gtag('event','tool_use',{tool_name:m[1],page_path:location.pathname});}}['click','change','input'].forEach(function(ev){box.addEventListener(ev,fire,{passive:true});});}catch(e){}})();
+
+/* GA events: download, search, outbound/share clicks — so usage is visible in Analytics */
+(function(){try{
+function send(name,params){if(typeof window.gtag==='function'){window.gtag('event',name,params||{});}}
+function toolSlug(){var m=location.pathname.match(/^\/tools\/([^\/]+)\/?$/);return m?m[1]:'';}
+document.addEventListener('click',function(e){
+  var a=e.target.closest?e.target.closest('a'):null;
+  var btn=e.target.closest?e.target.closest('button'):null;
+  var label=((a?a.textContent:(btn?btn.textContent:''))||'').trim().slice(0,80);
+  if(a&&(a.hasAttribute('download')||(a.getAttribute('href')||'').indexOf('blob:')===0)){
+    send('file_download',{file_name:a.getAttribute('download')||label||'download',tool_name:toolSlug(),page_path:location.pathname});return;
+  }
+  if(btn&&/download/i.test(label)){send('file_download',{file_name:label,tool_name:toolSlug(),page_path:location.pathname});return;}
+  if(a&&a.href&&a.hostname&&a.hostname!==location.hostname){
+    send('outbound_click',{link_url:a.href,link_text:label,page_path:location.pathname});
+  }
+},{passive:true});
+document.addEventListener('submit',function(e){
+  var f=e.target;if(!f||!f.querySelector)return;
+  var inp=f.querySelector('input[type="search"],input[name="q"],input[name="query"]');
+  if(inp&&inp.value.trim()){send('search',{search_term:inp.value.trim().slice(0,100),page_path:location.pathname});}
+},{passive:true});
+}catch(err){}})();
