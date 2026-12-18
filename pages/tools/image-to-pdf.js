@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › Image to PDF Converter</div>\n<h1 class=\"page\">Image to PDF</h1>\n<p class=\"lede\">Combine images into one PDF, a page per picture.</p>\n<div class=\"toolbox\">\n<label for=\"i2p-file\">Choose one or more images</label>\n<input type=\"file\" id=\"i2p-file\" accept=\"image/*\" multiple>\n<button class=\"btn\" id=\"i2p-btn\" type=\"button\">Create PDF</button>\n<div class=\"result\" id=\"i2p-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How the Image to PDF Converter Works</summary>\n<p>Select your images (hold Ctrl or tap to pick several), then press Create PDF. Each image is centred on its own page, scaled to fit while keeping its shape, and the finished PDF downloads instantly. Everything happens in your browser — no uploads, no watermarks, no page limits.</p>\n<p><a href=\"/blog/how-to-convert-image-to-pdf/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>PNG to PDF — Turn PNG Images into a PDF</summary>\n<p>To convert PNG to PDF, choose your PNG images, press Create PDF, and download a single PDF with one image per page. PNG files keep their sharp edges in the document, which makes this the easy way to turn screenshots, scanned pages and PNG photos into a shareable document. If your pictures are JPG photos, use the dedicated <a href=\"/tools/jpg-to-pdf/\">JPG to PDF converter</a> instead.</p>\n</details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>How many images can I combine?</h3><p>As many as your device can handle comfortably. Each image becomes one page of the document, in the order you selected them.</p></div>\n<div class=\"faq\"><h3>Which image formats are supported?</h3><p>JPG, PNG, WebP and most other formats your browser can display. Images are placed on standard A4-style pages, centred and scaled to fit.</p></div>\n<div class=\"faq\"><h3>Are my images uploaded?</h3><p>No. The PDF is assembled entirely in your browser; your images never leave your device.</p></div>\n<div class=\"faq\"><h3>Can I convert PNG to PDF?</h3><p>Yes — to convert PNG to PDF, choose your PNG images in the Image to PDF converter and press Create PDF. Each PNG becomes one page of the finished PDF, free with no sign-up.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-to-word/\">PDF to Word</a><a href=\"/tools/text-to-pdf/\">Text to PDF</a><a href=\"/tools/image-compressor/\">Image Compressor</a><a href=\"/tools/image-resizer/\">Image Resizer</a><a href=\"/tools/scan-to-pdf/\">Scan to PDF</a><a href=\"/tools/pdf-to-jpg/\">PDF to JPG</a><a href=\"/tools/jpg-to-pdf/\">JPG to PDF</a></div>\n</section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Image to PDF\",\"item\":\"https://gettoolskaro.com/tools/image-to-pdf/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

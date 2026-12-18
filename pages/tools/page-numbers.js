@@ -1,74 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › Add Page Numbers</div>\n<h1 class=\"page\">Add Page Numbers</h1>\n<p class=\"lede\">Stamp Page N of M on every page, top or bottom.</p>\n<div class=\"toolbox\">\n<label for=\"pn-file\">Choose a PDF file</label>\n<input type=\"file\" id=\"pn-file\" accept=\"application/pdf,.pdf\">\n<label for=\"pn-pos\">Where should the page numbers appear?</label>\n<select id=\"pn-pos\"><option value=\"bottom-center\" selected>Bottom centre</option><option value=\"bottom-right\">Bottom right</option><option value=\"bottom-left\">Bottom left</option><option value=\"top-center\">Top centre</option><option value=\"top-right\">Top right</option><option value=\"top-left\">Top left</option></select>\n<button class=\"btn\" id=\"tk-process\" type=\"button\">Add Page Numbers</button>\n<div class=\"result\" id=\"tk-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How to Add Page Numbers to PDF Files</summary>\n<p>Choose a document, pick where the numbers go — top or bottom, left, centre or right — and press Add Page Numbers. Every page is stamped “Page N of M”, so readers always know where they are. The numbers are drawn in a small grey font that stays clear of your content. Nothing is uploaded to any server, so private documents stay private. Password-protected documents cannot be processed.</p>\n</details>\n<details class=\"guide-panel\"><summary>Add Page Numbers to PDF — Frequently Asked Questions</summary>\n<div class=\"faq\"><h3>How do I add page numbers to a PDF?</h3><p>Choose a document, pick the position for the numbers, and press Add Page Numbers. Every page is stamped “Page N of M” and the numbered PDF downloads.</p></div>\n<div class=\"faq\"><h3>Can I choose where the numbers appear?</h3><p>Yes — top or bottom, and left, centre or right. Bottom centre is the usual choice for reports and e-books.</p></div>\n<div class=\"faq\"><h3>Is my PDF uploaded anywhere?</h3><p>No. The numbering happens entirely inside your browser on your own device. Your documents never leave your phone or computer.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/watermark-pdf/\">Watermark PDF</a><a href=\"/tools/pdf-merger/\">Merge PDF</a><a href=\"/tools/edit-pdf/\">Edit PDF</a><a href=\"/blog/how-to-add-page-numbers-to-pdf/\">How to Add Page Numbers to a PDF</a></div>\n</section>\n</div>";
 const SCRIPTS = [{"src": "/vendor/pdf-lib.min.js"}];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    const loadScript = (src) => new Promise((resolve) => {
-      const s = document.createElement('script');
-      s.src = src; s.async = false;
-      s.onload = () => resolve(true);
-      s.onerror = () => resolve(false);
-      document.body.appendChild(s);
-      added.push(s);
-    });
-    SCRIPTS.forEach((item) => { if (item.src) loadScript(item.src); });
-    const $ = (id) => document.getElementById(id);
-    const show = (el) => { if (el) el.classList.add('show'); };
-    const fmtSize = (b) => b > 1048576 ? (b / 1048576).toFixed(2) + ' MB' : (b / 1024).toFixed(1) + ' KB';
-    const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    const dlLink = (blob, name, label) => {
-      const url = URL.createObjectURL(blob);
-      return '<a href="' + url + '" download="' + esc(name).replace(/"/g, '&quot;') + '">' + label + '</a>';
-    };
-    const outEl = $('tk-out');
-    const needLib = () => {
-      if (!window.PDFLib) { outEl.innerHTML = 'The PDF engine is still loading — please wait a few seconds and try again.'; show(outEl); return false; }
-      return true;
-    };
-    const noFile = () => { outEl.innerHTML = 'Please choose a PDF file first.'; show(outEl); };
-    const loadPdf = async (file) => {
-      try { return await PDFLib.PDFDocument.load(await file.arrayBuffer()); }
-      catch (e) { outEl.innerHTML = 'Could not read <b>' + esc(file.name) + '</b> — it may be password-protected or damaged.'; show(outEl); return null; }
-    };
-    $('tk-process').addEventListener('click', async () => {
-      const f = $('pn-file').files[0];
-      if (!f) { noFile(); return; }
-      if (!needLib()) return;
-      const pos = $('pn-pos').value;
-      outEl.innerHTML = 'Adding page numbers…'; show(outEl);
-      const src = await loadPdf(f);
-      if (!src) return;
-      try {
-        const font = await src.embedFont(PDFLib.StandardFonts.Helvetica);
-        const total = src.getPageCount();
-        src.getPages().forEach((page, i) => {
-          const text = 'Page ' + (i + 1) + ' of ' + total;
-          const size = 11;
-          const w = font.widthOfTextAtSize(text, size);
-          const dims = page.getSize();
-          let x = (dims.width - w) / 2, y = 30;
-          if (pos.indexOf('top') === 0) y = dims.height - 30;
-          if (pos.indexOf('right') !== -1) x = dims.width - w - 36;
-          if (pos.indexOf('left') !== -1) x = 36;
-          page.drawText(text, { x: x, y: y, size: size, font: font, color: PDFLib.rgb(0.35, 0.35, 0.35) });
-        });
-        const bytes = await src.save();
-        const base = f.name.replace(/\.pdf$/i, '');
-        outEl.innerHTML = '<b>Done!</b> Page numbers added to all <b>' + total + '</b> pages (“Page 1 of ' + total + '” style).<br><br>' + dlLink(new Blob([bytes], { type: 'application/pdf' }), base + '-numbered.pdf', 'Download numbered PDF');
-        show(outEl);
-      } catch (e) { outEl.innerHTML = 'Sorry — the page numbers could not be added. The file may be too large for your device memory.'; show(outEl); }
-    });
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -95,6 +33,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"url\": \"https://gettoolskaro.com/tools/page-numbers/\", \"author\": {\"@type\": \"Person\", \"name\": \"Khushi Muhammad\", \"url\": \"https://gettoolskaro.com/about/\", \"jobTitle\": \"Founder, GetToolKaro\"}, \"speakable\": {\"@type\": \"SpeakableSpecification\", \"cssSelector\": [\"h1\", \".lede\"]}}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

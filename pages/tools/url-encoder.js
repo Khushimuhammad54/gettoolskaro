@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › URL Encoder / Decoder</div>\n<h1 class=\"page\">URL Encoder / Decoder</h1>\n<p class=\"lede\">Percent-encode URLs safely, or decode them back to readable text.</p>\n<div class=\"toolbox\">\n<label for=\"ue-in\">Text or URL</label>\n<textarea id=\"ue-in\" rows=\"4\" placeholder=\"Paste a URL or text…\"></textarea>\n<button class=\"btn\" id=\"ue-enc\" type=\"button\">Encode</button>\n<button class=\"btn ghost\" id=\"ue-dec\" type=\"button\">Decode</button>\n<button class=\"btn ghost\" id=\"ue-copy\" type=\"button\">Copy result</button>\n<div class=\"result\" id=\"ue-out\" style=\"white-space:pre-wrap;word-break:break-all\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How to use this tool</summary>\n<ol>\n<li>Paste the URL or text.</li>\n<li>Press Encode to make it link-safe, or Decode to make an encoded URL readable.</li>\n<li>Copy the result.</li>\n</ol>\n<p><a href=\"/blog/how-to-encode-a-url-online/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>About This Tool</summary>\n<p>URLs can only contain a limited set of characters. So spaces and symbols are percent-encoded (a space becomes %20, for example). Encoding is essential when you build links with search queries, names or messages inside them. Decoding helps you read what a complicated link actually says before you click it.</p>\n</details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>What does %20 mean in a URL?</h3><p>%20 is the percent-encoding of a space character. Every % sign is followed by two hexadecimal digits for one character.</p></div>\n<div class=\"faq\"><h3>Should I encode the whole URL or just parts?</h3><p>This tool encodes everything except letters, numbers and a few safe marks — which is exactly right for query values and text you place inside a link.</p></div>\n<div class=\"faq\"><h3>Is anything uploaded?</h3><p>No — encoding and decoding happen in your browser.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/morse-code/\">Morse Code Translator</a><a href=\"/tools/json-csv-converter/\">JSON ↔ CSV Converter</a><a href=\"/tools/meta-tag-generator/\">Meta Tag Generator</a><a href=\"/tools/text-to-bytes/\">Text to Bytes Converter</a>\n</div></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"URL Encoder / Decoder\",\"item\":\"https://gettoolskaro.com/tools/url-encoder/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

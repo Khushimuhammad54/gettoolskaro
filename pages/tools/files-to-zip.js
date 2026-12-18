@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › Files to ZIP</div>\n<h1 class=\"page\">Files to ZIP</h1>\n<p class=\"lede\">Pack many files into one ZIP archive for easy sharing.</p>\n<div class=\"toolbox\">\n<label for=\"fz-file\">Choose the files to pack</label>\n<input type=\"file\" id=\"fz-file\" multiple>\n<div id=\"fz-list\" style=\"margin:8px 0\"></div>\n<button class=\"btn\" id=\"fz-btn\" type=\"button\">Create ZIP</button>\n<div class=\"result\" id=\"fz-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How the Files to ZIP Works</summary>\n<p>Select as many files as you like — documents, images, anything. GetToolKaro builds a standard ZIP archive right inside your browser and downloads it as one file. The archive opens with the built-in unzip tools on Windows, Mac, Android and iPhone. Nothing is uploaded to a server.</p>\n<p><a href=\"/blog/how-to-zip-files-online/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>How do I make a ZIP file?</h3><p>Choose the files you want to pack, then press Create ZIP. One ZIP archive containing all of them downloads instantly, ready to email, upload or share.</p></div>\n<div class=\"faq\"><h3>Will the ZIP be smaller than the original files?</h3><p>This tool packs files into one archive without shrinking them. So the ZIP is about the same total size. Its job is convenience — one file instead of many. Files like JPG photos, MP4 videos and PDFs are already compressed. So no tool can shrink them much anyway.</p></div>\n<div class=\"faq\"><h3>Are my files uploaded anywhere?</h3><p>No. The ZIP is built inside your browser on your own device. Your files never leave your phone or computer.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-merger/\">Merge PDF</a><a href=\"/tools/pdf-splitter/\">Split PDF</a><a href=\"/tools/image-to-pdf/\">Image to PDF</a><a href=\"/tools/image-compressor/\">Image Compressor</a></div>\n</section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Files to ZIP\",\"item\":\"https://gettoolskaro.com/tools/files-to-zip/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

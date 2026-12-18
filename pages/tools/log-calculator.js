@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › Log Calculator</div>\n<h1 class=\"page\">Log Calculator</h1>\n<p class=\"lede\">Logarithms in base 10, e, 2 or any custom base.</p>\n<div class=\"toolbox\">\n<label for=\"lg-num\">Number (must be positive)</label>\n<input type=\"number\" id=\"lg-num\" step=\"any\" placeholder=\"e.g. 1000\">\n<label for=\"lg-base\">Base</label>\n<select id=\"lg-base\"><option value=\"10\">10 (common log)</option><option value=\"e\">e (natural log, ln)</option><option value=\"2\">2 (binary log)</option><option value=\"custom\">Custom base…</option></select>\n<input type=\"number\" aria-label=\"Custom logarithm base\" id=\"lg-custom\" step=\"any\" placeholder=\"Custom base, e.g. 5\" style=\"display:none;margin-top:8px\">\n<button class=\"btn\" id=\"lg-go\" type=\"button\">Calculate log</button>\n<div class=\"result\" id=\"lg-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How to use this tool</summary>\n<ol>\n<li>Enter the positive number you want the logarithm of.</li>\n<li>Choose a base — 10, e, 2, or type a custom base.</li>\n<li>Read the result, shown with the meaning: base raised to this power gives your number.</li>\n</ol>\n<p><a href=\"/blog/how-to-use-a-log-calculator/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>About This Tool</summary>\n<p>A logarithm answers the question 'to what power must I raise this base to get this number?' Logs are used in science (pH, decibels, earthquake scales), computing (binary log), finance (compound growth) and maths classes everywhere.</p>\n</details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>What is log base 10 of 1000?</h3><p>log₁₀(1000) = 3, because 10³ = 1000.</p></div>\n<div class=\"faq\"><h3>What is the natural log (ln)?</h3><p>The natural log uses the constant e (≈ 2.718) as its base. It appears throughout science and finance, especially in growth and decay calculations.</p></div>\n<div class=\"faq\"><h3>Why can't I take the log of zero or a negative number?</h3><p>No power of a positive base ever gives zero or a negative result. So the logarithm is undefined there — the calculator will tell you instead of showing a wrong answer.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/root-calculator/\">Root Calculator</a><a href=\"/tools/percentage-calculator/\">Percentage Calculator</a><a href=\"/tools/profit-calculator/\">Profit Calculator</a><a href=\"/tools/days-calculator/\">Days Calculator</a>\n</div></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Log Calculator\",\"item\":\"https://gettoolskaro.com/tools/log-calculator/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

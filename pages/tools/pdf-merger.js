@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › Merge PDF</div>\n<h1 class=\"page\">Merge PDF</h1>\n<p class=\"lede\">Combine two or more PDFs into a single document.</p>\n<div class=\"toolbox\">\n<label for=\"pm-file\">Choose two or more PDF files</label>\n<input type=\"file\" id=\"pm-file\" accept=\"application/pdf,.pdf\" multiple>\n<button class=\"btn\" id=\"pm-btn\" type=\"button\">Merge PDFs</button>\n<div class=\"result\" id=\"pm-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How the Merge PDF Works</summary>\n<p>Select your documents (hold Ctrl, or tap to pick several), then press Merge documents. GetToolKaro reads each document on your own device and joins the pages in the order the files were selected — the first file's pages come first. The combined PDF downloads instantly. Nothing is uploaded to any server, so private documents stay private.</p>\n<p><a href=\"/blog/how-to-merge-pdf-files/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>How do I merge PDF files?</h3><p>Choose two or more documents, then press Merge documents. The files are joined in the order you selected them, and the combined PDF downloads instantly.</p></div>\n<div class=\"faq\"><h3>Are my PDF files uploaded to a server?</h3><p>No. The merging happens entirely inside your browser on your own device. Your documents never leave your phone or computer.</p></div>\n<div class=\"faq\"><h3>Is there a limit on file size or number of files?</h3><p>There is no GetToolKaro limit. Very large files depend on your device's memory — if a merge fails, try fewer or smaller files. Password-protected documents cannot be merged.</p></div>\n<div class=\"faq\"><h3>Is this PDF merger free?</h3><p>Yes — this PDF merger is completely free with no sign-up. Merge as many documents as you like, right in your browser.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-splitter/\">Split PDF</a><a href=\"/tools/pdf-to-word/\">PDF to Word</a><a href=\"/tools/image-to-pdf/\">Image to PDF</a><a href=\"/tools/files-to-zip/\">Files to ZIP</a><a href=\"/tools/compress-pdf/\">Compress PDF</a><a href=\"/tools/organize-pdf/\">Organize PDF</a></div>\n</section>\n</div>";
 const SCRIPTS = [{"src":"/vendor/pdf-lib.min.js"}];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Merge PDF\",\"item\":\"https://gettoolskaro.com/tools/pdf-merger/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

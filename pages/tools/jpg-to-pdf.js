@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › JPG to PDF</div>\n<h1 class=\"page\">JPG to PDF</h1>\n<p class=\"lede\">Turn JPG photos into one PDF file in seconds, free.</p>\n<div class=\"toolbox\">\n<label for=\"i2p-file\">Choose one or more JPG images</label>\n<input type=\"file\" id=\"i2p-file\" accept=\"image/jpeg,.jpg,.jpeg\" multiple>\n<button class=\"btn\" id=\"i2p-btn\" type=\"button\">Create PDF</button>\n<div class=\"result\" id=\"i2p-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How to Convert JPG to PDF</summary>\n<p>Select your JPG images (hold Ctrl or tap to pick several), then press Create PDF. Each image is centred on its own page, scaled to fit while keeping its shape, and the finished PDF downloads instantly. Everything happens in your browser — no uploads, no watermarks, no page limits.</p>\n</details>\n<details class=\"guide-panel\"><summary>JPG to PDF — Frequently Asked Questions</summary>\n<div class=\"faq\"><h3>How do I convert JPG to PDF?</h3><p>Choose one or more JPG images and press Create PDF. Each JPG becomes one page of the finished PDF, in the order you selected them.</p></div>\n<div class=\"faq\"><h3>Can I convert multiple JPG files into one PDF?</h3><p>Yes — select as many JPG images as you like and they are combined into a single PDF, one image per page.</p></div>\n<div class=\"faq\"><h3>Are my JPG images uploaded anywhere?</h3><p>No. The PDF is assembled entirely in your browser; your images never leave your device.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-to-jpg/\">PDF to JPG</a><a href=\"/tools/image-to-pdf/\">Image to PDF</a><a href=\"/tools/image-converter/\">Image Converter</a><a href=\"/blog/how-to-convert-jpg-to-pdf/\">How to Convert JPG to PDF</a><a href=\"/blog/christmas-crafts-for-kids/\">Christmas Crafts for Kids</a></div>\n</section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "JPG to PDF", "item": "https://gettoolskaro.com/tools/jpg-to-pdf/"}]}) }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

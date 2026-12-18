@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › Online Notepad</div>\n<h1 class=\"page\">Online Notepad</h1>\n<p class=\"lede\">A browser notepad that saves automatically, with word count.</p>\n<div class=\"toolbox\">\n<label for=\"np-in\">Your notes</label>\n<textarea id=\"np-in\" rows=\"12\" placeholder=\"Start writing — your notes save automatically in this browser…\"></textarea>\n<p style=\"margin:6px 0;color:var(--mut)\"><span id=\"np-count\">0 words</span> · <span id=\"np-saved\">Saved</span></p>\n<button class=\"btn\" id=\"np-dl\" type=\"button\">Download as .txt</button>\n<button class=\"btn ghost\" id=\"np-clear\" type=\"button\">Clear notepad</button>\n</div>\n<details class=\"guide-panel\"><summary>How to use this tool</summary>\n<ol>\n<li>Just start typing — there is nothing to set up.</li>\n<li>Your notes are saved automatically in this browser, even if you close the tab.</li>\n<li>Download a .txt copy any time, or clear the pad when you are done.</li>\n</ol>\n<p><a href=\"/blog/how-to-use-an-online-notepad/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>About This Tool</summary>\n<p>Sometimes you just need a blank page that remembers. This notepad keeps your text in your own browser's local storage — private to this device, available offline, and never sent to any server. Remember that clearing your browser data will erase it, so download anything important.</p>\n</details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>Where are my notes stored?</h3><p>In your browser's local storage on this device only. They are not uploaded, and they will not appear on your other devices.</p></div>\n<div class=\"faq\"><h3>What happens if I clear my browser data?</h3><p>The notes are erased, like any local storage. Use the Download button to keep a permanent copy of anything important.</p></div>\n<div class=\"faq\"><h3>Is there a word limit?</h3><p>Only your browser's local storage limit (usually several megabytes of text) — far more than normal notes need.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/word-counter/\">Word Counter</a><a href=\"/tools/text-to-handwriting/\">Text to Handwriting</a><a href=\"/tools/line-break-remover/\">Line Break Remover</a><a href=\"/tools/case-converter/\">Case Converter</a>\n</div></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Online Notepad\",\"item\":\"https://gettoolskaro.com/tools/online-notepad/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

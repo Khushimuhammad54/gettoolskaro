@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › Worldwide Dictionary</div>\n<h1 class=\"page\">Worldwide Dictionary</h1>\n<p class=\"lede\">English meanings, pronunciation audio, examples and synonyms.</p>\n<div class=\"toolbox\">\n<label for=\"dict-word\">Type an English word</label>\n<input type=\"text\" id=\"dict-word\" placeholder=\"e.g. beautiful\">\n<button class=\"btn\" id=\"dict-btn\" type=\"button\">Find meaning</button>\n<div class=\"result\" id=\"dict-out\"></div>\n<p style=\"color:var(--mut);font-size:0.8438rem;margin-top:10px\">Definitions come from a free public dictionary service, so this tool needs an internet connection.</p>\n</div>\n<details class=\"guide-panel\"><summary>How to use this tool</summary>\n<ol>\n<li>Type any English word in the box.</li>\n<li>Click “Find meaning”.</li>\n<li>Read the definitions, listen to the pronunciation, and check the examples and synonyms.</li>\n</ol>\n<p><a href=\"/blog/how-to-use-an-online-dictionary/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>Build Your English Vocabulary</summary>\n<p>A good dictionary does more than give a meaning. For every word you look up, this dictionary shows the phonetic spelling so you can say it correctly, an audio pronunciation you can listen to, meanings grouped by noun, verb, adjective and more, real example sentences that show the word in use, and synonyms you can use instead.</p>\n<p>It is ideal for students writing essays, professionals drafting emails, and anyone learning English anywhere in the world. Keep it open while you read or write — looking up words as you meet them is the fastest way to grow a strong vocabulary. Pair it with the <a href=\"/tools/worldwide-translator/\">Worldwide Translator</a> when you need a whole sentence in another language instead of a single word.</p>\n</details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>Is this dictionary free?</h3><p>Yes, completely free. Definitions, pronunciations and synonyms come from a free public dictionary service.</p></div>\n<div class=\"faq\"><h3>Can I hear how a word is pronounced?</h3><p>Yes — when an audio recording exists for the word, a play button appears next to the phonetic spelling.</p></div>\n<div class=\"faq\"><h3>Which language does it cover?</h3><p>English words with English meanings. For translating sentences between languages, use the Worldwide Translator instead.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><p>Need a full sentence translated? Try the free <a href=\"/tools/worldwide-translator/\">world translate tool</a> for 50+ languages.</p>\n<h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/worldwide-translator/\">Worldwide Translator</a><a href=\"/tools/word-counter/\">Word Counter</a><a href=\"/tools/case-converter/\">Case Converter</a><a href=\"/tools/unit-converter/\">Unit Converter</a>\n</div></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Worldwide Dictionary\",\"item\":\"https://gettoolskaro.com/tools/worldwide-dictionary/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

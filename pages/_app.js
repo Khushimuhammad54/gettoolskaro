@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import { useRouter } from 'next/router';
 
 const NAV_GROUPS = [
@@ -148,9 +147,8 @@ export default function App({ Component, pageProps }) {
       <div id="tk-live" className="sr-only" role="status" aria-live="polite" aria-atomic="true" />
       <div className="tk-backdrop" aria-hidden="true" />
 
-      <Script src="/site.js?v=20261219a" strategy="lazyOnload" />
-      {isToolPage && <Script src="/tools.js?v=20261219a" strategy="afterInteractive" />}
-      <Script src="/ui.js?v=20261219a" strategy="lazyOnload" />
+      {isToolPage && <script src="/tools.js?v=20261219a" defer />}
+      <script dangerouslySetInnerHTML={{ __html: "window.addEventListener('load',function(){['/site.js?v=20261219a','/ui.js?v=20261219a'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});});" }} />
     </>
   );
 }

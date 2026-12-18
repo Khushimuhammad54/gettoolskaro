@@ -1,68 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › PDF to TXT</div>\n<h1 class=\"page\">PDF to TXT</h1>\n<p class=\"lede\">Extract the text from any PDF as a plain .txt file.</p>\n<div class=\"toolbox\">\n<label for=\"pt-file\">Choose a PDF file</label>\n<input type=\"file\" id=\"pt-file\" accept=\"application/pdf,.pdf\">\n<button class=\"btn\" id=\"tk-process\" type=\"button\">Extract Text</button>\n<div class=\"result\" id=\"tk-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How to Convert PDF to TXT</summary>\n<p>Choose a document and press Extract Text. The text of every page is read in your browser and shown on the page, ready to copy or download as a .txt file. Nothing is uploaded to any server. Scanned, image-only documents contain no text to extract — for those, use OCR first. Password-protected documents cannot be processed.</p>\n</details>\n<details class=\"guide-panel\"><summary>Convert PDF to TXT — Frequently Asked Questions</summary>\n<div class=\"faq\"><h3>How do I convert PDF to TXT?</h3><p>Choose a document and press Extract Text. The text of every page is read in your browser and shown on the page, with a download link for a .txt file.</p></div>\n<div class=\"faq\"><h3>Will the extracted text keep the layout?</h3><p>No. TXT is plain text, so fonts, columns and images are not kept — only the words, in reading order. For formatted documents, use the document to Word converter instead.</p></div>\n<div class=\"faq\"><h3>Is my PDF uploaded anywhere?</h3><p>No. The conversion happens entirely inside your browser on your own device. Your documents never leave your phone or computer.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-to-word/\">PDF to Word</a><a href=\"/tools/pdf-to-markdown/\">PDF to Markdown</a><a href=\"/tools/image-to-text/\">Image to Text (OCR)</a><a href=\"/blog/how-to-convert-pdf-to-txt/\">How to Convert PDF to TXT</a></div>\n</section>\n</div>";
 const SCRIPTS = [{"src": "/vendor/pdf.min.js"}];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    const loadScript = (src) => new Promise((resolve) => {
-      const s = document.createElement('script');
-      s.src = src; s.async = false;
-      s.onload = () => resolve(true);
-      s.onerror = () => resolve(false);
-      document.body.appendChild(s);
-      added.push(s);
-    });
-    SCRIPTS.forEach((item) => { if (item.src) loadScript(item.src); });
-    const $ = (id) => document.getElementById(id);
-    const show = (el) => { if (el) el.classList.add('show'); };
-    const fmtSize = (b) => b > 1048576 ? (b / 1048576).toFixed(2) + ' MB' : (b / 1024).toFixed(1) + ' KB';
-    const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    const dlLink = (blob, name, label) => {
-      const url = URL.createObjectURL(blob);
-      return '<a href="' + url + '" download="' + esc(name).replace(/"/g, '&quot;') + '">' + label + '</a>';
-    };
-    const outEl = $('tk-out');
-    const needLib = () => {
-      if (!window.PDFLib) { outEl.innerHTML = 'The PDF engine is still loading — please wait a few seconds and try again.'; show(outEl); return false; }
-      return true;
-    };
-    const noFile = () => { outEl.innerHTML = 'Please choose a PDF file first.'; show(outEl); };
-    const loadPdf = async (file) => {
-      try { return await PDFLib.PDFDocument.load(await file.arrayBuffer()); }
-      catch (e) { outEl.innerHTML = 'Could not read <b>' + esc(file.name) + '</b> — it may be password-protected or damaged.'; show(outEl); return null; }
-    };
-    $('tk-process').addEventListener('click', async () => {
-      const f = $('pt-file').files[0];
-      if (!f) { noFile(); return; }
-      if (!window.pdfjsLib) { outEl.innerHTML = 'The PDF reader is still loading — please wait a few seconds and try again.'; show(outEl); return; }
-      outEl.innerHTML = 'Reading your PDF…'; show(outEl);
-      try {
-        pdfjsLib.GlobalWorkerOptions.workerSrc = '/vendor/pdf.worker.min.js';
-        const pdf = await pdfjsLib.getDocument({ isEvalSupported: false, data: new Uint8Array(await f.arrayBuffer()) }).promise;
-        const base = f.name.replace(/\.pdf$/i, '');
-        let text = '';
-        for (let n = 1; n <= pdf.numPages; n++) {
-          const page = await pdf.getPage(n);
-          const tc = await page.getTextContent();
-          const pageText = tc.items.map((it) => it.str).join(' ');
-          text += (n > 1 ? '\n\n--- Page ' + n + ' ---\n\n' : '') + pageText;
-        }
-        if (!text.trim()) { outEl.innerHTML = 'No text was found in this PDF. It may be a scanned, image-only PDF — try the <a href="/tools/pdf-to-word/">PDF to Word converter</a> or the OCR tool instead.'; show(outEl); return; }
-        const blob = new Blob([text], { type: 'text/plain' });
-        outEl.innerHTML = '<b>Done!</b> Extracted text from <b>' + pdf.numPages + '</b> page(s) — ' + text.length.toLocaleString() + ' characters.<br><br>' + dlLink(blob, base + '.txt', 'Download as .txt file') + '<br><br><textarea readonly rows="12" style="width:100%">' + esc(text) + '</textarea>';
-        show(outEl);
-      } catch (e) { outEl.innerHTML = 'Sorry — this PDF could not be read. It may be password-protected or damaged.'; show(outEl); }
-    });
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -89,6 +33,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"url\": \"https://gettoolskaro.com/tools/pdf-to-txt/\", \"author\": {\"@type\": \"Person\", \"name\": \"Khushi Muhammad\", \"url\": \"https://gettoolskaro.com/about/\", \"jobTitle\": \"Founder, GetToolKaro\"}, \"speakable\": {\"@type\": \"SpeakableSpecification\", \"cssSelector\": [\"h1\", \".lede\"]}}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

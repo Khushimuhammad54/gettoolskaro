@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › Currency Converter</div>\n<h1 class=\"page\">Currency Converter</h1>\n<p class=\"lede\">Live exchange rates for 160+ world currencies — USD, PKR, EUR and more.</p>\n<div class=\"toolbox\">\n<label for=\"cur-amount\">Amount</label>\n<input type=\"number\" id=\"cur-amount\" value=\"100\" min=\"0\" step=\"any\">\n<label for=\"cur-from\">From</label>\n<select id=\"cur-from\"></select>\n<button class=\"btn\" id=\"cur-swap\" type=\"button\" style=\"background:#0d9488;margin:4px 0 10px\">⇄ Swap currencies</button>\n<label for=\"cur-to\">To</label>\n<select id=\"cur-to\"></select>\n<button class=\"btn\" id=\"cur-btn\" type=\"button\">Convert</button>\n<div class=\"result\" id=\"cur-out\">Loading live exchange rates…</div>\n<p style=\"color:var(--mut);font-size:0.8438rem;margin-top:10px\" id=\"cur-note\"></p>\n</div>\n<details class=\"guide-panel\"><summary>How to use this tool</summary>\n<ol>\n<li>Enter the amount you want to convert.</li>\n<li>Choose the currency you have and the currency you want.</li>\n<li>Click “Convert” to see the result with today's live rate.</li>\n</ol>\n<p><a href=\"/blog/usd-to-pkr-currency-converter/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>About Live Exchange Rates</summary>\n<p>Exchange rates move every day with the world markets. So a converter is only useful if its rates are fresh. This tool fetches live mid-market rates (the same reference rates banks use between themselves) for more than 160 currencies, from US dollars and euros to Pakistani and Indian rupees, UAE dirhams and Saudi riyals.</p>\n<p>Remember that the rate you actually get at a bank, money changer or remittance service will be slightly lower — every service keeps a small margin. Use this converter to know the fair rate before you exchange, send or receive money, so nobody can short-change you. This tool needs an internet connection to fetch the latest rates. The amount you type is never stored.</p>\n</details>\n<details class=\"guide-panel\"><summary>Currency Converter USD to PKR</summary>\n<p>Looking for the dollar rate? Use this currency converter for USD to PKR: choose USD as the “From” currency and PKR as the “To” currency, enter the amount. And you get the live mid-market rate. For a dedicated page with the dollar rate in Pakistan today, open the <a href=\"/tools/usd-to-pkr/\">USD to PKR converter</a> — and for pounds, the <a href=\"/tools/gbp-to-pkr/\">GBP to PKR converter</a>.</p>\n</details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>How often are the rates updated?</h3><p>The rates come from a live exchange-rate service and are refreshed about once a day. The date of the rates being used is shown under the result.</p></div>\n<div class=\"faq\"><h3>Why is the bank's rate different?</h3><p>Banks and money changers add a small margin (spread) to the mid-market rate. This converter shows the mid-market reference rate, so you can judge how fair an offered rate is.</p></div>\n<div class=\"faq\"><h3>Which currencies are supported?</h3><p>More than 160 world currencies, including USD, PKR, INR, EUR, GBP, AED, SAR, QAR, KWD, TRY, CNY, JPY, AUD and CAD.</p></div>\n<div class=\"faq\"><h3>Can I convert USD to PKR with this currency converter?</h3><p>Yes. Choose USD as the “From” currency and PKR as the “To” currency to convert dollars to Pakistani rupees at the live rate — or use the dedicated USD to PKR converter page for the dollar rate in Pakistan today.</p></div>\n<div class=\"faq\"><h3>How does this compare to XE currency converter?</h3><p>XE currency converter is a well-known reference, and this tool uses the same kind of live mid-market rates. The difference: everything here is free with no sign-up. And you can jump straight to the USD to PKR and GBP to PKR pages that XE does not optimise for.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\" id=\"tk-seo-fix-20261217\"><h2>How to Use Live Exchange Rates Wisely</h2><p>This converter uses published market rates, updated when you open the page. It is perfect for budgeting a trip, pricing a freelance invoice, or checking what an imported product really costs in your currency.</p><p>For an actual exchange, expect the bank or money changer rate to differ by a small spread. Convert here first to know the fair value, then judge any offer against it. Popular pairs have their own pages: <a href=\"/tools/usd-to-pkr/\">USD to PKR</a> and <a href=\"/tools/gbp-to-pkr/\">GBP to PKR</a>.</p></section>\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/unit-converter/\">Unit Converter</a><a href=\"/tools/profit-calculator/\">Profit Calculator</a><a href=\"/tools/percentage-calculator/\">Percentage Calculator</a><a href=\"/tools/weather-converter/\">Weather Converter</a><a href=\"/tools/usd-to-pkr/\">USD to PKR</a><a href=\"/tools/gbp-to-pkr/\">GBP to PKR</a>\n</div></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Currency Converter\",\"item\":\"https://gettoolskaro.com/tools/currency-converter/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

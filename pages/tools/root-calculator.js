@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › Root Calculator</div>\n<h1 class=\"page\">Root Calculator</h1>\n<p class=\"lede\">Square roots, cube roots and any nth root, with a built-in check.</p>\n<div class=\"toolbox\">\n<label for=\"rt-num\">Number</label>\n<input type=\"number\" id=\"rt-num\" step=\"any\" placeholder=\"e.g. 144\">\n<label for=\"rt-deg\">Root degree (2 = square root, 3 = cube root)</label>\n<input type=\"number\" id=\"rt-deg\" value=\"2\" min=\"1\" step=\"1\">\n<button class=\"btn\" id=\"rt-go\" type=\"button\">Calculate root</button>\n<div class=\"result\" id=\"rt-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How to use this tool</summary>\n<ol>\n<li>Enter the number you want the root of.</li>\n<li>Set the degree — 2 for a square root, 3 for a cube root, or any other whole number.</li>\n<li>Read the root, plus the check that raises it back to the original number.</li>\n</ol>\n<p><a href=\"/blog/how-to-calculate-square-root-online/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>About This Tool</summary>\n<p>Roots are the reverse of powers: the square root of 144 is 12 because 12 × 12 = 144. Root calculations appear in geometry (the Pythagorean theorem), science, finance and engineering. And this calculator handles any degree — including cube roots of negative numbers.</p>\n</details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>What is the square root of 144?</h3><p>The square root of 144 is 12, because 12 squared (12 × 12) equals 144. Enter 144 with degree 2 above to see it.</p></div>\n<div class=\"faq\"><h3>Can I find the cube root of a negative number?</h3><p>Yes. Odd roots (cube root, 5th root…) of negative numbers are real — the cube root of −27 is −3. Even roots of negative numbers are not real numbers, and the calculator will say so.</p></div>\n<div class=\"faq\"><h3>What does nth root mean?</h3><p>The nth root of a number is the value that, multiplied by itself n times, gives the original number. Degree 2 is the square root, degree 3 is the cube root.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/percentage-calculator/\">Percentage Calculator</a><a href=\"/tools/log-calculator/\">Log Calculator</a><a href=\"/tools/days-calculator/\">Days Calculator</a><a href=\"/tools/bmi-calculator/\">BMI Calculator</a>\n</div></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Root Calculator\",\"item\":\"https://gettoolskaro.com/tools/root-calculator/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

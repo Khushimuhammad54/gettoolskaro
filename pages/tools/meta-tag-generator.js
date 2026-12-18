@@ -1,26 +1,12 @@
 import Head from 'next/head';
-import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › Meta Tag Generator</div>\n<h1 class=\"page\">Meta Tag Generator</h1>\n<p class=\"lede\">Create SEO and social meta tags for any web page, copy-ready.</p>\n<div class=\"toolbox\">\n<label for=\"mt-title\">Page title <span id=\"mt-title-count\" style=\"color:var(--mut)\"></span></label>\n<input type=\"text\" id=\"mt-title\" placeholder=\"e.g. Best Cake Shop in Lahore — Fresh Cakes Daily\">\n<label for=\"mt-desc\">Meta description <span id=\"mt-desc-count\" style=\"color:var(--mut)\"></span></label>\n<textarea id=\"mt-desc\" rows=\"3\" placeholder=\"Describe the page in one or two inviting sentences…\"></textarea>\n<label for=\"mt-kw\">Keywords (comma separated)</label>\n<input type=\"text\" id=\"mt-kw\" placeholder=\"cake shop, birthday cake, lahore\">\n<label for=\"mt-url\">Page URL</label>\n<input type=\"text\" id=\"mt-url\" placeholder=\"https://example.com/page\">\n<label for=\"mt-img\">Social share image URL (optional)</label>\n<input type=\"text\" id=\"mt-img\" placeholder=\"https://example.com/image.jpg\">\n<button class=\"btn\" id=\"mt-btn\" type=\"button\">Generate meta tags</button>\n<div class=\"result\" id=\"mt-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How to use this tool</summary>\n<ol>\n<li>Enter your page title and description — watch the character counts (title ≈ 60, description ≈ 160).</li>\n<li>Add keywords, the page URL and an optional share image.</li>\n<li>Click “Generate meta tags” and paste the HTML into your page's &lt;head&gt;.</li>\n</ol>\n<p><a href=\"/blog/meta-tag-generator-guide/\">Read the step-by-step guide</a></p></details>\n<details class=\"guide-panel\"><summary>Why Meta Tags Matter</summary>\n<p>Meta tags are the hidden lines in a web page's head that tell Google and social platforms what the page is. Your title tag and meta description become the headline and snippet in search results — the difference between a click and a scroll-past. Open Graph tags do the same job when your link is shared on Facebook, WhatsApp or X, controlling the title, text and image people see.</p>\n<p>This generator writes the complete standard set for you — title, description, keywords, robots, canonical and Open Graph — correctly formatted and ready to paste. Building pages on GetToolKaro itself? Every tool here already ships with these tags; that is part of why the site is search-ready.</p>\n</details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>How long should a title tag be?</h3><p>About 50–60 characters. Longer titles get cut off in Google results. The counter above the field shows your length as you type.</p></div>\n<div class=\"faq\"><h3>Do keywords meta tags still help SEO?</h3><p>Google ignores the keywords tag for ranking, but some other engines still read it — including it costs nothing.</p></div>\n<div class=\"faq\"><h3>Where do I paste the generated tags?</h3><p>Inside the &lt;head&gt; section of your page's HTML, ideally near the top. Website builders like WordPress have SEO plugins with fields for the same values.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2><div class=\"related\">\n<a href=\"/tools/robots-generator/\">Robots.txt Generator</a><a href=\"/tools/word-counter/\">Word Counter</a><a href=\"/tools/youtube-tag-generator/\">YouTube Tag Generator</a><a href=\"/tools/hashtag-generator/\">Hashtag Generator</a>\n</div></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
+export const config = { unstable_runtimeJS: false };
+
 export default function Page() {
-  useEffect(() => {
-    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
-    const added = [];
-    for (const item of SCRIPTS) {
-      const s = document.createElement('script');
-      if (item.src) { s.src = item.src; s.async = false; }
-      else { s.textContent = item.code; }
-      document.body.appendChild(s);
-      added.push(s);
-    }
-    return () => {
-      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
-      added.forEach(s => s.remove());
-    };
-  }, []);
   return (
     <>
       <Head>
@@ -46,6 +32,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Meta Tag Generator\",\"item\":\"https://gettoolskaro.com/tools/meta-tag-generator/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }
