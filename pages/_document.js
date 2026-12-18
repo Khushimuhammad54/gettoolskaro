@@ -11,7 +11,7 @@ export default function Document({ __NEXT_DATA__ }) {
         
         <link rel="preconnect" href="https://cdn.woopsocial.com" />
         <link rel="preload" href="/inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-        <link rel="stylesheet" href="/style.css?v=20261222" />
+        <link rel="stylesheet" href="/style.css?v=20261234" />
         <link rel="stylesheet" href="/ui.css?v=20261233" />
         <link rel="icon" type="image/png" sizes="64x64" href="/logo.png?v=20261224" />
         <link rel="manifest" href="/manifest.webmanifest" />

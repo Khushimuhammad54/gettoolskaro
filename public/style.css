@@ -1285,3 +1285,6 @@ header.site #tk-burger{display:none!important}
   .tk-hero{padding-left:1rem;padding-right:1rem}
   .tk-hero .home-h1{font-size:clamp(14.5px,4.5vw,17.5px);line-height:1.3;letter-spacing:-.02em;text-wrap:balance}
 }
+
+/* Blog card SVG images are 640x360 (16/9): show full image, no cover crop of text (Khushi 2026-12-18) */
+.tk-blogcard img[src*="/images/blog-cards/"]{aspect-ratio:16/9;object-fit:contain;object-position:center}
