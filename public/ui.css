@@ -1721,3 +1721,57 @@ body.home .tk-hero-pills .hp-pill{white-space:nowrap;flex:0 1 auto}
 .page-main .toolbox input[type=checkbox],
 .page-main .toolbox input[type=radio] { min-height: 0; padding: 0; }
 .page-main .toolbox input[type=range] { min-height: 0; padding: 0; }
+
+/* Tool page boxes truly equal 2026-12-18 (Khushi screenshot, Discount
+   Calculator): the upper tool box was wide and the lower "Rate this tool"
+   box narrow on most tools. Root cause: the rate box (.tk-fb) is injected
+   by tools.js BEFORE the footer, outside .wrap, with its own
+   max-width:51.25rem (820px) in style.css, so the earlier wrap-based
+   alignment never reached it. Fix: one shared column for every box.
+   Column = min(1100px, 100%) with an 18px gutter each side (14px mobile);
+   every direct box in the wrap fills the column, and the rate box outside
+   the wrap is sized to the exact same column so all edges line up. */
+.page-main .wrap:has(> .toolbox),
+.page-main .wrap:has(> section.block.tk-tools) {
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  padding-inline: 18px;
+  box-sizing: border-box;
+}
+.page-main .wrap:has(> .toolbox) > *,
+.page-main .wrap:has(> section.block.tk-tools) > * {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: 0;
+  box-sizing: border-box;
+}
+body:has(.page-main .wrap > .toolbox) > #__next > .tk-fb,
+body:has(.page-main .wrap > section.block.tk-tools) > #__next > .tk-fb,
+body:has(.page-main .wrap > .toolbox) .tk-fb,
+body:has(.page-main .wrap > section.block.tk-tools) .tk-fb {
+  width: calc(min(1100px, 100%) - 36px);
+  max-width: calc(min(1100px, 100%) - 36px);
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+@media (max-width: 760px) {
+  .page-main .wrap:has(> .toolbox),
+  .page-main .wrap:has(> section.block.tk-tools) { padding-inline: 14px; }
+  body:has(.page-main .wrap > .toolbox) .tk-fb,
+  body:has(.page-main .wrap > section.block.tk-tools) .tk-fb {
+    width: calc(min(1100px, 100%) - 28px);
+    max-width: calc(min(1100px, 100%) - 28px);
+  }
+}
+/* Desktop with Related Tools at the side: the tool/guide boxes live in the
+   left column (column minus 300px related + 20px gap), so the rate box
+   below must match that left column and start at the same left edge. */
+@media (min-width: 1024px) {
+  body:has(.page-main .wrap:has(> .toolbox) > section.block > .related) .tk-fb {
+    width: calc(min(1100px, 100%) - 36px - 320px);
+    max-width: calc(min(1100px, 100%) - 36px - 320px);
+    margin-left: calc((100% - min(1100px, 100%)) / 2 + 18px);
+    margin-right: auto;
+  }
+}
