@@ -1706,3 +1706,18 @@ body.home .tk-hero-pills .hp-pill{white-space:nowrap;flex:0 1 auto}
     gap: 10px;
   }
 }
+
+/* Compact tool input fields 2026-12-18: smaller fields on every tool */
+.page-main .toolbox label { margin: .55rem 0 .25rem; font-size: .9rem; }
+.page-main .toolbox :is(input, select, textarea) {
+  min-height: 40px;
+  padding: .45rem .65rem;
+  font-size: .95rem;
+  border-radius: .55rem;
+  box-sizing: border-box;
+}
+.page-main .toolbox textarea { min-height: 96px; }
+.page-main .toolbox input[type=file] { padding: .5rem .65rem; font-size: .88rem; }
+.page-main .toolbox input[type=checkbox],
+.page-main .toolbox input[type=radio] { min-height: 0; padding: 0; }
+.page-main .toolbox input[type=range] { min-height: 0; padding: 0; }
