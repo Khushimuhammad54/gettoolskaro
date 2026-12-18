@@ -1775,3 +1775,17 @@ body:has(.page-main .wrap > section.block.tk-tools) .tk-fb {
     margin-right: auto;
   }
 }
+
+/* My tools cards same size as homepage tools 2026-12-18: dashboard grid
+   mirrors #tk-grid columns, gap and card sizing on every screen. */
+.page-main #dash-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch;width:100%;box-sizing:border-box}
+.page-main #dash-grid>.tool-card{height:100%;min-width:0;box-sizing:border-box;border-radius:15px}
+.page-main #dash-grid>.tool-card>a{display:grid;grid-template-columns:44px minmax(0,1fr);align-content:start;gap:8px 12px;height:100%;padding:20px;box-sizing:border-box;text-align:left}
+.page-main #dash-grid>.tool-card .ic{width:44px;height:44px}
+.page-main #dash-grid>.tool-card .ic svg{width:25px;height:25px}
+.page-main #dash-grid>.tool-card h3{grid-column:1/-1;font-size:17px;line-height:1.35;margin:7px 0 0;letter-spacing:-.02em;color:#142c47;overflow-wrap:break-word;min-width:0}
+.page-main #dash-grid>.tool-card p{grid-column:1/-1;font-size:14px;line-height:1.55;margin:0;color:#52627a;overflow-wrap:break-word;min-width:0}
+@media(max-width:1100px){.page-main #dash-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+@media(max-width:820px){.page-main #dash-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(max-width:480px){.page-main #dash-grid{gap:10px}.page-main #dash-grid>.tool-card>a{padding:.9rem .8rem}.page-main #dash-grid>.tool-card h3{font-size:.92rem;line-height:1.3}.page-main #dash-grid>.tool-card p{font-size:.79rem;line-height:1.45}.page-main #dash-grid>.tool-card .ic svg{width:1.75rem;height:1.75rem}}
+@media(max-width:340px){.page-main #dash-grid{grid-template-columns:minmax(0,1fr)}}
