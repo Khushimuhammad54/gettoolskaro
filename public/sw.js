@@ -1,16 +1,18 @@
 /* GetToolKaro service worker — makes the PWA installable and usable offline.
-   Version: toolkaro-v2. Code files (JS/CSS/pages) are network-first so fixes
+   Version: toolkaro-v3. Code files (JS/CSS/pages) are network-first so fixes
    reach visitors immediately; only images are cache-first. */
-const CACHE_NAME = 'toolkaro-v2';
+const CACHE_NAME = 'toolkaro-v3';
 const PRECACHE = [
   '/',
   '/dashboard/',
   '/style.css',
   '/tools.js',
   '/logo.png',
+  '/logo.webp',
   '/manifest.webmanifest',
   '/icons/icon-192.png',
-  '/icons/icon-512.png'
+  '/icons/icon-512.png',
+  '/icons/icon-maskable-512.png'
 ];
 
 self.addEventListener('install', (event) => {

@@ -1,0 +1,5 @@
+heic2any 0.0.4
+Source: https://github.com/alexcorvi/heic2any
+Package integrity (SHA-512): 3lLnZiDELfabVH87htnRolZ2iehX9zwpRyGNz22GKXIu0fznlblf0/ftppXKNqS26dqFSeqfIBhAmAj/uSp0cA==
+The bundled decoder includes libheif. Its source and licensing information are available at https://github.com/strukturag/libheif
+heic2any and its bundled components retain their respective licenses.

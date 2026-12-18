@@ -1,53 +1,156 @@
-import Head from 'next/head';
 import { useRouter } from 'next/router';
 
+const NAV_GROUPS = [
+  { title: 'PDF Tools', links: [
+    ['Merge PDF', '/tools/pdf-merger/'], ['Split PDF', '/tools/pdf-splitter/'],
+    ['Compress PDF', '/tools/compress-pdf/'], ['PDF to Word', '/tools/pdf-to-word/'],
+    ['PDF to JPG', '/tools/pdf-to-jpg/'], ['JPG to PDF', '/tools/jpg-to-pdf/'],
+    ['Word to PDF', '/tools/word-to-pdf/'], ['Excel to PDF', '/tools/excel-to-pdf/'], ['HTML to PDF', '/tools/html-to-pdf/'],
+    ['PDF to PNG', '/tools/pdf-to-png/'], ['PDF to TXT', '/tools/pdf-to-txt/'],
+    ['PDF to Excel', '/tools/pdf-to-excel/'], ['PDF to PowerPoint', '/tools/pdf-to-powerpoint/'],
+    ['All PDF tools', '/tools/pdf-tools/'],
+  ]},
+  { title: 'Calculators', links: [
+    ['Age Calculator', '/tools/age-calculator/'], ['BMI Calculator', '/tools/bmi-calculator/'],
+    ['Percentage Calculator', '/tools/percentage-calculator/'], ['Loan EMI Calculator', '/tools/loan-calculator/'],
+    ['Days Calculator', '/tools/days-calculator/'], ['Profit Calculator', '/tools/profit-calculator/'],
+    ['Health Checker', '/tools/health-checker/'], ['All calculators', '/tools/calculators/'],
+  ]},
+  { title: 'Converters & Text', links: [
+    ['Unit Converter', '/tools/unit-converter/'], ['Currency Converter', '/tools/currency-converter/'],
+    ['USD to PKR', '/tools/usd-to-pkr/'], ['Word Counter', '/tools/word-counter/'],
+    ['Case Converter', '/tools/case-converter/'], ['Password Generator', '/tools/password-generator/'],
+    ['Worldwide Translator', '/tools/worldwide-translator/'], ['All converters', '/tools/converters/'],
+  ]},
+  { title: 'Image Tools', links: [
+    ['Image Compressor', '/tools/image-compressor/'], ['Image Resizer', '/tools/image-resizer/'],
+    ['Image Converter', '/tools/image-converter/'], ['PNG to JPG', '/tools/png-to-jpg/'],
+    ['JPG to PNG', '/tools/jpg-to-png/'], ['Image to PDF', '/tools/image-to-pdf/'],
+    ['Image Tools', '/tools/image-tools/'],
+  ]},
+  { title: 'More', links: [
+    ['All 95 tools', '/tools/'], ['Tools Dashboard', '/dashboard/'],
+    ['YouTube & Social', '/tools/youtube-social/'], ['SEO & Web Tools', '/tools/seo-web-tools/'],
+    ['Jobs & Career', '/tools/jobs-career/'], ['Safety & Downloads', '/tools/safety-downloads/'], ['File Tools', '/tools/file-tools/'],
+  ]},
+];
 
-const HEADER = [
-  '<header class="site"><div class="wrap">',
-  '<a class="logo" href="/"><img class="logo-img" src="/logo.webp" alt="GetToolKaro logo" width="36" height="36">Get<span>ToolKaro</span></a>',
-  '<button id="tk-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tk-main-nav">\u2630</button>',
-  '<nav class="main" id="tk-main-nav" aria-label="Main menu">',
-  '<a href="/">Home</a>' +
-  '<a class="tk-dhide" href="/tools/pdf-merger/">Merge PDF</a><a class="tk-dhide" href="/tools/pdf-splitter/">Split PDF</a>' +
-  '<a class="tk-dhide" href="/tools/compress-pdf/">Compress PDF</a><a class="tk-dhide" href="/tools/pdf-to-word/">PDF to Word</a>' +
-  '<details class="nav-drop tk-dhide"><summary>Convert</summary><div class="nav-menu"><div class="nav-col"><b>Convert to PDF</b><a href="/tools/word-to-pdf/">Word to PDF</a><a href="/tools/excel-to-pdf/">Excel to PDF</a><a href="/tools/image-to-pdf/">Image to PDF</a><a href="/tools/jpg-to-pdf/">JPG to PDF</a><a href="/tools/html-to-pdf/">HTML to PDF</a></div><div class="nav-col"><b>Convert from PDF</b><a href="/tools/pdf-to-word/">PDF to Word</a><a href="/tools/pdf-to-jpg/">PDF to JPG</a><a href="/tools/pdf-to-png/">PDF to PNG</a><a href="/tools/pdf-to-txt/">PDF to TXT</a><a href="/tools/pdf-to-excel/">PDF to Excel</a><a href="/tools/pdf-to-powerpoint/">PDF to PowerPoint</a></div></div></details>' +
-  '<a href="/blog/">Blog</a><a href="/about/">About</a>' +
-  '<details class="nav-drop tk-dhide"><summary>All Tools</summary><div class="nav-menu nav-menu-wide"><div class="nav-col"><b>Calculators</b><a href="/tools/age-calculator/">Age Calculator</a><a href="/tools/bmi-calculator/">BMI Calculator</a><a href="/tools/percentage-calculator/">Percentage Calculator</a><a href="/tools/loan-calculator/">Loan EMI Calculator</a><a href="/tools/days-calculator/">Days Calculator</a><a href="/tools/health-checker/">Health Checker</a><a href="/tools/step-counter/">Step Counter</a><a href="/tools/building-estimator/">Building Structure Estimator</a><a href="/tools/house-budget/">House Budget Maker</a><a href="/tools/expenditure-calculator/">Expenditure Calculator</a><a href="/tools/profit-calculator/">Profit Calculator</a><a href="/tools/root-calculator/">Root Calculator</a><a href="/tools/log-calculator/">Log Calculator</a><a href="/tools/audiobook-speed-calculator/">Audiobook Speed Calculator</a><a href="/tools/discount-calculator/">Discount Calculator</a></div><div class="nav-col"><b>Converters & Text</b><a href="/tools/unit-converter/">Unit Converter</a><a href="/tools/weather-converter/">Weather Converter</a><a href="/tools/word-counter/">Word Counter</a><a href="/tools/case-converter/">Case Converter</a><a href="/tools/password-generator/">Password Generator</a><a href="/tools/currency-converter/">Currency Converter</a><a href="/tools/usd-to-pkr/">USD to PKR</a><a href="/tools/gbp-to-pkr/">GBP to PKR</a><a href="/tools/worldwide-dictionary/">Worldwide Dictionary</a><a href="/tools/worldwide-translator/">Worldwide Translator</a><a href="/tools/text-to-handwriting/">Text to Handwriting</a><a href="/tools/bionic-reading/">Bionic Reading Converter</a><a href="/tools/line-break-remover/">Line Break Remover</a><a href="/tools/morse-code/">Morse Code Translator</a><a href="/tools/url-encoder/">URL Encoder / Decoder</a><a href="/tools/json-csv-converter/">JSON ↔ CSV Converter</a><a href="/tools/text-to-bytes/">Text to Bytes Converter</a><a href="/tools/online-notepad/">Online Notepad</a></div><div class="nav-col"><b>Image Tools</b><a href="/tools/image-compressor/">Image Compressor</a><a href="/tools/image-resizer/">Image Resizer</a><a href="/tools/image-converter/">Image Converter</a><a href="/tools/png-to-jpg/">PNG to JPG</a><a href="/tools/jpg-to-png/">JPG to PNG</a><a href="/tools/image-to-jpg/">Image to JPG</a><a href="/tools/video-thumbnail/">Video Thumbnail Grabber</a><a href="/tools/lighten-darken-image/">Lighten / Darken Image</a><a href="/tools/invert-image-colors/">Invert Image Colors</a><a href="/tools/image-color-picker/">Image Color Picker</a><a href="/tools/compress-image-to-100kb/">Compress Image to 100KB</a><a href="/tools/heic-to-jpg/">HEIC to JPG</a><a href="/tools/webp-to-jpg/">WebP to JPG</a></div><div class="nav-col"><b>PDF Tools</b><a class="tk-dhide" href="/tools/pdf-merger/">Merge PDF</a><a class="tk-dhide" href="/tools/pdf-splitter/">Split PDF</a><a class="tk-dhide" href="/tools/compress-pdf/">Compress PDF</a><a class="tk-dhide" href="/tools/pdf-to-word/">PDF to Word</a><a href="/tools/pdf-to-jpg/">PDF to JPG</a><a href="/tools/pdf-to-png/">PDF to PNG</a><a href="/tools/pdf-to-txt/">PDF to TXT</a><a href="/tools/rotate-pdf/">Rotate PDF</a><a href="/tools/page-numbers/">Add Page Numbers</a><a href="/tools/watermark-pdf/">Watermark PDF</a><a href="/tools/organize-pdf/">Organize PDF</a><a href="/tools/remove-pages/">Remove Pages</a><a href="/tools/crop-pdf/">Crop PDF</a><a href="/tools/pdf-to-markdown/">PDF to Markdown</a><a href="/tools/sign-pdf/">Sign PDF</a><a href="/tools/compare-pdf/">Compare PDF</a><a href="/tools/html-to-pdf/">HTML to PDF</a><a href="/tools/pdf-to-powerpoint/">PDF to PowerPoint</a><a href="/tools/pdf-to-excel/">PDF to Excel</a><a href="/tools/excel-to-pdf/">Excel to PDF</a><a href="/tools/word-to-pdf/">Word to PDF</a><a href="/tools/edit-pdf/">Edit PDF</a><a href="/tools/pdf-forms/">PDF Forms</a><a href="/tools/redact-pdf/">Redact PDF</a><a href="/tools/scan-to-pdf/">Scan to PDF</a><a href="/tools/pdf-to-pdfa/">PDF to PDF/A</a><a href="/tools/ocr-pdf/">OCR PDF</a><a href="/tools/image-to-pdf/">Image to PDF</a><a href="/tools/jpg-to-pdf/">JPG to PDF</a><a href="/tools/text-to-pdf/">Text to PDF</a><a href="/tools/image-to-text/">Image to Text (OCR)</a></div><div class="nav-col"><b>File Tools</b><a href="/tools/files-to-zip/">Files to ZIP</a><a href="/tools/unzip-files/">Unzip Files Online</a></div><div class="nav-col"><b>Safety & Downloads</b><a href="/tools/scam-checker/">Scam Checker</a><a href="/tools/image-downloader/">Image Downloader</a><a href="/tools/video-audio-extractor/">Video Audio Extractor</a></div><div class="nav-col"><b>YouTube & Social</b><a href="/tools/youtube-thumbnail/">YouTube Thumbnail Downloader</a><a href="/tools/youtube-tag-generator/">YouTube Tag Generator</a><a href="/tools/youtube-description-generator/">YouTube Description Generator</a><a href="/tools/hashtag-generator/">Hashtag Generator</a></div><div class="nav-col"><b>SEO & Web Tools</b><a href="/tools/meta-tag-generator/">Meta Tag Generator</a><a href="/tools/robots-generator/">Robots.txt Generator</a><a href="/tools/dns-lookup/">DNS Lookup</a><a href="/tools/whois-lookup/">Whois & Domain Age Checker</a><a href="/tools/link-shortener/">Link Shortener</a><a href="/tools/qr-code-generator/">QR Code Generator</a></div><div class="nav-col"><b>Jobs & Career</b><a href="/tools/job-finder/">Job Finder</a><a href="/tools/auto-job-apply/">Auto Job Apply Assistant</a><a href="/tools/cv-builder/">CV Builder</a></div></div></details>' +
-  '<a href="/contact/">Contact</a>',
-  '</nav>',
-  '<form class="tk-navsearch" action="/tools/" method="get" role="search"><input type="search" name="q" placeholder="Search tools..." aria-label="Search tools"><button type="submit">Search</button></form>',
-  '</div><nav class="tk-catbar" aria-label="Tool categories"><div class="tk-catbar-in"><a class=tk-cat-on href="/tools/">All Tools</a><a href="/tools/calculators/">Calculators</a><a href="/tools/converters/">Converters & Text</a><a href="/tools/image-tools/">Image Tools</a><a href="/tools/pdf-tools/">PDF Tools</a><a href="/tools/file-tools/">File Tools</a><a href="/tools/safety-downloads/">Safety & Downloads</a><a href="/tools/youtube-social/">YouTube & Social</a><a href="/tools/seo-web-tools/">SEO & Web Tools</a><a href="/tools/jobs-career/">Jobs & Career</a></div></nav></header>',
-  '<div class="tk-backdrop"></div>'
-].join('\n');
-
-const FOOTER = [
-  '<footer class="site"><div class="wrap foot-cols"><div class="foot-col"><p class="foot-h">PDF Tools</p><ul><li><a href="/tools/pdf-merger/">Merge PDF</a></li><li><a href="/tools/pdf-splitter/">Split PDF</a></li><li><a href="/tools/compress-pdf/">Compress PDF</a></li><li><a href="/tools/pdf-to-word/">PDF to Word</a></li><li><a href="/tools/pdf-to-jpg/">PDF to JPG</a></li><li><a href="/tools/jpg-to-pdf/">JPG to PDF</a></li><li><a href="/tools/pdf-to-png/">PDF to PNG</a></li><li><a href="/tools/pdf-to-txt/">PDF to TXT</a></li><li><a href="/tools/rotate-pdf/">Rotate PDF</a></li><li><a href="/tools/organize-pdf/">Organize PDF</a></li><li><a href="/tools/ocr-pdf/">OCR PDF</a></li></ul></div><div class="foot-col"><p class="foot-h">Popular Tools</p><ul><li><a href="/tools/age-calculator/">Age Calculator</a></li><li><a href="/tools/bmi-calculator/">BMI Calculator</a></li><li><a href="/tools/word-counter/">Word Counter</a></li><li><a href="/tools/image-compressor/">Image Compressor</a></li><li><a href="/tools/password-generator/">Password Generator</a></li><li><a href="/tools/cv-builder/">CV Builder</a></li><li><a href="/tools/currency-converter/">Currency Converter</a></li><li><a href="/tools/usd-to-pkr/">USD to PKR</a></li><li><a href="/tools/unit-converter/">Unit Converter</a></li></ul></div><div class="foot-col"><p class="foot-h">Convert</p><ul><li><a href="/tools/word-to-pdf/">Word to PDF</a></li><li><a href="/tools/excel-to-pdf/">Excel to PDF</a></li><li><a href="/tools/pdf-to-excel/">PDF to Excel</a></li><li><a href="/tools/pdf-to-powerpoint/">PDF to PowerPoint</a></li><li><a href="/tools/image-to-pdf/">Image to PDF</a></li><li><a href="/tools/jpg-to-pdf/">JPG to PDF</a></li><li><a href="/tools/html-to-pdf/">HTML to PDF</a></li></ul></div><div class="foot-col"><p class="foot-h">Site</p><ul><li><a href="/blog/">Blog</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact Us</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/terms/">Terms and Conditions</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/dashboard/">Tools Dashboard</a></li><li><a href="/tools/">All Tools</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></div></div><div class="wrap foot-bar">',
-  '<div class="foot-brand"><img class="logo-img" src="/logo.webp" alt="GetToolKaro" width="36" height="36" loading="lazy"><span><b>GetToolKaro</b> — Free online tools for everyone.</span></div>',
-  '<nav class="foot-links"><a href="/privacy-policy/">Privacy Policy</a><span class="sep">|</span><a href="/terms/">Terms</a><span class="sep">|</span><a href="/disclaimer/">Disclaimer</a><span class="sep">|</span><a href="/contact/">Contact Us</a><span class="sep">|</span><a href="/sitemap.xml">Sitemap</a></nav>',
-  '<div class="foot-social"><a href="https://www.facebook.com/khushi.m.10888938/" target="_blank" rel="noopener" aria-label="GetToolKaro on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg></a><a href="https://www.linkedin.com/in/khushi-muhammad-9ba932452" target="_blank" rel="noopener" aria-label="GetToolKaro on LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S.02 4.88.02 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.16h4.52V23H.24V8.16zM8.34 8.16h4.33v2.03h.06c.6-1.14 2.08-2.34 4.28-2.34 4.58 0 5.42 3.01 5.42 6.92V23h-4.52v-7.23c0-1.72-.03-3.94-2.4-3.94-2.4 0-2.77 1.87-2.77 3.81V23H8.34V8.16z"/></svg></a><a href="https://github.com/Khushimuhammad54" target="_blank" rel="noopener" aria-label="GetToolKaro on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 1.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>',
-  '<div class="foot-fine">© 2026 GetToolKaro — All tools run privately in your browser.</div>',
-  '</div></footer>'
-].join('\n');
+const JSX_LINK = (label, href, pathname) => {
+  const active = pathname === href || (href !== '/' && href !== '/tools/' && pathname.startsWith(href));
+  return <a key={href + label} href={href} aria-current={pathname === href ? 'page' : undefined} className={active ? 'active' : undefined}>{label}</a>;
+};
 
 export default function App({ Component, pageProps }) {
   const router = useRouter();
-  const isToolPage = router.pathname.startsWith('/tools/');
-  const CALC_SLUGS = ['age-calculator','bmi-calculator','percentage-calculator','loan-calculator','profit-calculator','days-calculator','building-estimator','house-budget','expenditure-calculator','root-calculator','log-calculator','audiobook-speed-calculator','health-checker','currency-converter','usd-to-pkr','gbp-to-pkr','unit-converter','weather-converter','discount-calculator'];
-  const isCalcPage = CALC_SLUGS.some((slug) => router.pathname === '/tools/' + slug);
+  const pathname = router.pathname === '/' ? '/' : router.pathname.replace(/\/$/, '') + '/';
+  const isToolPage = pathname.startsWith('/tools/');
   return (
     <>
-      <Head><meta name="viewport" content="width=device-width, initial-scale=1" /></Head>
-      <a href="#main-content" style={{ position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clip: 'rect(0 0 0 0)', whiteSpace: 'nowrap' }} onFocus={(e) => { e.currentTarget.style.cssText = 'position:fixed;top:10px;left:10px;z-index:10000;background:#e5322d;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;'; }} onBlur={(e) => { e.currentTarget.style.cssText = 'position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;'; }}>Skip to content</a>
-      <div dangerouslySetInnerHTML={{ __html: HEADER }} />
+      <a className="skip-link" href="#main-content">Skip to content</a>
+      <header className="site" id="tk-header">
+        <div className="wrap">
+          <a className="logo" href="/">
+            <img className="logo-img" src="/logo.webp" alt="" width="36" height="36" />
+            Get<span>ToolKaro</span>
+          </a>
+          <button id="tk-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tk-main-nav">☰</button>
+          <form className="tk-hsearch" role="search" action="/dashboard/" method="get" autoComplete="off">
+            <label className="sr-only" htmlFor="tk-q">Search tools</label>
+            <input id="tk-q" name="q" type="search" placeholder="Search 95 tools…" aria-label="Search tools" aria-expanded="false" aria-controls="tk-search-results" role="combobox" aria-autocomplete="list" />
+            <div className="tk-hresults" id="tk-search-results" role="listbox" aria-label="Search results" hidden></div>
+          </form>
+          <a className="top-cta" href="/tools/">All tools</a>
+          <nav className="main" id="tk-main-nav" aria-label="Main menu">
+            <div className="tk-drawer-head">
+              <span>Menu</span>
+              <button type="button" className="tk-drawer-close" aria-label="Close menu">✕</button>
+            </div>
+            {JSX_LINK('Home', '/', pathname)}
+            <details className="nav-drop nav-drop-wide" data-current={isToolPage || undefined}>
+              <summary>Tools</summary>
+              <div className="nav-menu nav-menu-wide">
+                {NAV_GROUPS.map((group) => (
+                  <div className="nav-col" key={group.title}>
+                    <b>{group.title}</b>
+                    {group.links.map(([label, href]) => JSX_LINK(label, href, pathname))}
+                  </div>
+                ))}
+              </div>
+            </details>
+            {JSX_LINK('My tools', '/dashboard/', pathname)}
+            {JSX_LINK('Blog', '/blog/', pathname)}
+            {JSX_LINK('About', '/about/', pathname)}
+            {JSX_LINK('Contact', '/contact/', pathname)}
+          </nav>
+        </div>
+      </header>
+      <div dangerouslySetInnerHTML={{ __html: '<nav class="tk-catbar" aria-label="Tool categories"><div class="tk-catbar-in"><a class=tk-cat-on href="/tools/">All Tools</a><a href="/tools/calculators/">Calculators</a><a href="/tools/converters/">Converters & Text</a><a href="/tools/image-tools/">Image Tools</a><a href="/tools/pdf-tools/">PDF Tools</a><a href="/tools/file-tools/">File Tools</a><a href="/tools/safety-downloads/">Safety & Downloads</a><a href="/tools/youtube-social/">YouTube & Social</a><a href="/tools/seo-web-tools/">SEO & Web Tools</a><a href="/tools/jobs-career/">Jobs & Career</a></div></nav>' }} />
+
       <div className="shell">
         <main className="page-main" id="main-content">
           <Component {...pageProps} />
         </main>
       </div>
-      {isCalcPage && <script dangerouslySetInnerHTML={{ __html: "/* Calculator layout (Khushi 2026-12-17): inputs left, Results right,\n   related tools side; stacks on mobile. Layout only, logic unchanged. */\n(function(){try{\n var calcs=['age-calculator','bmi-calculator','percentage-calculator','loan-calculator','profit-calculator','days-calculator','building-estimator','house-budget','expenditure-calculator','root-calculator','log-calculator','audiobook-speed-calculator','health-checker','currency-converter','usd-to-pkr','gbp-to-pkr','unit-converter','weather-converter','discount-calculator'];\n var slug=(location.pathname.match(/\\/tools\\/([^\\/]+)\\//)||[])[1];\n if(calcs.indexOf(slug)===-1)return;\n var box=document.querySelector('.toolbox');if(!box||box.classList.contains('calc-layout'))return;\n var result=box.querySelector('.result');\n var inputs=document.createElement('div');inputs.className='calc-inputs';\n Array.prototype.slice.call(box.childNodes).forEach(function(n){if(n!==result)inputs.appendChild(n);});\n var results=document.createElement('div');results.className='calc-results';\n results.innerHTML='<div class=\"calc-results-head\">Results</div><p class=\"calc-placeholder\">Enter your values and press Calculate. Your result will appear here.</p>';\n if(result)results.appendChild(result);\n var bar=document.createElement('div');bar.className='calc-bar';bar.innerHTML='<div class=\"calc-bar-fill\"></div>';results.appendChild(bar);\n box.appendChild(inputs);box.appendChild(results);\n if(!inputs.querySelector('.calc-clear')&&!document.getElementById('pf-clear')){\n   var clear=document.createElement('button');clear.type='button';clear.className='btn calc-clear';clear.textContent='Clear';\n   clear.addEventListener('click',function(){\n     inputs.querySelectorAll('input,textarea').forEach(function(el){var t=(el.getAttribute('type')||'text').toLowerCase();if(['hidden','file','checkbox','radio','color','range'].indexOf(t)===-1&&!el.readOnly)el.value='';});\n     if(result){result.innerHTML='';result.classList.remove('show');result.style.display='none';}\n     bar.style.display='none';\n   });\n   inputs.appendChild(clear);\n }\n var rel=null;\n document.querySelectorAll('section.block').forEach(function(s){var h=s.querySelector('h2');if(h&&h.textContent.trim()==='Related Tools')rel=s;});\n if(rel){rel.classList.add('calc-related');box.appendChild(rel);}\n box.classList.add('calc-layout');\n if(result&&window.MutationObserver){\n   new MutationObserver(function(){\n     var m=(result.textContent||'').match(/(\\d+(?:\\.\\d+)?)\\s*%/);\n     if(m){var v=Math.max(0,Math.min(100,parseFloat(m[1])));bar.style.display='block';bar.firstChild.style.width=v+'%';}\n   }).observe(result,{childList:true,characterData:true,subtree:true});\n }\n}catch(e){}})();\n(function(){try{var box=document.querySelector('.toolbox.calc-layout');if(!box)return;var result=box.querySelector('.result'),inputs=box.querySelector('.calc-inputs'),bar=box.querySelector('.calc-bar'),clearBtn=box.querySelector('.calc-clear');\nif(clearBtn&&inputs&&!clearBtn.dataset.wired){clearBtn.dataset.wired='1';clearBtn.addEventListener('click',function(){inputs.querySelectorAll('input,textarea').forEach(function(el){var t=(el.getAttribute('type')||'text').toLowerCase();if(['hidden','file','checkbox','radio','color','range'].indexOf(t)===-1&&!el.readOnly)el.value='';});if(result){result.innerHTML='';result.classList.remove('show');result.style.display='none';}if(bar)bar.style.display='none';});}\nif(result&&bar&&window.MutationObserver){new MutationObserver(function(){var m=(result.textContent||'').match(/(\\d+(?:\\.\\d+)?)\\s*%/);if(m){var v=Math.max(0,Math.min(100,parseFloat(m[1])));bar.style.display='block';bar.firstChild.style.width=v+'%';}}).observe(result,{childList:true,characterData:true,subtree:true});}\n}catch(e){}})();" }} />}
-      <div dangerouslySetInnerHTML={{ __html: FOOTER }} />
-      <script src="/site.js?v=20261218e" defer />
-      {isToolPage && <script src="/tools.js?v=20261218b" defer />}
+
+      <footer className="site">
+        <div className="wrap foot-intro">
+          <div className="foot-brand">
+            <a className="foot-logo" href="/"><img className="logo-img" src="/logo.webp" alt="" width="44" height="44" loading="lazy" /><span>GetToolKaro</span></a>
+            <p>Free online tools for everyday tasks.</p>
+          </div>
+          <a className="foot-explore" href="/tools/">Explore all tools <span aria-hidden="true">→</span></a>
+        </div>
+        <nav className="wrap foot-cols" aria-label="Tool categories and resources">
+          <div className="foot-col">
+            <p className="foot-h">PDF tools</p>
+            <ul>
+              <li>{JSX_LINK('Merge PDF', '/tools/pdf-merger/', pathname)}</li>
+              <li>{JSX_LINK('Compress PDF', '/tools/compress-pdf/', pathname)}</li>
+              <li>{JSX_LINK('All PDF tools', '/tools/pdf-tools/', pathname)}</li>
+            </ul>
+          </div>
+          <div className="foot-col">
+            <p className="foot-h">Calculators</p>
+            <ul>
+              <li>{JSX_LINK('Age Calculator', '/tools/age-calculator/', pathname)}</li>
+              <li>{JSX_LINK('BMI Calculator', '/tools/bmi-calculator/', pathname)}</li>
+              <li>{JSX_LINK('All calculators', '/tools/calculators/', pathname)}</li>
+            </ul>
+          </div>
+          <div className="foot-col">
+            <p className="foot-h">Convert files</p>
+            <ul>
+              <li>{JSX_LINK('Image Converter', '/tools/image-converter/', pathname)}</li>
+              <li>{JSX_LINK('Word to PDF', '/tools/word-to-pdf/', pathname)}</li>
+              <li>{JSX_LINK('All converters', '/tools/converters/', pathname)}</li>
+            </ul>
+          </div>
+          <div className="foot-col">
+            <p className="foot-h">GetToolKaro</p>
+            <ul>
+              <li>{JSX_LINK('Blog', '/blog/', pathname)}</li>
+              <li>{JSX_LINK('About', '/about/', pathname)}</li>
+              <li>{JSX_LINK('My tools', '/dashboard/', pathname)}</li>
+            </ul>
+          </div>
+        </nav>
+        <div className="wrap analytics-choice">
+          <label><input type="checkbox" id="analytics-opt-in" /> Allow optional Google Analytics cookies</label>
+          <span role="status" id="analytics-status" />
+        </div>
+        <div className="wrap foot-bar">
+          <nav className="foot-links" aria-label="Legal and support"><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/contact/">Contact Us</a><a href="/sitemap.xml">Sitemap</a></nav>
+          <div className="foot-social"><a href="https://www.facebook.com/khushi.m.10888938/" target="_blank" rel="noopener" aria-label="GetToolKaro on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg></a><a href="https://www.linkedin.com/in/khushi-muhammad-9ba932452" target="_blank" rel="noopener" aria-label="GetToolKaro on LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S.02 4.88.02 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.16h4.52V23H.24V8.16zM8.34 8.16h4.33v2.03h.06c.6-1.14 2.08-2.34 4.28-2.34 4.58 0 5.42 3.01 5.42 6.92V23h-4.52v-7.23c0-1.72-.03-3.94-2.4-3.94-2.4 0-2.77 1.87-2.77 3.81V23H8.34V8.16z"/></svg></a><a href="https://github.com/Khushimuhammad54" target="_blank" rel="noopener" aria-label="GetToolKaro on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 1.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+          <div className="foot-fine">© 2026 GetToolKaro</div>
+        </div>
+      </footer>
+
+      <div id="tk-live" className="sr-only" role="status" aria-live="polite" aria-atomic="true" />
+      <div className="tk-backdrop" aria-hidden="true" />
+
+      <script src="/site.js?v=20261222" defer />
+      {isToolPage && <script src="/tools.js?v=20261222" defer />}
+      <script src="/ui.js?v=20261222" defer />
     </>
   );
 }
