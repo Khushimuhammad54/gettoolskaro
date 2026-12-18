@@ -1565,9 +1565,9 @@ html.tk-embed .guide-panel {display:none}
   body.nav-open header.site #tk-main-nav {pointer-events:auto}
 }
 
-@font-face{font-family:Caveat;src:url(/vendor/caveat.woff2) format("woff2")}
-@font-face{font-family:Kalam;src:url(/vendor/kalam.woff2) format("woff2")}
-@font-face{font-family:"Shadows Into Light";src:url(/vendor/shadows-into-light.woff2) format("woff2")}
+@font-face{font-family:Caveat;src:url(/vendor/caveat.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Kalam;src:url(/vendor/kalam.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Shadows Into Light";src:url(/vendor/shadows-into-light.woff2) format("woff2");font-display:swap}
 .analytics-choice {display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.94rem}
 .analytics-choice label {display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;color:inherit;margin:0}
 .analytics-choice input {width:20px;height:20px;flex:none;margin:0}

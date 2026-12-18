@@ -51,7 +51,7 @@ export default function App({ Component, pageProps }) {
       <header className="site" id="tk-header">
         <div className="wrap">
           <a className="logo" href="/">
-            <img className="logo-img" src="/logo.png?v=20261224" alt="" width="36" height="36" />
+            <img className="logo-img" src="/logo.png?v=20261224" alt="GetToolKaro logo" width="36" height="36" />
             Get<span>ToolKaro</span>
           </a>
           <button id="tk-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tk-main-nav">☰</button>
@@ -95,7 +95,7 @@ export default function App({ Component, pageProps }) {
       <footer className="site">
         <div className="wrap foot-intro">
           <div className="foot-brand">
-            <a className="foot-logo" href="/"><img className="logo-img" src="/logo.png?v=20261224" alt="" width="44" height="44" loading="lazy" /><span>GetToolKaro</span></a>
+            <a className="foot-logo" href="/"><img className="logo-img" src="/logo.png?v=20261224" alt="GetToolKaro logo" width="44" height="44" loading="lazy" /><span>GetToolKaro</span></a>
             <p>Free online tools for everyday tasks.</p>
           </div>
           <a className="foot-explore" href="/tools/">Explore all tools <span aria-hidden="true">→</span></a>
@@ -148,9 +148,9 @@ export default function App({ Component, pageProps }) {
       <div id="tk-live" className="sr-only" role="status" aria-live="polite" aria-atomic="true" />
       <div className="tk-backdrop" aria-hidden="true" />
 
-      <Script src="/site.js?v=20261219a" strategy="afterInteractive" />
+      <Script src="/site.js?v=20261219a" strategy="lazyOnload" />
       {isToolPage && <Script src="/tools.js?v=20261219a" strategy="afterInteractive" />}
-      <Script src="/ui.js?v=20261219a" strategy="afterInteractive" />
+      <Script src="/ui.js?v=20261219a" strategy="lazyOnload" />
     </>
   );
 }
