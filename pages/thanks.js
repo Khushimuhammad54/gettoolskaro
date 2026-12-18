@@ -1,17 +1,31 @@
 import Head from 'next/head';
+import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<h1 class=\"page\" style=\"margin-top:34px\">Message sent</h1>\n<p class=\"lede\">Thanks for getting in touch. We usually reply within two working days.</p>\n<p><a class=\"btn\" href=\"/dashboard/\" style=\"display:inline-block;color:#fff\">Open the Tools Dashboard</a></p>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
-export const config = { unstable_runtimeJS: false };
-
 export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
   return (
     <>
       <Head>
         <title>Message Sent — Thank You | GetToolKaro</title>
-        <meta name="description" content={"Thank you — your message has been sent to the GetToolKaro team. We will get back to you soon."} />
+        <meta name="description" content={"Thank you — your message has been sent to the GetToolKaro team. Free, no sign-up, and it works on phone and computer. Free, no sign-up, and it works on phone and computer."} />
         <meta name="robots" content={"noindex, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/thanks/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
@@ -22,7 +36,6 @@ export default function Page() {
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
-      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

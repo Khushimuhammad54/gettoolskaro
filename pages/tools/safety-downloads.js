@@ -1,12 +1,26 @@
 import Head from 'next/head';
+import { useEffect } from 'react';
 
 const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › Safety Tools</div>\n<h1 class=\"page\">Safety and downloads</h1>\n\n<section class=\"block\"><h2 class=\"sr-only\">Choose a tool</h2><div class=\"related\"><a href=\"/tools/password-generator/\">Password Generator</a><a href=\"/tools/scam-checker/\">Scam Checker</a><a href=\"/tools/whois-lookup/\">Whois Lookup</a></div></section>\n<details class=\"guide-panel\"><summary>Who Uses These Tools?</summary><p>Reuse of one weak password is how most accounts get hacked. Generate a long random password for every account, store it in a password manager, and check unfamiliar shops before entering card details.</p><p>Every tool is free, needs no sign-up, and runs in your browser. Read the matching how-to guides on the <a href=\"/blog/\">GetToolKaro blog</a>, or browse <a href=\"/tools/\">all 95 free tools</a>.</p></details>\n<details class=\"guide-panel\"><summary>Safety Tools — Common Questions</summary><h3>Are generated passwords stored?</h3><p>No. Passwords are created in your browser and never sent anywhere.</p><h3>How long should a password be?</h3><p>At least 14 characters, different for every account, saved in a password manager.</p><h3>What does the scam checker look at?</h3><p>Domain age, HTTPS, and common warning signs in the site name and setup.</p></details>\n<section class=\"block\"><h2>Browse Other Categories</h2><p><a href=\"/tools/pdf-tools/\">PDF Tools</a> · <a href=\"/tools/calculators/\">Calculators</a> · <a href=\"/tools/converters/\">Converters & Text Tools</a> · <a href=\"/tools/image-tools/\">Image Tools</a> · <a href=\"/tools/file-tools/\">File Tools</a> · <a href=\"/tools/seo-web-tools/\">SEO & Web Tools</a> · <a href=\"/tools/youtube-social/\">YouTube & Social Tools</a> · <a href=\"/tools/safety-downloads/\">Safety Tools</a> · <a href=\"/tools/jobs-career/\">Jobs & Career Tools</a></p></section>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 
-export const config = { unstable_runtimeJS: false };
-
 export default function Page() {
+  useEffect(() => {
+    if (BODY_CLASS) document.body.classList.add(...BODY_CLASS.split(' '));
+    const added = [];
+    for (const item of SCRIPTS) {
+      const s = document.createElement('script');
+      if (item.src) { s.src = item.src; s.async = false; }
+      else { s.textContent = item.code; }
+      document.body.appendChild(s);
+      added.push(s);
+    }
+    return () => {
+      if (BODY_CLASS) document.body.classList.remove(...BODY_CLASS.split(' '));
+      added.forEach(s => s.remove());
+    };
+  }, []);
   return (
     <>
       <Head>
@@ -29,10 +43,8 @@ export default function Page() {
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/tools/safety-downloads/\"}]}" }} />
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"name\": \"Safety Tools\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Password Generator\", \"item\": \"https://gettoolskaro.com/tools/password-generator/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Scam Checker\", \"item\": \"https://gettoolskaro.com/tools/scam-checker/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Whois Lookup\", \"item\": \"https://gettoolskaro.com/tools/whois-lookup/\"}]}" }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"Free Safety Tools \\u2014 Passwords & Site Checks | GetToolKaro\", \"url\": \"https://gettoolskaro.com/tools/safety-downloads/\", \"dateModified\": \"2026-12-17\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"GetToolKaro\", \"url\": \"https://gettoolskaro.com/\"}}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
-      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
     </>
   );
 }

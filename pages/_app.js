@@ -1,3 +1,4 @@
+import Script from 'next/script';
 import { useRouter } from 'next/router';
 
 const NAV_GROUPS = [
@@ -84,7 +85,6 @@ export default function App({ Component, pageProps }) {
           </nav>
         </div>
       </header>
-      <div dangerouslySetInnerHTML={{ __html: '<nav class="tk-catbar" aria-label="Tool categories"><div class="tk-catbar-in"><a class=tk-cat-on href="/tools/">All Tools</a><a href="/tools/calculators/">Calculators</a><a href="/tools/converters/">Converters & Text</a><a href="/tools/image-tools/">Image Tools</a><a href="/tools/pdf-tools/">PDF Tools</a><a href="/tools/file-tools/">File Tools</a><a href="/tools/safety-downloads/">Safety & Downloads</a><a href="/tools/youtube-social/">YouTube & Social</a><a href="/tools/seo-web-tools/">SEO & Web Tools</a><a href="/tools/jobs-career/">Jobs & Career</a></div></nav>' }} />
 
       <div className="shell">
         <main className="page-main" id="main-content">
@@ -148,9 +148,9 @@ export default function App({ Component, pageProps }) {
       <div id="tk-live" className="sr-only" role="status" aria-live="polite" aria-atomic="true" />
       <div className="tk-backdrop" aria-hidden="true" />
 
-      <script src="/site.js?v=20261222" defer />
-      {isToolPage && <script src="/tools.js?v=20261222" defer />}
-      <script src="/ui.js?v=20261222" defer />
+      <Script src="/site.js?v=20261219a" strategy="afterInteractive" />
+      {isToolPage && <Script src="/tools.js?v=20261219a" strategy="afterInteractive" />}
+      <Script src="/ui.js?v=20261219a" strategy="afterInteractive" />
     </>
   );
 }
