@@ -1598,3 +1598,12 @@ html.tk-embed .guide-panel {display:none}
 }
 .tk-fb-stars { display: flex; flex-wrap: wrap; gap: 2px; }
 .tk-fb-stars button { min-width: 44px; min-height: 44px; }
+
+/* Hero fix 2026-12-18: CTA/trust/pills below search, never squeezed (all screens) */
+body.home .tk-hero .directory-search{width:min(600px,100%);box-sizing:border-box}
+body.home .hero-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin:18px auto 10px;max-width:640px}
+body.home .hero-cta a.btn{white-space:nowrap;flex:0 1 auto;text-align:center;box-sizing:border-box}
+body.home .hero-trust{text-align:center;max-width:640px;margin:0 auto 4px}
+body.home .tk-hero-pills{display:flex;flex-wrap:wrap;justify-content:center;max-width:100%}
+body.home .tk-hero-pills .hp-pill{white-space:nowrap;flex:0 1 auto}
+@media(max-width:560px){body.home .hero-cta{flex-direction:column;align-items:stretch}body.home .hero-cta a.btn{width:100%}}
