@@ -1,7 +1,7 @@
 import Head from 'next/head';
 import { useEffect } from 'react';
 
-const BODY = "<div class=\"wrap\">\n<h1 class=\"page\" style=\"margin-top:34px\">Thank You — Message Sent ✅</h1>\n<p class=\"lede\">Your message is on its way to the GetToolKaro team. We usually reply within two working days. Meanwhile, feel free to keep using the tools:</p>\n<p><a class=\"btn\" href=\"/dashboard/\" style=\"display:inline-block;color:#fff\">Open the Tools Dashboard</a></p>\n</div>";
+const BODY = "<div class=\"wrap\">\n<h1 class=\"page\" style=\"margin-top:34px\">Message sent</h1>\n<p class=\"lede\">Thanks for getting in touch. We usually reply within two working days.</p>\n<p><a class=\"btn\" href=\"/dashboard/\" style=\"display:inline-block;color:#fff\">Open the Tools Dashboard</a></p>\n</div>";
 const SCRIPTS = [];
 const BODY_CLASS = "";
 

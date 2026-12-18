@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "days-calculator",
+    "status": "Pass",
+    "expected": "/7 days/",
+    "output": "7 days\n= 1.0 weeks · ≈ 0.2 months · ≈ 0.02 years"
+  },
+  {
+    "slug": "root-calculator",
+    "status": "Pass",
+    "expected": "/is 3/",
+    "output": "The 4 root of 81 is 3\nCheck: 3.000000 ^ 4 ≈ 81.000000"
+  },
+  {
+    "slug": "root-calculator",
+    "status": "Pass",
+    "expected": "/not a real number/",
+    "output": "An even root of a negative number is not a real number."
+  },
+  {
+    "slug": "log-calculator",
+    "status": "Pass",
+    "expected": "/2/",
+    "output": "log10(100) = 2\nMeaning: 10 ^ 2.000000 ≈ 100"
+  },
+  {
+    "slug": "log-calculator",
+    "status": "Pass",
+    "expected": "/positive number/",
+    "output": "Please enter a positive number — logs of zero and negative numbers are undefined."
+  },
+  {
+    "slug": "bmi-calculator",
+    "status": "Pass",
+    "expected": "/22\\.9/",
+    "output": "Your BMI: 22.9 — Normal (healthy)\nHealthy weight range for your height: 56.7 kg – 76.3 kg"
+  },
+  {
+    "slug": "house-budget",
+    "status": "Pass",
+    "expected": "/70,000/",
+    "output": "Left after expenses: Rs 70,000\nTotal expenses: Rs 30,000 (30.0% of income) · Savings goal: Rs 0\nAfter saving, Rs 70,000 still remains — a workable budget.\nRent "
+  },
+  {
+    "slug": "building-estimator",
+    "status": "Pass",
+    "expected": "/100,000/",
+    "output": "Estimated cost: Rs 100,000\nPlot: 100 sq ft (0.37 marla) · Total covered area: 100 sq ft (1 floor x 100% coverage) · Rate: Rs 1,000/sq ft\nPart\tShare\tAmount\nGrey "
+  },
+  {
+    "slug": "profit-calculator",
+    "status": "Pass",
+    "expected": "/100/",
+    "output": "33.3% margin\nProfit: Rs 100 · Markup: 50.0%\nRevenue: Rs 300 · Total cost: Rs 200"
+  },
+  {
+    "slug": "text-to-bytes",
+    "status": "Pass",
+    "expected": "/65/",
+    "output": "Size: 1 bytes\nDecimal: 65\nHex: 41"
+  },
+  {
+    "slug": "url-encoder",
+    "status": "Pass",
+    "expected": "/a%20b/",
+    "output": "a%20b"
+  },
+  {
+    "slug": "line-break-remover",
+    "status": "Pass",
+    "expected": "/hello world/",
+    "output": "hello world"
+  },
+  {
+    "slug": "bionic-reading",
+    "status": "Pass",
+    "expected": "/Hello world/",
+    "output": "Hello world"
+  },
+  {
+    "slug": "morse-code",
+    "status": "Pass",
+    "expected": "/\\.\\.\\. --- \\.\\.\\./",
+    "output": "... --- ..."
+  },
+  {
+    "slug": "youtube-description-generator",
+    "status": "Pass",
+    "expected": "/Sample/",
+    "output": "Your description · 101 / 5,000 characters\n\nCopy description Sample\n\nExample description\n\n👍 If this video helped you, please LIKE, SHARE and SUBSCRIBE for more."
+  },
+  {
+    "slug": "word-counter",
+    "status": "Pass",
+    "expected": "/^3$/",
+    "output": "3"
+  }
+]

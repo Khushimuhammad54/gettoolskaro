@@ -1,3 +1,4 @@
+/merge-pdf/ /tools/pdf-merger/ 301
 /tools/*.html /tools/:splat/ 301
 /blog/*.html /blog/:splat/ 301
 /*.html /:splat/ 301

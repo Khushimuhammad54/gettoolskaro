@@ -1,11 +1,29 @@
-// GetToolKaro — all tool logic runs 100% in the browser. No data leaves the device.
 function $(id){return document.getElementById(id)}
 function show(el){if(el)el.classList.add('show')}
-/* No default values (Khushi 2026-12-17): tool fields open empty,
-   the user enters their own value. Selects and toggles keep theirs. */
+function tkEscapeHtml(value){return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+function feedback(id,message){
+  const out=$(id);
+  out.textContent=message;
+  show(out);
+}
+function validDomain(host){
+  return host.length<=253 && host.includes('.') && host.split('.').every(
+    part=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(part)
+  );
+}
+function publicLink(value){
+  try{
+    const u=new URL(value);
+    return /^https?:$/.test(u.protocol) && !u.username && !u.password &&
+      validDomain(u.hostname) && !/^(?:\d+\.){3}\d+$|\.(?:local|localhost|internal)$/i.test(u.hostname);
+  }catch{return false;}
+}
+
+// Clear examples while preserving restored drafts.
 (function(){try{document.querySelectorAll('.toolbox input,.toolbox textarea').forEach(function(el){
   var t=(el.getAttribute('type')||'text').toLowerCase();
-  if(el.readOnly||['hidden','file','checkbox','radio','color','range','submit','button'].indexOf(t)>-1)return;
+  if(el.closest('.toolbox')?.querySelector('#cv-name,#ja-name,#np-in')||el.readOnly||['hidden','file','checkbox','radio','color','range','submit','button'].indexOf(t)>-1)return;
   el.value='';
 });}catch(e){}})();
 
@@ -14,40 +32,33 @@ function show(el){if(el)el.classList.add('show')}
 var TK_RESET_HOOKS={};
 
 
-/* Calculator layout (Khushi 2026-12-17): inputs left, Results right,
-   related tools side; stacks on mobile. Layout only, logic unchanged. */
+/* Calculator layout (2026-12-17): inputs panel + results panel inside each
+   calculator toolbox. Layout only — every calculation stays in its original
+   handler. Related tools are NOT moved into the toolbox. */
 (function(){try{
  var calcs=['age-calculator','bmi-calculator','percentage-calculator','loan-calculator','profit-calculator','days-calculator','step-counter','building-estimator','house-budget','expenditure-calculator','root-calculator','log-calculator','audiobook-speed-calculator','health-checker','currency-converter','usd-to-pkr','gbp-to-pkr','unit-converter','weather-converter'];
  var slug=(location.pathname.match(/\/tools\/([^\/]+)\//)||[])[1];
  if(calcs.indexOf(slug)===-1)return;
- var box=document.querySelector('.toolbox');if(!box||box.classList.contains('calc-layout'))return;
- var result=box.querySelector('.result');
- var inputs=document.createElement('div');inputs.className='calc-inputs';
- Array.prototype.slice.call(box.childNodes).forEach(function(n){if(n!==result)inputs.appendChild(n);});
- var results=document.createElement('div');results.className='calc-results';
- results.innerHTML='<div class="calc-results-head">Results</div><p class="calc-placeholder">Enter your values and press Calculate. Your result will appear here.</p>';
- if(result)results.appendChild(result);
- var bar=document.createElement('div');bar.className='calc-bar';bar.innerHTML='<div class="calc-bar-fill"></div>';results.appendChild(bar);
- box.appendChild(inputs);box.appendChild(results);
- if(!inputs.querySelector('.calc-clear')&&!document.getElementById('pf-clear')){
-   var clear=document.createElement('button');clear.type='button';clear.className='btn calc-clear';clear.textContent='Clear';
-   clear.addEventListener('click',function(){
-     inputs.querySelectorAll('input,textarea').forEach(function(el){var t=(el.getAttribute('type')||'text').toLowerCase();if(['hidden','file','checkbox','radio','color','range'].indexOf(t)===-1&&!el.readOnly)el.value='';});
-     if(result){result.innerHTML='';result.classList.remove('show');result.style.display='none';}
-     bar.style.display='none';
-   });
-   inputs.appendChild(clear);
- }
- var rel=null;
- document.querySelectorAll('section.block').forEach(function(s){var h=s.querySelector('h2');if(h&&h.textContent.trim()==='Related Tools')rel=s;});
- if(rel){rel.classList.add('calc-related');box.appendChild(rel);}
- box.classList.add('calc-layout');
- if(result&&window.MutationObserver){
-   new MutationObserver(function(){
-     var m=(result.textContent||'').match(/(\d+(?:\.\d+)?)\s*%/);
-     if(m){var v=Math.max(0,Math.min(100,parseFloat(m[1])));bar.style.display='block';bar.firstChild.style.width=v+'%';}
-   }).observe(result,{childList:true,characterData:true,subtree:true});
- }
+ document.querySelectorAll('.toolbox').forEach(function(box){
+   if(box.classList.contains('calc-layout'))return;
+   var result=box.querySelector('.result');
+   if(!result)return;
+   var inputs=document.createElement('div');inputs.className='calc-inputs';
+   Array.prototype.slice.call(box.childNodes).forEach(function(n){if(n!==result)inputs.appendChild(n);});
+   var results=document.createElement('div');results.className='calc-results';
+   results.innerHTML='<div class="calc-results-head">Your result</div><p class="calc-placeholder">Enter your values, then press the calculate button. Your result will appear here.</p>';
+   results.appendChild(result);
+   var bar=document.createElement('div');bar.className='calc-bar';bar.innerHTML='<div class="calc-bar-fill"></div>';results.appendChild(bar);
+   box.appendChild(inputs);box.appendChild(results);
+   box.classList.add('calc-layout');
+   result.setAttribute('role','status');result.setAttribute('aria-live','polite');
+   if(window.MutationObserver){
+     new MutationObserver(function(){
+       var m=(result.textContent||'').match(/(\d+(?:\.\d+)?)\s*%/);
+       if(m){var v=Math.max(0,Math.min(100,parseFloat(m[1])));bar.style.display='block';bar.firstChild.style.width=v+'%';}
+     }).observe(result,{childList:true,characterData:true,subtree:true});
+   }
+ });
 }catch(e){}})();
 
 /* ---------- Word Counter ---------- */
@@ -55,8 +66,11 @@ if($('wc-input')){
   const inp=$('wc-input');
   const upd=()=>{
     const t=inp.value;
-    const words=(t.match(/\S+/g)||[]);
-    const chars=t.length, noSpace=t.replace(/\s/g,'').length;
+    try { sessionStorage.setItem('word-draft',t); } catch {}
+    const words=t.match(/[\p{L}\p{N}][\p{L}\p{M}\p{N}'’-]*/gu)||[];
+    const segments=Intl.Segmenter ? new Intl.Segmenter().segment(t) : t;
+    let chars=0, noSpace=0;
+    for(const part of segments){chars++;if(!/^\s+$/u.test(part.segment||part))noSpace++;}
     const sents=(t.match(/[.!?]+(\s|$)/g)||[]).length;
     const paras=t.split(/\n\s*\n/).filter(s=>s.trim()).length;
     $('wc-words').textContent=words.length;
@@ -66,11 +80,12 @@ if($('wc-input')){
     $('wc-paras').textContent=t.trim()?paras:0;
     $('wc-read').textContent=Math.max(0,Math.round(words.length/200*60))+' sec';
     // keyword density: top 5 words (len>2)
-    const freq={};
-    words.forEach(w=>{const k=w.toLowerCase().replace(/[^a-z0-9']/g,'');if(k.length>2)freq[k]=(freq[k]||0)+1});
+    const freq=Object.create(null);
+    words.forEach(w=>{const k=w.toLowerCase().replace(/[^\p{L}\p{M}\p{N}']/gu,'');if(k.length>2)freq[k]=(freq[k]||0)+1});
     const top=Object.entries(freq).sort((a,b)=>b[1]-a[1]).slice(0,5);
     $('wc-density').innerHTML=words.length&&top.length?('<b>Top keywords:</b> '+top.map(([w,c])=>w+' — '+c+'× ('+(c/words.length*100).toFixed(1)+'%)').join(' · ')):'';
   };
+  try { inp.value=sessionStorage.getItem('word-draft')||''; } catch {}
   inp.addEventListener('input',upd);upd();
   $('wc-clear').onclick=()=>{inp.value='';upd()};
 }
@@ -90,7 +105,7 @@ if($('cc-input')){
 /* ---------- Age Calculator ---------- */
 if($('age-btn')){
   $('age-btn').onclick=()=>{
-    const v=$('age-dob').value; if(!v)return;
+    const v=$('age-dob').value; if(!v)return feedback('age-out','Choose your date of birth.');
     const dob=new Date(v+'T00:00:00'), now=new Date();
     if(dob>now){$('age-out').innerHTML='Please pick a date in the past.';show($('age-out'));return}
     let y=now.getFullYear()-dob.getFullYear(), m=now.getMonth()-dob.getMonth(), d=now.getDate()-dob.getDate();
@@ -106,7 +121,7 @@ if($('age-btn')){
 if($('bmi-btn')){
   $('bmi-btn').onclick=()=>{
     const w=parseFloat($('bmi-w').value), h=parseFloat($('bmi-h').value)/100;
-    if(!w||!h)return;
+    if(!(w>0 && h>0))return feedback('bmi-out','Enter a positive weight and height.');
     const bmi=w/(h*h);
     let cat=bmi<18.5?'Underweight':bmi<25?'Normal (healthy)':bmi<30?'Overweight':'Obese';
     $('bmi-out').innerHTML='<b>Your BMI:</b> '+bmi.toFixed(1)+' — <b>'+cat+'</b><br>Healthy weight range for your height: '+(18.5*h*h).toFixed(1)+' kg – '+(24.9*h*h).toFixed(1)+' kg';
@@ -118,7 +133,8 @@ if($('bmi-btn')){
 if($('pct-btn')){
   $('pct-btn').onclick=()=>{
     const mode=$('pct-mode').value, a=parseFloat($('pct-a').value), b=parseFloat($('pct-b').value);
-    if(isNaN(a)||isNaN(b))return;
+    if(!Number.isFinite(a)||!Number.isFinite(b))return feedback('pct-out','Enter both numbers.');
+    if((mode==='iswhat' && b===0)||(mode==='change' && a===0))return feedback('pct-out','The reference value cannot be zero.');
     let r='';
     if(mode==='of')r=a+'% of '+b+' = <b>'+(a/100*b).toLocaleString()+'</b>';
     if(mode==='iswhat')r=a+' is <b>'+(a/b*100).toFixed(2)+'%</b> of '+b;
@@ -131,9 +147,9 @@ if($('pct-btn')){
 if($('emi-btn')){
   $('emi-btn').onclick=()=>{
     const P=parseFloat($('emi-p').value), annual=parseFloat($('emi-r').value), months=parseInt($('emi-n').value);
-    if(!P||isNaN(annual)||!months)return;
+    if(!(P>0 && annual>=0 && months>0 && Number.isInteger(Number($('emi-n').value))))return feedback('emi-out','Enter a positive loan, a nonnegative rate and whole months.');
     const r=annual/1200;
-    const emi=r===0?P/months:P*r*Math.pow(1+r,months)/(Math.pow(1+r,months)-1);
+    const emi=r===0?P/months:P*r/(-Math.expm1(-months*Math.log1p(r)));
     const total=emi*months;
     $('emi-out').innerHTML='<b>Monthly EMI:</b> '+emi.toFixed(2)+'<br><b>Total payment:</b> '+total.toFixed(2)+'<br><b>Total interest:</b> '+(total-P).toFixed(2);
     show($('emi-out'));
@@ -148,14 +164,16 @@ if($('uc-btn')){
     area:{base:'m2',items:{'Sq. Metres':1,'Sq. Feet':0.092903,'Sq. Yards':0.836127,Acres:4046.86,Hectares:10000,'Sq. Kilometres':1e6}}
   };
   const cat=$('uc-cat'), from=$('uc-from'), to=$('uc-to');
-  const fill=()=>{const items=Object.keys(units[cat.value].items);from.innerHTML=items.map(u=>'<option>'+u+'</option>').join('');to.innerHTML=items.map(u=>'<option>'+u+'</option>').join('');to.selectedIndex=items.length>1?1:0;$('uc-temp-row').style.display=cat.value==='temp'?'block':'none';$('uc-main-row').style.display=cat.value==='temp'?'none':'block'};
+  const fill=()=>{$('uc-temp-row').style.display=cat.value==='temp'?'':'none';$('uc-main-row').style.display=cat.value==='temp'?'none':'';if(!units[cat.value])return;const items=Object.keys(units[cat.value].items);from.innerHTML=items.map(u=>'<option>'+u+'</option>').join('');to.innerHTML=items.map(u=>'<option>'+u+'</option>').join('');to.selectedIndex=items.length>1?1:0;};
   cat.onchange=fill;fill();
   $('uc-btn').onclick=()=>{
-    const v=parseFloat($('uc-val').value); if(isNaN(v))return;
+    if(!units[cat.value]&&cat.value!=='temp')return;
+    const v=parseFloat($('uc-val').value); if(!Number.isFinite(v))return feedback('uc-out','Enter a number to convert.');
     let out;
     if(cat.value==='temp'){
       const f=$('uc-tfrom').value,t=$('uc-tto').value;
       let c=f==='Celsius'?v:f==='Fahrenheit'?(v-32)*5/9:v-273.15;
+      if(c < -273.1500001)return feedback('uc-out','Temperature cannot be lower than absolute zero.');
       out=t==='Celsius'?c:t==='Fahrenheit'?c*9/5+32:c+273.15;
       $('uc-out').innerHTML=v+' ° '+f+' = <b>'+out.toFixed(2)+' '+t+'</b>';
     }else{
@@ -170,7 +188,7 @@ if($('uc-btn')){
 /* ---------- Days Calculator ---------- */
 if($('days-btn')){
   $('days-btn').onclick=()=>{
-    const a=$('days-a').value,b=$('days-b').value; if(!a||!b)return;
+    const a=$('days-a').value,b=$('days-b').value; if(!a||!b)return feedback('days-out','Choose both dates.');
     const d1=new Date(a+'T00:00:00'),d2=new Date(b+'T00:00:00');
     const diff=Math.round((d2-d1)/864e5);
     const abs=Math.abs(diff);
@@ -182,7 +200,9 @@ if($('days-btn')){
 /* ---------- Password Generator ---------- */
 if($('pw-btn')){
   const gen=()=>{
-    const len=parseInt($('pw-len').value)||16;
+    const len=Number($('pw-len').value);
+    $('pw-copy').style.display='none';
+    if(!Number.isInteger(len)||len<6||len>64)return feedback('pw-out','Choose a length from 6 to 64.');
     let pool='';
     if($('pw-lower').checked)pool+='abcdefghijklmnopqrstuvwxyz';
     if($('pw-upper').checked)pool+='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
@@ -196,11 +216,26 @@ if($('pw-btn')){
     $('pw-copy').style.display='inline-block';
     $('pw-copy').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(pw);
   };
-  $('pw-btn').onclick=gen;gen();
+  $('pw-btn').onclick=gen;
 }
 
 /* ---------- Image tools (shared) ---------- */
-function loadImg(file,cb){const url=URL.createObjectURL(file);const img=new Image();img.onload=()=>cb(img,url);img.src=url}
+function loadImg(file,cb){
+  const field=Array.from(document.querySelectorAll('input[type=file]')).find(el=>el.files[0]===file);
+  const url=URL.createObjectURL(file);
+  const img=new Image();
+  img.onerror=()=>{
+    URL.revokeObjectURL(url);
+    if(field?.files[0]===file)fieldError(field,'Choose a readable image file.');
+  };
+  img.onload=()=>{
+    URL.revokeObjectURL(url);
+    if(field && field.files[0]!==file)return;
+    if(img.width*img.height>24000000)return fieldError(field,'Choose an image below 24 megapixels.');
+    cb(img,url);
+  };
+  img.src=url;
+}
 function dl(canvas,name){const a=document.createElement('a');a.download=name;a.href=canvas.toDataURL($('dl-type')?$('dl-type').value:'image/jpeg',0.92);a.click()}
 function fmtSize(b){return b>1048576?(b/1048576).toFixed(2)+' MB':(b/1024).toFixed(1)+' KB'}
 
@@ -209,13 +244,17 @@ if($('ic-file')){
   let cur=null;
   $('ic-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;$('ic-prev').src=URL.createObjectURL(f);$('ic-prev').style.display='block';$('ic-info').textContent='Original: '+f.name+' · '+fmtSize(f.size)};
   $('ic-btn').onclick=()=>{
-    if(!cur)return;
-    loadImg(cur,img=>{
+    if(!$('ic-file').files.length||!cur)return feedback('ic-out','Choose an image first.');
+    const selected=cur;
+    loadImg(selected,img=>{
       const q=parseFloat($('ic-q').value);
       const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
-      c.getContext('2d').drawImage(img,0,0);
+      const ctx=c.getContext('2d');
+      ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);
+      ctx.drawImage(img,0,0);
       c.toBlob(b=>{
-        $('ic-out').innerHTML='<b>Compressed size:</b> '+fmtSize(b.size)+' (saved '+(100-b.size/cur.size*100).toFixed(0)+'%)';
+        if(!b||$('ic-file').files[0]!==selected)return;
+        $('ic-out').textContent='JPEG size: '+fmtSize(b.size)+(b.size>=cur.size?' — keep the smaller original.':' (saved '+(100-b.size/cur.size*100).toFixed(0)+'%)')+' Transparency becomes white.';
         show($('ic-out'));
         const a=document.createElement('a');a.download='compressed-'+cur.name.replace(/\.[^.]+$/,'')+'.jpg';a.href=URL.createObjectURL(b);a.textContent='⬇ Download compressed image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
         $('ic-out').appendChild(document.createElement('br'));$('ic-out').appendChild(a);
@@ -229,9 +268,11 @@ if($('ir-file')){
   let cur=null;
   $('ir-file').onchange=e=>{const f=e.target.files[0];if(!f)return;cur=f;loadImg(f,img=>{$('ir-w').value=img.naturalWidth;$('ir-h').value=img.naturalHeight;$('ir-info').textContent='Original: '+img.naturalWidth+' × '+img.naturalHeight+' px · '+fmtSize(f.size)})};
   $('ir-btn').onclick=()=>{
-    if(!cur)return;
+    if(!$('ir-file').files.length||!cur)return feedback('ir-out','Choose an image first.');
     loadImg(cur,img=>{
-      const w=parseInt($('ir-w').value),h=parseInt($('ir-h').value);
+      const w=Number($('ir-w').value),h=Number($('ir-h').value);
+      if(![w,h].every(v=>Number.isInteger(v)&&v>0&&v<=16384)||w*h>24000000)
+        return feedback('ir-out','Enter positive whole dimensions up to 16,384 pixels per side and 24 megapixels total.');
       const c=document.createElement('canvas');c.width=w;c.height=h;
       c.getContext('2d').drawImage(img,0,0,w,h);
       $('ir-out').innerHTML='<b>Resized to '+w+' × '+h+' px.</b> ';show($('ir-out'));
@@ -246,14 +287,14 @@ if($('iv-file')){
   let cur=null;
   $('iv-file').onchange=e=>{cur=e.target.files[0]||null;if(cur)$('iv-info').textContent='Selected: '+cur.name+' · '+fmtSize(cur.size)};
   $('iv-btn').onclick=()=>{
-    if(!cur)return;
+    if(!$('iv-file').files.length||!cur)return feedback('iv-out','Choose an image first.');
     const type=$('iv-type').value, ext=type.split('/')[1].replace('jpeg','jpg');
     loadImg(cur,img=>{
       const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
       const ctx=c.getContext('2d');
       if(type==='image/jpeg'){ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height)}
       ctx.drawImage(img,0,0);
-      $('iv-out').innerHTML='<b>Converted to '+ext.toUpperCase()+'.</b> ';show($('iv-out'));
+      $('iv-out').innerHTML='<b>Converted to '+ext.toUpperCase()+'.</b> '+(type==='image/jpeg'?'Transparency becomes white. ':'');show($('iv-out'));
       const a=document.createElement('a');a.download='converted-image.'+ext;a.href=c.toDataURL(type,0.92);a.textContent='⬇ Download converted image';a.className='btn alt';a.style.display='inline-block';a.style.marginTop='10px';
       $('iv-out').appendChild(a);
     });
@@ -401,6 +442,7 @@ if($('pw2-file')){
     if(!f){$('pw2-out').innerHTML='Please choose a PDF file first.';show($('pw2-out'));return}
     $('pw2-out').innerHTML='Reading your PDF…';show($('pw2-out'));
     try{
+      if(!(await f.slice(0,5).text()).startsWith('%PDF-'))throw new Error('Invalid PDF');
       const text=await pdfExtractText(await f.arrayBuffer());
       if(!text||text.length<3){$('pw2-out').innerHTML='<b>No selectable text found.</b> This PDF may be scanned images rather than text — scanned PDFs need OCR, which this free tool does not do.';return}
       saveBlob(makeDocx(text),f.name.replace(/\.pdf$/i,'')+'.docx');
@@ -414,6 +456,7 @@ if($('i2p-file')){
   $('i2p-btn').onclick=async()=>{
     const files=[...$('i2p-file').files];
     if(!files.length){$('i2p-out').innerHTML='Please choose at least one image.';show($('i2p-out'));return}
+    if(location.pathname.includes('/jpg-to-pdf/') && files.some(f=>f.type!=='image/jpeg'))return feedback('i2p-out','Choose JPEG files only.');
     $('i2p-out').innerHTML='Building your PDF…';show($('i2p-out'));
     const imgs=[];
     for(const f of files){
@@ -453,10 +496,11 @@ if($('wx-btn')){
     from.innerHTML=items.map(u=>'<option>'+u+'</option>').join(''); to.innerHTML=items.map(u=>'<option>'+u+'</option>').join(''); to.selectedIndex=items.length>1?1:0};
   cat.onchange=fill; fill();
   $('wx-btn').onclick=()=>{
-    const v=parseFloat($('wx-val').value); if(isNaN(v))return;
+    const v=parseFloat($('wx-val').value); if(!Number.isFinite(v))return feedback('wx-out','Enter a number to convert.');
     let out, note='';
     if(cat.value==='temperature'){
       let c=from.value==='Celsius'?v:from.value==='Fahrenheit'?(v-32)*5/9:v-273.15;
+      if(c < -273.1500001)return feedback('wx-out','Temperature cannot be lower than absolute zero.');
       out=to.value==='Celsius'?c:to.value==='Fahrenheit'?c*9/5+32:c+273.15;
       note=' That is '+(c<=-40?'extremely cold':c<0?'freezing':c<10?'cold':c<18?'cool':c<25?'mild and pleasant':c<32?'warm':c<38?'hot':'very hot')+'.';
       $('wx-out').innerHTML=v+'° '+from.value+' = <b>'+out.toFixed(2)+'° '+to.value+'</b>.'+note;
@@ -473,17 +517,20 @@ if($('idl-btn')){
   $('idl-btn').onclick=async()=>{
     const url=$('idl-url').value.trim();
     if(!url){$('idl-out').innerHTML='Paste an image link first.';show($('idl-out'));return}
+    if(!publicLink(url))return feedback('idl-out','Enter a public HTTP or HTTPS image URL.');
     $('idl-out').innerHTML='Fetching the image…';show($('idl-out'));
     try{
-      const r=await fetch(url,{mode:'cors'});
+      const r=await fetch(url,{mode:'cors',credentials:'omit',redirect:'error'});
       if(!r.ok)throw new Error('bad');
       const blob=await r.blob();
-      let name='image'; try{name=(new URL(url).pathname.split('/').pop()||'image').split('?')[0]||'image'}catch(e){}
-      if(!/\.(jpe?g|png|webp|gif|bmp|svg)$/i.test(name))name+='.jpg';
+      if(!/^image\/(jpeg|png|webp|gif|bmp)$/i.test(blob.type))return feedback('idl-out','Choose a JPEG, PNG, WebP, GIF or BMP image.');
+      const bitmap=await createImageBitmap(blob);
+      bitmap.close();
+      const name='image.'+blob.type.split('/')[1];
       saveBlob(blob,name);
-      $('idl-out').innerHTML='<b>Downloaded!</b> '+name+' ('+fmtSize(blob.size)+') saved to your device.';
+      feedback('idl-out','Download started for '+name+' ('+fmtSize(blob.size)+').');
     }catch(e){
-      $('idl-out').innerHTML='This image host blocks direct downloading from web pages (a browser security rule called CORS). <a href="'+url+'" target="_blank" rel="noopener"><b>Open the image in a new tab</b></a>, then long-press or right-click it and choose “Save image”.';
+      feedback('idl-out','Could not read this image. Check the URL and file type. Some sites block direct downloads.');
     }
   };
 }
@@ -539,6 +586,7 @@ if($('sc-btn')){
     if(!raw){$('sc-out').innerHTML='Paste a website link first.';show($('sc-out'));return}
     if(!/^https?:\/\//i.test(raw))raw='https://'+raw;
     let u; try{u=new URL(raw)}catch(e){$('sc-out').innerHTML='That does not look like a valid link. Check it and try again.';show($('sc-out'));return}
+    if(!publicLink(raw))return feedback('sc-out','Enter a public website address.');
     const host=u.hostname.toLowerCase(); const findings=[]; let score=0;
     const add=(pts,msg)=>{score+=pts;findings.push({pts,msg})};
     if(u.protocol!=='https:')add(25,'No HTTPS — the connection is not encrypted, so anything you type can be read by others.');
@@ -611,7 +659,7 @@ if($('hc-btn')){
 if($('stc-btn')){
   $('stc-btn').onclick=()=>{
     const steps=parseFloat($('st-steps').value);
-    if(!steps){$('stc-out').innerHTML='Enter a number of steps first.';show($('stc-out'));return}
+    if(!Number.isInteger(steps)||steps<=0||['st-height','st-weight'].some(id=>$(id).value && Number($(id).value)<=0)){$('stc-out').innerHTML='Enter positive whole steps and positive measurements.';show($('stc-out'));return}
     const h=parseFloat($('st-height').value)||170, w=parseFloat($('st-weight').value)||70;
     const stride=h*0.415/100; const km=steps*stride/1000;
     const kcal=km*w*1.036;
@@ -676,7 +724,7 @@ if($('uc-cat')){
   const btn=$('uc-btn');
   btn.addEventListener('click',()=>{
     if(extra[sel.value]){
-      const v=parseFloat($('uc-val').value); if(isNaN(v))return;
+      const v=parseFloat($('uc-val').value); if(!Number.isFinite(v))return feedback('uc-out','Enter a number to convert.');
       const u=extra[sel.value];
       const out=v*u[$('uc-from').value]/u[$('uc-to').value];
       $('uc-out').innerHTML=v+' '+$('uc-from').value+' = <b>'+out.toLocaleString(undefined,{maximumFractionDigits:6})+' '+$('uc-to').value+'</b>';
@@ -691,12 +739,12 @@ function tkRate(n){return n>=1?tkFmt(n):String(parseFloat(n.toPrecision(4)));}
 (function(){const from=document.getElementById('cur-from');if(!from)return;
   const to=document.getElementById('cur-to'),out=document.getElementById('cur-out'),note=document.getElementById('cur-note');let rates=null;
   const COMMON=['USD','PKR','EUR','GBP','INR','AED','SAR','QAR','KWD','OMR','BHD','TRY','CNY','JPY','AUD','CAD','CHF','SGD','MYR','THB','IDR','BDT','LKR','NPR','AFN'];
-  function convert(){if(!rates)return;const amt=parseFloat(document.getElementById('cur-amount').value)||0;const res=amt*rates[to.value]/rates[from.value];
+  function convert(){if(!rates)return;const amt=parseFloat($('cur-amount').value);if(!(amt>=0))return feedback('cur-out','Enter a nonnegative amount.');const res=amt*rates[to.value]/rates[from.value];
     out.innerHTML='<span class="big">'+tkFmt(amt)+' '+from.value+' = '+tkFmt(res)+' '+to.value+'</span><br>1 '+from.value+' = '+tkRate(rates[to.value]/rates[from.value])+' '+to.value+' &middot; 1 '+to.value+' = '+tkRate(rates[from.value]/rates[to.value])+' '+from.value;show(out);}
   fetch('https://open.er-api.com/v6/latest/USD').then(r=>r.json()).then(d=>{if(d.result!=='success')throw 0;rates=d.rates;
     const codes=Object.keys(rates).sort();const ordered=COMMON.filter(c=>rates[c]).concat(codes.filter(c=>!COMMON.includes(c)));
     const opts=ordered.map(c=>'<option value="'+c+'">'+c+'</option>').join('');from.innerHTML=opts;to.innerHTML=opts;from.value=from.dataset.def||'USD';to.value=to.dataset.def||'PKR';
-    note.textContent='Rates: live mid-market rates via the free ExchangeRate-API service, last updated '+d.time_last_update_utc+'. Banks and money changers offer slightly lower rates.';convert();
+    note.textContent='Rates: live mid-market rates via the free ExchangeRate-API service, last updated '+d.time_last_update_utc+'. Banks and money changers offer slightly lower rates.';if($('cur-amount').value)convert();
   }).catch(()=>{out.innerHTML='<span class="bad">Could not load live rates — check your internet connection and reload the page.</span>';show(out);});
   document.getElementById('cur-btn').addEventListener('click',convert);
   document.getElementById('cur-swap').addEventListener('click',()=>{const v=from.value;from.value=to.value;to.value=v;convert();});
@@ -708,13 +756,13 @@ function tkRate(n){return n>=1?tkFmt(n):String(parseFloat(n.toPrecision(4)));}
     out.textContent='Looking up "'+w+'"...';show(out);
     try{const r=await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/'+encodeURIComponent(w.toLowerCase()));
       if(!r.ok)throw 0;const d=await r.json();const e=d[0];
-      let h='<span class="big">'+e.word+'</span>';
+      let h='<span class="big">'+tkEscapeHtml(e.word)+'</span>';
       const ph=(e.phonetics||[]).find(p=>p.text)||{};const au=(e.phonetics||[]).find(p=>p.audio)||{};
-      if(ph.text)h+=' &nbsp;<span style="color:var(--mut)">'+ph.text+'</span>';
-      if(au.audio)h+='<br><audio controls src="'+au.audio+'" style="margin-top:8px;max-width:100%"></audio>';
-      (e.meanings||[]).forEach(m=>{h+='<br><br><b>'+m.partOfSpeech+'</b>';
-        (m.definitions||[]).slice(0,4).forEach(df=>{h+='<br>&bull; '+df.definition;if(df.example)h+='<br><span style="color:var(--mut)">Example: "'+df.example+'"</span>';});
-        const syn=(m.synonyms||[]).slice(0,8);if(syn.length)h+='<br><span style="color:var(--mut)">Synonyms: '+syn.join(', ')+'</span>';show(out);});
+      if(ph.text)h+=' &nbsp;<span style="color:var(--mut)">'+tkEscapeHtml(ph.text)+'</span>';
+      if(au.audio&&/^https:\/\//i.test(au.audio))h+='<br><audio controls src="'+tkEscapeHtml(au.audio)+'" style="margin-top:8px;max-width:100%"></audio>';
+      (e.meanings||[]).forEach(m=>{h+='<br><br><b>'+tkEscapeHtml(m.partOfSpeech)+'</b>';
+        (m.definitions||[]).slice(0,4).forEach(df=>{h+='<br>&bull; '+tkEscapeHtml(df.definition);if(df.example)h+='<br><span style="color:var(--mut)">Example: "'+tkEscapeHtml(df.example)+'"</span>';});
+        const syn=(m.synonyms||[]).slice(0,8);if(syn.length)h+='<br><span style="color:var(--mut)">Synonyms: '+tkEscapeHtml(syn.join(', '))+'</span>';show(out);});
       out.innerHTML=h;show(out);
     }catch(_){out.innerHTML='<span class="bad">No definition found for that word — check the spelling, or check your internet connection.</span>';show(out);}
   });
@@ -795,9 +843,33 @@ function tkRate(n){return n>=1?tkFmt(n):String(parseFloat(n.toPrecision(4)));}
 })();
 
 /* ---------- Batch 4 tools: YouTube & social + SEO ---------- */
-function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(()=>{const o=btn.textContent;btn.textContent='Copied ✓';setTimeout(()=>btn.textContent=o,1600);});}}
+async function tkCopy(text,btn){
+  let copied=false;
+  try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(text);copied=true;}}catch{}
+  if(!copied){
+    const field=document.createElement('textarea'),active=document.activeElement;
+    field.value=text;field.style.cssText='position:fixed;left:-9999px;top:0';
+    document.body.appendChild(field);field.select();
+    try{copied=document.execCommand('copy');}catch{}
+    field.remove();active?.focus();
+  }
+  if(btn){const original=btn.textContent;btn.textContent=copied?'Copied ✓':'Copy unavailable';
+    setTimeout(()=>btn.textContent=original,1600);}
+  return copied;
+}
 (function(){const btn=document.getElementById('yt-btn');if(!btn)return;const out=document.getElementById('yt-out');
-  function vidId(s){s=s.trim();const m=s.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);if(m)return m[1];if(/^[A-Za-z0-9_-]{11}$/.test(s))return s;return null;}
+  function vidId(s){
+    const valid=id=>/^[A-Za-z0-9_-]{11}$/.test(id||'')?id:null;
+    s=s.trim();
+    if(valid(s))return s;
+    try {
+      const u=new URL(/^https?:\/\//i.test(s)?s:'https://'+s);
+      if(u.username||u.password)return null;
+      if(u.hostname==='youtu.be')return valid(u.pathname.slice(1));
+      if(!/^(?:(?:www|m|music)\.)?youtube\.com$/.test(u.hostname))return null;
+      return valid(u.pathname==='/watch'?u.searchParams.get('v'):u.pathname.match(/^\/(?:shorts|embed|live)\/([^/]+)/)?.[1]);
+    }catch{return null;}
+  }
   btn.addEventListener('click',()=>{const id=vidId(document.getElementById('yt-url').value);
     if(!id){out.innerHTML='<span class="bad">That does not look like a YouTube link. Paste a full video link or the 11-character video ID.</span>';show(out);return;}
     const sizes=[['HD — 1280 x 720','maxresdefault'],['SD — 640 x 480','sddefault'],['HQ — 480 x 360','hqdefault']];
@@ -806,14 +878,20 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
     show(out);});
 })();
 (function(){const btn=document.getElementById('ytt-btn');if(!btn)return;const out=document.getElementById('ytt-out');
-  btn.addEventListener('click',()=>{const t=document.getElementById('ytt-topic').value.trim().toLowerCase();
+  btn.addEventListener('click',()=>{const t=$('ytt-topic').value.toLowerCase().replace(/[^\p{L}\p{M}\p{N} ]/gu,' ').trim().slice(0,30);
     if(!t){out.innerHTML='<span class="bad">Enter your video topic first.</span>';show(out);return;}
     const extra=document.getElementById('ytt-extra').value.split(',').map(x=>x.trim().toLowerCase()).filter(Boolean);
     const year=new Date().getFullYear();
     let tags=[t,'how to '+t.replace(/^how to /,''),t+' tutorial',t+' tips',t+' for beginners',t+' explained','best '+t,t+' '+year,t+' guide','what is '+t.replace(/^what is /,''),t+' in urdu',t+' in hindi',t+' in english',t+' tricks',t+' step by step'];
-    tags=Array.from(new Set(tags.concat(extra)));
+    let used=0;
+    tags=Array.from(new Set(tags.concat(extra))).filter(tag=>{
+      const length=tag.length+(used?2:0);
+      if(used+length>500)return false;
+      used+=length;
+      return true;
+    });
     const joined=tags.join(', ');
-    out.innerHTML='<span class="big" style="font-size:17px">'+tags.length+' tags &middot; '+joined.length+' / 500 characters</span><br><textarea rows="4" readonly style="margin-top:8px">'+joined.replace(/</g,'&lt;')+'</textarea><br><button class="btn" type="button" id="ytt-copy">Copy all tags</button>'+(joined.length>500?'<br><span class="bad">Over YouTube\'s 500-character limit — remove a few tags.</span>':'');
+    out.innerHTML='<span class="big" style="font-size:17px">'+tags.length+' tags &middot; '+joined.length+' / 500 characters</span><br><textarea aria-label="Generated output" rows="4" readonly style="margin-top:8px">'+joined.replace(/</g,'&lt;')+'</textarea><br><button class="btn" type="button" id="ytt-copy">Copy all tags</button>'+(joined.length>500?'<br><span class="bad">Over YouTube\'s 500-character limit — remove a few tags.</span>':'');
     show(out);
     document.getElementById('ytt-copy').addEventListener('click',function(){tkCopy(joined,this);});});
 })();
@@ -821,28 +899,30 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
   btn.addEventListener('click',()=>{const g=id=>document.getElementById(id).value.trim();
     const title=g('yd-title'),about=g('yd-about'),ch=g('yd-chapters'),links=g('yd-links'),tags=g('yd-tags');
     if(!title||!about){out.innerHTML='<span class="bad">Add at least a video title and the about text.</span>';show(out);return;}
-    let d=about+'\n';
+    if(ch && ch.split('\n').some(line=>! /^(?:\d+:)?[0-5]?\d:[0-5]\d(?:\s|$)/.test(line.trim())))return feedback('yd-out','Use a timestamp such as 01:30 for each chapter.');
+    if(links && links.split('\n').some(line=>!publicLink(line.split(' - ').pop().trim())))return feedback('yd-out','Use an HTTP or HTTPS address for each link.');
+    let d=title+'\n\n'+about+'\n';
     if(ch)d+='\n\u23F1 CHAPTERS\n'+ch+'\n';
     if(links)d+='\n\uD83D\uDD17 LINKS\n'+links.split('\n').map(l=>{const p=l.split(' - ');return p.length>1?'\u2022 '+p[0].trim()+': '+p.slice(1).join(' - ').trim():'\u2022 '+l.trim();}).join('\n')+'\n';
     d+='\n\uD83D\uDC4D If this video helped you, please LIKE, SHARE and SUBSCRIBE for more.\n';
     if(tags)d+='\n'+tags.split(',').map(x=>'#'+x.trim().replace(/\s+/g,'')).filter(x=>x.length>1).slice(0,5).join(' ');
-    out.innerHTML='<span class="big" style="font-size:17px">Your description &middot; '+d.length+' / 5,000 characters</span><br><textarea rows="10" readonly style="margin-top:8px">'+d.replace(/</g,'&lt;')+'</textarea><br><button class="btn" type="button" id="yd-copy">Copy description</button>';
+    out.innerHTML='<span class="big" style="font-size:17px">Your description &middot; '+d.length+' / 5,000 characters</span><br><textarea aria-label="Generated output" rows="10" readonly style="margin-top:8px">'+d.replace(/</g,'&lt;')+'</textarea><br><button class="btn" type="button" id="yd-copy">Copy description</button>';
     show(out);
     document.getElementById('yd-copy').addEventListener('click',function(){tkCopy(d,this);});});
 })();
 (function(){const btn=document.getElementById('ht-btn');if(!btn)return;const out=document.getElementById('ht-out');
   function tag(w){return '#'+w.split(/\s+/).map(x=>x.charAt(0).toUpperCase()+x.slice(1)).join('');}
-  btn.addEventListener('click',()=>{const t=document.getElementById('ht-topic').value.trim().toLowerCase();
+  btn.addEventListener('click',()=>{const t=$('ht-topic').value.toLowerCase().replace(/[^\p{L}\p{M}\p{N} ]/gu,' ').trim().slice(0,30);
     if(!t){out.innerHTML='<span class="bad">Enter your topic first.</span>';show(out);return;}
     const plat=document.getElementById('ht-platform').value,boost=document.getElementById('ht-boost').checked;
     const words=t.split(/\s+/),last=words[words.length-1];
     let tags=[tag(t),tag(last),tag(t+' tips'),tag('best '+t),tag(t+' daily'),tag(t+' community'),tag(t+' lover'),tag(t+' life')];
     const boosters={tiktok:['#fyp','#foryou','#viral','#trending','#foryoupage'],instagram:['#reels','#explore','#instagood','#viral','#trending'],facebook:['#viral','#trending','#foryou'],x:['#trending']};
     if(boost)tags=tags.concat(boosters[plat]);
-    tags=Array.from(new Set(tags));
+    tags=Array.from(new Set(tags.filter(t=>t.length>1 && t.length<=31)));
     const limits={tiktok:15,instagram:15,facebook:5,x:2};
     const shown=tags.slice(0,limits[plat]),joined=shown.join(' ');
-    out.innerHTML='<span class="big" style="font-size:17px">'+shown.length+' hashtags for '+plat.charAt(0).toUpperCase()+plat.slice(1)+'</span><br><textarea rows="3" readonly style="margin-top:8px">'+joined+'</textarea><br><button class="btn" type="button" id="ht-copy">Copy hashtags</button>';
+    out.innerHTML='<span class="big" style="font-size:17px">'+shown.length+' hashtags for '+plat.charAt(0).toUpperCase()+plat.slice(1)+'</span><br><textarea aria-label="Generated output" rows="3" readonly style="margin-top:8px">'+joined+'</textarea><br><button class="btn" type="button" id="ht-copy">Copy hashtags</button>';
     show(out);
     document.getElementById('ht-copy').addEventListener('click',function(){tkCopy(joined,this);});});
 })();
@@ -853,8 +933,9 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
   btn.addEventListener('click',()=>{const g=id=>document.getElementById(id).value.trim();
     const title=g('mt-title'),desc=g('mt-desc'),kw=g('mt-kw'),url=g('mt-url'),img=g('mt-img');
     if(!title||!desc){out.innerHTML='<span class="bad">Add at least a title and a description.</span>';show(out);return;}
-    const esc=s=>s.replace(/"/g,'&quot;');
-    let h='<title>'+title.replace(/</g,'&lt;')+'</title>\n<meta name="description" content="'+esc(desc)+'">\n';
+    if((url&&!publicLink(url))||(img&&!publicLink(img)))return feedback('mt-out','Enter public HTTP or HTTPS URLs.');
+    const esc=s=>xmlEsc(s).replace(/"/g,'&quot;');
+    let h='<title>'+esc(title)+'</title>\n<meta name="description" content="'+esc(desc)+'">\n';
     if(kw)h+='<meta name="keywords" content="'+esc(kw)+'">\n';
     h+='<meta name="robots" content="index, follow">\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n';
     if(url)h+='<link rel="canonical" href="'+esc(url)+'">\n';
@@ -862,7 +943,7 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
     if(url)h+='<meta property="og:url" content="'+esc(url)+'">\n';
     if(img)h+='<meta property="og:image" content="'+esc(img)+'">\n';
     h+='<meta name="twitter:card" content="summary_large_image">';
-    out.innerHTML='<span class="big" style="font-size:17px">Your meta tags — paste inside &lt;head&gt;</span><br><textarea rows="9" readonly style="margin-top:8px">'+h.replace(/</g,'&lt;')+'</textarea><br><button class="btn" type="button" id="mt-copy">Copy meta tags</button>';
+    out.innerHTML='<span class="big" style="font-size:17px">Your meta tags — paste inside &lt;head&gt;</span><br><textarea aria-label="Generated output" rows="9" readonly style="margin-top:8px">'+xmlEsc(h)+'</textarea><br><button class="btn" type="button" id="mt-copy">Copy meta tags</button>';
     show(out);
     document.getElementById('mt-copy').addEventListener('click',function(){tkCopy(h,this);});});
 })();
@@ -870,12 +951,13 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
   btn.addEventListener('click',()=>{const mode=document.getElementById('rb-mode').value;
     const block=document.getElementById('rb-block').value.split('\n').map(x=>x.trim()).filter(Boolean);
     const sm=document.getElementById('rb-sitemap').value.trim();
+    if(sm&&!publicLink(sm))return feedback('rb-out','Enter a public HTTP or HTTPS sitemap URL.');
     let r='User-agent: *\n';
     if(mode==='block'){r+='Disallow: /\n';}
     else if(block.length){block.forEach(p=>{r+='Disallow: '+(p.charAt(0)==='/'?p:'/'+p)+'\n';});}
     else{r+='Disallow:\n';}
     if(sm)r+='\nSitemap: '+sm+'\n';
-    out.innerHTML='<span class="big" style="font-size:17px">Your robots.txt</span><br><textarea rows="6" readonly style="margin-top:8px">'+r.replace(/</g,'&lt;')+'</textarea><br><button class="btn" type="button" id="rb-copy">Copy</button> <button class="btn" type="button" id="rb-dl" style="background:#0d9488">Download robots.txt</button>';
+    out.innerHTML='<span class="big" style="font-size:17px">Your robots.txt</span><br><textarea aria-label="Generated output" rows="6" readonly style="margin-top:8px">'+r.replace(/</g,'&lt;')+'</textarea><br><button class="btn" type="button" id="rb-copy">Copy</button> <button class="btn" type="button" id="rb-dl" style="background:#0d9488">Download robots.txt</button>';
     show(out);
     document.getElementById('rb-copy').addEventListener('click',function(){tkCopy(r,this);});
     document.getElementById('rb-dl').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([r],{type:'text/plain'}));a.download='robots.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);});});
@@ -894,7 +976,7 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
       for(const f of files){
         let src;
         try{src=await PDFLib.PDFDocument.load(await f.arrayBuffer());}
-        catch(e){out.innerHTML='Could not read <b>'+f.name+'</b> — it may be password-protected or damaged. Remove it and try again.';show(out);return}
+        catch(e){out.innerHTML='Could not read <b>'+tkEscapeHtml(f.name)+'</b> — it may be password-protected or damaged. Remove it and try again.';show(out);return}
         const copied=await merged.copyPages(src,src.getPageIndices());
         copied.forEach(p=>merged.addPage(p));pages+=src.getPageCount();
       }
@@ -945,6 +1027,7 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
 (function(){const btn=document.getElementById('ocr-btn');if(!btn)return;const out=document.getElementById('ocr-out');
   const txt=document.getElementById('ocr-text');
   async function runOcr(source){
+    txt.value='';
     if(!window.Tesseract){out.innerHTML='The OCR engine is still loading — please wait a few seconds and try again.';show(out);return}
     const lang=document.getElementById('ocr-lang').value;
     out.innerHTML='Reading the image… <b>0%</b> (the first use of a language downloads its reading pack — a few MB, once only)';show(out);
@@ -978,12 +1061,14 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
     const files=[...input.files];
     if(!files.length){list.innerHTML='';return}
     const total=files.reduce((a,f)=>a+f.size,0);
-    list.innerHTML=files.map(f=>'<div>📄 '+f.name+' <span style="color:var(--mut)">('+fmtSize(f.size)+')</span></div>').join('')+'<div style="margin-top:6px"><b>'+files.length+' files · '+fmtSize(total)+' total</b></div>';
+    list.innerHTML=files.map(f=>'<div>📄 '+f.name.replaceAll('&','&amp;').replaceAll('<','&lt;')+' <span style="color:var(--mut)">('+fmtSize(f.size)+')</span></div>').join('')+'<div style="margin-top:6px"><b>'+files.length+' files · '+fmtSize(total)+' total</b></div>';
   };
   input.addEventListener('change',renderList);
   btn.addEventListener('click',async()=>{
     const files=[...input.files];
     if(!files.length){out.innerHTML='Please choose at least one file to pack.';show(out);return}
+    if(new Set(files.map(f=>f.name.toLowerCase())).size!==files.length)
+      return feedback('fz-out','Rename duplicate files before creating your ZIP.');
     out.innerHTML='Building your ZIP…';show(out);
     try{
       const parts=[];
@@ -1006,15 +1091,17 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
   const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const sec=document.createElement('section');
   sec.className='tk-fb';
-  sec.innerHTML='<h2>⭐ Rate this tool &amp; comments</h2>'
-    +'<div class="tk-fb-avg" id="tkFbAvg">Loading ratings…</div>'
-    +'<div class="tk-fb-stars" id="tkFbStars" role="radiogroup" aria-label="Rate this tool">'
+  sec.innerHTML='<h2>Rate this tool &amp; comments</h2>'
+    +'<p>Ratings and comments are provided by Supabase. Loading them connects to that service. Posted comments are public.</p>'
+    +'<button type="button" id="tkFbLoad">Load ratings and comments</button>'
+    +'<div id="tkFbContent" hidden><div class="tk-fb-avg" id="tkFbAvg" aria-live="polite">Loading ratings…</div>'
+    +'<div class="tk-fb-stars" id="tkFbStars" role="group" aria-label="Rate this tool">'
     +[1,2,3,4,5].map(n=>'<button type="button" data-star="'+n+'" aria-label="'+n+' stars">☆</button>').join('')
-    +'</div><div class="tk-fb-msg" id="tkFbMsg"></div>'
+    +'</div><div class="tk-fb-msg" id="tkFbMsg" role="status"></div>'
     +'<div class="tk-fb-list" id="tkFbList">Loading comments…</div>'
-    +'<form class="tk-fb-form" id="tkFbForm"><input id="tkFbName" maxlength="40" placeholder="Your name" required>'
-    +'<textarea id="tkFbBody" maxlength="500" rows="3" placeholder="Write a comment about this tool…" required></textarea>'
-    +'<button type="submit">Post comment</button></form>';
+    +'<form class="tk-fb-form" id="tkFbForm"><label for="tkFbName">Display name</label><input id="tkFbName" maxlength="40" placeholder="Your name" required>'
+    +'<label for="tkFbBody">Public comment</label><textarea id="tkFbBody" maxlength="500" rows="3" placeholder="Write a comment about this tool…" required></textarea>'
+    +'<button type="submit">Post comment</button></form></div>';
   const foot=document.querySelector('footer.site');
   if(foot)foot.parentNode.insertBefore(sec,foot);else document.body.appendChild(sec);
   const avgEl=document.getElementById('tkFbAvg'),starsEl=document.getElementById('tkFbStars'),
@@ -1024,32 +1111,39 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
   async function loadRatings(){
     try{
       const r=await fetch(SB_URL+'/rest/v1/ratings?tool=eq.'+encodeURIComponent(slug)+'&select=stars',{headers:H});
+      if(!r.ok)throw new Error('Ratings unavailable');
       const rows=await r.json();
       if(!Array.isArray(rows)||!rows.length){avgEl.textContent='No ratings yet — be the first to rate this tool.';return;}
       const avg=rows.reduce((a,b)=>a+(+b.stars||0),0)/rows.length;
       avgEl.innerHTML='<span class="tk-fb-big">'+starRow(avg)+'</span> <b>'+avg.toFixed(1)+'</b> out of 5 · '+rows.length+' rating'+(rows.length>1?'s':'');
     }catch(e){avgEl.textContent='Ratings could not be loaded right now.';}
   }
-  const myKey='tk-rated-'+slug,my=+localStorage.getItem(myKey)||0;
+  const myKey='tk-rated-'+slug;
+  let my=0, saving=false;
+  try{my=+localStorage.getItem(myKey)||0;}catch{}
   if(my){paintStars(my);msgEl.textContent='You rated this tool '+my+' star'+(my>1?'s':'')+' — thanks!';}
   starsEl.addEventListener('mouseover',e=>{if(e.target.dataset.star&&!my)paintStars(+e.target.dataset.star);});
   starsEl.addEventListener('mouseleave',()=>{if(!my)paintStars(0);});
   starsEl.addEventListener('click',async e=>{
-    const n=+e.target.dataset.star;if(!n)return;
-    if(localStorage.getItem(myKey)){msgEl.textContent='You have already rated this tool.';return;}
+    const n=+e.target.dataset.star;if(!n||saving)return;
+    if(my){msgEl.textContent='You have already rated this tool.';return;}
+    saving=true;
     paintStars(n);msgEl.textContent='Saving your rating…';
     try{
       const r=await fetch(SB_URL+'/rest/v1/ratings',{method:'POST',headers:Object.assign({Prefer:'return=minimal'},H),body:JSON.stringify({tool:slug,stars:n})});
       if(!r.ok)throw 0;
-      localStorage.setItem(myKey,String(n));
+      my=n;
+      try{localStorage.setItem(myKey,String(n));}catch{}
       msgEl.textContent='Thanks! You rated this tool '+n+' star'+(n>1?'s':'')+'.';
       loadRatings();
-    }catch(err){msgEl.textContent='Could not save your rating — please try again later.';}
+    }catch(err){paintStars(my);msgEl.textContent='Could not save your rating — please try again later.';}
+    finally{saving=false;}
   });
   function when(ts){try{return new Date(ts).toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'});}catch(e){return '';}}
   async function loadComments(){
     try{
       const r=await fetch(SB_URL+'/rest/v1/comments?tool=eq.'+encodeURIComponent(slug)+'&select=name,body,created_at&order=created_at.desc&limit=20',{headers:H});
+      if(!r.ok)throw new Error('Comments unavailable');
       const rows=await r.json();
       if(!Array.isArray(rows)||!rows.length){listEl.innerHTML='<p class="tk-fb-none">No comments yet — share the first one below.</p>';return;}
       listEl.innerHTML=rows.map(c=>'<div class="tk-fb-c"><div class="tk-fb-ch"><b>'+esc(c.name)+'</b><span>'+when(c.created_at)+'</span></div><p>'+esc(c.body)+'</p></div>').join('');
@@ -1069,7 +1163,11 @@ function tkCopy(text,btn){if(navigator.clipboard&&navigator.clipboard.writeText)
     }catch(err){msgEl.textContent='Could not post your comment — please try again later.';}
     btn.disabled=false;btn.textContent='Post comment';
   });
-  loadRatings();loadComments();
+  document.getElementById('tkFbLoad').addEventListener('click',e=>{
+    e.currentTarget.hidden=true;
+    document.getElementById('tkFbContent').hidden=false;
+    loadRatings();loadComments();
+  });
 })();
 
 /* ---------- Batch 6: comparison-gap tools ---------- */
@@ -1095,8 +1193,8 @@ if($('ab-go')){$('ab-go').onclick=()=>{const h=parseFloat($('ab-h').value)||0,m=
  o.innerHTML='At <b>'+s+'×</b> speed, this book takes <b>'+fmt(nt)+'</b> of listening.<br><span style="color:var(--mut)">Normal speed: '+fmt(tot)+' — you save '+fmt(tot-nt)+'.</span>';};}
 /* Text to handwriting */
 if($('hw-go')){const fontsReady=()=>document.fonts?document.fonts.ready:Promise.resolve();
- $('hw-go').onclick=async()=>{const txt=$('hw-text').value.trim(),o=$('hw-out'),cv=$('hw-canvas');if(!txt){o.classList.add('show');return;}
-  await fontsReady();const ctx=cv.getContext('2d');const W=900,fs=34,lh=54,pad=56;ctx.font=fs+'px '+$('hw-font').value;
+ $('hw-go').onclick=async()=>{const txt=$('hw-text').value.trim(),o=$('hw-out'),cv=$('hw-canvas');if(!txt)return fieldError($('hw-text'),'Enter text to create your page.');
+  await document.fonts.load('34px '+$('hw-font').value);await fontsReady();const ctx=cv.getContext('2d');const W=900,fs=34,lh=54,pad=56;ctx.font=fs+'px '+$('hw-font').value;
   const words=txt.split(/\s+/),lines=[];let line='';
   words.forEach(w=>{const t=line?line+' '+w:w;if(ctx.measureText(t).width>W-pad*2&&line){lines.push(line);line=w;}else line=t;});
   if(line)lines.push(line);
@@ -1108,7 +1206,7 @@ if($('hw-go')){const fontsReady=()=>document.fonts?document.fonts.ready:Promise.
 if($('br-go')){let plain='';
  const conv=t=>t.split(/(\s+)/).map(w=>{if(/^\s+$/.test(w)||!w)return w;const n=w.length<=2?1:Math.ceil(w.length*0.4);return '<b>'+w.slice(0,n)+'</b>'+w.slice(n);}).join('');
  $('br-go').onclick=()=>{plain=$('br-in').value;const o=$('br-out');o.innerHTML=conv(plain.replace(/</g,'&lt;'));show(o);};
- $('br-copy').onclick=()=>{const t=plain.split(/(\s+)/).map(w=>{if(/^\s+$/.test(w)||!w)return w;const n=w.length<=2?1:Math.ceil(w.length*0.4);return '**'+w.slice(0,n)+'**'+w.slice(n);}).join('');if(window.tkCopy)tkCopy(t);};}
+ $('br-copy').onclick=function(){const t=plain.split(/(\s+)/).map(w=>{if(/^\s+$/.test(w)||!w)return w;const n=w.length<=2?1:Math.ceil(w.length*0.4);return '**'+w.slice(0,n)+'**'+w.slice(n);}).join('');if(window.tkCopy)tkCopy(t,this);};}
 /* Line break remover */
 if($('lb-go')){let res='';
  $('lb-go').onclick=()=>{let t=$('lb-in').value;const mode=$('lb-mode').value;
@@ -1117,27 +1215,27 @@ if($('lb-go')){let res='';
   else t=t.split(/\n\s*\n/).map(p=>p.replace(/\r?\n/g,' ')).join('\n\n');
   if($('lb-spaces').checked)t=t.replace(/[ \t]{2,}/g,' ').replace(/ +\n/g,'\n').trim();
   res=t;const o=$('lb-out');o.textContent=t;show(o);};
- $('lb-copy').onclick=()=>{if(window.tkCopy)tkCopy(res);};}
+ $('lb-copy').onclick=function(){if(window.tkCopy)tkCopy(res,this);};}
 /* Morse code */
 if($('mc-enc')){const M={'A':'.-','B':'-...','C':'-.-.','D':'-..','E':'.','F':'..-.','G':'--.','H':'....','I':'..','J':'.---','K':'-.-','L':'.-..','M':'--','N':'-.','O':'---','P':'.--.','Q':'--.-','R':'.-.','S':'...','T':'-','U':'..-','V':'...-','W':'.--','X':'-..-','Y':'-.--','Z':'--..','0':'-----','1':'.----','2':'..---','3':'...--','4':'....-','5':'.....','6':'-....','7':'--...','8':'---..','9':'----.','.':'.-.-.-',',':'--..--','?':'..--..',"'":'.----.','!':'-.-.--','/':'-..-.','(':'-.--.',')':'-.--.-','&':'.-...',':':'---...',';':'-.-.-.','=':'-...-','+':'.-.-.','-':'-....-','"':'.-..-.','@':'.--.-.'};
  const R={};Object.keys(M).forEach(k=>R[M[k]]=k);let res='';
  $('mc-enc').onclick=()=>{res=$('mc-in').value.toUpperCase().split('').map(c=>c===' '?'/':(M[c]||'')).filter(Boolean).join(' ');const o=$('mc-out');o.textContent=res;show(o);};
  $('mc-dec').onclick=()=>{res=$('mc-in').value.trim().split(/\s+/).map(tok=>tok==='/'?' ':(R[tok]||'')).join('').replace(/ +/g,' ');const o=$('mc-out');o.textContent=res;show(o);};
- $('mc-copy').onclick=()=>{if(window.tkCopy)tkCopy(res);};}
+ $('mc-copy').onclick=function(){if(window.tkCopy)tkCopy(res,this);};}
 /* URL encoder */
 if($('ue-enc')){let res='';
  const out=t=>{res=t;const o=$('ue-out');o.textContent=t;show(o);};
  $('ue-enc').onclick=()=>{try{out(encodeURIComponent($('ue-in').value));}catch(e){out('Could not encode that text.');}};
  $('ue-dec').onclick=()=>{try{out(decodeURIComponent($('ue-in').value.trim()));}catch(e){out('That does not look like a valid encoded URL — check for stray % signs.');}};
- $('ue-copy').onclick=()=>{if(window.tkCopy)tkCopy(res);};}
+ $('ue-copy').onclick=function(){if(window.tkCopy)tkCopy(res,this);};}
 /* JSON <-> CSV */
 if($('jc-j2c')){let res='',ext='csv';
  const out=(t,e)=>{res=t;ext=e;const o=$('jc-out');o.textContent=t;show(o);};
- const esc=v=>{v=v==null?'':String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;};
+ const esc=v=>{if(typeof v==='string' && /^\s*[=+@-]|^[\t\r\n]/u.test(v))v="'"+v;v=v==null?'':String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;};
  $('jc-j2c').onclick=()=>{try{const arr=JSON.parse($('jc-in').value);if(!Array.isArray(arr))throw new Error('not array');
    const keys=[];arr.forEach(o=>{if(o&&typeof o==='object')Object.keys(o).forEach(k=>{if(!keys.includes(k))keys.push(k);});});
    if(!keys.length)throw new Error('empty');
-   out([keys.join(',')].concat(arr.map(o=>keys.map(k=>esc(o[k])).join(','))).join('\n'),'csv');
+   out([keys.map(esc).join(',')].concat(arr.map(o=>keys.map(k=>esc(o[k])).join(','))).join('\n'),'csv');
   }catch(e){out('Could not read that as a JSON array of objects. Example: [{"name":"Ali","age":30}]','csv');}};
  $('jc-c2j').onclick=()=>{try{const rows=[];let cur=[''],q=false,f=0;const s=$('jc-in').value;
    for(let i=0;i<s.length;i++){const c=s[i];
@@ -1149,7 +1247,7 @@ if($('jc-j2c')){let res='',ext='csv';
    const head=rows[0].map(h=>h.trim());const objs=rows.slice(1).filter(r=>r.length>1||r[0]!=='').map(r=>{const o={};head.forEach((h,i)=>{let v=r[i]==null?'':r[i];if(v!==''&&!isNaN(v))v=+v;o[h]=v;});return o;});
    out(JSON.stringify(objs,null,2),'json');
   }catch(e){out('Could not parse that CSV. Make sure the first row is the header row.','json');}};
- $('jc-copy').onclick=()=>{if(window.tkCopy)tkCopy(res);};
+ $('jc-copy').onclick=function(){if(window.tkCopy)tkCopy(res,this);};
  $('jc-dl').onclick=()=>{if(res)saveBlob(new Blob([res],{type:'text/plain'}),'converted.'+ext);};}
 /* Text to bytes */
 if($('tb-enc')){let res='';
@@ -1160,7 +1258,7 @@ if($('tb-enc')){let res='';
  $('tb-dec').onclick=()=>{try{const nums=$('tb-in').value.split(/[\s,]+/).filter(Boolean).map(Number);
    if(!nums.length||nums.some(n=>isNaN(n)||n<0||n>255))throw 0;
    out(new TextDecoder().decode(new Uint8Array(nums)));}catch(e){out('Please enter byte numbers only (0–255), separated by spaces or commas.');}};
- $('tb-copy').onclick=()=>{if(window.tkCopy)tkCopy(res);};}
+ $('tb-copy').onclick=function(){if(window.tkCopy)tkCopy(res,this);};}
 /* Online notepad */
 if($('np-in')){const ta=$('np-in');ta.value=localStorage.getItem('tk-notepad')||'';
  const upd=()=>{$('np-count').textContent=(ta.value.trim()?ta.value.trim().split(/\s+/).length:0)+' words';};
@@ -1170,27 +1268,27 @@ if($('np-in')){const ta=$('np-in');ta.value=localStorage.getItem('tk-notepad')||
 /* Lighten / darken image */
 if($('ld-file')){let img=null;const cv=$('ld-canvas');
  const draw=()=>{if(!img)return;const ctx=cv.getContext('2d');cv.width=img.naturalWidth;cv.height=img.naturalHeight;ctx.filter='brightness('+(1+$('ld-range').value/100)+')';ctx.drawImage(img,0,0);ctx.filter='none';};
- $('ld-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f);const i=new Image();i.onload=()=>{img=i;$('ld-range').value=0;$('ld-val').textContent='0';draw();show($('ld-out'));};i.src=u;});
+ $('ld-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;loadImg(f,i=>{img=i;$('ld-range').value=0;$('ld-val').textContent='0';draw();show($('ld-out'));});});
  $('ld-range').addEventListener('input',()=>{$('ld-val').textContent=$('ld-range').value;draw();});
  $('ld-dl').onclick=()=>cv.toBlob(b=>saveBlob(b,'adjusted-image.png'),'image/png');}
 /* Invert image */
 if($('ii-file')){const cv=$('ii-canvas');
- $('ii-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f);const i=new Image();i.onload=()=>{const ctx=cv.getContext('2d');cv.width=i.naturalWidth;cv.height=i.naturalHeight;ctx.filter='invert(1)';ctx.drawImage(i,0,0);ctx.filter='none';show($('ii-out'));};i.src=u;});
+ $('ii-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;loadImg(f,i=>{const ctx=cv.getContext('2d');cv.width=i.naturalWidth;cv.height=i.naturalHeight;ctx.filter='invert(1)';ctx.drawImage(i,0,0);ctx.filter='none';show($('ii-out'));});});
  $('ii-dl').onclick=()=>cv.toBlob(b=>saveBlob(b,'inverted-image.png'),'image/png');}
 /* Image color picker */
 if($('cp-file')){const cv=$('cp-canvas');let hex='';
- $('cp-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const u=URL.createObjectURL(f);const i=new Image();i.onload=()=>{const ctx=cv.getContext('2d');cv.width=i.naturalWidth;cv.height=i.naturalHeight;ctx.drawImage(i,0,0);show($('cp-out'));};i.src=u;});
+ $('cp-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;loadImg(f,i=>{const ctx=cv.getContext('2d');cv.width=i.naturalWidth;cv.height=i.naturalHeight;ctx.drawImage(i,0,0);show($('cp-out'));});});
  cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect();const x=Math.floor((e.clientX-r.left)*cv.width/r.width),y=Math.floor((e.clientY-r.top)*cv.height/r.height);
   const d=cv.getContext('2d').getImageData(x,y,1,1).data;hex='#'+[d[0],d[1],d[2]].map(v=>v.toString(16).padStart(2,'0')).join('');
   $('cp-swatch').style.background=hex;$('cp-hex').textContent=hex.toUpperCase();$('cp-rgb').textContent='rgb('+d[0]+', '+d[1]+', '+d[2]+')';});
- $('cp-copy').onclick=()=>{if(hex&&window.tkCopy)tkCopy(hex.toUpperCase());};}
+ $('cp-copy').onclick=function(){if(hex&&window.tkCopy)tkCopy(hex.toUpperCase(),this);};}
 /* Unzip files */
 if($('uz-file')){$('uz-file').addEventListener('change',async e=>{const f=e.target.files[0];const out=$('uz-out'),list=$('uz-list');if(!f)return;show(out);
  if(!window.JSZip){list.textContent='The unzip library could not load — please check your connection and try again.';return;}
  list.textContent='Opening the ZIP…';
  try{const zip=await JSZip.loadAsync(f);const names=Object.keys(zip.files).filter(n=>!zip.files[n].dir);
   if(!names.length){list.textContent='This ZIP appears to be empty.';return;}
-  list.innerHTML='<p><b>'+names.length+' file(s)</b> inside '+f.name+':</p>';
+  list.innerHTML='<p><b>'+names.length+' file(s)</b> inside '+tkEscapeHtml(f.name)+':</p>';
   for(const n of names){const entry=zip.files[n];const blob=await entry.async('blob');
    const row=document.createElement('div');row.style.cssText='display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid rgba(120,130,160,.2)';
    const nm=document.createElement('span');nm.textContent=n+' ('+fmtSize(blob.size)+')';nm.style.wordBreak='break-all';
@@ -1200,7 +1298,7 @@ if($('uz-file')){$('uz-file').addEventListener('change',async e=>{const f=e.targ
  }catch(err){list.textContent='Could not open that file — please make sure it is a valid .zip archive.';}});}
 /* DNS lookup */
 if($('dn-go')){$('dn-go').onclick=async()=>{const o=$('dn-out');show(o);let name=$('dn-name').value.trim().replace(/^https?:\/\//,'').replace(/\/.*$/,'');const type=$('dn-type').value;
- if(!name){o.textContent='Please enter a domain name.';return;}
+ if(!validDomain(name)){o.textContent='Please enter a valid domain name.';return;}
  if(type==='PTR'){const parts=name.split('.');if(parts.length===4)name=parts.reverse().join('.')+'.in-addr.arpa';}
  o.textContent='Looking up '+type+' records for '+name+'…';
  try{const r=await fetch('https://dns.google/resolve?name='+encodeURIComponent(name)+'&type='+type);const j=await r.json();
@@ -1209,9 +1307,19 @@ if($('dn-go')){$('dn-go').onclick=async()=>{const o=$('dn-out');show(o);let name
  }catch(e){o.textContent='The lookup failed — please check your connection and try again.';}};}
 /* Whois lookup */
 if($('wh-go')){$('wh-go').onclick=async()=>{const o=$('wh-out');show(o);const d=$('wh-name').value.trim().replace(/^https?:\/\//,'').replace(/\/.*$/,'').replace(/^www\./,'');
- if(!d||!d.includes('.')){o.textContent='Please enter a domain name like example.com.';return;}
+ if(!validDomain(d)){o.textContent='Please enter a domain name like example.com.';return;}
  o.textContent='Looking up '+d+'…';
- try{const r=await fetch('https://rdap.org/domain/'+encodeURIComponent(d));if(!r.ok)throw 0;const j=await r.json();
+ try{const providers=['https://rdap.org/domain/'];
+  const zone=d.split('.').pop().toLowerCase();
+  if(['com','net'].includes(zone))providers.unshift('https://rdap.verisign.com/'+zone+'/v1/domain/');
+  let j;
+  for(const base of providers){
+    try {
+      const r=await fetch(base+encodeURIComponent(d),{signal:AbortSignal.timeout(8000)});
+      if(r.ok){j=await r.json();break;}
+    } catch {}
+  }
+  if(!j)throw new Error('RDAP unavailable');
   const ev={};(j.events||[]).forEach(e=>ev[e.eventAction]=e.eventDate);
   let registrar='';(j.entities||[]).forEach(en=>{if((en.roles||[]).includes('registrar')&&en.vcardArray){const props=en.vcardArray[1]||[];const fn=props.find(p=>p[0]==='fn');if(fn)registrar=fn[3];}});
   const ns=(j.nameservers||[]).map(n=>n.ldhName).filter(Boolean);
@@ -1224,7 +1332,7 @@ if($('wh-go')){$('wh-go').onclick=async()=>{const o=$('wh-out');show(o);const d=
   if(ns.length)lines.push('Nameservers: '+ns.join(', '));
   if(j.status&&j.status.length)lines.push('Status: '+j.status.join(', '));
   o.textContent=lines.join('\n');
- }catch(e){o.textContent='No registry data found for '+d+' — the registry for this extension may not publish RDAP data, or the domain may not be registered.';}};}
+ }catch(e){o.textContent='Could not retrieve registry data for '+d+'. Check the domain or try again later.';}};}
 })();
 
 /* ---------- Reset button (Dec 2026): one Reset on every tool ----------
@@ -1242,7 +1350,7 @@ if($('wh-go')){$('wh-go').onclick=async()=>{const o=$('wh-out');show(o);const d=
     'ja-name':{keys:['tk-job-profile','tk-job-tracker'],clear:['ja-name','ja-email','ja-phone','ja-skills','ja-exp']},
     'cv-name':{keys:['tk-cv-draft'],clear:[]}
   };
-  var CLEAR_IDS=['exp-list','uz-list','ls-history'];
+  var CLEAR_IDS=['exp-list','uz-list','ls-history','ic-info','iv-info','ir-info','fz-list','cp-hex','cp-rgb'];
   function resetBox(box){
     var fields=box.querySelectorAll('input,select,textarea');
     /* 1. restore fields to their initial values */
@@ -1266,12 +1374,12 @@ if($('wh-go')){$('wh-go').onclick=async()=>{const o=$('wh-out');show(o);const d=
     });
     /* 3. refresh live tools (word counts, converters) before wiping results */
     fields.forEach(function(el){
-      if(el.type==='file')return;
+      if(el.type==='file'||box.querySelector('input[type=file],#cv-name,#ja-name'))return;
       try{el.dispatchEvent(new Event('input',{bubbles:true}));}catch(e){}
       try{el.dispatchEvent(new Event('change',{bubbles:true}));}catch(e){}
     });
     /* 4. wipe results, canvases, previews, dynamic lists */
-    box.querySelectorAll('.result').forEach(function(r){r.innerHTML='';r.classList.remove('show');});
+    box.querySelectorAll('.result').forEach(function(r){if(!r._hasControls)r.replaceChildren();r.classList.remove('show');});
     box.querySelectorAll('canvas').forEach(function(cv){try{var x=cv.getContext('2d');if(x)x.clearRect(0,0,cv.width,cv.height);}catch(e){}});
     CLEAR_IDS.forEach(function(id){var n=document.getElementById(id);if(n&&box.contains(n))n.innerHTML='';});
     box.querySelectorAll('img.preview').forEach(function(im){im.removeAttribute('src');im.style.display='none';});
@@ -1286,13 +1394,72 @@ if($('wh-go')){$('wh-go').onclick=async()=>{const o=$('wh-out');show(o);const d=
     box.querySelectorAll('input,select,textarea').forEach(function(el){
       if(el.type==='checkbox'||el.type==='radio')el._tkInit={c:el.checked};
       else if(el.tagName==='SELECT')el._tkInit={v:el.value,i:el.selectedIndex};
-      else el._tkInit={v:el.value};
+      else el._tkInit={v:el.id==='wc-input'?'':el.value};
+    });
+    box.querySelectorAll('.result').forEach(r=>{
+      r._hasControls=!!r.querySelector('canvas,video,#uz-list,input,button');
+      r.setAttribute('aria-live','polite');
     });
     if(box.querySelector('.tk-reset'))return;
     var b=document.createElement('button');
     b.type='button';b.className='btn ghost tk-reset';b.textContent='Reset';
-    b.addEventListener('click',function(){resetBox(box);});
-    var btns=box.querySelectorAll('.btn');
+    b.addEventListener('click',function(){
+      if(box.querySelector('#np-in,#cv-name,#ja-name,#exp-add')&&!confirm('Clear these fields and saved data on this device?'))return;
+      resetBox(box);
+      box.querySelector('.field-error')?.remove();
+      if($('pw-copy'))$('pw-copy').style.display='none';
+      if($('sg-clear'))$('sg-clear').click();
+      if($('ic-prev'))$('ic-prev').style.display='none';
+      if($('tk-process') && box.querySelector('input[type=file]'))location.reload();
+    });
+    var btns=Array.from(box.querySelectorAll('.btn')).filter(el=>!el.closest('.result'));
     if(btns.length)btns[btns.length-1].after(b);else box.appendChild(b);
   });
+})();
+
+function fieldError(field,message){
+  const box=field.closest('.toolbox');
+  box.querySelector('.field-error')?.remove();
+  const error=document.createElement('p');
+  error.className='field-error';
+  error.setAttribute('role','alert');
+  error.textContent=message;
+  field.after(error);
+}
+document.querySelectorAll('.toolbox').forEach(box=>{
+  box.addEventListener('input',e=>{
+    if(e.target.closest('.result'))return;
+    box.querySelector('.field-error')?.remove();
+    if(e.target.type==='file'||box.querySelector('.calc-layout,#age-btn,#bmi-btn,#pct-btn,#emi-btn,#uc-btn,#wx-btn,#pw-btn,#ir-btn,#ic-btn,#iv-btn,#days-btn,#stc-btn,#mt-btn,#rb-btn,#ytt-btn,#ja-go')){
+      box.querySelectorAll('.result').forEach(r=>r.classList.remove('show'));
+      if($('pw-copy'))$('pw-copy').style.display='none';
+    }
+    if(e.target.id==='ocr-file')$('ocr-text').value='';
+  },true);
+  box.addEventListener('click',e=>{
+    const id=e.target.closest('button')?.id;
+    if(id!=='ja-go'&&id!=='cv-print')return;
+    const fields=id==='ja-go'?['ja-name','ja-role','ja-email']:['cv-name','cv-email'];
+    for(const key of fields.concat(id==='cv-print'?['cv-web']:[])){
+      const field=$(key), value=field.value.trim();
+      if(key==='cv-web'?value&&!publicLink(value):!value||/[<>]/.test(value)||(key.endsWith('email')&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value))){
+        e.stopImmediatePropagation();
+        fieldError(field,key==='cv-web'?'Enter a full HTTP or HTTPS website address.':'Enter a valid '+key.slice(3)+'.');
+        field.focus();
+        return;
+      }
+    }
+  },true);
+});
+
+// Associate dynamically added CV fields with their visible labels.
+(function(){
+ const labelFields=()=>{
+  document.querySelectorAll('#cv-jobs label,#cv-edus label').forEach(label=>{
+   const field=label.nextElementSibling;
+   if(field && field.matches('input,textarea,select'))field.setAttribute('aria-label',label.textContent);
+  });
+ };
+ const box=document.querySelector('#cv-jobs')?.parentElement;
+ if(box){labelFields();new MutationObserver(labelFields).observe(box,{childList:true,subtree:true});}
 })();

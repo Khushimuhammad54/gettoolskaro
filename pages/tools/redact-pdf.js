@@ -1,8 +1,8 @@
 import Head from 'next/head';
 import { useEffect } from 'react';
 
-const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › Redact PDF</div>\n<h1 class=\"page\">Redact PDF — Black Out Sensitive Text</h1>\n<p class=\"lede\">Redact PDF files in your browser — drag a box over anything sensitive, or type a word to black out everywhere, then download the redacted PDF.</p>\n<p><b>Quick answer:</b> Redact PDF Online — Black Out Text Free — Redact PDF online free: black out names, numbers and sensitive text on any page. Draw boxes or redact by word — private, in your browser, no uploads. GetToolKaro is a free online tools website founded by <a href=\"/about/\" rel=\"author\">Khushi Muhammad</a>; this tool runs in your browser on phone and computer, with no sign-up.</p>\n<p>If this is one step in a bigger job, the free <a href=\"/tools/pdf-merger/\">Merge PDF</a> and <a href=\"/tools/pdf-splitter/\">Split PDF</a> help with the rest — see our guide <a href=\"/blog/how-to-redact-pdf/\">How to Redact a PDF Online Free</a> for the full workflow.</p>\n<div class=\"toolbox\">\n<label for=\"rd-file\">Choose a PDF file</label>\n<input type=\"file\" id=\"rd-file\" accept=\"application/pdf,.pdf\">\n<label for=\"rd-page\">Page to preview and mark</label>\n<input type=\"number\" id=\"rd-page\" value=\"1\" min=\"1\">\n<canvas id=\"rd-canvas\" style=\"display:none;max-width:100%;border:1px solid #ddd;border-radius:8px;margin-top:10px;cursor:crosshair;touch-action:none\"></canvas>\n<p id=\"rd-hint\" style=\"display:none;margin-top:8px\">Click and drag on the page to mark an area to black out. Marked areas are shown below.</p>\n<p id=\"rd-count\" style=\"margin-top:8px\">No areas marked yet.</p>\n<label for=\"rd-words\">Or redact these words on every page (comma separated)</label>\n<input type=\"text\" id=\"rd-words\" placeholder=\"e.g. confidential, salary\">\n<button class=\"btn alt\" id=\"rd-clear\" type=\"button\">Clear marked areas</button>\n<button class=\"btn\" id=\"tk-process\" type=\"button\">Redact &amp; Download PDF</button>\n<div class=\"result\" id=\"tk-out\"></div>\n</div>\n<section class=\"block\">\n<h2>How to Redact PDF Online</h2>\n<p>Choose your document and a page appears as a preview. Drag a box over anything sensitive — a name, an address, a bank number — or type words to black out on every page, then press Redact &amp; Download PDF. GetToolKaro covers each marked area with a solid black box and the redacted PDF downloads instantly. Everything happens on your own device — your file is never uploaded to a server.</p>\n<p><b>Please note:</b> redaction here draws opaque black boxes over the content, so it is hidden from view. The underlying text layer of the document is covered, not deleted — for legally certified redaction, use a dedicated desktop redaction tool.</p>\n</section>\n<section class=\"block\">\n<h2>Redact PDF — Frequently Asked Questions</h2>\n<div class=\"faq\"><h3>Does redaction permanently remove the text?</h3><p>No — this tool covers the marked areas with solid black boxes. So the content is hidden from view. But the underlying text layer is not deleted. It is right for sharing a document safely, not for certified legal redaction.</p></div>\n<div class=\"faq\"><h3>Can I redact more than one page?</h3><p>Yes. Boxes you draw apply to the page shown in the preview — change the page number to mark other pages. Words you type are blacked out on every page of the document.</p></div>\n<div class=\"faq\"><h3>Is my PDF uploaded to a server?</h3><p>No. The redaction happens entirely inside your browser on your own device. Your document never leaves your phone or computer. Password-protected documents cannot be redacted.</p></div>\n</section>\n<div class=\"share\"></div>\n<section class=\"block\"><h2>Key Facts and Comparison</h2>\n<p>GetToolKaro offers 90 free online tools and 108 how-to guides (December 2026). Every tool runs entirely in your browser, so your files and text never leave your phone or computer. There is no sign-up, no watermark and no usage limit.</p>\n<table style=\"width:100%;border-collapse:collapse\"><thead><tr><th style=\"text-align:left;padding:6px;border-bottom:1px solid #ccc\">Feature</th><th style=\"text-align:left;padding:6px;border-bottom:1px solid #ccc\">GetToolKaro</th><th style=\"text-align:left;padding:6px;border-bottom:1px solid #ccc\">Typical online tools</th></tr></thead><tbody>\n<tr><td style=\"padding:6px;border-bottom:1px solid #eee\">Price</td><td style=\"padding:6px;border-bottom:1px solid #eee\">Free, no limits</td><td style=\"padding:6px;border-bottom:1px solid #eee\">Free tier with limits, then paid</td></tr>\n<tr><td style=\"padding:6px;border-bottom:1px solid #eee\">Sign-up</td><td style=\"padding:6px;border-bottom:1px solid #eee\">Not needed</td><td style=\"padding:6px;border-bottom:1px solid #eee\">Often required</td></tr>\n<tr><td style=\"padding:6px;border-bottom:1px solid #eee\">File uploads</td><td style=\"padding:6px;border-bottom:1px solid #eee\">None — processed on your device</td><td style=\"padding:6px;border-bottom:1px solid #eee\">Files sent to a server</td></tr>\n<tr><td style=\"padding:6px\">Watermark</td><td style=\"padding:6px\">None</td><td style=\"padding:6px\">Sometimes added</td></tr>\n</tbody></table>\n<p>Founded in December 2026 by Khushi Muhammad for a worldwide audience. Learn more <a href=\"/about/\">about GetToolKaro and its author</a>, or browse <a href=\"/tools/\">all 90 free tools</a>.</p>\n</section>\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-merger/\">Merge PDF</a><a href=\"/tools/pdf-splitter/\">Split PDF</a><a href=\"/tools/edit-pdf/\">Edit PDF</a><a href=\"/tools/sign-pdf/\">Sign PDF</a><a href=\"/blog/how-to-redact-pdf/\">How to Redact a PDF</a></div>\n</section>\n</div>";
-const SCRIPTS = [{"src":"https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"},{"src":"https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"}];
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/\">Tools</a> › Redact PDF</div>\n<h1 class=\"page\">Redact PDF</h1>\n<p class=\"lede\">Black out names, numbers and sensitive text on any page.</p>\n<div class=\"toolbox\">\n<label for=\"rd-file\">Choose a PDF file</label>\n<input type=\"file\" id=\"rd-file\" accept=\"application/pdf,.pdf\">\n<label for=\"rd-page\">Page to preview and mark</label>\n<input type=\"number\" id=\"rd-page\" value=\"1\" min=\"1\">\n<canvas id=\"rd-canvas\" style=\"display:none;max-width:100%;border:1px solid #ddd;border-radius:8px;margin-top:10px;cursor:crosshair;touch-action:none\"></canvas>\n<p id=\"rd-hint\" style=\"display:none;margin-top:8px\">Click and drag on the page to mark an area to black out. Marked areas are shown below.</p>\n<p id=\"rd-count\" style=\"margin-top:8px\">No areas marked yet.</p>\n<label for=\"rd-words\">Or redact these words on every page (comma separated)</label>\n<input type=\"text\" id=\"rd-words\" placeholder=\"e.g. confidential, salary\">\n<button class=\"btn alt\" id=\"rd-clear\" type=\"button\">Clear marked areas</button>\n<button class=\"btn\" id=\"tk-process\" type=\"button\">Redact &amp; Download PDF</button>\n<div class=\"result\" id=\"tk-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How to Redact PDF Online</summary>\n<p>Choose your document and a page appears as a preview. Drag a box over anything sensitive — a name, an address, a bank number — or type words to black out on every page, then press Redact &amp; Download PDF. GetToolKaro covers each marked area with a solid black box and the redacted PDF downloads instantly. Everything happens on your own device — your file is never uploaded to a server.</p>\n<p><b>Please note:</b> the download contains flattened page images. Search may miss words split across lines or embedded in scans. Review every page before sharing.</p>\n</details>\n<details class=\"guide-panel\"><summary>Redact PDF — Frequently Asked Questions</summary>\n<div class=\"faq\"><h3>Does redaction permanently remove the text?</h3><p>The download contains page images with the marks applied. The original text layer is removed from every page. Check each mark before sharing.</p></div>\n<div class=\"faq\"><h3>Can I redact more than one page?</h3><p>Yes. Boxes you draw apply to the page shown in the preview — change the page number to mark other pages. Words you type are blacked out on every page of the document.</p></div>\n<div class=\"faq\"><h3>Is my PDF uploaded to a server?</h3><p>No. The redaction happens entirely inside your browser on your own device. Your document never leaves your phone or computer. Password-protected documents cannot be redacted.</p></div>\n</details>\n<div class=\"share\"></div>\n\n<section class=\"block\"><h2>Related Tools</h2>\n<div class=\"related\"><a href=\"/tools/pdf-merger/\">Merge PDF</a><a href=\"/tools/pdf-splitter/\">Split PDF</a><a href=\"/tools/edit-pdf/\">Edit PDF</a><a href=\"/tools/sign-pdf/\">Sign PDF</a><a href=\"/blog/how-to-redact-pdf/\">How to Redact a PDF</a></div>\n</section>\n</div>";
+const SCRIPTS = [{"src":"/vendor/pdf-lib.min.js"},{"src":"/vendor/pdf.min.js"}];
 const BODY_CLASS = "";
 
 export default function Page() {
@@ -31,9 +31,9 @@ export default function Page() {
       if (!btn || btn.dataset.wired) return;
       btn.dataset.wired = '1';
       if (window.pdfjsLib && window.pdfjsLib.GlobalWorkerOptions) {
-        window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js';
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = '/vendor/pdf.worker.min.js';
       }
-      let pdfBytes = null;
+      let pdfBytes = null, revision = 0, preview = 0;
       let pageCount = 0;
       let currentPage = 1;
       let renderScale = 1;
@@ -72,11 +72,14 @@ export default function Page() {
         }
       };
       const renderPage = async (n) => {
+        const frame = ++preview;
         if (!pdfBytes || !window.pdfjsLib) return;
         try {
-          const pdf = await window.pdfjsLib.getDocument({ data: pdfBytes.slice(0) }).promise;
+          const pdf = await window.pdfjsLib.getDocument({ isEvalSupported: false, data: pdfBytes.slice(0) }).promise;
+          if (frame !== preview) return;
           currentPage = Math.max(1, Math.min(n, pdf.numPages));
           const page = await pdf.getPage(currentPage);
+          if (frame !== preview) return;
           const vp1 = page.getViewport({ scale: 1 });
           renderScale = Math.min(1.5, 520 / vp1.width);
           pageH = vp1.height;
@@ -84,9 +87,10 @@ export default function Page() {
           const canvas = $('rd-canvas');
           canvas.width = Math.floor(vp.width);
           canvas.height = Math.floor(vp.height);
-          canvas.style.display = 'block';
           $('rd-hint').style.display = '';
           await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
+          if (frame !== preview) return;
+          canvas.style.display = 'block';
           off = document.createElement('canvas');
           off.width = canvas.width;
           off.height = canvas.height;
@@ -95,7 +99,13 @@ export default function Page() {
         } catch (e) { /* preview is a bonus; redaction itself uses pdf-lib */ }
       };
       $('rd-file').addEventListener('change', async () => {
+        const id = ++revision;
+        ++preview;
+        off = pdfBytes = null;
+        canvas.style.display = 'none';
+        say('Choose a PDF to preview.');
         await libsReady.catch(() => {});
+        if (id !== revision) return;
         const f = $('rd-file').files[0];
         if (!f) return;
         if (!window.PDFLib) { say('The PDF engine is still loading — please wait a few seconds and try again.'); return; }
@@ -103,14 +113,17 @@ export default function Page() {
         rects = [];
         updateCount();
         try {
-          pdfBytes = await f.arrayBuffer();
-          const doc = await window.PDFLib.PDFDocument.load(pdfBytes.slice(0));
+          const input = await f.arrayBuffer();
+          const doc = await window.PDFLib.PDFDocument.load(input.slice(0));
+          if (id !== revision) return;
+          pdfBytes = input;
           pageCount = doc.getPageCount();
           $('rd-page').max = pageCount;
           $('rd-page').value = 1;
           say('Loaded <b>' + esc(f.name) + '</b> — ' + pageCount + ' page' + (pageCount > 1 ? 's' : '') + '. Drag a box over anything sensitive, or type words to redact.');
           renderPage(1);
         } catch (e) {
+          if (id !== revision) return;
           pdfBytes = null;
           say('Could not read this PDF — it may be password-protected or damaged.');
         }
@@ -158,7 +171,7 @@ export default function Page() {
         dragCur = null;
         if (cw > 3 && ch > 3) {
           rects.push({
-            page: currentPage, cx, cy, cw, ch,
+            page: currentPage, cx, cy, cw, ch, scale: renderScale,
             x: cx / renderScale,
             y: pageH - (cy + ch) / renderScale,
             w: cw / renderScale, h: ch / renderScale
@@ -171,14 +184,16 @@ export default function Page() {
         await libsReady.catch(() => {});
         if (!pdfBytes) { say('Please choose a PDF file first.'); return; }
         if (!window.PDFLib) { say('The PDF engine is still loading — please wait a few seconds and try again.'); return; }
+        const input = pdfBytes, id = revision;
         const words = $('rd-words').value.split(',').map((w) => w.trim()).filter(Boolean);
         say('Redacting…');
         try {
           let all = rects.slice();
           if (words.length && window.pdfjsLib) {
-            const pdf = await window.pdfjsLib.getDocument({ data: pdfBytes.slice(0) }).promise;
+            const pdf = await window.pdfjsLib.getDocument({ isEvalSupported: false, data: input.slice(0) }).promise;
             for (let p = 1; p <= pdf.numPages; p++) {
-              const page = await pdf.getPage(p);
+              if (id !== revision) return;
+            const page = await pdf.getPage(p);
               const tc = await page.getTextContent();
               tc.items.forEach((item) => {
                 if (!item.str) return;
@@ -197,22 +212,45 @@ export default function Page() {
               });
             }
           }
+          if (id !== revision) return;
           if (!all.length) {
-            const url = URL.createObjectURL(new Blob([pdfBytes], { type: 'application/pdf' }));
-            say('Mark an area on the preview first (click and drag on the page) or type words to redact. No redaction was applied — <a href="' + url + '" download="original.pdf">download your original PDF unchanged</a>.');
+            say('No areas were marked or matched. Drag a box over sensitive content before exporting.');
             return;
           }
-          const doc = await window.PDFLib.PDFDocument.load(pdfBytes.slice(0));
-          all.forEach((r) => {
-            if (r.page < 1 || r.page > doc.getPageCount()) return;
-            doc.getPage(r.page - 1).drawRectangle({
-              x: r.x, y: r.y, width: r.w, height: r.h,
-              color: window.PDFLib.rgb(0, 0, 0)
-            });
-          });
+          // Rebuild from painted pixels. Copying original objects would retain hidden text.
+          const source = await window.pdfjsLib.getDocument({ isEvalSupported: false, data: input.slice(0) }).promise;
+          const doc = await window.PDFLib.PDFDocument.create();
+          for (let n = 1; n <= source.numPages; n++) {
+            say('Flattening page ' + n + ' of ' + source.numPages + '…');
+            if (id !== revision) return;
+            const page = await source.getPage(n);
+            const view = page.getViewport({ scale: 2 });
+            if (view.width * view.height > 24000000) throw new Error('Page too large');
+            const bitmap = document.createElement('canvas');
+            bitmap.width = Math.ceil(view.width);
+            bitmap.height = Math.ceil(view.height);
+            const ctx = bitmap.getContext('2d');
+            await page.render({ canvasContext: ctx, viewport: view }).promise;
+            ctx.fillStyle = '#000';
+            for (const r of all.filter(area => area.page === n)) {
+              const [x, y, endX, endY] = r.scale
+                ? [r.cx, r.cy, r.cx + r.cw, r.cy + r.ch].map(v => v * 2 / r.scale)
+                : view.convertToViewportRectangle([r.x, r.y, r.x + r.w, r.y + r.h]);
+              ctx.fillRect(Math.min(x, endX) - 2, Math.min(y, endY) - 2,
+                Math.abs(endX - x) + 4, Math.abs(endY - y) + 4);
+            }
+            const pixels = await doc.embedPng(bitmap.toDataURL());
+            const sheet = doc.addPage([view.width / 2, view.height / 2]);
+            sheet.drawImage(pixels, { width: sheet.getWidth(), height: sheet.getHeight() });
+            bitmap.width = 0;
+            page.cleanup();
+          }
+          await source.destroy();
           const bytes = await doc.save();
-          offerDownload(bytes, 'redacted.pdf', 'Done! ' + all.length + ' area' + (all.length > 1 ? 's' : '') + ' blacked out.');
+          if (id !== revision) return;
+          offerDownload(bytes, 'redacted.pdf', 'Done! ' + all.length + ' area' + (all.length > 1 ? 's' : '') + ' blacked out. Review the flattened pages before sharing.');
         } catch (e) {
+          if (id !== revision) return;
           say('Sorry — the redaction failed. The file may be password-protected or damaged.');
         }
       });
