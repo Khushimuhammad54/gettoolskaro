@@ -3,9 +3,17 @@ import { Html, Head, Main, NextScript } from 'next/document';
 export default function Document({ __NEXT_DATA__ }) {
   const page = (__NEXT_DATA__ && __NEXT_DATA__.page) || '';
   const bodyClass = page === '/' ? 'home' : /^\/blog\/.+/.test(page) ? 'blog-post' : undefined;
+  // English-only site: self-referencing hreflang (en + x-default) on every
+  // indexable page so audit tools / search engines see the language signal.
+  // Noindex pages (404, dashboard, thanks) are excluded.
+  const normalizedPage = page === '/' ? '/' : page.replace(/\/$/, '');
+  const showHreflang = Boolean(page) && !['/404', '/dashboard', '/thanks'].includes(normalizedPage);
+  const canonicalUrl = `https://gettoolskaro.com${normalizedPage === '/' ? '/' : `${normalizedPage}/`}`;
   return (
     <Html lang="en">
       <Head>
+        {showHreflang && <link rel="alternate" {...{ hreflang: 'en' }} href={canonicalUrl} />}
+        {showHreflang && <link rel="alternate" {...{ hreflang: 'x-default' }} href={canonicalUrl} />}
         
         
         

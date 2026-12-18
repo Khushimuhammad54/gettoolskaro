@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 // Permanent audit guard for GetToolKaro (added 14 Dec 2026 after repeated audit reports).
 // Fails (exit 1) if: any <title> > 60 chars, any internal href points to a missing
-// page or lacks a trailing slash, any external href returns 4xx/5xx/redirect, or
-// any indexable page lacks max-image-preview:large (Google Discover large image).
+// page or lacks a trailing slash, any external href returns 4xx/5xx/redirect,
+// any indexable page lacks max-image-preview:large (Google Discover large image),
+// any page (except 404) lacks a self-referencing canonical, or the central
+// hreflang (en + x-default in pages/_document.js) is removed.
 // Run before every push:  npm run check-links
 // Note: Facebook/X share endpoints redirect by design (official endpoints) and
 // bot-protected authorities (Adobe/Britannica/CDC) may 403 to scripts while
@@ -22,6 +24,37 @@ for (const f of walk(path.join(root, 'pages'))) {
   pages.add('/' + (rel === 'index' ? '' : rel.replace(/\/index$/, '') + '/'));
 }
 let failures = 0;
+// Canonical + hreflang guard (19 Dec 2026 audit: "Hreflang not found").
+// Hreflang is central in pages/_document.js (en + x-default, self-referencing,
+// noindex 404/dashboard/thanks excluded); fail if that logic is removed.
+// Every page except 404 must carry exactly one canonical equal to its own
+// https://gettoolskaro.com route (ChecklistTool pages get theirs from the
+// component slug map, verified below).
+try {
+  const doc = fs.readFileSync(path.join(root, 'pages/_document.js'), 'utf8');
+  for (const needle of ["hreflang: 'en'", "hreflang: 'x-default'", "'/404', '/dashboard', '/thanks'"]) {
+    if (!doc.includes(needle)) { console.log(`HREFLANG GUARD missing in pages/_document.js: ${needle}`); failures++; }
+  }
+  const checklist = fs.readFileSync(path.join(root, 'components/ChecklistTool.js'), 'utf8');
+  if (!checklist.includes('<link rel="canonical"')) {
+    console.log('CANONICAL GUARD missing in components/ChecklistTool.js'); failures++;
+  }
+} catch (e) { console.log('CANONICAL/HREFLANG CHECK ERROR: ' + e.message); failures++; }
+for (const f of walk(path.join(root, 'pages'))) {
+  const rel = path.relative(path.join(root, 'pages'), f).replace(/\.js$/, '');
+  if (path.basename(rel).startsWith('_') || rel === '404') continue;
+  const route = '/' + (rel === 'index' ? '' : rel.replace(/\/index$/, '') + '/');
+  const expected = 'https://gettoolskaro.com' + route;
+  const t = fs.readFileSync(f, 'utf8');
+  const literals = [...t.matchAll(/<link rel="canonical" href=\{"(https:\/\/gettoolskaro\.com[^"]*)"\}/g)].map((m) => m[1]);
+  if (literals.length === 1) {
+    if (literals[0] !== expected) { console.log(`CANONICAL MISMATCH pages/${rel}.js: ${literals[0]} != ${expected}`); failures++; }
+  } else if (literals.length > 1) {
+    console.log(`CANONICAL DUPLICATE pages/${rel}.js: ${literals.join(', ')}`); failures++;
+  } else if (!t.includes('ChecklistTool')) {
+    console.log(`CANONICAL MISSING pages/${rel}.js: expected ${expected}`); failures++;
+  }
+}
 const external = new Map();
 for (const f of files) {
   const t = fs.readFileSync(f, 'utf8');
@@ -66,7 +99,7 @@ for (const f of files) {
     }
   }
   for (const m of t.matchAll(/href="https:\/\/gettoolskaro\.com(\/(?:tools|blog)\/[^"#?]*)/g)) {
-    if (!pages.has(m[1])) { console.log(`ABSOLUTE INTERNAL MISSING PAGE ${rel}: ${m[1]}`); failures++; }
+    if (!m[1].includes('<') && !pages.has(m[1])) { console.log(`ABSOLUTE INTERNAL MISSING PAGE ${rel}: ${m[1]}`); failures++; }
   }
 }
 try {
