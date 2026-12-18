@@ -147,8 +147,8 @@ export default function App({ Component, pageProps }) {
       <div id="tk-live" className="sr-only" role="status" aria-live="polite" aria-atomic="true" />
       <div className="tk-backdrop" aria-hidden="true" />
 
-      {isToolPage && <script src="/tools.js?v=20261219a" defer />}
-      <script dangerouslySetInnerHTML={{ __html: "window.addEventListener('load',function(){['/site.js?v=20261219a','/ui.js?v=20261219a'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});});" }} />
+      {isToolPage && <script src="/tools.js?v=20261236" defer />}
+      <script dangerouslySetInnerHTML={{ __html: "(function(){var done=false;function load(){if(done)return;done=true;['/site.js?v=20261236','/ui.js?v=20261236'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});}['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});window.addEventListener('load',function(){setTimeout(load,3500);});})();" }} />
     </>
   );
 }
