@@ -126,31 +126,49 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
 /* Sidebar active state follows the current page */
 (function(){try{var p=location.pathname;document.querySelectorAll('.sb-item').forEach(function(a){var h=a.getAttribute('href')||'';if(h.indexOf('#')>=0)return;var on=(h===p)||(h==='/dashboard/'&&p.indexOf('/dashboard')===0)||(h==='/blog/'&&p.indexOf('/blog')===0);if(on)a.classList.add('active');else a.classList.remove('active')})}catch(e){}})();
 
-// Optional analytics stays off until the visitor opts in.
+// Google Analytics with Consent Mode v2.
+// Analytics is on by default outside EEA/UK/Switzerland time zones so visits
+// count in Realtime; there it stays off until the visitor opts in.
+// Ads consent is always denied (no ads on this site). The footer toggle
+// lets any visitor turn analytics off, and that choice is remembered.
 (function(){
   const choice=document.getElementById('analytics-opt-in');
   if(!choice)return;
   const status=document.getElementById('analytics-status');
   const key='tk-analytics';
   const id='G-HYYRKF9ZKZ';
+  let stored=null;
+  try{stored=localStorage.getItem(key);}catch(e){}
+  let tz='';
+  try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  const consentRegion=/^(Europe\/|Atlantic\/(Reykjavik|Madeira|Azores|Canary|Faroe))/.test(tz);
+  choice.checked=stored?stored==='yes':!consentRegion;
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){window.dataLayer.push(arguments);}
+  window.gtag=window.gtag||gtag;
+  gtag('consent','default',{
+    ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',
+    analytics_storage:choice.checked?'granted':'denied',
+    functionality_storage:'granted',security_storage:'granted',
+    wait_for_update:500
+  });
   function update(){
     window['ga-disable-'+id]=!choice.checked;
     status.textContent=choice.checked?'Enabled':'Off';
+    gtag('consent','update',{analytics_storage:choice.checked?'granted':'denied'});
     if(!choice.checked||document.getElementById('tk-analytics-script'))return;
-    window.dataLayer=window.dataLayer||[];
-    function gtag(){window.dataLayer.push(arguments);}
     gtag('js',new Date());
     gtag('config',id,{page_location:location.origin+location.pathname});
     const script=document.createElement('script');
     script.id='tk-analytics-script';
+    script.async=true;
     script.src='https://www.googletagmanager.com/gtag/js?id='+id;
     document.head.appendChild(script);
   }
-  try{ choice.checked=localStorage.getItem(key)==='yes'; }catch{}
   update();
   choice.addEventListener('change',()=>{
     update();
     try{localStorage.setItem(key,choice.checked?'yes':'no');}
-    catch{status.textContent+=' for this page only';}
+    catch(e){status.textContent+=' for this page only';}
   });
 })();
