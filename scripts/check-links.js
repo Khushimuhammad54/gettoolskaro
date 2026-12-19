@@ -152,6 +152,22 @@ try {
     }
   }
 } catch (e) { console.log('BLOG CARD/DATE GUARD ERROR: ' + e.message); failures++; }
+
+// Tools-related blogs only (Khushi, 19 Dec 2026): 17 off-topic seasonal /
+// non-tool blogs were deleted (Christmas/New Year ideas + namaz guide).
+// Aaj ke baad sirf tools-related blogs: every new blog must be about a
+// GetToolsKaro tool or its use case. Fail if a deleted slug returns as a
+// page or is linked anywhere in pages/public (redirect sources in
+// vercel.json and public/_redirects are intentional and not scanned here).
+const deletedOffTopicBlogs = ["christmas-crafts-for-kids", "christmas-dinner-ideas", "christmas-outfit-ideas", "christmas-tree-decorating-ideas", "cozy-christmas-mantle-decor-ideas", "christmas-appetizer-ideas", "christmas-cookie-ideas", "cozy-christmas-wallpaper", "gift-wrapping-ideas", "tree-topper-ideas", "winter-window-art-ideas", "new-years-eve-outfit-ideas", "new-years-eve-party-ideas", "new-year-nails-ideas", "happy-new-year-wishes-2027", "new-year-resolution-ideas-2027", "namaz-ke-auqaat-prayer-times-guide"];
+for (const s of deletedOffTopicBlogs) {
+  if (pages.has('/blog/' + s + '/')) { console.log('OFF-TOPIC BLOG RETURNED: pages/blog/' + s + '.js (tools-related blogs only)'); failures++; }
+  for (const f of files) {
+    if (fs.readFileSync(f, 'utf8').includes('/blog/' + s + '/')) {
+      console.log('DELETED OFF-TOPIC BLOG LINKED ' + path.relative(root, f) + ': /blog/' + s + '/'); failures++;
+    }
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {
