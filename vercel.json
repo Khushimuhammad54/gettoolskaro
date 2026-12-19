@@ -1,186 +1,6 @@
 {
   "redirects": [
     {
-      "source": "/blog/best-browser-extensions/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/best-browser-extensions.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-crafts-for-kids/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-crafts-for-kids.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-dinner-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-dinner-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-outfit-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-outfit-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-tree-decorating-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-tree-decorating-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/cozy-christmas-mantle-decor-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/cozy-christmas-mantle-decor-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-appetizer-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-appetizer-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-cookie-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/christmas-cookie-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/cozy-christmas-wallpaper/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/cozy-christmas-wallpaper.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/gift-wrapping-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/gift-wrapping-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/tree-topper-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/tree-topper-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/winter-window-art-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/winter-window-art-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/new-years-eve-outfit-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/new-years-eve-outfit-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/new-years-eve-party-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/new-years-eve-party-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/new-year-nails-ideas/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/new-year-nails-ideas.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/happy-new-year-wishes-2027/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/happy-new-year-wishes-2027.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/new-year-resolution-ideas-2027/",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/new-year-resolution-ideas-2027.html",
-      "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/namaz-ke-auqaat-prayer-times-guide/",
-      "destination": "/tools/hijri-date-converter/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/namaz-ke-auqaat-prayer-times-guide.html",
-      "destination": "/tools/hijri-date-converter/",
-      "permanent": true
-    },
-    {
       "source": "/merge-pdf/",
       "destination": "/tools/pdf-merger/",
       "permanent": true
@@ -393,6 +213,150 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/blog/best-browser-extensions/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/best-browser-extensions",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-crafts-for-kids/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-crafts-for-kids",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-dinner-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-dinner-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-outfit-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-outfit-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-tree-decorating-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-tree-decorating-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/cozy-christmas-mantle-decor-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/cozy-christmas-mantle-decor-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-appetizer-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-appetizer-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-cookie-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/christmas-cookie-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/cozy-christmas-wallpaper/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/cozy-christmas-wallpaper",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/gift-wrapping-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/gift-wrapping-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/tree-topper-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/tree-topper-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/winter-window-art-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/winter-window-art-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/new-years-eve-outfit-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/new-years-eve-outfit-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/new-years-eve-party-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/new-years-eve-party-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/new-year-nails-ideas/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/new-year-nails-ideas",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/happy-new-year-wishes-2027/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/happy-new-year-wishes-2027",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/new-year-resolution-ideas-2027/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/new-year-resolution-ideas-2027",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/namaz-ke-auqaat-prayer-times-guide/",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/namaz-ke-auqaat-prayer-times-guide",
+      "destination": "/api/gone"
+    },
     {
       "source": "/favicon.ico",
       "destination": "/logo.png"

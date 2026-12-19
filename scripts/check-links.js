@@ -153,12 +153,17 @@ try {
   }
 } catch (e) { console.log('BLOG CARD/DATE GUARD ERROR: ' + e.message); failures++; }
 
-// Tools-related blogs only (Khushi, 19 Dec 2026): 17 off-topic seasonal /
-// non-tool blogs were deleted (Christmas/New Year ideas + namaz guide).
+// Tools-related blogs only (Khushi, 19 Dec 2026): 18 off-topic seasonal /
+// non-tool blogs were deleted (Christmas/New Year ideas + namaz guide +
+// best-browser-extensions).
 // Aaj ke baad sirf tools-related blogs: every new blog must be about a
 // GetToolsKaro tool or its use case. Fail if a deleted slug returns as a
-// page or is linked anywhere in pages/public (redirect sources in
-// vercel.json and public/_redirects are intentional and not scanned here).
+// page or is linked anywhere in pages/public.
+// Deleted URLs must return 410 Gone, NOT a redirect to /blog/ (Google reads
+// that as a soft 404): vercel.json rewrites each deleted URL to /api/gone
+// (Vercel Function returning 410) and public/_redirects mirrors it with a
+// 410 rule. Fail if a redirect for a deleted slug comes back or a 410
+// rewrite/rule goes missing.
 const deletedOffTopicBlogs = ["best-browser-extensions", "christmas-crafts-for-kids", "christmas-dinner-ideas", "christmas-outfit-ideas", "christmas-tree-decorating-ideas", "cozy-christmas-mantle-decor-ideas", "christmas-appetizer-ideas", "christmas-cookie-ideas", "cozy-christmas-wallpaper", "gift-wrapping-ideas", "tree-topper-ideas", "winter-window-art-ideas", "new-years-eve-outfit-ideas", "new-years-eve-party-ideas", "new-year-nails-ideas", "happy-new-year-wishes-2027", "new-year-resolution-ideas-2027", "namaz-ke-auqaat-prayer-times-guide"];
 for (const s of deletedOffTopicBlogs) {
   if (pages.has('/blog/' + s + '/')) { console.log('OFF-TOPIC BLOG RETURNED: pages/blog/' + s + '.js (tools-related blogs only)'); failures++; }
@@ -168,6 +173,24 @@ for (const s of deletedOffTopicBlogs) {
     }
   }
 }
+try {
+  const vc = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
+  const netlify = fs.readFileSync(path.join(root, 'public/_redirects'), 'utf8');
+  const goneFn = fs.readFileSync(path.join(root, 'api/gone.js'), 'utf8');
+  if (!goneFn.includes('410')) { console.log('410 FUNCTION MISSING STATUS: api/gone.js must return 410'); failures++; }
+  for (const s of deletedOffTopicBlogs) {
+    for (const r of vc.redirects || []) {
+      if (r.source === '/blog/' + s + '/' || r.source === '/blog/' + s + '.html' || r.source === '/blog/' + s) {
+        console.log('DELETED BLOG REDIRECT RETURNED: ' + r.source + ' -> ' + r.destination + ' (must be 410 via /api/gone, not a redirect)'); failures++;
+      }
+    }
+    const hasRewrite = (vc.rewrites || []).some((r) => r.source === '/blog/' + s + '/' && r.destination === '/api/gone');
+    if (!hasRewrite) { console.log('DELETED BLOG 410 REWRITE MISSING: /blog/' + s + '/ -> /api/gone'); failures++; }
+    if (!netlify.includes('/blog/' + s + '/ /410.html 410')) {
+      console.log('DELETED BLOG 410 RULE MISSING in public/_redirects: /blog/' + s + '/'); failures++;
+    }
+  }
+} catch (e) { console.log('410 GUARD ERROR: ' + e.message); failures++; }
 // Structured data guard (19 Dec 2026): Search Console reported
 // "Unparsable structured data / Duplicate unique property" because 98 blog
 // Article schemas carried "publisher" twice (an @id-only publisher plus the
