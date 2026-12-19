@@ -125,6 +125,33 @@ for (const sentence of boilerplate) {
   const hits = files.filter((f) => f.includes('/blog/') && fs.readFileSync(f, 'utf8').includes(sentence)).length;
   if (hits > 8) { console.log(`DUPLICATE BOILERPLATE in ${hits} blogs: ${sentence}`); failures++; }
 }
+// Blog card image + date guard (19 Dec 2026): card images were cropped by
+// object-fit:cover (portrait pin images lost their text), hub cards repeated
+// batch publish dates, and every sitemap lastmod was the same day. Fail if
+// any of those return.
+for (const cssFile of ['public/style.css', 'public/ui.css']) {
+  const css = fs.readFileSync(path.join(root, cssFile), 'utf8');
+  for (const m of css.matchAll(/([^{}]*\{[^}]*object-fit:cover[^}]*\})/g)) {
+    if (/blogcard|relcard|postcard/.test(m[1])) {
+      console.log(`BLOG CARD IMAGE CROPPED (object-fit:cover) in ${cssFile}: ${m[1].slice(0, 120)}`); failures++;
+    }
+  }
+}
+try {
+  const hub = fs.readFileSync(path.join(root, 'pages/blog/index.js'), 'utf8');
+  if (hub.includes('tk-blogcard-date')) { console.log('BLOG HUB CARD DATES RETURNED: keep dates on article pages only'); failures++; }
+  const sm = fs.readFileSync(path.join(root, 'public/sitemap.xml'), 'utf8');
+  const entries = [...sm.matchAll(/<url>(.*?)<\/url>/g)].map((m) => m[1]);
+  const lastmods = entries.map((u) => (u.match(/<lastmod>([^<]+)/) || [])[1]).filter(Boolean);
+  if (lastmods.length > 20 && new Set(lastmods).size === 1) {
+    console.log(`SITEMAP LASTMOD ALL SAME (${lastmods[0]}): use each page's real dateModified or omit`); failures++;
+  }
+  for (const u of entries) {
+    if (!u.includes('<changefreq>') || !u.includes('<priority>')) {
+      console.log('SITEMAP ENTRY MISSING changefreq/priority: ' + u.slice(0, 120)); failures++;
+    }
+  }
+} catch (e) { console.log('BLOG CARD/DATE GUARD ERROR: ' + e.message); failures++; }
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {
