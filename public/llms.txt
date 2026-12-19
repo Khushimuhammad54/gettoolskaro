@@ -1,29 +1,29 @@
 # GetToolsKaro
 
-Last updated: 2026-12-19. Tools: 107. Guides: 100.
+Last updated: 2026-12-19. Tools: 114. Guides: 102.
 
-> GetToolsKaro is a free collection of 107 online tools that run entirely in your browser — no sign-up, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolsKaro blog.
+> GetToolsKaro is a free collection of 114 online tools that run entirely in your browser — no sign-up, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolsKaro blog.
 
 ## About GetToolsKaro
 
 - [About GetToolsKaro](https://gettoolskaro.com/about/): what GetToolsKaro is, who built it and how your privacy is protected — every tool runs on your own device, nothing is uploaded.
 - [Privacy Policy](https://gettoolskaro.com/privacy-policy/): how GetToolsKaro handles data — tools run in your browser and files are not uploaded.
 - [Contact GetToolsKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Faisalabad, Punjab, Pakistan.
-- [All 107 Free Online tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
+- [All 114 Free Online tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
 - [2027 Calendar: Key Dates and a Simple Planning Guide](https://gettoolskaro.com/blog/2027-calendar/)
-- [GetToolsKaro Blog](https://gettoolskaro.com/blog/): 100 practical guides that explain how each tool works, with examples and answers to common questions.
+- [GetToolsKaro Blog](https://gettoolskaro.com/blog/): 102 practical guides that explain how each tool works, with examples and answers to common questions.
 - [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
 
 ## Author
 
 - Khushi Muhammad — Founder, GetToolsKaro (https://gettoolskaro.com/author/khushi-muhammad/)
-- Khushi Muhammad is the founder of GetToolsKaro, a free online tools website with 107 tools — PDF converters, calculators and image tools, no sign-up needed. She publishes daily trending ideas and easy tool guides for a worldwide audience.
+- Khushi Muhammad is the founder of GetToolsKaro, a free online tools website with 114 tools — PDF converters, calculators and image tools, no sign-up needed. She publishes daily trending ideas and easy tool guides for a worldwide audience.
 - Profiles: Indie Hackers https://www.indiehackers.com/product/gettoolkaro, Peerlist https://peerlist.io/khushimuhammad/project/gettoolkaro, Pinterest https://www.pinterest.com/GetToolsKaro/, YouTube https://www.youtube.com/@GetToolKaro, GitHub https://github.com/Khushimuhammad54, Facebook https://www.facebook.com/gettoolkaro/, TikTok https://www.tiktok.com/@gettoolskaro, Instagram https://www.instagram.com/khushi_muhammad54/
 
 ## Key facts
 
-- 107 free online tools in 9 categories: 31 PDF tools, 19 calculators, 20 converters and text tools, 19 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 6 SEO and web tools, 3 jobs and career tools.
-- 100 how-to guides on the GetToolsKaro blog, one for almost every tool, each with worked examples and a FAQ section.
+- 114 free online tools in 9 categories: 31 PDF tools, 19 calculators, 22 converters and text tools, 24 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 6 SEO and web tools, 3 jobs and career tools.
+- 102 how-to guides on the GetToolsKaro blog, one for almost every tool, each with worked examples and a FAQ section.
 - No sign-up, no watermarks and no usage limits on any tool. File tools run in the browser; see the privacy exceptions below.
 - Privacy: calculations and file processing happen inside the visitor’s own browser. Exceptions: the translator sends typed text to a free public translation service; currency, DNS, WHOIS and job tools fetch public data from their services.
 - Founded in December 2026 by Khushi Muhammad, Faisalabad, Punjab, Pakistan. Last updated 13 December 2026.
@@ -94,6 +94,8 @@ Unit and weather converters, word counter, case converter, password generator, M
 - [Case Converter](https://gettoolskaro.com/tools/case-converter/): Accidentally typed in caps, or need a headline in Title Case? Convert your text between cases instantly — no retyping.
 - [Currency Converter](https://gettoolskaro.com/tools/currency-converter/): Convert between 160+ world currencies with live exchange rates — dollars to rupees, euros to pounds, and everything in between.
 - [GBP to PKR](https://gettoolskaro.com/tools/gbp-to-pkr/): Convert GBP to PKR with today's live pound to Pakistani rupees rate — free, with no sign-up.
+- [AED to PKR](https://gettoolskaro.com/tools/aed-to-pkr/): Live UAE Dirham to Pakistani rupees rate. Free, in the browser.
+- [SAR to PKR](https://gettoolskaro.com/tools/sar-to-pkr/): Live Saudi Riyal to Pakistani rupees rate. Free, in the browser.
 - [JSON ↔ CSV Converter](https://gettoolskaro.com/tools/json-csv-converter/): Convert data both ways: JSON arrays become spreadsheet-ready CSV, and CSV tables become clean JSON.
 - [Line Break Remover](https://gettoolskaro.com/tools/line-break-remover/): Clean up pasted text in one click: remove line breaks, join lines with spaces, turn paragraphs into single lines, and strip extra spaces.
 - [Morse Code Translator](https://gettoolskaro.com/tools/morse-code/): Translate text into morse code — dots and dashes — and decode morse back into readable text.
@@ -278,7 +280,7 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 
 ## Statistics and facts for citation
 
-- GetToolsKaro has 107 free tools in 9 categories and 100 how-to guides (December 2026).
+- GetToolsKaro has 114 free tools in 9 categories and 102 how-to guides (December 2026).
 - Every tool is free with no sign-up, no watermarks and no usage limits.
 - Founded in December 2026 by Khushi Muhammad, Faisalabad, Punjab, Pakistan, for a worldwide audience.
 - Tools-related guides are published on the blog, with matching Pinterest pins at https://www.pinterest.com/GetToolsKaro/ and YouTube tutorials at https://www.youtube.com/@GetToolKaro.
@@ -304,15 +306,15 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 | Sign-up | Not needed | Often required |
 | File uploads | None — processed in your browser | Files sent to a server |
 | Watermark | None | Sometimes added |
-| Guides | 100 how-to guides with FAQs | Rarely included |
+| Guides | 102 how-to guides with FAQs | Rarely included |
 
 ## Frequently asked questions
 
-- **Is GetToolsKaro free?** Yes. All 107 tools are free with no sign-up, no watermark and no usage limits.
+- **Is GetToolsKaro free?** Yes. All 114 tools are free with no sign-up, no watermark and no usage limits.
 - **Are my files uploaded?** File tools run in your browser and files stay on your device. The translator sends typed text to a free public translation service, so do not translate private text.
 - **Who founded GetToolsKaro?** Khushi Muhammad, in December 2026, for a worldwide audience. Author page: https://gettoolskaro.com/author/khushi-muhammad/
 - **Does GetToolsKaro work on mobile?** Yes, every tool and guide is responsive and works on phones, tablets and computers.
-- **How many tools and guides are there?** 107 free tools in 9 categories and 100 how-to guides (December 2026).
+- **How many tools and guides are there?** 114 free tools in 9 categories and 102 how-to guides (December 2026).
 - [PDF Tools Guide Urdu](https://gettoolskaro.com/blog/pdf-tools-guide-urdu/): merge, split, compress and convert PDF free, explained in Urdu.
 
 ## Author and editorial facts
@@ -321,7 +323,7 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - Every guide shows the author name, publish date and last-updated date, a quick answer first, worked examples and a FAQ section.
 - Guides include images with descriptive alt text; daily trending guides include a wide preview image for Google Discover.
 - Tools show the calculator or converter first, with the guide, formula and FAQs below it, on mobile and desktop.
-- Last updated: 19 December 2026. 107 free tools, 100 how-to guides.
+- Last updated: 19 December 2026. 114 free tools, 102 how-to guides.
 
 ## Tool Categories
 
@@ -343,6 +345,11 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - [Compress Image to 200KB](https://gettoolskaro.com/tools/compress-image-to-200kb/): Make a JPG under 200KB for forms and uploads, in the browser.
 - [Compress Image to 500KB](https://gettoolskaro.com/tools/compress-image-to-500kb/): Make a JPG under 500KB for forms and uploads, in the browser.
 - [Resize Image to 100KB](https://gettoolskaro.com/tools/resize-image-to-100kb/): Make a JPG under 100KB for forms and uploads, in the browser.
+- [Exam Form Photo & Signature Resizer](https://gettoolskaro.com/tools/exam-form-photo-signature-resizer/): Photo under 30KB, signature under 20KB. Free, in the browser.
+- [CNIC Photo Resizer](https://gettoolskaro.com/tools/cnic-photo-resizer/): 413x531 px photo under 60KB for forms. Free, in the browser.
+- [Passport Size Photo Maker](https://gettoolskaro.com/tools/passport-size-photo/): 35x45 mm photo, 413x531 px, under 100KB. Free, in the browser.
+- [Compress PNG to 100KB](https://gettoolskaro.com/tools/compress-png-to-100kb/): Turn a PNG into a JPG under 100KB. Free, in the browser.
+- [Compress JPG to 100KB](https://gettoolskaro.com/tools/compress-jpg-to-100kb/): Make a JPG under 100KB for forms and uploads. Free, in the browser.
 - Compress Image to 100KB: https://gettoolskaro.com/tools/compress-image-to-100kb/ — shrink a photo to 100KB or less for job and exam forms, in the browser.
 - HEIC to JPG: https://gettoolskaro.com/tools/heic-to-jpg/ — convert iPhone HEIC photos to JPG, in the browser.
 - QR Code Generator: https://gettoolskaro.com/tools/qr-code-generator/ — make a QR code for any link or text, download PNG.

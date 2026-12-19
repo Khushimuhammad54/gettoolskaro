@@ -11,12 +11,12 @@ export default function Page() {
     <>
       <Head>
         <title>Meta Tag Generator — SEO & Social Meta Tags | GetToolsKaro</title>
-        <meta name="description" content={"Free meta tag generator: create SEO title, description, keywords and Open Graph social tags for any web page, with live character counts and copy-ready HTML."} />
+        <meta name="description" content={"Free meta tag generator. Create SEO title, description and Open Graph tags for any page, with live character counts and copy-ready HTML code."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/meta-tag-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Meta Tag Generator — SEO & Social Meta Tags"} />
-        <meta property="og:description" content={"Free meta tag generator: create SEO title, description, keywords and Open Graph social tags for any web page, with live character counts and copy-ready HTML."} />
+        <meta property="og:description" content={"Free meta tag generator. Create SEO title, description and Open Graph tags for any page, with live character counts and copy-ready HTML code."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/meta-tag-generator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=meta-tag-generator"} />
         <meta property="og:image:alt" content={"Meta Tag Generator — SEO &amp; Social Meta Tags — GetToolsKaro"} />
@@ -24,7 +24,7 @@ export default function Page() {
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Meta Tag Generator — SEO & Social Meta Tags"} />
-        <meta name="twitter:description" content={"Free meta tag generator: create SEO title, description, keywords and Open Graph social tags for any web page, with live character counts and copy-ready HTML."} />
+        <meta name="twitter:description" content={"Free meta tag generator. Create SEO title, description and Open Graph tags for any page, with live character counts and copy-ready HTML code."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=meta-tag-generator"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"Meta Tag Generator\", \"url\": \"https://gettoolskaro.com/tools/meta-tag-generator/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How long should a title tag be?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"About 50\\u201360 characters. Longer titles get cut off in Google results. The counter above the field shows your length as you type.\"}}, {\"@type\": \"Question\", \"name\": \"Do keywords meta tags still help SEO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Google ignores the keywords tag for ranking, but some other engines still read it \\u2014 including it costs nothing.\"}}, {\"@type\": \"Question\", \"name\": \"Where do I paste the generated tags?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Inside the &lt;head&gt; section of your page's HTML, ideally near the top. Website builders like WordPress have SEO plugins with fields for the same values.\"}}]}" }} />

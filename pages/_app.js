@@ -9,6 +9,7 @@ const NAV_GROUPS = [
     ['Word to PDF', '/tools/word-to-pdf/'], ['Excel to PDF', '/tools/excel-to-pdf/'], ['HTML to PDF', '/tools/html-to-pdf/'],
     ['PDF to PNG', '/tools/pdf-to-png/'], ['PDF to TXT', '/tools/pdf-to-txt/'],
     ['PDF to Excel', '/tools/pdf-to-excel/'], ['PDF to PowerPoint', '/tools/pdf-to-powerpoint/'],
+    ['Image to PDF', '/tools/image-to-pdf/'], ['Text to PDF', '/tools/text-to-pdf/'], ['PDF to Markdown', '/tools/pdf-to-markdown/'], ['PDF Metadata Editor', '/tools/pdf-to-pdfa/'], ['Edit PDF', '/tools/edit-pdf/'], ['Sign PDF', '/tools/sign-pdf/'], ['Redact PDF', '/tools/redact-pdf/'], ['Organize PDF', '/tools/organize-pdf/'], ['Rotate PDF', '/tools/rotate-pdf/'], ['Crop PDF', '/tools/crop-pdf/'], ['Remove Pages', '/tools/remove-pages/'], ['Page Numbers', '/tools/page-numbers/'], ['Watermark PDF', '/tools/watermark-pdf/'], ['Compare PDF', '/tools/compare-pdf/'], ['OCR PDF', '/tools/ocr-pdf/'], ['Scan to PDF', '/tools/scan-to-pdf/'], ['PDF Forms', '/tools/pdf-forms/'], 
     ['All PDF tools', '/tools/pdf-tools/'],
   ]},
   { title: 'Calculators', links: [
@@ -19,7 +20,7 @@ const NAV_GROUPS = [
   ]},
   { title: 'Converters & Text', links: [
     ['Unit Converter', '/tools/unit-converter/'], ['Currency Converter', '/tools/currency-converter/'],
-    ['USD to PKR', '/tools/usd-to-pkr/'], ['Word Counter', '/tools/word-counter/'],
+    ['USD to PKR', '/tools/usd-to-pkr/'], ['SAR to PKR', '/tools/sar-to-pkr/'], ['AED to PKR', '/tools/aed-to-pkr/'], ['Word Counter', '/tools/word-counter/'],
     ['Case Converter', '/tools/case-converter/'], ['Password Generator', '/tools/password-generator/'],
     ['Worldwide Translator', '/tools/worldwide-translator/'], ['All converters', '/tools/converters/'],
   ]},
@@ -27,10 +28,10 @@ const NAV_GROUPS = [
     ['Image Compressor', '/tools/image-compressor/'], ['Image Resizer', '/tools/image-resizer/'],
     ['Image Converter', '/tools/image-converter/'], ['PNG to JPG', '/tools/png-to-jpg/'],
     ['JPG to PNG', '/tools/jpg-to-png/'], ['Image to PDF', '/tools/image-to-pdf/'],
-    ['Image Tools', '/tools/image-tools/'],
+    ['Compress Image to 100KB', '/tools/compress-image-to-100kb/'], ['Passport Size Photo', '/tools/passport-size-photo/'], ['CNIC Photo Resizer', '/tools/cnic-photo-resizer/'], ['Exam Form Photo Resizer', '/tools/exam-form-photo-signature-resizer/'], ['Image Tools', '/tools/image-tools/'],
   ]},
   { title: 'More', links: [
-    ['All 107 tools', '/tools/'], ['Tools Dashboard', '/dashboard/'],
+    ['All 114 tools', '/tools/'], ['Tools Dashboard', '/dashboard/'],
     ['YouTube & Social', '/tools/youtube-social/'], ['SEO & Web Tools', '/tools/seo-web-tools/'],
     ['Jobs & Career', '/tools/jobs-career/'], ['Safety & Downloads', '/tools/safety-downloads/'], ['File Tools', '/tools/file-tools/'],
   ]},
@@ -58,7 +59,7 @@ export default function App({ Component, pageProps }) {
           <button id="tk-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tk-main-nav">☰</button>
           <form className="tk-hsearch" role="search" action="/dashboard/" method="get" autoComplete="off">
             <label className="sr-only" htmlFor="tk-q">Search tools</label>
-            <input id="tk-q" name="q" type="search" placeholder="Search 107 tools…" aria-label="Search tools" aria-expanded="false" aria-controls="tk-search-results" role="combobox" aria-autocomplete="list" />
+            <input id="tk-q" name="q" type="search" placeholder="Search 114 tools…" aria-label="Search tools" aria-expanded="false" aria-controls="tk-search-results" role="combobox" aria-autocomplete="list" />
             <div className="tk-hresults" id="tk-search-results" role="listbox" aria-label="Search results" hidden></div>
           </form>
           <a className="top-cta" href="/tools/">All tools</a>
@@ -150,7 +151,7 @@ export default function App({ Component, pageProps }) {
       <div className="tk-backdrop" aria-hidden="true" />
 
       {isToolPage && <script src="/tools.js?v=20261236" defer />}
-      <script dangerouslySetInnerHTML={{ __html: "(function(){var done=false;function load(){if(done)return;done=true;['/site.js?v=20261237','/ui.js?v=20261239'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});}['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});window.addEventListener('load',function(){setTimeout(load,3500);});})();" }} />
+      <script dangerouslySetInnerHTML={{ __html: "(function(){var done=false;function load(){if(done)return;done=true;['/site.js?v=20261238','/ui.js?v=20261240'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});}['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});window.addEventListener('load',function(){setTimeout(load,3500);});})();" }} />
     </>
   );
 }

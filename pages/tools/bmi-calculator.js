@@ -11,7 +11,7 @@ export default function Page() {
     <>
       <Head>
         <title>BMI Calculator — Check Your Body Mass Index | GetToolsKaro</title>
-        <meta name="description" content={"Free BMI calculator. Enter your weight and height to calculate your Body Mass Index, see your weight category and your healthy weight range. Instant results."} />
+        <meta name="description" content={"Free BMI calculator. Enter weight and height to calculate your Body Mass Index, weight category and healthy weight range. Instant, private results."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/bmi-calculator/"} />
         <meta property="og:type" content={"website"} />

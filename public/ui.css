@@ -25,3 +25,4 @@
 /* Logo wordmark one word (Khushi, 19 Dec 2026): .logo is inline-flex with a gap, so bare "Get" + <span>ToolsKaro</span> rendered as "Get ToolsKaro" with a space. Wrapping both in .logo-text makes them one flex item; keep the two-tone colour. */
 header.site .logo .logo-text{color:inherit;white-space:nowrap}
 header.site .logo .logo-text span{color:var(--blue,#1855cb)}
+.cv-name{font-size:1.6rem;font-weight:800;line-height:1.2}

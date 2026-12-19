@@ -1,0 +1,2 @@
+import ChecklistTool from '../../components/ChecklistTool';
+export default function Page(){return <ChecklistTool kind="exam" targetKB={30} slugOverride="exam-form-photo-signature-resizer" presetWidth={413} presetHeight={531} title="Exam Form Photo & Signature Resizer" description="Resize exam form photo under 30KB and signature under 20KB online free for FPSC, PPSC and job forms in Pakistan. JPG made in your browser."/>;}

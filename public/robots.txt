@@ -50,3 +50,6 @@ User-agent: YouBot
 Allow: /
 
 Sitemap: https://gettoolskaro.com/sitemap.xml
+Sitemap: https://gettoolskaro.com/sitemap-tools.xml
+Sitemap: https://gettoolskaro.com/sitemap-blog.xml
+Sitemap: https://gettoolskaro.com/sitemap-pages.xml

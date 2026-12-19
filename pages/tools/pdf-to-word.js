@@ -11,12 +11,12 @@ export default function Page() {
     <>
       <Head>
         <title>PDF to Word Converter Free Online | GetToolsKaro</title>
-        <meta name="description" content={"PDF text to editable Word (.docx) free online. Text is pulled out in your browser; layout can change. No uploads, no sign-up."} />
+        <meta name="description" content={"Convert PDF to editable Word (.docx) free online. No sign-up, no upload: text extraction runs in your browser on phone or computer, in seconds."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-word/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"PDF to Word Converter Free Online | GetToolsKaro"} />
-        <meta property="og:description" content={"PDF text to editable Word (.docx) free online. Text is pulled out in your browser; layout can change. No uploads, no sign-up."} />
+        <meta property="og:description" content={"Convert PDF to editable Word (.docx) free online. No sign-up, no upload: text extraction runs in your browser on phone or computer, in seconds."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/pdf-to-word/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=pdf-to-word"} />
         <meta property="og:image:alt" content={"PDF to Word Converter — Free Online, No Upload — GetToolsKaro"} />
@@ -24,7 +24,7 @@ export default function Page() {
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"PDF to Word Converter Free Online | GetToolsKaro"} />
-        <meta name="twitter:description" content={"PDF text to editable Word (.docx) free online. Text is pulled out in your browser; layout can change. No uploads, no sign-up."} />
+        <meta name="twitter:description" content={"Convert PDF to editable Word (.docx) free online. No sign-up, no upload: text extraction runs in your browser on phone or computer, in seconds."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=pdf-to-word"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"PDF to Word Converter\", \"url\": \"https://gettoolskaro.com/tools/pdf-to-word/\", \"description\": \"Convert PDF to Word (.docx) free online. Extracts the text from text-based PDFs and builds a real Word file \\u2014 privately in your browser, no uploads, no sign-up.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is this PDF to Word converter really free?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes — completely free, with no sign-up and no file limits. The conversion happens in your own browser.\"}},{\"@type\":\"Question\",\"name\":\"Which PDFs work best?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Text-based PDFs — reports, resumes, invoices, e-books and documents exported from Word or Google Docs. The text is extracted and rebuilt as clean Word paragraphs.\"}},{\"@type\":\"Question\",\"name\":\"Why did my scanned PDF produce nothing?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Scanned PDFs are pictures of pages, not text. Extracting their text needs OCR (optical character recognition), which this free tool does not do — the tool will tell you when a PDF has no selectable text.\"}},{\"@type\":\"Question\",\"name\":\"Is my PDF uploaded anywhere?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The file is read and converted entirely on your device; nothing is sent to a server.\"}},{\"@type\":\"Question\",\"name\":\"Is this PDF to Word converter free with no sign-up?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes — this PDF to Word converter is completely free with no sign-up. Convert PDF to Word online and download an editable .docx file; your document never leaves your browser.\"}}]}" }} />

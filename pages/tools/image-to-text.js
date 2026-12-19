@@ -11,7 +11,7 @@ export default function Page() {
     <>
       <Head>
         <title>Image to Text (OCR) — Extract Photo Text | GetToolsKaro</title>
-        <meta name="description" content={"Extract text from images free with OCR: turn photos of documents, screenshots and notes into editable text in English and Urdu. Images never leave your device."} />
+        <meta name="description" content={"Extract text from images free with OCR. Turn photos, screenshots and notes into editable English and Urdu text. Images never leave your device."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-text/"} />
         <meta property="og:type" content={"website"} />
