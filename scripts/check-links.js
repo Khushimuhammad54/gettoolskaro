@@ -260,6 +260,36 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
     }
   }
 }
+// Related Tools at the top of every blog (Khushi, 19 Dec 2026): the
+// Related Tools section used to sit at the very bottom of each blog, so
+// visitors never saw it. It now sits right after the title/meta line
+// (before the lede) as compact pills, visible as soon as the blog opens.
+// Fail if any blog loses it, duplicates it, or moves it back below the
+// lede. Parse the BODY string only: template comments in some files also
+// mention these classes.
+for (const f of walk(path.join(root, 'pages/blog'))) {
+  if (path.basename(f) === 'index.js') continue;
+  const t = fs.readFileSync(f, 'utf8');
+  const m = t.match(/const BODY = ("(?:\\.|[^"\\])*");/);
+  if (!m) { console.log(`BLOG BODY NOT FOUND ${path.relative(root, f)}`); failures++; continue; }
+  let body;
+  try { body = JSON.parse(m[1]); } catch (e) {
+    console.log(`BLOG BODY UNESCAPE ERROR ${path.relative(root, f)}: ${e.message}`); failures++; continue;
+  }
+  const topCount = (body.match(/tk-related-tools-top/g) || []).length;
+  const headingCount = (body.match(/<h2>Related Tools<\/h2>/g) || []).length;
+  if (topCount !== 1 || headingCount !== 1) {
+    console.log(`RELATED TOOLS TOP MISSING/DUPLICATE in ${path.relative(root, f)}: section=${topCount} heading=${headingCount} (want exactly 1 each, at the top)`);
+    failures++; continue;
+  }
+  const topAt = body.indexOf('tk-related-tools-top');
+  const ledeAt = body.indexOf('tk-lede');
+  const metaAt = body.indexOf('tk-post-meta');
+  if (!(metaAt !== -1 && metaAt < topAt && ledeAt !== -1 && topAt < ledeAt)) {
+    console.log(`RELATED TOOLS NOT AT TOP in ${path.relative(root, f)}: must sit after tk-post-meta and before tk-lede`);
+    failures++;
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {

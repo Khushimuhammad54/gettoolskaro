@@ -18,8 +18,8 @@ export default function Document({ __NEXT_DATA__ }) {
         <link rel="preload" href="/inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/style.css?v=20261238" as="style" />
         <link rel="stylesheet" href="/style.css?v=20261238" />
-        <link rel="preload" href="/ui.css?v=20261238" as="style" />
-        <link rel="stylesheet" href="/ui.css?v=20261238" />
+        <link rel="preload" href="/ui.css?v=20261240" as="style" />
+        <link rel="stylesheet" href="/ui.css?v=20261240" />
         <link rel="stylesheet" href="/blog-card-fix.css?v=20261238" />
         <link rel="icon" type="image/png" sizes="64x64" href="/logo.png?v=20261224" />
         <link rel="manifest" href="/manifest.webmanifest" />
