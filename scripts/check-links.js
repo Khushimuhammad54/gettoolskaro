@@ -38,6 +38,7 @@ try {
   const checklist = fs.readFileSync(path.join(root, 'components/ChecklistTool.js'), 'utf8');
   const pakistan = fs.readFileSync(path.join(root, 'components/PakistanTool.js'), 'utf8');
   if (!pakistan.includes('<link rel="canonical"')) { console.log('CANONICAL GUARD missing in components/PakistanTool.js'); failures++; }
+  if (checklist.includes('<title>{title} |')) { console.log('TITLE GUARD: ChecklistTool title interpolation renders empty in static export'); failures++; }
   if (!checklist.includes('<link rel="canonical"')) {
     console.log('CANONICAL GUARD missing in components/ChecklistTool.js'); failures++;
   }
