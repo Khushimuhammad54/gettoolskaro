@@ -8,3 +8,16 @@
 .page-main .tk-related-tools-top .related{display:flex;flex-wrap:wrap;gap:.5rem;margin:0}
 .page-main .tk-related-tools-top .related a{display:inline-flex;align-items:center;min-height:40px;padding:.45rem .85rem;font-size:.92rem;border-radius:999px}
 .page-main .tk-related-tools-top .related a::after{content:''}
+/* Related Tools box on tool pages (Khushi, 19 Dec 2026): heading centred
+   and the box in a professional deep-navy/blue gradient (site blue/teal
+   palette) instead of plain white, so it stands out beside/below the
+   tool. Scoped to tool pages only (wrap with a direct toolbox); blog
+   Related Tools at the top of posts is unchanged. */
+.page-main .wrap.tk-has-toolbox>section.block:has(>.related),.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related){background:linear-gradient(160deg,#0f2a5c 0%,#1746a6 58%,#0e7c86 135%);border:1px solid #1746a6;border-radius:16px;box-shadow:0 12px 30px rgba(15,42,92,.22);padding:18px;color:#fff;box-sizing:border-box}
+.page-main .wrap.tk-has-toolbox>section.block:has(>.related)>h2,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related)>h2{text-align:center;color:#fff;margin:0 0 14px;font-size:1.15rem;letter-spacing:.01em}
+.page-main .wrap.tk-has-toolbox>section.block:has(>.related)>p,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related)>p{color:#dbeafe;text-align:center}
+.page-main .wrap.tk-has-toolbox>section.block:has(>.related)>p a,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related)>p a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.page-main .wrap.tk-has-toolbox>section.block:has(>.related) .related a,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related) .related a{background:#fff;border-color:transparent;color:#12305f;box-shadow:0 2px 8px rgba(8,25,56,.18)}
+.page-main .wrap.tk-has-toolbox>section.block:has(>.related) .related a::after,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related) .related a::after{color:#315efb}
+.page-main .wrap.tk-has-toolbox>section.block:has(>.related) .related a:hover,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related) .related a:hover{background:#eaf1ff;border-color:#bfdbfe;color:#0f2a5c}
+.page-main .wrap.tk-has-toolbox>section.block:has(>.related) .related a:focus-visible,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related) .related a:focus-visible{outline:2px solid #fff;outline-offset:2px}

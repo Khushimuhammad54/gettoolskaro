@@ -290,6 +290,18 @@ for (const f of walk(path.join(root, 'pages/blog'))) {
     failures++;
   }
 }
+// Related Tools box on tool pages (Khushi, 19 Dec 2026): heading centred
+// and box in the professional deep-navy/blue gradient, scoped to tool
+// pages. Fail if that styling is removed from ui.css.
+{
+  const uiCss = fs.readFileSync(path.join(root, 'public/ui.css'), 'utf8');
+  const centred = /section\.block:has\(>\.related\)>h2\{text-align:center;color:#fff/.test(uiCss);
+  const coloured = uiCss.includes('linear-gradient(160deg,#0f2a5c');
+  if (!centred || !coloured) {
+    console.log(`TOOL RELATED TOOLS STYLE MISSING in public/ui.css: centredHeading=${centred} professionalBox=${coloured} (want both)`);
+    failures++;
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {
