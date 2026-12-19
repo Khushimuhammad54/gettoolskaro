@@ -11,16 +11,16 @@ export default function Page() {
     <>
       <Head>
         <title>Tools Dashboard — Search, Filter & Favourites | GetToolsKaro</title>
-        <meta name="description" content={"The GetToolsKaro dashboard: search and filter all 95 free online tools. Star your favourites and jump back to recently used tools."} />
+        <meta name="description" content={"The GetToolsKaro dashboard: search and filter all 100 free online tools. Star your favourites and jump back to recently used tools."} />
         <meta name="robots" content={"noindex"} />
         <link rel="canonical" href={"https://gettoolskaro.com/dashboard/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"GetToolsKaro Dashboard — All Free Tools in One Place"} />
-        <meta property="og:description" content={"Search, filter and favourite all 95 free GetToolsKaro tools."} />
+        <meta property="og:description" content={"Search, filter and favourite all 100 free GetToolsKaro tools."} />
         <meta property="og:url" content={"https://gettoolskaro.com/dashboard/"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"GetToolsKaro Dashboard — All Free Tools in One Place"} />
-        <meta name="twitter:description" content={"Search, filter and favourite all 95 free GetToolsKaro tools."} />
+        <meta name="twitter:description" content={"Search, filter and favourite all 100 free GetToolsKaro tools."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta property="og:image:alt" content={"Tools Dashboard — Search, Filter &amp; Favourites — GetToolsKaro"} />

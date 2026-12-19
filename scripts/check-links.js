@@ -302,6 +302,29 @@ for (const f of walk(path.join(root, 'pages/blog'))) {
     failures++;
   }
 }
+
+// Semrush structured-data guard (Khushi, 19 Dec 2026): WebApplication /
+// SoftwareApplication schema without aggregateRating or review is invalid
+// for Google's Software App rich result (82 Semrush errors) and fake
+// ratings are against Google policy, so tool pages use WebPage schema.
+// Also fail on meta keywords (removed, ignored by Google) and generic
+// non-descriptive internal anchors / aria-labels (Semrush notice).
+for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'components'))]) {
+  const src = fs.readFileSync(f, 'utf8');
+  const rel = path.relative(root, f);
+  if (/(WebApplication|SoftwareApplication)/.test(src) && !/(aggregateRating|\"review\"|review:)/.test(src)) {
+    console.log(`APP SCHEMA WITHOUT RATING in ${rel}: use WebPage schema until real user ratings exist`);
+    failures++;
+  }
+  if (/name=\\?"keywords\\?"/.test(src)) {
+    console.log(`META KEYWORDS in ${rel}: removed sitewide, do not re-add`);
+    failures++;
+  }
+  if (/>Read the step-by-step guide<|aria-label=\\?"Read this guide\\?"/.test(src)) {
+    console.log(`NON-DESCRIPTIVE ANCHOR in ${rel}: anchor/aria-label must name the target guide`);
+    failures++;
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {

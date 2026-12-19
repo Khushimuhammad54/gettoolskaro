@@ -10,16 +10,16 @@ export default function Page() {
     <>
       <Head>
         <title>All Free Online Tools: PDF & Image | GetToolsKaro</title>
-        <meta name="description" content={"Browse 95 free online tools: PDF to Word converter, JPG & PNG image tools, age calculator, text & file tools. No sign-up — runs in your browser."} />
+        <meta name="description" content={"Browse 100 free online tools: PDF to Word converter, JPG & PNG image tools, age calculator, text & file tools. No sign-up — runs in your browser."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"All Free Online Tools: PDF & Image | GetToolsKaro"} />
-        <meta property="og:description" content={"Browse 95 free online tools: PDF to Word converter, JPG & PNG image tools, age calculator, text & file tools. No sign-up — runs in your browser."} />
+        <meta property="og:description" content={"Browse 100 free online tools: PDF to Word converter, JPG & PNG image tools, age calculator, text & file tools. No sign-up — runs in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"All Free Online Tools: PDF & Image | GetToolsKaro"} />
-        <meta name="twitter:description" content={"Browse 95 free online tools: PDF to Word converter, JPG & PNG image tools, age calculator, text & file tools. No sign-up — runs in your browser."} />
+        <meta name="twitter:description" content={"Browse 100 free online tools: PDF to Word converter, JPG & PNG image tools, age calculator, text & file tools. No sign-up — runs in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta property="og:image:alt" content={"All 90 Free Online Tools — GetToolsKaro"} />

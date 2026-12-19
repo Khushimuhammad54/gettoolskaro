@@ -51,7 +51,6 @@
 // SEO HEAD PATTERN (iLovePDF keywords — follow exactly):
 //   <title> ≤ 60 chars, measured DECODED: "<Title> | GetToolsKaro Blog"
 //   <meta name="description"> ≤ 160 chars, decoded
-//   <meta name="keywords"> — 4-6 phrases, target keyword first
 //   <link rel="canonical" href="https://gettoolskaro.com/blog/<slug>/">
 //   og:type "article"; og:title / og:description (short); og:url = canonical;
 //   og:image https://gettoolskaro.com/og-image.png; twitter:card summary_large_image

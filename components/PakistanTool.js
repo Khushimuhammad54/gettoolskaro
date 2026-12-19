@@ -156,7 +156,7 @@ export default function PakistanTool({ kind }) {
 
   const schema = {
     '@context': 'https://schema.org', '@graph': [
-      { '@type': 'WebApplication', name: m.h1, url: 'https://gettoolskaro.com/tools/' + m.slug + '/', applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'PKR' } },
+      { '@type': 'WebPage', name: m.h1, url: 'https://gettoolskaro.com/tools/' + m.slug + '/' },
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://gettoolskaro.com/' },
         { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://gettoolskaro.com/tools/' },
