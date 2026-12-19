@@ -113,6 +113,18 @@ try {
     }
   }
 } catch (e) { console.log('REDIRECT CHECK ERROR: ' + e.message); failures++; }
+// Duplicate-content guard (19 Dec 2026): templated blog guides shared exact
+// boilerplate sentences across 32 posts. Fail if a known boilerplate
+// sentence returns to more than 8 blog files; vary the wording per post.
+const boilerplate = [
+  'You do not need to install any software, and you do not need an account.',
+  'Check that it is the right file before you go further.',
+  'A quick check takes seconds and saves an embarrassing resend.',
+];
+for (const sentence of boilerplate) {
+  const hits = files.filter((f) => f.includes('/blog/') && fs.readFileSync(f, 'utf8').includes(sentence)).length;
+  if (hits > 8) { console.log(`DUPLICATE BOILERPLATE in ${hits} blogs: ${sentence}`); failures++; }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {
