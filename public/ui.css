@@ -21,3 +21,4 @@
 .page-main .wrap.tk-has-toolbox>section.block:has(>.related) .related a::after,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related) .related a::after{color:#315efb}
 .page-main .wrap.tk-has-toolbox>section.block:has(>.related) .related a:hover,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related) .related a:hover{background:#eaf1ff;border-color:#bfdbfe;color:#0f2a5c}
 .page-main .wrap.tk-has-toolbox>section.block:has(>.related) .related a:focus-visible,.page-main .wrap:has(>.toolbox):not(:has(#dash-grid))>section.block:has(>.related) .related a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.guide-panel summary h2{display:inline;font:inherit;margin:0}.tk-post-updated{color:var(--tk-muted);font-size:.9rem;margin:-.35rem 0 .8rem}

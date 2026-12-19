@@ -11,7 +11,7 @@ export default function Page() {
     <>
       <Head>
         <title>Message Sent — Thank You | GetToolsKaro</title>
-        <meta name="description" content={"Thank you — your message has been sent to the GetToolsKaro team. Free, no sign-up, and it works on phone and computer. Free, no sign-up, and it works on phone and computer."} />
+        <meta name="description" content={"Thank you. Your message has been sent to the GetToolsKaro team. We read every message and reply when a reply is needed."} />
         <meta name="robots" content={"noindex, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/thanks/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />

@@ -38,3 +38,5 @@
 /tools/*.html /tools/:splat/ 301
 /blog/*.html /blog/:splat/ 301
 /*.html /:splat/ 301
+/tools/online-translator/ /tools/worldwide-translator/ 301
+/tools/online-translator /tools/worldwide-translator/ 301

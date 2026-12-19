@@ -1,2 +1,2 @@
 import ChecklistTool from '../../components/ChecklistTool';
-export default function Page(){return <ChecklistTool kind="small" title="Compress Image to 100KB" description="Compress an image to a JPEG of at most 100,000 bytes."/>;}
+export default function Page(){return <ChecklistTool kind="small" title="Compress Image to 100KB" description="Compress image to 100KB online free for job, admission and government forms. Make a JPG under 100KB on mobile or computer, with no sign-up or upload."/>;}

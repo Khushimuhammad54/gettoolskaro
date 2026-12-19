@@ -89,6 +89,16 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/tools/online-translator/",
+      "destination": "/tools/worldwide-translator/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/online-translator",
+      "destination": "/tools/worldwide-translator/",
+      "permanent": true
     }
   ],
   "headers": [

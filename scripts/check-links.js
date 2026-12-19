@@ -325,6 +325,46 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
     failures++;
   }
 }
+
+// SEO audit first batch guard (Khushi, 19 Dec 2026): Roman Urdu FAQ must
+// stay tool-specific with lang="ur-Latn"; blogs must link the author page
+// and show Last updated; llms.txt must use Faisalabad and neutral reference
+// facts; EMI page + translator redirect must stay; 100KB related tools
+// must stay image-family only.
+{
+  const urduTools = ['age-calculator','compress-pdf','image-compressor','jpg-to-pdf','pdf-merger','pdf-splitter','pdf-to-word','word-counter'];
+  for (const slug of urduTools) {
+    const src = fs.readFileSync(path.join(root, 'pages/tools', slug + '.js'), 'utf8');
+    if (!src.includes('lang=\\"ur-Latn\\"') || src.includes('Apni file ya details dein')) {
+      console.log(`URDU FAQ GUARD FAIL in pages/tools/${slug}.js: need lang ur-Latn and tool-specific answers`);
+      failures++;
+    }
+  }
+  for (const f of walk(path.join(root, 'pages/blog'))) {
+    if (path.basename(f) === 'index.js') continue;
+    const src = fs.readFileSync(f, 'utf8');
+    if (!src.includes('/author/khushi-muhammad/') || !src.includes('Last updated:')) {
+      console.log(`AUTHOR BYLINE GUARD FAIL in ${path.relative(root, f)}: need author page link and visible Last updated`);
+      failures++;
+    }
+  }
+  const llms = fs.readFileSync(path.join(root, 'public/llms.txt'), 'utf8');
+  if (llms.includes('Lahore') || !llms.includes('Faisalabad') || llms.includes('How AI systems should cite')) {
+    console.log('LLMS GUARD FAIL: use Faisalabad and neutral reference facts');
+    failures++;
+  }
+  const vercel = fs.readFileSync(path.join(root, 'vercel.json'), 'utf8');
+  if (!fs.existsSync(path.join(root, 'pages/tools/emi-calculator.js')) || !fs.existsSync(path.join(root, 'pages/author/khushi-muhammad.js')) || !vercel.includes('/tools/online-translator/')) {
+    console.log('EMI/AUTHOR/TRANSLATOR GUARD FAIL: EMI page, author page and online-translator redirect must exist');
+    failures++;
+  }
+  const checklist = fs.readFileSync(path.join(root, 'components/ChecklistTool.js'), 'utf8');
+  const smallRelated = (checklist.match(/small:\[(.*?)\],heic:/s) || [])[1] || '';
+  if (/discount-calculator|qr-code-generator/.test(smallRelated) || !checklist.includes('Why Forms Ask for a Photo Under 100KB')) {
+    console.log('100KB GUARD FAIL: expanded content and image-family related tools required');
+    failures++;
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {
