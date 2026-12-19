@@ -431,6 +431,28 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
   const manifest = fs.readFileSync(path.join(root, 'public/manifest.webmanifest'), 'utf8');
   if (!manifest.includes('114 free online tools')) { console.log('MANIFEST TOOL COUNT STALE'); failures++; }
 }
+// Tool-card small-icon guard (Khushi, 19 Dec 2026): every tool card on the
+// homepage, All Tools and dashboard must carry a small SVG icon
+// (<use href="#tk-...">) whose symbol is defined in that page's sprite,
+// so no tool ever shows a blank/generic-less card. New tools must be
+// added to all three card grids with an icon.
+{
+  const hubPages = new Set(['index','pdf-tools','calculators','converters','image-tools','file-tools','seo-web-tools','youtube-social','safety-downloads','jobs-career']);
+  const toolSlugs = fs.readdirSync(path.join(root, 'pages/tools'))
+    .filter(f => f.endsWith('.js')).map(f => f.slice(0, -3)).filter(slug => !hubPages.has(slug));
+  for (const rel of ['pages/index.js', 'pages/tools/index.js', 'pages/dashboard.js']) {
+    const src = fs.readFileSync(path.join(root, rel), 'utf8');
+    const defined = new Set([...src.matchAll(/<symbol id=\\"(tk-[a-z0-9-]+)\\"/g)].map(m => m[1]));
+    const cardIcon = {};
+    for (const m of src.matchAll(/href=\\"\/tools\/([a-z0-9-]+)\/\\"[^>]*>(?:(?!<\/a>)[\s\S])*?<use[^>]*href=\\"#(tk-[a-z0-9-]+)\\"/g)) {
+      if (!(m[1] in cardIcon)) cardIcon[m[1]] = m[2];
+    }
+    for (const slug of toolSlugs) {
+      if (!cardIcon[slug]) { console.log(`TOOL CARD ICON MISSING in ${rel}: ${slug}`); failures++; }
+      else if (!defined.has(cardIcon[slug])) { console.log(`TOOL CARD ICON UNDEFINED in ${rel}: ${slug} uses #${cardIcon[slug]}`); failures++; }
+    }
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {
