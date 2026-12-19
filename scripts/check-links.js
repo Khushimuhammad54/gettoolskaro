@@ -168,6 +168,75 @@ for (const s of deletedOffTopicBlogs) {
     }
   }
 }
+// Structured data guard (19 Dec 2026): Search Console reported
+// "Unparsable structured data / Duplicate unique property" because 98 blog
+// Article schemas carried "publisher" twice (an @id-only publisher plus the
+// full Organization publisher). JSON.parse silently keeps the last value, so
+// scan every escaped JSON-LD block with a duplicate-key-aware parser and
+// fail if any object repeats a key.
+function duplicateJsonKeys(json) {
+  let i = 0;
+  const dups = [];
+  const skipWs = () => { while (i < json.length && ' \t\n\r'.includes(json[i])) i++; };
+  const parseString = () => {
+    let out = '';
+    i++; // opening quote
+    while (i < json.length && json[i] !== '"') {
+      if (json[i] === '\\') { out += json[i + 1] === 'u' ? String.fromCharCode(parseInt(json.slice(i + 2, i + 6), 16)) : json[i + 1]; i += json[i + 1] === 'u' ? 6 : 2; }
+      else { out += json[i]; i++; }
+    }
+    i++; // closing quote
+    return out;
+  };
+  const parseValue = () => {
+    skipWs();
+    if (json[i] === '{') {
+      i++;
+      const keys = new Set();
+      skipWs();
+      if (json[i] === '}') { i++; return; }
+      for (;;) {
+        skipWs();
+        const key = parseString();
+        if (keys.has(key)) dups.push(key);
+        keys.add(key);
+        skipWs(); i++; // colon
+        parseValue();
+        skipWs();
+        if (json[i] === ',') { i++; continue; }
+        i++; return; // closing brace
+      }
+    }
+    if (json[i] === '[') {
+      i++; skipWs();
+      if (json[i] === ']') { i++; return; }
+      for (;;) {
+        parseValue(); skipWs();
+        if (json[i] === ',') { i++; continue; }
+        i++; return; // closing bracket
+      }
+    }
+    if (json[i] === '"') { parseString(); return; }
+    while (i < json.length && !',}] \t\n\r'.includes(json[i])) i++; // number/true/false/null
+  };
+  parseValue();
+  return dups;
+}
+for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'components'))]) {
+  const t = fs.readFileSync(f, 'utf8');
+  for (const m of t.matchAll(/application\/ld\+json" dangerouslySetInnerHTML=\{\{\s*__html: "((?:\\.|[^"\\])*)"/g)) {
+    let json;
+    try { json = JSON.parse('"' + m[1] + '"'); } catch (e) {
+      console.log(`JSON-LD UNESCAPE ERROR ${path.relative(root, f)}: ${e.message}`); failures++; continue;
+    }
+    try { JSON.parse(json); } catch (e) {
+      console.log(`JSON-LD INVALID ${path.relative(root, f)}: ${e.message}`); failures++; continue;
+    }
+    for (const key of duplicateJsonKeys(json)) {
+      console.log(`JSON-LD DUPLICATE KEY "${key}" in ${path.relative(root, f)}: merge into one property`); failures++;
+    }
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {
