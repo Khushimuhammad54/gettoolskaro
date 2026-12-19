@@ -393,6 +393,22 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
     }
   }
 }
+// Logo wordmark guard (Khushi, 19 Dec 2026): brand is ONE word,
+// "GetToolsKaro". The header .logo is inline-flex with a gap, so bare
+// Get<span>ToolsKaro</span> rendered with a visible space ("Get ToolsKaro").
+// Fail if the logo-text wrapper or its CSS is removed.
+{
+  const app = fs.readFileSync(path.join(root, 'pages/_app.js'), 'utf8');
+  const uiCss = fs.readFileSync(path.join(root, 'public/ui.css'), 'utf8');
+  if (!app.includes('<span className="logo-text">Get<span>ToolsKaro</span></span>') || app.includes('Get ToolsKaro')) {
+    console.log('LOGO WORDMARK GUARD FAIL in pages/_app.js: logo must be one word GetToolsKaro inside .logo-text');
+    failures++;
+  }
+  if (!uiCss.includes('header.site .logo .logo-text{color:inherit;white-space:nowrap}')) {
+    console.log('LOGO WORDMARK GUARD FAIL in public/ui.css: .logo-text rule missing');
+    failures++;
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {

@@ -53,7 +53,7 @@ export default function App({ Component, pageProps }) {
         <div className="wrap">
           <a className="logo" href="/">
             <img className="logo-img" src="/logo.png?v=20261224" alt="GetToolsKaro logo" width="36" height="36" />
-            Get<span>ToolsKaro</span>
+            <span className="logo-text">Get<span>ToolsKaro</span></span>
           </a>
           <button id="tk-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tk-main-nav">☰</button>
           <form className="tk-hsearch" role="search" action="/dashboard/" method="get" autoComplete="off">
