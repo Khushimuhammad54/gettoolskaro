@@ -30,7 +30,7 @@ const NAV_GROUPS = [
     ['Image Tools', '/tools/image-tools/'],
   ]},
   { title: 'More', links: [
-    ['All 101 tools', '/tools/'], ['Tools Dashboard', '/dashboard/'],
+    ['All 107 tools', '/tools/'], ['Tools Dashboard', '/dashboard/'],
     ['YouTube & Social', '/tools/youtube-social/'], ['SEO & Web Tools', '/tools/seo-web-tools/'],
     ['Jobs & Career', '/tools/jobs-career/'], ['Safety & Downloads', '/tools/safety-downloads/'], ['File Tools', '/tools/file-tools/'],
   ]},
@@ -58,7 +58,7 @@ export default function App({ Component, pageProps }) {
           <button id="tk-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tk-main-nav">☰</button>
           <form className="tk-hsearch" role="search" action="/dashboard/" method="get" autoComplete="off">
             <label className="sr-only" htmlFor="tk-q">Search tools</label>
-            <input id="tk-q" name="q" type="search" placeholder="Search 101 tools…" aria-label="Search tools" aria-expanded="false" aria-controls="tk-search-results" role="combobox" aria-autocomplete="list" />
+            <input id="tk-q" name="q" type="search" placeholder="Search 107 tools…" aria-label="Search tools" aria-expanded="false" aria-controls="tk-search-results" role="combobox" aria-autocomplete="list" />
             <div className="tk-hresults" id="tk-search-results" role="listbox" aria-label="Search results" hidden></div>
           </form>
           <a className="top-cta" href="/tools/">All tools</a>

@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Convert PDF to PNG Online Free"} />
         <meta property="og:description" content={"Convert PDF to PNG free online — turn every PDF page into a sharp PNG image in seconds. No sign-up, no uploads, your files stay private."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/pdf-to-png/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=pdf-to-png"} />
         <meta property="og:image:alt" content={"Convert PDF to PNG Online Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Convert PDF to PNG Online Free"} />
         <meta name="twitter:description" content={"Convert PDF to PNG free online — turn every PDF page into a sharp PNG image in seconds. No sign-up, no uploads, your files stay private."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=pdf-to-png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "PDF to PNG", "url": "https://gettoolskaro.com/tools/pdf-to-png/", "description": "Convert PDF to PNG free online — turn every PDF page into a sharp PNG image in seconds. No sign-up, no uploads, your files stay private."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert PDF to PNG?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a PDF file and press Convert PDF to PNG. Every page is rendered in your browser and a download link appears for each page as a PNG image."}}, {"@type": "Question", "name": "What quality are the PNG images?", "acceptedAnswer": {"@type": "Answer", "text": "Each page is rendered at about twice normal resolution as a lossless PNG, so text and photos stay sharp enough to share, print or use in a presentation."}}, {"@type": "Question", "name": "Is my PDF uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The conversion happens entirely inside your browser on your own device. Your documents never leave your phone or computer."}}]}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "PDF to PNG", "item": "https://gettoolskaro.com/tools/pdf-to-png/"}]}) }} />

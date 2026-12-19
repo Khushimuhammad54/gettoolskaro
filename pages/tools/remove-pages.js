@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Remove Pages from PDF Online Free"} />
         <meta property="og:description" content={"How to remove pages from a PDF free online: delete the pages you do not need and download the rest in seconds. No sign-up, no uploads, private."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/remove-pages/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=remove-pages"} />
         <meta property="og:image:alt" content={"Remove Pages from PDF Online Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Remove Pages from PDF Online Free"} />
         <meta name="twitter:description" content={"How to remove pages from a PDF free online: delete the pages you do not need and download the rest in seconds. No sign-up, no uploads, private."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=remove-pages"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "Remove Pages", "url": "https://gettoolskaro.com/tools/remove-pages/", "description": "How to remove pages from a PDF free online: delete the pages you do not need and download the rest in seconds. No sign-up, no uploads, private."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I remove pages from a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a PDF file, type the page numbers to remove — for example 2, or 3-5 — or tick pages in the list that appears, then press Remove Pages."}}, {"@type": "Question", "name": "Can I remove several pages at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — list them separated by commas, like 2, 5, 8, or use a range like 4-7. You can also combine the text box with the tick boxes."}}, {"@type": "Question", "name": "Is my PDF uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The removal happens entirely inside your browser on your own device. Your documents never leave your phone or computer."}}]}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "Remove Pages", "item": "https://gettoolskaro.com/tools/remove-pages/"}]}) }} />

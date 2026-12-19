@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Unit Converter — Length, Weight, Area & Temperature"} />
         <meta property="og:description" content={"Convert between metric and imperial units instantly — free and accurate."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/unit-converter/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=unit-converter"} />
         <meta property="og:image:alt" content={"Unit Converter — Length, Weight &amp; Temperature — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Unit Converter — Length, Weight, Area & Temperature"} />
         <meta name="twitter:description" content={"Convert between metric and imperial units instantly — free and accurate."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=unit-converter"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Unit Converter\",\"url\":\"https://gettoolskaro.com/tools/unit-converter/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"How do I convert kilograms to pounds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Multiply kilograms by 2.20462. Example: 70 kg × 2.20462 = 154.3 lb. Or simply use the Weight section of this converter.\"}},\n{\"@type\":\"Question\",\"name\":\"How do I convert Celsius to Fahrenheit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Multiply the Celsius temperature by 9/5 and add 32. Example: 30°C × 9/5 + 32 = 86°F.\"}},\n{\"@type\":\"Question\",\"name\":\"How many square feet are in an acre?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"One acre equals 43,560 square feet (about 4,046.86 square metres).\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Unit Converter\",\"item\":\"https://gettoolskaro.com/tools/unit-converter/\"}]}" }} />

@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Text to PDF Converter — Turn Text into a PDF"} />
         <meta property="og:description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/text-to-pdf/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=text-to-pdf"} />
         <meta property="og:image:alt" content={"Text to PDF Converter — Turn Text into a PDF — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Text to PDF Converter — Turn Text into a PDF"} />
         <meta name="twitter:description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=text-to-pdf"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"Text to PDF Converter\", \"url\": \"https://gettoolskaro.com/tools/text-to-pdf/\", \"description\": \"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads \\u2014 made in your browser.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What can I use Text to PDF for?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Notes, essays, letters, invoices, stories \\u2014 anything written. Paste or type the text, and download a clean, standard PDF.\"}}, {\"@type\": \"Question\", \"name\": \"Does it support long documents?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Long text is automatically split across as many pages as needed.\"}}, {\"@type\": \"Question\", \"name\": \"Which characters are supported?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Standard English letters, numbers and punctuation. Text is set in a clean Helvetica font.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Text to PDF\",\"item\":\"https://gettoolskaro.com/tools/text-to-pdf/\"}]}" }} />

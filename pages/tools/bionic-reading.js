@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Bionic Reading Converter — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free bionic reading converter. Paste any text and the start of each word is bolded, guiding your eyes so you can read faster with less effort."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/bionic-reading/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=bionic-reading"} />
         <meta property="og:image:alt" content={"Bionic Reading — Read Faster with Bold Starts — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Bionic Reading Converter — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free bionic reading converter. Paste any text and the start of each word is bolded, guiding your eyes so you can read faster with less effort."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=bionic-reading"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Bionic Reading Converter\",\"url\":\"https://gettoolskaro.com/tools/bionic-reading/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Does bionic reading really make you faster?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Studies are mixed, but many readers report less eye strain and better focus. Try the same paragraph both ways and see which feels easier for you.\"}}, {\"@type\": \"Question\", \"name\": \"Is my text uploaded anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No \\u2014 the conversion happens entirely in your browser.\"}}, {\"@type\": \"Question\", \"name\": \"Can I use the converted text in my own document?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. The Copy button copies the text with light markdown-style bold markers that many editors understand.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Bionic Reading Converter\",\"item\":\"https://gettoolskaro.com/tools/bionic-reading/\"}]}" }} />

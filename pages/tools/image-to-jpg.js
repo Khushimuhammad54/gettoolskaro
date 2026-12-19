@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Image to JPG — Convert Images to JPG Free"} />
         <meta property="og:description" content={"Convert any image to JPG free online: turn PNG, WebP or GIF pictures into a small JPG photo. No sign-up, no uploads — private, in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-to-jpg/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=image-to-jpg"} />
         <meta property="og:image:alt" content={"Image to JPG — Convert Images to JPG Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Image to JPG — Convert Images to JPG Free"} />
         <meta name="twitter:description" content={"Convert any image to JPG free online: turn PNG, WebP or GIF pictures into a small JPG photo. No sign-up, no uploads — private, in your browser."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=image-to-jpg"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "Image to JPG", "url": "https://gettoolskaro.com/tools/image-to-jpg/", "description": "Convert any image to JPG free online: turn PNG, WebP or GIF pictures into a small JPG photo. No sign-up, no uploads — private, in your browser."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert an image to JPG?", "acceptedAnswer": {"@type": "Answer", "text": "Choose any image — PNG, WebP, GIF or BMP — make sure JPG is selected, and press Convert image. The JPG downloads instantly."}}, {"@type": "Question", "name": "What happens to transparency when converting to JPG?", "acceptedAnswer": {"@type": "Answer", "text": "JPG does not support transparency, so transparent areas are filled with white. If you need transparency, convert to PNG or WebP instead."}}, {"@type": "Question", "name": "Are my images uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Conversion happens entirely in your browser on your own device."}}]}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "Image to JPG", "item": "https://gettoolskaro.com/tools/image-to-jpg/"}]}) }} />

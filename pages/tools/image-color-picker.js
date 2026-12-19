@@ -11,21 +11,21 @@ export default function Page() {
     <>
       <Head>
         <title>Image Color Picker — Pick HEX & RGB Colors | GetToolsKaro</title>
-        <meta name="description" content={"Free image color picker. Upload an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
+        <meta name="description" content={"Free image color picker. Choose an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-color-picker/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image Color Picker — Free Online Tool | GetToolsKaro"} />
-        <meta property="og:description" content={"Free image color picker. Upload an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
+        <meta property="og:description" content={"Free image color picker. Choose an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-color-picker/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=image-color-picker"} />
         <meta property="og:image:alt" content={"Image Color Picker — Pick HEX &amp; RGB Colors — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Image Color Picker — Free Online Tool | GetToolsKaro"} />
-        <meta name="twitter:description" content={"Free image color picker. Upload an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:description" content={"Free image color picker. Choose an image and click any point to get its exact HEX and RGB color code. Perfect for designers — runs in your browser."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=image-color-picker"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Image Color Picker\",\"url\":\"https://gettoolskaro.com/tools/image-color-picker/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"How accurate is the picked colour?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"It is the exact pixel value from your image file at the point you click \\u2014 no estimation.\"}}, {\"@type\": \"Question\", \"name\": \"What is the difference between HEX and RGB?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"They are two ways of writing the same colour: HEX like #2563eb is common in web design, RGB like rgb(37, 99, 235) is common in code and graphics tools.\"}}, {\"@type\": \"Question\", \"name\": \"Is my image uploaded to a server?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No \\u2014 it is opened and read in your browser only.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Image Color Picker\",\"item\":\"https://gettoolskaro.com/tools/image-color-picker/\"}]}" }} />

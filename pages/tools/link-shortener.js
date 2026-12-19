@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Link Shortener — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free link shortener. Paste any long URL and get a short, clean link for WhatsApp, social media and messages — with your recent links saved on your device."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/link-shortener/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=link-shortener"} />
         <meta property="og:image:alt" content={"Link Shortener — Shorten Long URLs, No Sign-Up — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Link Shortener — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free link shortener. Paste any long URL and get a short, clean link for WhatsApp, social media and messages — with your recent links saved on your device."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=link-shortener"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Link Shortener\",\"url\":\"https://gettoolskaro.com/tools/link-shortener/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Is it free with no sign-up?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 shortening is free and unlimited for normal use, and no account is needed.\"}},{\"@type\": \"Question\", \"name\": \"Can I choose my own short name?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Free public shorteners assign the short code automatically. Custom names need an account with a shortening service.\"}},{\"@type\": \"Question\", \"name\": \"Where is my history stored?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Only in your browser (localStorage). Clearing your browser data clears the list; the short links themselves keep working.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Link Shortener\",\"item\":\"https://gettoolskaro.com/tools/link-shortener/\"}]}" }} />

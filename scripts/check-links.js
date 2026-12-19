@@ -365,6 +365,34 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
     failures++;
   }
 }
+
+// Priority list 1-10 guard (Khushi, 19 Dec 2026): tool count derived from
+// pages/tools must match llms.txt; KB cluster pages must exist; blog schema
+// must be BlogPosting; tool OG images must be per-tool; privacy exceptions
+// for translator/lookup tools must stay stated.
+{
+  const hubs = new Set(['index','pdf-tools','calculators','converters','image-tools','file-tools','seo-web-tools','youtube-social','safety-downloads','jobs-career']);
+  const toolFiles = fs.readdirSync(path.join(root, 'pages/tools')).filter(f => f.endsWith('.js') && !hubs.has(f.slice(0, -3)));
+  const llms = fs.readFileSync(path.join(root, 'public/llms.txt'), 'utf8');
+  if (!llms.includes(toolFiles.length + ' free online tools') || !llms.includes('translator sends')) {
+    console.log(`TOOL COUNT/PRIVACY GUARD FAIL: derived ${toolFiles.length} tools; llms.txt must match and state translator exception`);
+    failures++;
+  }
+  for (const slug of ['compress-image-to-10kb','compress-image-to-20kb','compress-image-to-50kb','compress-image-to-200kb','compress-image-to-500kb','resize-image-to-100kb']) {
+    if (!fs.existsSync(path.join(root, 'pages/tools', slug + '.js'))) { console.log(`KB CLUSTER MISSING ${slug}`); failures++; }
+  }
+  for (const f of walk(path.join(root, 'pages/blog'))) {
+    if (path.basename(f) === 'index.js') continue;
+    const src = fs.readFileSync(f, 'utf8');
+    if (!src.includes('BlogPosting')) { console.log(`BLOGPOSTING SCHEMA MISSING in ${path.relative(root, f)}`); failures++; }
+  }
+  for (const f of toolFiles) {
+    const src = fs.readFileSync(path.join(root, 'pages/tools', f), 'utf8');
+    if (!src.includes('/api/og?tool=') && !src.includes('ChecklistTool') && !src.includes('PakistanTool')) {
+      console.log(`PER-TOOL OG IMAGE MISSING in pages/tools/${f}`); failures++;
+    }
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {

@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"YouTube Thumbnail Downloader — Thumbnails in HD"} />
         <meta property="og:description" content={"Free YouTube thumbnail downloader: paste any YouTube video link to view and download its thumbnail in HD (1280x720), SD and HQ quality instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/youtube-thumbnail/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=youtube-thumbnail"} />
         <meta property="og:image:alt" content={"YouTube Thumbnail Downloader — Thumbnails in HD — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"YouTube Thumbnail Downloader — Thumbnails in HD"} />
         <meta name="twitter:description" content={"Free YouTube thumbnail downloader: paste any YouTube video link to view and download its thumbnail in HD (1280x720), SD and HQ quality instantly."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=youtube-thumbnail"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"YouTube Thumbnail Downloader\", \"url\": \"https://gettoolskaro.com/tools/youtube-thumbnail/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Which link formats work?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Watch links, youtu.be short links, Shorts links, embed links and live links all work \\u2014 or paste the 11-character video ID on its own.\"}}, {\"@type\": \"Question\", \"name\": \"Why does the HD version sometimes look small?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"If a video has no HD thumbnail, YouTube returns a tiny placeholder. In that case use the SD or HQ version, which always exist.\"}}, {\"@type\": \"Question\", \"name\": \"Is this allowed?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Viewing and downloading publicly served thumbnail images for research and your own channel work is standard practice. The images remain the property of their creators.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"YouTube Thumbnail Downloader\",\"item\":\"https://gettoolskaro.com/tools/youtube-thumbnail/\"}]}" }} />

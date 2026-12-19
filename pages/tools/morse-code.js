@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Morse Code Translator — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free morse code translator. Convert text to morse code (dots and dashes) and decode morse back to text, instantly in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/morse-code/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=morse-code"} />
         <meta property="og:image:alt" content={"Morse Code Translator — Text to Morse &amp; Back — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Morse Code Translator — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free morse code translator. Convert text to morse code (dots and dashes) and decode morse back to text, instantly in your browser."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=morse-code"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Morse Code Translator\",\"url\":\"https://gettoolskaro.com/tools/morse-code/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"What is SOS in morse code?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"SOS is \\u2026 --- \\u2026 \\u2014 three dots, three dashes, three dots. It was chosen because it is unmistakable, not because it stands for words.\"}}, {\"@type\": \"Question\", \"name\": \"How do I write a space between words in morse?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Use a slash with spaces around it: ' / '. Letters within a word are separated by a single space.\"}}, {\"@type\": \"Question\", \"name\": \"Does morse code have capital letters?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No \\u2014 morse has one case. Decoding always produces capital letters, which is normal.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Morse Code Translator\",\"item\":\"https://gettoolskaro.com/tools/morse-code/\"}]}" }} />

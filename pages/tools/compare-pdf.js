@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Compare PDF Files Online Free | GetToolsKaro"} />
         <meta property="og:description" content={"Compare PDF files free online: see lines only in the first PDF, only in the second, and what changed. No sign-up, files stay in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/compare-pdf/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=compare-pdf"} />
         <meta property="og:image:alt" content={"Compare PDF Files Online Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Compare PDF Files Online Free | GetToolsKaro"} />
         <meta name="twitter:description" content={"Compare PDF files free online: see lines only in the first PDF, only in the second, and what changed. No sign-up, files stay in your browser."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=compare-pdf"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"Compare PDF\", \"url\": \"https://gettoolskaro.com/tools/compare-pdf/\", \"description\": \"Compare PDF files free online: see lines only in the first PDF, only in the second, and what changed. No sign-up, files stay in your browser.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How do I compare two PDF files?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Choose both PDFs and press Compare PDFs. You get a line-by-line summary of what matches and what is only in one file, plus a downloadable report.\"}}, {\"@type\": \"Question\", \"name\": \"What does the comparison check?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The selectable text of each PDF, line by line. Formatting, images and layout are not compared — only the words.\"}}, {\"@type\": \"Question\", \"name\": \"Are my PDFs uploaded anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Both files are read and compared entirely in your browser. Nothing leaves your device.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gettoolskaro.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Tools Dashboard\", \"item\": \"https://gettoolskaro.com/dashboard/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Compare PDF\", \"item\": \"https://gettoolskaro.com/tools/compare-pdf/\"}]}" }} />

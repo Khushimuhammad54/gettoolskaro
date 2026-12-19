@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Online Notepad — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free online notepad. Write notes in your browser with automatic saving, a live word count, and one-click download as a text file. No sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/online-notepad/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=online-notepad"} />
         <meta property="og:image:alt" content={"Online Notepad — Free Notepad That Saves — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Online Notepad — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free online notepad. Write notes in your browser with automatic saving, a live word count, and one-click download as a text file. No sign-up."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=online-notepad"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Online Notepad\",\"url\":\"https://gettoolskaro.com/tools/online-notepad/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Where are my notes stored?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"In your browser's local storage on this device only. They are not uploaded, and they will not appear on your other devices.\"}}, {\"@type\": \"Question\", \"name\": \"What happens if I clear my browser data?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The notes are erased, like any local storage. Use the Download button to keep a permanent copy of anything important.\"}}, {\"@type\": \"Question\", \"name\": \"Is there a word limit?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Only your browser's local storage limit (usually several megabytes of text) \\u2014 far more than normal notes need.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Online Notepad\",\"item\":\"https://gettoolskaro.com/tools/online-notepad/\"}]}" }} />

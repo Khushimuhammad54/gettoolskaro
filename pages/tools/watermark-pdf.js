@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Add Watermark to PDF Online Free"} />
         <meta property="og:description" content={"Add watermark to PDF free online — stamp your text on every page with the opacity you choose. No sign-up, no uploads, files stay private."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/watermark-pdf/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=watermark-pdf"} />
         <meta property="og:image:alt" content={"Add Watermark to PDF Online Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Add Watermark to PDF Online Free"} />
         <meta name="twitter:description" content={"Add watermark to PDF free online — stamp your text on every page with the opacity you choose. No sign-up, no uploads, files stay private."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=watermark-pdf"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "Watermark PDF", "url": "https://gettoolskaro.com/tools/watermark-pdf/", "description": "Add watermark to PDF free online — stamp your text on every page with the opacity you choose. No sign-up, no uploads, files stay private."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I add a watermark to a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a PDF file, type your watermark text, pick the opacity and position, and press Add Watermark. The text is stamped on every page and the watermarked PDF downloads."}}, {"@type": "Question", "name": "Can I change the watermark opacity?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — choose Light (20%), Medium (30%) or Strong (50%). A lighter watermark stays readable over text; a stronger one stands out more."}}, {"@type": "Question", "name": "Is my PDF uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The watermarking happens entirely inside your browser on your own device. Your documents never leave your phone or computer."}}]}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "Watermark PDF", "item": "https://gettoolskaro.com/tools/watermark-pdf/"}]}) }} />

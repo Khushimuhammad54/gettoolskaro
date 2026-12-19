@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"JPG to PNG — Convert JPG to PNG Free Online"} />
         <meta property="og:description" content={"Convert JPG to PNG free online: turn JPG photos into lossless PNG images in seconds, right in your browser. No sign-up, no uploads — private and free."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/jpg-to-png/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=jpg-to-png"} />
         <meta property="og:image:alt" content={"JPG to PNG — Convert JPG to PNG Free Online — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"JPG to PNG — Convert JPG to PNG Free Online"} />
         <meta name="twitter:description" content={"Convert JPG to PNG free online: turn JPG photos into lossless PNG images in seconds, right in your browser. No sign-up, no uploads — private and free."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=jpg-to-png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "JPG to PNG", "url": "https://gettoolskaro.com/tools/jpg-to-png/", "description": "Convert JPG to PNG free online: turn JPG photos into lossless PNG images in seconds, right in your browser. No sign-up, no uploads — private and free."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert JPG to PNG?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a JPG image, make sure PNG is selected, and press Convert image. The PNG downloads instantly."}}, {"@type": "Question", "name": "Will my PNG keep transparency?", "acceptedAnswer": {"@type": "Answer", "text": "A JPG has no transparency to keep — JPG files cannot store transparent areas. The converted PNG will have a solid background where the JPG had colour."}}, {"@type": "Question", "name": "Is the converted PNG bigger than the JPG?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes. PNG is lossless, so the same photo saved as PNG is several times larger than the JPG. Convert to PNG when you need quality or editing, not when you need a small file."}}]}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "JPG to PNG", "item": "https://gettoolskaro.com/tools/jpg-to-png/"}]}) }} />

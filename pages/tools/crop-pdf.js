@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Crop PDF Online Free — Trim PDF Margins"} />
         <meta property="og:description" content={"Crop PDF online free — trim the margins of every page by the amount you choose. No sign-up, no uploads, your files stay private."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/crop-pdf/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=crop-pdf"} />
         <meta property="og:image:alt" content={"Crop PDF Online Free — Trim PDF Margins — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Crop PDF Online Free — Trim PDF Margins"} />
         <meta name="twitter:description" content={"Crop PDF online free — trim the margins of every page by the amount you choose. No sign-up, no uploads, your files stay private."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=crop-pdf"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "Crop PDF", "url": "https://gettoolskaro.com/tools/crop-pdf/", "description": "Crop PDF online free — trim the margins of every page by the amount you choose. No sign-up, no uploads, your files stay private."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I crop a PDF online?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a PDF file, set the margins to trim from each edge in points, and press Crop PDF. Every page is cropped by the same margins and the cropped PDF downloads."}}, {"@type": "Question", "name": "What units are the margins in?", "acceptedAnswer": {"@type": "Answer", "text": "Points — 72 points equal one inch, so 36 points trims half an inch from that edge. Leave an edge at 0 to keep it unchanged."}}, {"@type": "Question", "name": "Is my PDF uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The cropping happens entirely inside your browser on your own device. Your documents never leave your phone or computer."}}]}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "Crop PDF", "item": "https://gettoolskaro.com/tools/crop-pdf/"}]}) }} />

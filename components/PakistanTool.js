@@ -177,7 +177,7 @@ export default function PakistanTool({ kind }) {
         <meta property="og:title" content={m.title.replace(' | GetToolsKaro', '')} />
         <meta property="og:description" content={m.desc} />
         <meta property="og:url" content={'https://gettoolskaro.com/tools/' + m.slug + '/'} />
-        <meta property="og:image" content="https://gettoolskaro.com/og-image.png" />
+        <meta property="og:image" content={'https://gettoolskaro.com/api/og?tool='+m.slug} />
         <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </Head>

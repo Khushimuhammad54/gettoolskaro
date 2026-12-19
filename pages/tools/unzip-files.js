@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Unzip Files Online — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/unzip-files/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=unzip-files"} />
         <meta property="og:image:alt" content={"Unzip Files — Extract ZIP Archives in Browser — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Unzip Files Online — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=unzip-files"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Unzip Files Online\",\"url\":\"https://gettoolskaro.com/tools/unzip-files/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Is it safe to unzip private files here?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 the archive is opened on your own device; nothing is sent to a server. The file list and downloads all happen in your browser.\"}}, {\"@type\": \"Question\", \"name\": \"Which formats are supported?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"ZIP archives (.zip). Other formats like RAR and 7z need dedicated software and are not supported in the browser.\"}}, {\"@type\": \"Question\", \"name\": \"Is there a size limit?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Only your device's memory. Most everyday ZIP files \\u2014 documents, photos, small projects \\u2014 work fine.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Unzip Files Online\",\"item\":\"https://gettoolskaro.com/tools/unzip-files/\"}]}" }} />

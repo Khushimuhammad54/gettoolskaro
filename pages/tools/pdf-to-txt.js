@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Convert PDF to TXT Online Free"} />
         <meta property="og:description" content={"Convert PDF to TXT free online — extract the text from any PDF into a plain text file. No sign-up, no uploads, your files stay private."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/pdf-to-txt/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=pdf-to-txt"} />
         <meta property="og:image:alt" content={"Convert PDF to TXT Online Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Convert PDF to TXT Online Free"} />
         <meta name="twitter:description" content={"Convert PDF to TXT free online — extract the text from any PDF into a plain text file. No sign-up, no uploads, your files stay private."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=pdf-to-txt"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "name": "PDF to TXT", "url": "https://gettoolskaro.com/tools/pdf-to-txt/", "description": "Convert PDF to TXT free online — extract the text from any PDF into a plain text file. No sign-up, no uploads, your files stay private."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert PDF to TXT?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a PDF file and press Extract Text. The text of every page is read in your browser and shown on the page, with a download link for a .txt file."}}, {"@type": "Question", "name": "Will the extracted text keep the layout?", "acceptedAnswer": {"@type": "Answer", "text": "No. TXT is plain text, so fonts, columns and images are not kept — only the words, in reading order. For formatted documents, use the PDF to Word converter instead."}}, {"@type": "Question", "name": "Why did my PDF produce no text?", "acceptedAnswer": {"@type": "Answer", "text": "Some PDFs are scanned images with no text layer. This tool can only extract text that exists in the file; for scanned pages, use the OCR PDF tool first."}}]}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "PDF to TXT", "item": "https://gettoolskaro.com/tools/pdf-to-txt/"}]}) }} />
