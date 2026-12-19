@@ -440,6 +440,7 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
   const hubPages = new Set(['index','pdf-tools','calculators','converters','image-tools','file-tools','seo-web-tools','youtube-social','safety-downloads','jobs-career']);
   const toolSlugs = fs.readdirSync(path.join(root, 'pages/tools'))
     .filter(f => f.endsWith('.js')).map(f => f.slice(0, -3)).filter(slug => !hubPages.has(slug));
+  const iconByTool = {};
   for (const rel of ['pages/index.js', 'pages/tools/index.js', 'pages/dashboard.js']) {
     const src = fs.readFileSync(path.join(root, rel), 'utf8');
     const defined = new Set([...src.matchAll(/<symbol id=\\"(tk-[a-z0-9-]+)\\"/g)].map(m => m[1]));
@@ -450,6 +451,12 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
     for (const slug of toolSlugs) {
       if (!cardIcon[slug]) { console.log(`TOOL CARD ICON MISSING in ${rel}: ${slug}`); failures++; }
       else if (!defined.has(cardIcon[slug])) { console.log(`TOOL CARD ICON UNDEFINED in ${rel}: ${slug} uses #${cardIcon[slug]}`); failures++; }
+      // Same tool, same icon everywhere (Khushi, 19 Dec 2026).
+      if (cardIcon[slug]) {
+        if (iconByTool[slug] && iconByTool[slug] !== cardIcon[slug]) {
+          console.log(`TOOL CARD ICON MISMATCH in ${rel}: ${slug} is #${cardIcon[slug]}, elsewhere #${iconByTool[slug]}`); failures++;
+        } else iconByTool[slug] = cardIcon[slug];
+      }
     }
   }
 }
