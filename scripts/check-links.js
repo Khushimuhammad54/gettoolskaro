@@ -159,7 +159,7 @@ try {
 // GetToolsKaro tool or its use case. Fail if a deleted slug returns as a
 // page or is linked anywhere in pages/public (redirect sources in
 // vercel.json and public/_redirects are intentional and not scanned here).
-const deletedOffTopicBlogs = ["christmas-crafts-for-kids", "christmas-dinner-ideas", "christmas-outfit-ideas", "christmas-tree-decorating-ideas", "cozy-christmas-mantle-decor-ideas", "christmas-appetizer-ideas", "christmas-cookie-ideas", "cozy-christmas-wallpaper", "gift-wrapping-ideas", "tree-topper-ideas", "winter-window-art-ideas", "new-years-eve-outfit-ideas", "new-years-eve-party-ideas", "new-year-nails-ideas", "happy-new-year-wishes-2027", "new-year-resolution-ideas-2027", "namaz-ke-auqaat-prayer-times-guide"];
+const deletedOffTopicBlogs = ["best-browser-extensions", "christmas-crafts-for-kids", "christmas-dinner-ideas", "christmas-outfit-ideas", "christmas-tree-decorating-ideas", "cozy-christmas-mantle-decor-ideas", "christmas-appetizer-ideas", "christmas-cookie-ideas", "cozy-christmas-wallpaper", "gift-wrapping-ideas", "tree-topper-ideas", "winter-window-art-ideas", "new-years-eve-outfit-ideas", "new-years-eve-party-ideas", "new-year-nails-ideas", "happy-new-year-wishes-2027", "new-year-resolution-ideas-2027", "namaz-ke-auqaat-prayer-times-guide"];
 for (const s of deletedOffTopicBlogs) {
   if (pages.has('/blog/' + s + '/')) { console.log('OFF-TOPIC BLOG RETURNED: pages/blog/' + s + '.js (tools-related blogs only)'); failures++; }
   for (const f of files) {

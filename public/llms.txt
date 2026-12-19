@@ -1,6 +1,6 @@
 # GetToolsKaro
 
-Last updated: 2026-12-19. Tools: 100. Guides: 101.
+Last updated: 2026-12-19. Tools: 100. Guides: 100.
 
 > GetToolsKaro is a free collection of 100 online tools that run entirely in your browser — no sign-up, no uploads, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolsKaro blog.
 
@@ -171,7 +171,6 @@ Find jobs, generate tailored cover letters and build a CV.
 
 Practical how-to guides from the GetToolsKaro blog. Each guide explains the method behind a tool, gives a worked example and answers common questions.
 
-- [10 Best Free Browser Extensions for Everyone](https://gettoolskaro.com/blog/best-browser-extensions/)
 - [BMI Chart: Find Your Healthy Weight Range](https://gettoolskaro.com/blog/bmi-chart-healthy-weight-range/)
 - [Best Hashtags for Instagram, TikTok, YouTube](https://gettoolskaro.com/blog/best-hashtags-instagram-tiktok-youtube/)
 - [Case Converter: Change Text Case in Seconds](https://gettoolskaro.com/blog/case-converter-guide/)

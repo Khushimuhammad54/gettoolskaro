@@ -1,6 +1,16 @@
 {
   "redirects": [
     {
+      "source": "/blog/best-browser-extensions/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-browser-extensions.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
       "source": "/blog/christmas-crafts-for-kids/",
       "destination": "/blog/",
       "permanent": true
