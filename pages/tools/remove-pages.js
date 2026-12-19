@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>How to Remove Pages from PDF Free | GetToolsKaro</title>
+        <title>Remove Pages from PDF Online Free | GetToolsKaro</title>
         <meta name="description" content={"How to remove pages from a PDF free online: delete the pages you do not need and download the rest in seconds. No sign-up, no uploads, private."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/remove-pages/"} />

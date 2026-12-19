@@ -36,6 +36,8 @@ try {
     if (!doc.includes(needle)) { console.log(`HREFLANG GUARD missing in pages/_document.js: ${needle}`); failures++; }
   }
   const checklist = fs.readFileSync(path.join(root, 'components/ChecklistTool.js'), 'utf8');
+  const pakistan = fs.readFileSync(path.join(root, 'components/PakistanTool.js'), 'utf8');
+  if (!pakistan.includes('<link rel="canonical"')) { console.log('CANONICAL GUARD missing in components/PakistanTool.js'); failures++; }
   if (!checklist.includes('<link rel="canonical"')) {
     console.log('CANONICAL GUARD missing in components/ChecklistTool.js'); failures++;
   }
@@ -51,7 +53,7 @@ for (const f of walk(path.join(root, 'pages'))) {
     if (literals[0] !== expected) { console.log(`CANONICAL MISMATCH pages/${rel}.js: ${literals[0]} != ${expected}`); failures++; }
   } else if (literals.length > 1) {
     console.log(`CANONICAL DUPLICATE pages/${rel}.js: ${literals.join(', ')}`); failures++;
-  } else if (!t.includes('ChecklistTool')) {
+  } else if (!t.includes('ChecklistTool') && !t.includes('PakistanTool')) {
     console.log(`CANONICAL MISSING pages/${rel}.js: expected ${expected}`); failures++;
   }
 }

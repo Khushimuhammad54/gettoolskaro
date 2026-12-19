@@ -23,7 +23,7 @@ export default function NotFound() {
           <h2>Page Not Found</h2>
           <p>The page you are looking for doesn't exist or has been moved.</p>
           <a className="btn big" href="/">Go Back Home →</a>
-          <p>Popular: <a href="/tools/pdf-merger/">Merge PDF</a> · <a href="/tools/compress-image-to-100kb/">Compress Image to 100KB</a> · <a href="/tools/age-calculator/">Age Calculator</a> · <a href="/tools/">All 95 Tools</a></p>
+          <p>Popular: <a href="/tools/pdf-merger/">Merge PDF</a> · <a href="/tools/compress-image-to-100kb/">Compress Image to 100KB</a> · <a href="/tools/age-calculator/">Age Calculator</a> · <a href="/tools/">All 100 Tools</a></p>
         </div>
       </div>
     </>
