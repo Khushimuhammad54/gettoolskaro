@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Converter — Convert PNG, JPG & WebP | GetToolKaro</title>
+        <title>Image Converter — Convert PNG, JPG & WebP | GetToolsKaro</title>
         <meta name="description" content={"Free image converter. Convert images between JPG, PNG and WebP formats instantly in your browser — no upload, no watermark, no sign-up."} />
-        <meta name="keywords" content={"image converter, png to jpg, jpg to png, webp converter, convert image online, image format converter"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-converter/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Convert image formats instantly in your browser. Private and free."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Image Converter — Convert PNG, JPG &amp; WebP — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Image Converter — Convert PNG, JPG &amp; WebP — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

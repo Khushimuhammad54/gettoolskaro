@@ -10,21 +10,20 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Tools Dashboard — Search, Filter & Favourites | GetToolKaro</title>
-        <meta name="description" content={"The GetToolKaro dashboard: search and filter all 95 free online tools. Star your favourites and jump back to recently used tools."} />
-        <meta name="keywords" content={"tools dashboard, all online tools, free tools list, calculator dashboard, favourite tools, toolkaro dashboard"} />
+        <title>Tools Dashboard — Search, Filter & Favourites | GetToolsKaro</title>
+        <meta name="description" content={"The GetToolsKaro dashboard: search and filter all 95 free online tools. Star your favourites and jump back to recently used tools."} />
         <meta name="robots" content={"noindex"} />
         <link rel="canonical" href={"https://gettoolskaro.com/dashboard/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"GetToolKaro Dashboard — All Free Tools in One Place"} />
-        <meta property="og:description" content={"Search, filter and favourite all 95 free GetToolKaro tools."} />
+        <meta property="og:title" content={"GetToolsKaro Dashboard — All Free Tools in One Place"} />
+        <meta property="og:description" content={"Search, filter and favourite all 95 free GetToolsKaro tools."} />
         <meta property="og:url" content={"https://gettoolskaro.com/dashboard/"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"GetToolKaro Dashboard — All Free Tools in One Place"} />
-        <meta name="twitter:description" content={"Search, filter and favourite all 95 free GetToolKaro tools."} />
+        <meta name="twitter:title" content={"GetToolsKaro Dashboard — All Free Tools in One Place"} />
+        <meta name="twitter:description" content={"Search, filter and favourite all 95 free GetToolsKaro tools."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Tools Dashboard — Search, Filter &amp; Favourites — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Tools Dashboard — Search, Filter &amp; Favourites — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"}]}" }} />

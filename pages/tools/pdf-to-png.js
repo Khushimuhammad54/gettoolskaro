@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Convert PDF to PNG Online Free | GetToolKaro</title>
+        <title>Convert PDF to PNG Online Free | GetToolsKaro</title>
         <meta name="description" content={"Convert PDF to PNG free online — turn every PDF page into a sharp PNG image in seconds. No sign-up, no uploads, your files stay private."} />
-        <meta name="keywords" content={"convert pdf to png, pdf to png converter, pdf to image, convert pdf pages to png, pdf to png online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-png/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Convert PDF to PNG free online — turn every PDF page into a sharp PNG image in seconds. No sign-up, no uploads, your files stay private."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/pdf-to-png/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Convert PDF to PNG Online Free — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Convert PDF to PNG Online Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
@@ -30,7 +29,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebApplication", "name": "PDF to PNG", "url": "https://gettoolskaro.com/tools/pdf-to-png/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Convert PDF to PNG free online — turn every PDF page into a sharp PNG image in seconds. No sign-up, no uploads, your files stay private."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert PDF to PNG?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a PDF file and press Convert PDF to PNG. Every page is rendered in your browser and a download link appears for each page as a PNG image."}}, {"@type": "Question", "name": "What quality are the PNG images?", "acceptedAnswer": {"@type": "Answer", "text": "Each page is rendered at about twice normal resolution as a lossless PNG, so text and photos stay sharp enough to share, print or use in a presentation."}}, {"@type": "Question", "name": "Is my PDF uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The conversion happens entirely inside your browser on your own device. Your documents never leave your phone or computer."}}]}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "PDF to PNG", "item": "https://gettoolskaro.com/tools/pdf-to-png/"}]}) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"url\": \"https://gettoolskaro.com/tools/pdf-to-png/\", \"author\": {\"@type\": \"Person\", \"name\": \"Khushi Muhammad\", \"url\": \"https://gettoolskaro.com/about/\", \"jobTitle\": \"Founder, GetToolKaro\"}, \"speakable\": {\"@type\": \"SpeakableSpecification\", \"cssSelector\": [\"h1\", \".lede\"]}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"url\": \"https://gettoolskaro.com/tools/pdf-to-png/\", \"author\": {\"@type\": \"Person\", \"name\": \"Khushi Muhammad\", \"url\": \"https://gettoolskaro.com/about/\", \"jobTitle\": \"Founder, GetToolsKaro\"}, \"speakable\": {\"@type\": \"SpeakableSpecification\", \"cssSelector\": [\"h1\", \".lede\"]}}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
       {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}

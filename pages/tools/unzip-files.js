@@ -10,21 +10,20 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Unzip Files — Extract ZIP Archives in Browser | GetToolKaro</title>
+        <title>Unzip Files — Extract ZIP Archives in Browser | GetToolsKaro</title>
         <meta name="description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
-        <meta name="keywords" content={"unzip files online, extract zip, open zip file, zip extractor online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/unzip-files/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Unzip Files Online — Free Online Tool | GetToolKaro"} />
+        <meta property="og:title" content={"Unzip Files Online — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/unzip-files/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Unzip Files — Extract ZIP Archives in Browser — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Unzip Files — Extract ZIP Archives in Browser — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Unzip Files Online — Free Online Tool | GetToolKaro"} />
+        <meta name="twitter:title" content={"Unzip Files Online — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Unzip Files Online\",\"url\":\"https://gettoolskaro.com/tools/unzip-files/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

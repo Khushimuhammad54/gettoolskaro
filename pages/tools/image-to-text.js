@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image to Text (OCR) — Extract Text from Photos | GetToolKaro</title>
+        <title>Image to Text (OCR) — Extract Photo Text | GetToolsKaro</title>
         <meta name="description" content={"Extract text from images free with OCR: turn photos of documents, screenshots and notes into editable text in English and Urdu. Images never leave your device."} />
-        <meta name="keywords" content={"image to text, ocr online free, extract text from image, photo to text, image to text converter, urdu ocr"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-text/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Extract text from images free online with OCR: turn photos of documents, screenshots and notes into editable text, in English and Urdu. Your image never leaves your device."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-to-text/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Image to Text (OCR) — Extract Text from Photos — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Image to Text (OCR) — Extract Text from Photos — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

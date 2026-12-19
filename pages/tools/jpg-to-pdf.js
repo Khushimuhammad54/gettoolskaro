@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>JPG to PDF — Convert JPG to PDF Free Online | GetToolKaro</title>
+        <title>JPG to PDF — Convert JPG to PDF Free Online | GetToolsKaro</title>
         <meta name="description" content={"Convert JPG to PDF free online: turn JPG photos into a single PDF file, one image per page. No sign-up, no uploads — private, in your browser."} />
-        <meta name="keywords" content={"jpg to pdf, convert jpg to pdf, jpg to pdf online, photo to pdf, jpg to pdf free, jpeg to pdf"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/jpg-to-pdf/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Convert JPG to PDF free online: turn JPG photos into a single PDF file, one image per page. No sign-up, no uploads — private, in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/jpg-to-pdf/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"JPG to PDF — Convert JPG to PDF Free Online — GetToolKaro"} />
+        <meta property="og:image:alt" content={"JPG to PDF — Convert JPG to PDF Free Online — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Hashtag Generator — TikTok & Instagram | GetToolKaro</title>
+        <title>Hashtag Generator — TikTok & Instagram | GetToolsKaro</title>
         <meta name="description" content={"Free hashtag generator for TikTok, Instagram, Facebook and X: enter a topic and get ready-to-copy hashtags in the right format for each platform."} />
-        <meta name="keywords" content={"hashtag generator, tiktok hashtags, instagram hashtags, generate hashtags, social media tags, fyp hashtags, hashtag generator online, free hashtag generator online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/hashtag-generator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Free hashtag generator for TikTok, Instagram, Facebook and X: enter a topic and get ready-to-copy hashtags in the right format for each platform."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/hashtag-generator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Hashtag Generator — TikTok, Instagram &amp; Facebook — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Hashtag Generator — TikTok, Instagram &amp; Facebook — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

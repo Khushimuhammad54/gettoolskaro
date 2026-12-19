@@ -10,21 +10,20 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>URL Encoder / Decoder — Encode & Decode URLs | GetToolKaro</title>
+        <title>URL Encoder / Decoder — Encode & Decode URLs | GetToolsKaro</title>
         <meta name="description" content={"Free URL encoder and decoder. Percent-encode special characters for safe links, or decode an encoded URL back to readable text. Instant and private."} />
-        <meta name="keywords" content={"url encoder, url decoder, percent encoding, encode url online, decode url"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/url-encoder/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"URL Encoder / Decoder — Free Online Tool | GetToolKaro"} />
+        <meta property="og:title" content={"URL Encoder / Decoder — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free URL encoder and decoder. Percent-encode special characters for safe links, or decode an encoded URL back to readable text. Instant and private."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/url-encoder/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"URL Encoder / Decoder — Encode &amp; Decode URLs — GetToolKaro"} />
+        <meta property="og:image:alt" content={"URL Encoder / Decoder — Encode &amp; Decode URLs — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"URL Encoder / Decoder — Free Online Tool | GetToolKaro"} />
+        <meta name="twitter:title" content={"URL Encoder / Decoder — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free URL encoder and decoder. Percent-encode special characters for safe links, or decode an encoded URL back to readable text. Instant and private."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"URL Encoder / Decoder\",\"url\":\"https://gettoolskaro.com/tools/url-encoder/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

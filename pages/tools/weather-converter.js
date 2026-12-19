@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Weather Converter Free — Temp & Wind | GetToolKaro</title>
+        <title>Weather Converter Free — Temp & Wind | GetToolsKaro</title>
         <meta name="description" content={"Weather converter free online: Celsius to Fahrenheit, wind km/h to mph, pressure hPa to inHg and rainfall mm to inches. Instant, no sign-up."} />
-        <meta name="keywords" content={"weather converter, celsius to fahrenheit, wind speed converter, kmh to mph, pressure converter hpa to inhg, rainfall converter, weather converter online, free weather converter online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/weather-converter/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Free weather unit converter: Celsius to Fahrenheit, wind speed km/h to mph and knots, pressure hPa to inHg, rainfall mm to inches — with a plain-English feel guide."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/weather-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Weather Converter — Temperature, Wind &amp; Pressure — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Weather Converter — Temperature, Wind &amp; Pressure — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

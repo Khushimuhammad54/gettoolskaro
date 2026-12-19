@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Step Counter — Live Phone Step Counter & KM | GetToolKaro</title>
+        <title>Step Counter — Live Phone Step Counter & KM | GetToolsKaro</title>
         <meta name="description" content={"Free step counter: count steps live with your phone’s motion sensor, and convert steps to kilometres, miles and calories. No app install, no sign-up."} />
-        <meta name="keywords" content={"step counter, pedometer online, steps to km, steps to calories, how many steps in a km, walk counter"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/step-counter/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Free step counter: count steps live with your phone’s motion sensor, and convert steps to kilometres, miles and calories. No app install, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/step-counter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Step Counter — Live Phone Step Counter &amp; KM — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Step Counter — Live Phone Step Counter &amp; KM — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

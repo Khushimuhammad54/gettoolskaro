@@ -10,21 +10,20 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Text to Bytes — Convert Text & Bytes | GetToolKaro</title>
+        <title>Text to Bytes — Convert Text & Bytes | GetToolsKaro</title>
         <meta name="description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text."} />
-        <meta name="keywords" content={"text to bytes, bytes to text, utf-8 bytes, string to bytes, byte converter, text to bytes converter online, free text to bytes converter online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-bytes/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Text to Bytes Converter — Free Online Tool | GetToolKaro"} />
+        <meta property="og:title" content={"Text to Bytes Converter — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/text-to-bytes/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Text to Bytes — Convert Text &amp; Bytes — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Text to Bytes — Convert Text &amp; Bytes — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Text to Bytes Converter — Free Online Tool | GetToolKaro"} />
+        <meta name="twitter:title" content={"Text to Bytes Converter — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Text to Bytes Converter\",\"url\":\"https://gettoolskaro.com/tools/text-to-bytes/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Days Between Two Dates Calculator | GetToolKaro</title>
+        <title>Days Between Two Dates Calculator | GetToolsKaro</title>
         <meta name="description" content={"Days between two dates calculator free: count exact days, weeks, months and years between any two dates. Instant result, no sign-up needed."} />
-        <meta name="keywords" content={"days calculator, days between dates, date calculator, how many days between, countdown calculator, date difference calculator, days calculator online, free days calculator online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/days-calculator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Count days between any two dates and see the gap in weeks, months and years."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/days-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Days Calculator — Count Days Between Two Dates — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Days Calculator — Count Days Between Two Dates — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

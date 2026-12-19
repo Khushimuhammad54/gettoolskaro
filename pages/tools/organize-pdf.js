@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Organize PDF Online — Reorder and Sort Pages | GetToolKaro</title>
+        <title>Organize PDF Online — Reorder and Sort Pages | GetToolsKaro</title>
         <meta name="description" content={"Organize PDF free online — reorder, delete and add pages to your PDF in seconds. No sign-up, no uploads, your files stay private."} />
-        <meta name="keywords" content={"organize pdf, reorder pdf pages, sort pdf pages, rearrange pdf, organize pdf pages online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/organize-pdf/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Organize PDF free online — reorder, delete and add pages to your PDF in seconds. No sign-up, no uploads, your files stay private."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/organize-pdf/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Organize PDF Online — Reorder and Sort Pages — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Organize PDF Online — Reorder and Sort Pages — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
@@ -30,7 +29,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebApplication", "name": "Organize PDF", "url": "https://gettoolskaro.com/tools/organize-pdf/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Organize PDF free online — reorder, delete and add pages to your PDF in seconds. No sign-up, no uploads, your files stay private."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I organize PDF pages?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a PDF file and its pages appear as a list. Move pages up or down, delete the ones you do not need, then press Organize PDF to download the pages in your new order."}}, {"@type": "Question", "name": "Can I add pages from another PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — use the second file picker to add pages from another PDF. Its pages are added to the end of the list, and you can move them anywhere before downloading."}}, {"@type": "Question", "name": "Is my PDF uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The organizing happens entirely inside your browser on your own device. Your documents never leave your phone or computer."}}]}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "Organize PDF", "item": "https://gettoolskaro.com/tools/organize-pdf/"}]}) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"url\": \"https://gettoolskaro.com/tools/organize-pdf/\", \"author\": {\"@type\": \"Person\", \"name\": \"Khushi Muhammad\", \"url\": \"https://gettoolskaro.com/about/\", \"jobTitle\": \"Founder, GetToolKaro\"}, \"speakable\": {\"@type\": \"SpeakableSpecification\", \"cssSelector\": [\"h1\", \".lede\"]}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"url\": \"https://gettoolskaro.com/tools/organize-pdf/\", \"author\": {\"@type\": \"Person\", \"name\": \"Khushi Muhammad\", \"url\": \"https://gettoolskaro.com/about/\", \"jobTitle\": \"Founder, GetToolsKaro\"}, \"speakable\": {\"@type\": \"SpeakableSpecification\", \"cssSelector\": [\"h1\", \".lede\"]}}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
       {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}

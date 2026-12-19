@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Currency Converter — Live Exchange Rates | GetToolKaro</title>
+        <title>Currency Converter — Live Exchange Rates | GetToolsKaro</title>
         <meta name="description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
-        <meta name="keywords" content={"currency converter, exchange rate, usd to pkr, dollar rate today, money converter, forex converter, currency converter online, free currency converter online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/currency-converter/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/currency-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Currency Converter — Live Exchange Rates — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Currency Converter — Live Exchange Rates — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

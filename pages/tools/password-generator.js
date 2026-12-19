@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Password Generator — Create Strong Passwords | GetToolKaro</title>
+        <title>Password Generator — Create Strong Passwords | GetToolsKaro</title>
         <meta name="description" content={"Free password generator. Create strong, random passwords with letters, numbers and symbols — generated securely on your own device, never sent anywhere."} />
-        <meta name="keywords" content={"password generator, strong password generator, random password generator, secure password, create password online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/password-generator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Generate strong random passwords on your own device. Free, private, instant."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/password-generator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Password Generator — Create Strong Passwords — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Password Generator — Create Strong Passwords — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

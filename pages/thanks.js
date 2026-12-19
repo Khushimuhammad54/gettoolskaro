@@ -10,12 +10,12 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Message Sent — Thank You | GetToolKaro</title>
-        <meta name="description" content={"Thank you — your message has been sent to the GetToolKaro team. Free, no sign-up, and it works on phone and computer. Free, no sign-up, and it works on phone and computer."} />
+        <title>Message Sent — Thank You | GetToolsKaro</title>
+        <meta name="description" content={"Thank you — your message has been sent to the GetToolsKaro team. Free, no sign-up, and it works on phone and computer. Free, no sign-up, and it works on phone and computer."} />
         <meta name="robots" content={"noindex, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/thanks/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Message Sent — Thank You — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Message Sent — Thank You — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

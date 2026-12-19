@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image to PDF Converter Free Online | GetToolKaro</title>
+        <title>Image to PDF Converter Free Online | GetToolsKaro</title>
         <meta name="description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
-        <meta name="keywords" content={"image to pdf, jpg to pdf, png to pdf, combine images into pdf, photo to pdf converter, image to pdf online, free image to pdf online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-pdf/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-to-pdf/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Image to PDF Converter — JPG &amp; PNG into One PDF — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Image to PDF Converter — JPG &amp; PNG into One PDF — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

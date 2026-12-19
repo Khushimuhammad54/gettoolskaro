@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Expenditure Calculator Free Online | GetToolKaro</title>
+        <title>Expenditure Calculator Free Online | GetToolsKaro</title>
         <meta name="description" content={"Expenditure calculator free online: add daily expenses, see category totals and average spend, and find where your money goes. Private, no sign-up."} />
-        <meta name="keywords" content={"expenditure calculator, expense calculator, daily expense tracker, kharcha calculator, spending tracker, expense total, expenditure calculator online, free expenditure calculator online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/expenditure-calculator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Expenditure calculator free online: add daily expenses, see category totals and average spend, and find where your money goes. Private, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/expenditure-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Expenditure Calculator — Track Daily Expenses — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Expenditure Calculator — Track Daily Expenses — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

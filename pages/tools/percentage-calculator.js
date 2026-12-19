@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Percentage Calculator — Calculate Percentages | GetToolKaro</title>
+        <title>Percentage Calculator — Calculate Percentages | GetToolsKaro</title>
         <meta name="description" content={"Free percentage calculator. Find what is X% of a number, what percent one number is of another, and percentage increase or decrease. Instant."} />
-        <meta name="keywords" content={"percentage calculator, percent calculator, percentage increase calculator, what is x percent of, percentage change, calculate percentage, percentage calculator online, free percentage calculator online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/percentage-calculator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Calculate percentages, percentage of a number and percentage change in seconds."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/percentage-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Percentage Calculator — Calculate Percentages — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Percentage Calculator — Calculate Percentages — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

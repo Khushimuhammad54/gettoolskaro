@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>World Translate Free — 50+ Languages | GetToolKaro</title>
+        <title>World Translate Free — 50+ Languages | GetToolsKaro</title>
         <meta name="description" content={"World translate free online: translate text between 50+ languages — English, Urdu, Hindi, Arabic, Spanish and more. Instant, no sign-up needed."} />
-        <meta name="keywords" content={"translator, translate, english to urdu, urdu to english, language translator, online translation, tarjuma"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/worldwide-translator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"World translate free online: translate text between 50+ languages — English, Urdu, Hindi, Arabic, Spanish and more. Instant, no sign-up needed."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/worldwide-translator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Worldwide Translator — Translate 50+ Languages — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Worldwide Translator — Translate 50+ Languages — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

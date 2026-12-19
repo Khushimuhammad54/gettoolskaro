@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>House Budget Maker — Monthly Household Budget | GetToolKaro</title>
+        <title>House Budget Maker — Monthly Household Budget | GetToolsKaro</title>
         <meta name="description" content={"Free house budget maker: enter monthly income and expenses — rent, groceries, bills, transport — to see your balance, savings and where the money goes."} />
-        <meta name="keywords" content={"house budget, monthly budget planner, household budget, ghar ka budget, budget maker, family budget calculator, house budget maker online, free house budget maker online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/house-budget/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Free house budget maker: enter your monthly income and household expenses — rent, groceries, bills, transport — to see your balance, savings and where the money goes."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/house-budget/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"House Budget Maker — Monthly Household Budget — GetToolKaro"} />
+        <meta property="og:image:alt" content={"House Budget Maker — Monthly Household Budget — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

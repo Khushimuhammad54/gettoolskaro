@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Scan to PDF — Turn Photos into PDF Free | GetToolKaro</title>
+        <title>Scan to PDF — Turn Photos into PDF Free | GetToolsKaro</title>
         <meta name="description" content={"Scan to PDF free online: turn phone photos or camera scans into one PDF, one page per image. No app, no sign-up — your images never leave your device."} />
-        <meta name="keywords" content={"scan to pdf, photo to pdf, camera to pdf, scan document to pdf, scan to pdf online free"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/scan-to-pdf/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Scan to PDF free online: turn phone photos or camera scans into one PDF, one page per image. No app, no sign-up — your images never leave your device."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/scan-to-pdf/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Scan to PDF — Turn Photos into PDF Free — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Scan to PDF — Turn Photos into PDF Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

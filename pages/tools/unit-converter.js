@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Unit Converter — Length, Weight & Temperature | GetToolKaro</title>
+        <title>Unit Converter — Length, Weight & Temperature | GetToolsKaro</title>
         <meta name="description" content={"Free unit converter: length, weight, area, temperature, volume, speed, time and data — metres to feet, kg to pounds, litres to gallons and more, instantly."} />
-        <meta name="keywords" content={"unit converter, kg to lbs, metres to feet, celsius to fahrenheit, acres to square feet, length converter, weight converter, temperature converter, unit converter online, free unit converter online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/unit-converter/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Convert between metric and imperial units instantly — free and accurate."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/unit-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Unit Converter — Length, Weight &amp; Temperature — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Unit Converter — Length, Weight &amp; Temperature — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

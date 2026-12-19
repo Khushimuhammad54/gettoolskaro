@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Resizer — Resize Images to Exact Pixels | GetToolKaro</title>
+        <title>Image Resizer — Resize Images to Exact Pixels | GetToolsKaro</title>
         <meta name="description" content={"Free image resizer. Resize any image to exact pixel width and height for websites, application forms and social media. Works privately in your browser."} />
-        <meta name="keywords" content={"image resizer, resize image online, resize photo, image size changer, resize image to pixels, photo resizer"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-resizer/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Resize images to any pixel dimensions in your browser. No upload needed."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-resizer/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Image Resizer — Resize Images to Exact Pixels — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Image Resizer — Resize Images to Exact Pixels — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Word Counter — Words & Characters | GetToolKaro</title>
+        <title>Word Counter — Words & Characters | GetToolsKaro</title>
         <meta name="description" content={"Free online word counter: count words, characters, sentences and paragraphs, check reading time and keyword density for SEO. Instant, no sign-up."} />
-        <meta name="keywords" content={"word counter, character counter, count words online, reading time calculator, keyword density checker, word count tool"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/word-counter/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Count words, characters, sentences and reading time instantly. Includes keyword density for SEO writing."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/word-counter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Word Counter — Words, Characters &amp; Reading Time — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Word Counter — Words, Characters &amp; Reading Time — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

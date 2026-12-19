@@ -10,21 +10,20 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Audiobook Speed Calculator — Listening Time | GetToolKaro</title>
+        <title>Audiobook Speed Calculator — Listening Time | GetToolsKaro</title>
         <meta name="description" content={"Free audiobook speed calculator. Enter a book's length and a playback speed to see the real listening time and how much time you save."} />
-        <meta name="keywords" content={"audiobook speed calculator, listening time calculator, playback speed calculator, audiobook time, audiobook speed calculator online, free audiobook speed calculator online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/audiobook-speed-calculator/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Audiobook Speed Calculator — Free Online Tool | GetToolKaro"} />
+        <meta property="og:title" content={"Audiobook Speed Calculator — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free audiobook speed calculator. Enter a book's length and a playback speed to see the real listening time and how much time you save."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/audiobook-speed-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Audiobook Speed Calculator — Listening Time — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Audiobook Speed Calculator — Listening Time — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Audiobook Speed Calculator — Free Online Tool | GetToolKaro"} />
+        <meta name="twitter:title" content={"Audiobook Speed Calculator — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free audiobook speed calculator. Enter a book's length and a playback speed to see the real listening time and how much time you save."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Audiobook Speed Calculator\",\"url\":\"https://gettoolskaro.com/tools/audiobook-speed-calculator/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

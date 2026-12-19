@@ -10,21 +10,20 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>JSON to CSV Converter Free Online | GetToolKaro</title>
+        <title>JSON to CSV Converter Free Online | GetToolsKaro</title>
         <meta name="description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
-        <meta name="keywords" content={"json to csv, csv to json, json csv converter, convert json online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/json-csv-converter/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"JSON ↔ CSV Converter — Free Online Tool | GetToolKaro"} />
+        <meta property="og:title" content={"JSON ↔ CSV Converter — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/json-csv-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"JSON to CSV &amp; CSV to JSON Converter Free Online — GetToolKaro"} />
+        <meta property="og:image:alt" content={"JSON to CSV &amp; CSV to JSON Converter Free Online — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"JSON ↔ CSV Converter — Free Online Tool | GetToolKaro"} />
+        <meta name="twitter:title" content={"JSON ↔ CSV Converter — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"JSON ↔ CSV Converter\",\"url\":\"https://gettoolskaro.com/tools/json-csv-converter/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

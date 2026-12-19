@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>JPG to PNG — Convert JPG to PNG Free Online | GetToolKaro</title>
+        <title>JPG to PNG — Convert JPG to PNG Free Online | GetToolsKaro</title>
         <meta name="description" content={"Convert JPG to PNG free online: turn JPG photos into lossless PNG images in seconds, right in your browser. No sign-up, no uploads — private and free."} />
-        <meta name="keywords" content={"jpg to png, convert jpg to png, jpg to png online, jpg to png free, jpeg to png, convert jpg image to png"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/jpg-to-png/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Convert JPG to PNG free online: turn JPG photos into lossless PNG images in seconds, right in your browser. No sign-up, no uploads — private and free."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/jpg-to-png/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"JPG to PNG — Convert JPG to PNG Free Online — GetToolKaro"} />
+        <meta property="og:image:alt" content={"JPG to PNG — Convert JPG to PNG Free Online — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

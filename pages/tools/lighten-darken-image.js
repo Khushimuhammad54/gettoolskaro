@@ -10,21 +10,20 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Lighten & Darken Image — Brightness Adjuster | GetToolKaro</title>
+        <title>Lighten & Darken Image — Brightness Adjuster | GetToolsKaro</title>
         <meta name="description" content={"Free image brightness tool. Lighten a dark photo or darken a bright one with a simple slider, preview instantly, and download."} />
-        <meta name="keywords" content={"lighten image, darken image, brighten photo online, image brightness adjuster"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/lighten-darken-image/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Lighten / Darken Image — Free Online Tool | GetToolKaro"} />
+        <meta property="og:title" content={"Lighten / Darken Image — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free image brightness tool. Lighten a dark photo or darken a bright one with a simple slider, preview instantly, and download — your image never leaves your device."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/lighten-darken-image/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Lighten &amp; Darken Image — Brightness Adjuster — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Lighten &amp; Darken Image — Brightness Adjuster — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Lighten / Darken Image — Free Online Tool | GetToolKaro"} />
+        <meta name="twitter:title" content={"Lighten / Darken Image — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free image brightness tool. Lighten a dark photo or darken a bright one with a simple slider, preview instantly, and download — your image never leaves your device."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Lighten / Darken Image\",\"url\":\"https://gettoolskaro.com/tools/lighten-darken-image/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

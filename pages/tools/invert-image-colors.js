@@ -10,21 +10,20 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Invert Image Colors — Photo Negative Maker | GetToolKaro</title>
+        <title>Invert Image Colors — Photo Negative Maker | GetToolsKaro</title>
         <meta name="description" content={"Free invert image colors tool. Turn any photo into its negative with one click and download it. Works in your browser — nothing is uploaded."} />
-        <meta name="keywords" content={"invert image colors, photo negative, invert colors online, negative image maker"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/invert-image-colors/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Invert Image Colors — Free Online Tool | GetToolKaro"} />
+        <meta property="og:title" content={"Invert Image Colors — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free invert image colors tool. Turn any photo into its negative with one click and download it. Works in your browser — nothing is uploaded."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/invert-image-colors/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Invert Image Colors — Photo Negative Maker — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Invert Image Colors — Photo Negative Maker — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Invert Image Colors — Free Online Tool | GetToolKaro"} />
+        <meta name="twitter:title" content={"Invert Image Colors — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free invert image colors tool. Turn any photo into its negative with one click and download it. Works in your browser — nothing is uploaded."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Invert Image Colors\",\"url\":\"https://gettoolskaro.com/tools/invert-image-colors/\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"}}" }} />

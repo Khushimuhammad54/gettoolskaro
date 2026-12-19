@@ -1,3 +1,4 @@
+import Head from 'next/head';
 import { useRouter } from 'next/router';
 
 const NAV_GROUPS = [
@@ -46,12 +47,13 @@ export default function App({ Component, pageProps }) {
   const isToolPage = pathname.startsWith('/tools/');
   return (
     <>
+      <Head><meta name="viewport" content="width=device-width, initial-scale=1" /></Head>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="site" id="tk-header">
         <div className="wrap">
           <a className="logo" href="/">
-            <img className="logo-img" src="/logo.png?v=20261224" alt="GetToolKaro logo" width="36" height="36" />
-            Get<span>ToolKaro</span>
+            <img className="logo-img" src="/logo.png?v=20261224" alt="GetToolsKaro logo" width="36" height="36" />
+            Get<span>ToolsKaro</span>
           </a>
           <button id="tk-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tk-main-nav">☰</button>
           <form className="tk-hsearch" role="search" action="/dashboard/" method="get" autoComplete="off">
@@ -94,7 +96,7 @@ export default function App({ Component, pageProps }) {
       <footer className="site">
         <div className="wrap foot-intro">
           <div className="foot-brand">
-            <a className="foot-logo" href="/"><img className="logo-img" src="/logo.png?v=20261224" alt="GetToolKaro logo" width="44" height="44" loading="lazy" /><span>GetToolKaro</span></a>
+            <a className="foot-logo" href="/"><img className="logo-img" src="/logo.png?v=20261224" alt="GetToolsKaro logo" width="44" height="44" loading="lazy" /><span>GetToolsKaro</span></a>
             <p>Free online tools for everyday tasks.</p>
           </div>
           <a className="foot-explore" href="/tools/">Explore all tools <span aria-hidden="true">→</span></a>
@@ -125,7 +127,7 @@ export default function App({ Component, pageProps }) {
             </ul>
           </div>
           <div className="foot-col">
-            <p className="foot-h">GetToolKaro</p>
+            <p className="foot-h">GetToolsKaro</p>
             <ul>
               <li>{JSX_LINK('Blog', '/blog/', pathname)}</li>
               <li>{JSX_LINK('About', '/about/', pathname)}</li>
@@ -139,8 +141,8 @@ export default function App({ Component, pageProps }) {
         </div>
         <div className="wrap foot-bar">
           <nav className="foot-links" aria-label="Legal and support"><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/contact/">Contact Us</a><a href="/sitemap.xml">Sitemap</a></nav>
-          <div className="foot-social"><a href="https://www.facebook.com/khushi.m.10888938/" target="_blank" rel="noopener" aria-label="GetToolKaro on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg></a><a href="https://www.linkedin.com/in/khushi-muhammad-9ba932452" target="_blank" rel="noopener" aria-label="GetToolKaro on LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S.02 4.88.02 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.16h4.52V23H.24V8.16zM8.34 8.16h4.33v2.03h.06c.6-1.14 2.08-2.34 4.28-2.34 4.58 0 5.42 3.01 5.42 6.92V23h-4.52v-7.23c0-1.72-.03-3.94-2.4-3.94-2.4 0-2.77 1.87-2.77 3.81V23H8.34V8.16z"/></svg></a><a href="https://github.com/Khushimuhammad54" target="_blank" rel="noopener" aria-label="GetToolKaro on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 1.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
-          <div className="foot-fine">© 2026 GetToolKaro</div>
+          <div className="foot-social"><a href="https://www.facebook.com/khushi.m.10888938/" target="_blank" rel="noopener" aria-label="GetToolsKaro on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.7-1.6h1.5V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.7H7.8V14h2.7v8h3z"/></svg></a><a href="https://www.linkedin.com/in/khushi-muhammad-9ba932452" target="_blank" rel="noopener" aria-label="GetToolsKaro on LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S.02 4.88.02 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.16h4.52V23H.24V8.16zM8.34 8.16h4.33v2.03h.06c.6-1.14 2.08-2.34 4.28-2.34 4.58 0 5.42 3.01 5.42 6.92V23h-4.52v-7.23c0-1.72-.03-3.94-2.4-3.94-2.4 0-2.77 1.87-2.77 3.81V23H8.34V8.16z"/></svg></a><a href="https://github.com/Khushimuhammad54" target="_blank" rel="noopener" aria-label="GetToolsKaro on GitHub"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 1.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></div>
+          <div className="foot-fine">© 2026 GetToolsKaro</div>
         </div>
       </footer>
 

@@ -11,9 +11,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>OCR PDF Online — Make Scanned PDF Searchable | GetToolKaro</title>
+        <title>OCR PDF Online — Make Scanned PDF Searchable | GetToolsKaro</title>
         <meta name="description" content={"OCR PDF online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
-        <meta name="keywords" content={"ocr pdf, ocr pdf online, make pdf searchable, scanned pdf to searchable pdf, pdf ocr free"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/ocr-pdf/"} />
         <meta property="og:type" content={"website"} />
@@ -21,7 +20,7 @@ export default function Page() {
         <meta property="og:description" content={"OCR PDF online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/ocr-pdf/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"OCR PDF Online — Make Scanned PDF Searchable — GetToolKaro"} />
+        <meta property="og:image:alt" content={"OCR PDF Online — Make Scanned PDF Searchable — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

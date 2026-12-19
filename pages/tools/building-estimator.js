@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Building Estimator — Construction Cost | GetToolKaro</title>
+        <title>Building Estimator — Construction Cost | GetToolsKaro</title>
         <meta name="description" content={"Building structure estimator: estimate house construction cost from plot size, floors and construction type — grey structure or complete."} />
-        <meta name="keywords" content={"building structure estimator, house construction cost, building estimator, grey structure cost, cost per square foot, makaan banane ka kharcha, building structure estimator online, free building structure estimator online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/building-estimator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Estimate house construction cost: enter plot size, floors and construction type (grey structure or complete) to get a full cost estimate with a material breakdown."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/building-estimator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Building Structure Estimator — Construction Cost — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Building Structure Estimator — Construction Cost — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

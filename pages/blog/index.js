@@ -10,24 +10,23 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Blog — Practical Guides for Everyday Tools | GetToolKaro</title>
-        <meta name="description" content={"GetToolKaro blog: practical guides to everyday tools — compress images, calculate your exact age, check BMI, create strong passwords and pick the word count."} />
-        <meta name="keywords" content={"toolkaro blog, how to guides, compress image guide, age calculator guide, bmi guide, password guide, word count guide"} />
+        <title>Blog — Practical Guides for Everyday Tools | GetToolsKaro</title>
+        <meta name="description" content={"GetToolsKaro blog: practical guides to everyday tools — compress images, calculate your exact age, check BMI, create strong passwords and pick the word count."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"GetToolKaro Blog — Practical Guides"} />
+        <meta property="og:title" content={"GetToolsKaro Blog — Practical Guides"} />
         <meta property="og:description" content={"Step-by-step guides for everyday tasks, with free tools to do them instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Blog — Practical Guides for Everyday Tools — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Blog — Practical Guides for Everyday Tools — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"GetToolKaro Blog — Practical Guides"} />
+        <meta name="twitter:title" content={"GetToolsKaro Blog — Practical Guides"} />
         <meta name="twitter:description" content={"Step-by-step guides for everyday tasks, with free tools to do them instantly."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Blog\",\"name\":\"GetToolKaro Blog\",\"url\":\"https://gettoolskaro.com/blog/\",\"dateModified\":\"2026-12-18\",\"description\":\"Practical guides for everyday online tools: image compression, age calculation, BMI, passwords, word counts and browser extensions.\",\"keywords\":\"online tools guides, how to compress image, age calculator guide, bmi guide, strong password guide, word count guide, browser extensions\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"GetToolKaro\",\"url\":\"https://gettoolskaro.com/\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"url\":\"https://gettoolskaro.com/blog/best-browser-extensions/\",\"name\":\"10 Best Free Browser Extensions for Everyone\"},{\"@type\":\"ListItem\",\"position\":2,\"url\":\"https://gettoolskaro.com/blog/compress-image-without-losing-quality/\",\"name\":\"Compress an Image Without Losing Quality\"},{\"@type\":\"ListItem\",\"position\":3,\"url\":\"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/\",\"name\":\"How to Calculate Your Exact Age\"},{\"@type\":\"ListItem\",\"position\":4,\"url\":\"https://gettoolskaro.com/blog/strong-password-guide/\",\"name\":\"Create a Strong Password You Will Remember\"},{\"@type\":\"ListItem\",\"position\":5,\"url\":\"https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/\",\"name\":\"What Is BMI and How Do You Calculate It?\"},{\"@type\":\"ListItem\",\"position\":6,\"url\":\"https://gettoolskaro.com/blog/word-count-guide/\",\"name\":\"How Long Should It Be? A Word Count Guide\"}]}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Blog\",\"name\":\"GetToolsKaro Blog\",\"url\":\"https://gettoolskaro.com/blog/\",\"dateModified\":\"2026-12-18\",\"description\":\"Practical guides for everyday online tools: image compression, age calculation, BMI, passwords, word counts and browser extensions.\",\"keywords\":\"online tools guides, how to compress image, age calculator guide, bmi guide, strong password guide, word count guide, browser extensions\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"GetToolsKaro\",\"url\":\"https://gettoolskaro.com/\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"url\":\"https://gettoolskaro.com/blog/best-browser-extensions/\",\"name\":\"10 Best Free Browser Extensions for Everyone\"},{\"@type\":\"ListItem\",\"position\":2,\"url\":\"https://gettoolskaro.com/blog/compress-image-without-losing-quality/\",\"name\":\"Compress an Image Without Losing Quality\"},{\"@type\":\"ListItem\",\"position\":3,\"url\":\"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/\",\"name\":\"How to Calculate Your Exact Age\"},{\"@type\":\"ListItem\",\"position\":4,\"url\":\"https://gettoolskaro.com/blog/strong-password-guide/\",\"name\":\"Create a Strong Password You Will Remember\"},{\"@type\":\"ListItem\",\"position\":5,\"url\":\"https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/\",\"name\":\"What Is BMI and How Do You Calculate It?\"},{\"@type\":\"ListItem\",\"position\":6,\"url\":\"https://gettoolskaro.com/blog/word-count-guide/\",\"name\":\"How Long Should It Be? A Word Count Guide\"}]}}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
       {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}

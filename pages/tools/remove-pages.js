@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>How to Remove Pages from PDF Free | GetToolKaro</title>
+        <title>How to Remove Pages from PDF Free | GetToolsKaro</title>
         <meta name="description" content={"How to remove pages from a PDF free online: delete the pages you do not need and download the rest in seconds. No sign-up, no uploads, private."} />
-        <meta name="keywords" content={"remove pages from pdf, delete pdf pages, remove pdf pages online, delete pages from pdf free"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/remove-pages/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"How to remove pages from a PDF free online: delete the pages you do not need and download the rest in seconds. No sign-up, no uploads, private."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/remove-pages/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Remove Pages from PDF Online Free — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Remove Pages from PDF Online Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
@@ -30,7 +29,7 @@ export default function Page() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebApplication", "name": "Remove Pages", "url": "https://gettoolskaro.com/tools/remove-pages/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "How to remove pages from a PDF free online: delete the pages you do not need and download the rest in seconds. No sign-up, no uploads, private."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I remove pages from a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a PDF file, type the page numbers to remove — for example 2, or 3-5 — or tick pages in the list that appears, then press Remove Pages."}}, {"@type": "Question", "name": "Can I remove several pages at once?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — list them separated by commas, like 2, 5, 8, or use a range like 4-7. You can also combine the text box with the tick boxes."}}, {"@type": "Question", "name": "Is my PDF uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The removal happens entirely inside your browser on your own device. Your documents never leave your phone or computer."}}]}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "Remove Pages", "item": "https://gettoolskaro.com/tools/remove-pages/"}]}) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"url\": \"https://gettoolskaro.com/tools/remove-pages/\", \"author\": {\"@type\": \"Person\", \"name\": \"Khushi Muhammad\", \"url\": \"https://gettoolskaro.com/about/\", \"jobTitle\": \"Founder, GetToolKaro\"}, \"speakable\": {\"@type\": \"SpeakableSpecification\", \"cssSelector\": [\"h1\", \".lede\"]}}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"url\": \"https://gettoolskaro.com/tools/remove-pages/\", \"author\": {\"@type\": \"Person\", \"name\": \"Khushi Muhammad\", \"url\": \"https://gettoolskaro.com/about/\", \"jobTitle\": \"Founder, GetToolsKaro\"}, \"speakable\": {\"@type\": \"SpeakableSpecification\", \"cssSelector\": [\"h1\", \".lede\"]}}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
       {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}

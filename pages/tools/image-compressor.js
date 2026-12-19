@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Compressor — Compress JPG & PNG Free | GetToolKaro</title>
+        <title>Image Compressor — Compress JPG & PNG Free | GetToolsKaro</title>
         <meta name="description" content={"Free image compressor. Reduce JPG and PNG file size by up to 80% without uploading your images anywhere — compression happens privately in your browser."} />
-        <meta name="keywords" content={"image compressor, compress image online, reduce image size, compress jpg, compress png, image size reducer, shrink photo"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-compressor/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Compress images in your browser. No upload, no watermark, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-compressor/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Image Compressor — Compress JPG &amp; PNG Free — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Image Compressor — Compress JPG &amp; PNG Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

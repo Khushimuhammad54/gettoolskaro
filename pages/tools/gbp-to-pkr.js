@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>GBP to PKR — Pound to Pakistani Rupees | GetToolKaro</title>
+        <title>GBP to PKR — Pound to Pakistani Rupees | GetToolsKaro</title>
         <meta name="description" content={"Convert GBP to PKR with today's live pound to Pakistani rupees rate. Free GBP to PKR converter — check the pound rate in Pakistan, no sign-up."} />
-        <meta name="keywords" content={"gbp to pkr, pound to pkr, gbp pkr, pound to pakistani rupees, gbp to pkr today, pound rate in pakistan, gbp pkr converter"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/gbp-to-pkr/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Convert GBP to PKR with today's live pound to Pakistani rupees rate. Free GBP to PKR converter — check the pound rate in Pakistan, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/gbp-to-pkr/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"GBP to PKR — Pound to Pakistani Rupees — GetToolKaro"} />
+        <meta property="og:image:alt" content={"GBP to PKR — Pound to Pakistani Rupees — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Profit Percentage Calculator — Margin Formula | GetToolKaro</title>
+        <title>Profit Percentage Calculator — Margin Formula | GetToolsKaro</title>
         <meta name="description" content={"Profit percentage calculator free online: use the margin formula to calculate margin, markup and break-even from cost and selling price. No sign-up."} />
-        <meta name="keywords" content={"profit calculator, profit margin calculator, markup calculator, business profit, munafa calculator, break even calculator, profit calculator online, free profit calculator online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/profit-calculator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Profit percentage calculator free online: use the margin formula to calculate margin, markup and break-even from cost and selling price. No sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/profit-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"Profit Calculator — Profit, Margin &amp; Markup — GetToolKaro"} />
+        <meta property="og:image:alt" content={"Profit Calculator — Profit, Margin &amp; Markup — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

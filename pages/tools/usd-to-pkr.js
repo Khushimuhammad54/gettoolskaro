@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>USD to PKR — Dollar Rate in Pakistan Today | GetToolKaro</title>
+        <title>USD to PKR — Dollar Rate in Pakistan Today | GetToolsKaro</title>
         <meta name="description" content={"Convert USD to PKR with today's live dollar rate in Pakistan. Free USD to PKR converter — 1 dollar to Pakistani rupees, updated daily, no sign-up."} />
-        <meta name="keywords" content={"usd to pkr, usd pkr, dollar to pkr, dollar to pakistani rupees, usd to pkr today, dollar rate in pakistan today, usd pkr converter, 1 usd to pkr"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/usd-to-pkr/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Convert USD to PKR with today's live dollar rate in Pakistan. Free USD to PKR converter — 1 dollar to Pakistani rupees, updated daily, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/usd-to-pkr/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"USD to PKR — Dollar Rate in Pakistan Today — GetToolKaro"} />
+        <meta property="og:image:alt" content={"USD to PKR — Dollar Rate in Pakistan Today — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

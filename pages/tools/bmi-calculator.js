@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>BMI Calculator — Check Your Body Mass Index | GetToolKaro</title>
+        <title>BMI Calculator — Check Your Body Mass Index | GetToolsKaro</title>
         <meta name="description" content={"Free BMI calculator. Enter your weight and height to calculate your Body Mass Index, see your weight category and your healthy weight range. Instant results."} />
-        <meta name="keywords" content={"bmi calculator, body mass index, calculate bmi, healthy weight calculator, bmi chart, am I overweight, bmi calculator online, free bmi calculator online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/bmi-calculator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Calculate your BMI from your weight and height and see your healthy weight range."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/bmi-calculator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"BMI Calculator — Check Your Body Mass Index — GetToolKaro"} />
+        <meta property="og:image:alt" content={"BMI Calculator — Check Your Body Mass Index — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

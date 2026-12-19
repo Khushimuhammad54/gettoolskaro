@@ -10,9 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>YouTube Description Generator Free | GetToolKaro</title>
+        <title>YouTube Description Generator Free | GetToolsKaro</title>
         <meta name="description" content={"Free YouTube description generator: build a professional video description with about section, chapters, links and hashtags from a simple form. Copy and paste."} />
-        <meta name="keywords" content={"youtube description generator, video description maker, youtube description template, description for youtube video, youtube description generator online, free youtube description generator online"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/youtube-description-generator/"} />
         <meta property="og:type" content={"website"} />
@@ -20,7 +19,7 @@ export default function Page() {
         <meta property="og:description" content={"Free YouTube description generator: build a professional video description with about section, chapters, links and hashtags from a simple form. Copy and paste."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/youtube-description-generator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"YouTube Description Generator — Pro Descriptions — GetToolKaro"} />
+        <meta property="og:image:alt" content={"YouTube Description Generator — Pro Descriptions — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
