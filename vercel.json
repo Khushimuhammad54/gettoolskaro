@@ -159,6 +159,16 @@
       "source": "/tools/compress-image-to-500kb",
       "destination": "/tools/image-compressor/?size=500",
       "permanent": true
+    },
+    {
+      "source": "/tools/urdu-word-counter/",
+      "destination": "/tools/word-counter/?lang=urdu",
+      "permanent": true
+    },
+    {
+      "source": "/tools/urdu-word-counter",
+      "destination": "/tools/word-counter/?lang=urdu",
+      "permanent": true
     }
   ],
   "headers": [

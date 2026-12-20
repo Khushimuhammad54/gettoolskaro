@@ -57,7 +57,7 @@ const META = {
       ['Why can the Hijri date differ by one day?', 'The Islamic month starts with the moon sighting. Your local date can be one day before or after the calculated date.'],
       ['How many days are in a Hijri year?', 'A Hijri year has 354 or 355 days. It is about 11 days shorter than the Gregorian year.'],
     ],
-    related: [['/tools/zakat-calculator/', 'Zakat Calculator'], ['/tools/days-calculator/', 'Days Calculator'], ['/tools/age-calculator/', 'Age Calculator'], ['/tools/urdu-word-counter/', 'Urdu Word Counter']],
+    related: [['/tools/zakat-calculator/', 'Zakat Calculator'], ['/tools/days-calculator/', 'Days Calculator'], ['/tools/age-calculator/', 'Age Calculator'], ['/tools/word-counter/?lang=urdu', 'Word Counter (Urdu)']],
     note: 'Calculated dates can differ by one day from local moon sighting. For Ramadan and Eid, follow your local announcement.',
   },
   urdu: {

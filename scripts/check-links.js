@@ -412,7 +412,7 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
 // SEO audit report guard (Khushi, 19 Dec 2026): every report opportunity
 // tool must exist and be registered in search (public/ui.js); sitemap must
 // stay split (tools/blog/pages) with an index; homepage OG image must be the
-// generated 113-tools image, not the stale static og-image.png.
+// generated 112-tools image, not the stale static og-image.png.
 {
   const uiJs = fs.readFileSync(path.join(root, 'public/ui.js'), 'utf8');
   for (const slug of ['compress-jpg-to-100kb','compress-png-to-100kb','passport-size-photo','cnic-photo-resizer','exam-form-photo-signature-resizer','sar-to-pkr','aed-to-pkr','gpa-calculator','attendance-calculator','cgpa-to-percentage','compound-interest-calculator','calorie-calculator']) {
@@ -429,7 +429,7 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
   const home = fs.readFileSync(path.join(root, 'pages/index.js'), 'utf8');
   if (!home.includes('/api/og?tool=home')) { console.log('HOMEPAGE OG IMAGE STALE: use /api/og?tool=home'); failures++; }
   const manifest = fs.readFileSync(path.join(root, 'public/manifest.webmanifest'), 'utf8');
-  if (!manifest.includes('113 free online tools')) { console.log('MANIFEST TOOL COUNT STALE'); failures++; }
+  if (!manifest.includes('112 free online tools')) { console.log('MANIFEST TOOL COUNT STALE'); failures++; }
 }
 // Tool-card small-icon guard (Khushi, 19 Dec 2026): every tool card on the
 // homepage, All Tools and dashboard must carry a small SVG icon
@@ -601,4 +601,17 @@ try {
     if (!icPage.includes('value=\\"' + s + '\\"')) { console.log('COMPRESSOR SIZE OPTION MISSING: ' + s + 'KB'); failures++; }
   }
   if (!toolsJs.includes('ic-size')) { console.log('COMPRESSOR TARGET-SIZE LOGIC MISSING in public/tools.js'); failures++; }
+}
+
+// Merged Word Counter guard (Khushi, 20 Dec 2026): English+Urdu+Roman Urdu
+// are ONE tool; the old Urdu page/card must not return, redirect must stay.
+{
+  if (fs.existsSync(path.join(root, 'pages/tools/urdu-word-counter.js'))) { console.log('MERGED URDU WORD COUNTER PAGE BACK'); failures++; }
+  const wc = fs.readFileSync(path.join(root, 'pages/tools/word-counter.js'), 'utf8');
+  if (!wc.includes('wc-lang') || !wc.includes('Can I count Urdu words?')) { console.log('WORD COUNTER URDU MODE MISSING'); failures++; }
+  const vercel = fs.readFileSync(path.join(root, 'vercel.json'), 'utf8');
+  if (!vercel.includes('/tools/urdu-word-counter/') || !vercel.includes('/tools/word-counter/?lang=urdu')) { console.log('URDU WORD COUNTER REDIRECT MISSING'); failures++; }
+  for (const f of ['pages/index.js','pages/tools/index.js','pages/dashboard.js','public/ui.js','public/assistant.js','public/sitemap-tools.xml','public/llms.txt']) {
+    if (fs.readFileSync(path.join(root, f), 'utf8').includes('urdu-word-counter')) { console.log('URDU WORD COUNTER CARD/LISTING BACK: ' + f); failures++; }
+  }
 }
