@@ -99,6 +99,66 @@
       "source": "/tools/online-translator",
       "destination": "/tools/worldwide-translator/",
       "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-10kb/",
+      "destination": "/tools/image-compressor/?size=10",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-10kb",
+      "destination": "/tools/image-compressor/?size=10",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-20kb/",
+      "destination": "/tools/image-compressor/?size=20",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-20kb",
+      "destination": "/tools/image-compressor/?size=20",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-50kb/",
+      "destination": "/tools/image-compressor/?size=50",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-50kb",
+      "destination": "/tools/image-compressor/?size=50",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-100kb/",
+      "destination": "/tools/image-compressor/?size=100",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-100kb",
+      "destination": "/tools/image-compressor/?size=100",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-200kb/",
+      "destination": "/tools/image-compressor/?size=200",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-200kb",
+      "destination": "/tools/image-compressor/?size=200",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-500kb/",
+      "destination": "/tools/image-compressor/?size=500",
+      "permanent": true
+    },
+    {
+      "source": "/tools/compress-image-to-500kb",
+      "destination": "/tools/image-compressor/?size=500",
+      "permanent": true
     }
   ],
   "headers": [

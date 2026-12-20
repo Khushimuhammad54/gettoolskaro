@@ -31,7 +31,7 @@ const dl=page.waitForEvent('download');await page.getByRole('button',{name:'Down
 assert.equal((await dl).suggestedFilename(),'qr-code.png');
 console.log('PASS QR generation and download');
 const sample=await page.evaluate(()=>{const c=document.createElement('canvas');c.width=32;c.height=32;const x=c.getContext('2d');x.fillStyle='red';x.fillRect(0,0,32,32);return c.toDataURL('image/webp').split(',')[1]});
-for(const slug of ['webp-to-jpg','compress-image-to-100kb']){
+for(const slug of ['webp-to-jpg','image-compressor']){
  await visit(slug);
  await page.locator('#image-file').setInputFiles({name:'sample.webp',mimeType:'image/webp',buffer:Buffer.from(sample,'base64')});
  await page.getByRole('button',{name:'Convert image'}).click();
