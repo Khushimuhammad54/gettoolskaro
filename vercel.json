@@ -439,7 +439,19 @@
     },
     {
       "source": "/favicon.ico",
-      "destination": "/logo.png"
+      "destination": "/api/favicon?format=ico"
+    },
+    {
+      "source": "/favicon-48.png",
+      "destination": "/api/favicon?size=48"
+    },
+    {
+      "source": "/favicon-96.png",
+      "destination": "/api/favicon?size=96"
+    },
+    {
+      "source": "/apple-touch-icon.png",
+      "destination": "/api/favicon?size=180"
     }
   ]
 }

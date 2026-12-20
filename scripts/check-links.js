@@ -431,6 +431,31 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
   const manifest = fs.readFileSync(path.join(root, 'public/manifest.webmanifest'), 'utf8');
   if (!manifest.includes('112 free online tools')) { console.log('MANIFEST TOOL COUNT STALE'); failures++; }
 }
+// Favicon guard (Khushi, 20 Dec 2026): Google Search showed the old icon
+// when the homepage only declared a 64x64 query-versioned /logo.png and
+// /favicon.ico rewrote to that PNG. Stable favicon URLs and the full set
+// (ICO + SVG + 48/96/192/512 PNG + 180 apple-touch) must not regress.
+{
+  const doc = fs.readFileSync(path.join(root, 'pages/_document.js'), 'utf8');
+  for (const tag of ['href="/favicon.ico"', 'href="/favicon.svg"', 'sizes="48x48" href="/favicon-48.png"', 'sizes="96x96" href="/favicon-96.png"', 'sizes="192x192" href="/icons/icon-192.png"', 'sizes="512x512" href="/icons/icon-512.png"', 'rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"']) {
+    if (!doc.includes(tag)) { console.log('FAVICON TAG MISSING in pages/_document.js: ' + tag); failures++; }
+  }
+  if (/rel="(?:icon|apple-touch-icon)"[^>]*logo\.png/.test(doc)) { console.log('FAVICON REGRESSION: icon link points at /logo.png again'); failures++; }
+  for (const f of ['public/favicon.svg', 'public/icons/icon-192.png', 'public/icons/icon-512.png', 'api/favicon.js']) {
+    if (!fs.existsSync(path.join(root, f))) { console.log('FAVICON FILE MISSING: ' + f); failures++; }
+  }
+  const favApi = fs.readFileSync(path.join(root, 'api/favicon.js'), 'utf8');
+  if (!favApi.includes("image/x-icon") || !favApi.includes('[16, 32, 48]')) { console.log('FAVICON ICO SERVICE BROKEN: api/favicon.js'); failures++; }
+  const vercelCfg = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
+  const rw = Object.fromEntries((vercelCfg.rewrites || []).map(r => [r.source, r.destination]));
+  for (const [src, dst] of [['/favicon.ico', '/api/favicon?format=ico'], ['/favicon-48.png', '/api/favicon?size=48'], ['/favicon-96.png', '/api/favicon?size=96'], ['/apple-touch-icon.png', '/api/favicon?size=180']]) {
+    if (rw[src] !== dst) { console.log('FAVICON REWRITE MISSING/WRONG: ' + src + ' -> ' + rw[src]); failures++; }
+  }
+  const manifestIcons = JSON.parse(fs.readFileSync(path.join(root, 'public/manifest.webmanifest'), 'utf8')).icons || [];
+  for (const s of ['192x192', '512x512']) {
+    if (!manifestIcons.some(i => i.sizes === s && i.type === 'image/png')) { console.log('MANIFEST ICON MISSING: ' + s); failures++; }
+  }
+}
 // Tool-card small-icon guard (Khushi, 19 Dec 2026): every tool card on the
 // homepage, All Tools and dashboard must carry a small SVG icon
 // (<use href="#tk-...">) whose symbol is defined in that page's sprite,
