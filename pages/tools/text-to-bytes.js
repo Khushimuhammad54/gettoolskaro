@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Text to Bytes — Convert Text & Bytes | GetToolsKaro</title>
-        <meta name="description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text."} />
+        <title>Text to Bytes Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-bytes/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Text to Bytes Converter — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=text-to-bytes"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-19\",\"name\":\"Text to Bytes Converter\",\"url\":\"https://gettoolskaro.com/tools/text-to-bytes/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-20\",\"name\":\"Text to Bytes Converter\",\"url\":\"https://gettoolskaro.com/tools/text-to-bytes/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"How many bytes is the letter A?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"One byte: 65 in decimal, 41 in hex. Most basic English letters and digits are one byte in UTF-8.\"}}, {\"@type\": \"Question\", \"name\": \"Why is an emoji 4 bytes?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Emoji live far beyond the original 128-character ASCII set, so UTF-8 uses up to four bytes to represent them.\"}}, {\"@type\": \"Question\", \"name\": \"What numbers can I paste for Bytes \\u2192 Text?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Any list of numbers from 0 to 255, separated by spaces or commas \\u2014 for example 72 101 108 108 111 spells 'Hello'.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Text to Bytes Converter\",\"item\":\"https://gettoolskaro.com/tools/text-to-bytes/\"}]}" }} />
 </Head>

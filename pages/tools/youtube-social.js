@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Free YouTube & Social Media Tools | GetToolsKaro</title>
-        <meta name="description" content={"Grow a channel with better tags, descriptions, hashtags and thumbnails. Generate search-friendly YouTube tags, write a description in minutes, and."} />
+        <title>YouTube & Social Tools Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Grow a channel with better tags, descriptions, hashtags and thumbnails.. Free online, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/youtube-social/"} />
         <meta property="og:type" content={"website"} />

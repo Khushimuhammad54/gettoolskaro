@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Days Between Two Dates Calculator | GetToolsKaro</title>
+        <title>Days Calculator Free Online — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Days between two dates calculator free: count exact days, weeks, months and years between any two dates. Instant result, no sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/days-calculator/"} />

@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Split PDF Online Free | GetToolsKaro</title>
+        <title>Split PDF Free Online — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"How to split PDF pages free online: separate pages in a PDF into one file per page, or extract only the pages you need. No sign-up, no uploads."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-splitter/"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Split PDF — Extract Pages or Split into Pages"} />
         <meta name="twitter:description" content={"Split PDF files free online: extract a page range into a new PDF, or split a PDF into one file per page. No sign-up, no uploads — done privately in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=pdf-splitter"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"PDF Splitter\", \"url\": \"https://gettoolskaro.com/tools/pdf-splitter/\", \"description\": \"Split PDF files free online: extract a page range into a new PDF, or split a PDF into one file per page. No sign-up, no uploads — done privately in your browser.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"PDF Splitter\", \"url\": \"https://gettoolskaro.com/tools/pdf-splitter/\", \"description\": \"Split PDF files free online: extract a page range into a new PDF, or split a PDF into one file per page. No sign-up, no uploads — done privately in your browser.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How do I extract only some pages from a PDF?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Choose the PDF, keep the mode on Extract a page range, type the first and last page numbers, and press Split PDF. A new PDF with just those pages downloads instantly.\"}}, {\"@type\": \"Question\", \"name\": \"What does Split into single pages do?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"It creates one small PDF for every page of your document and packs them into a single ZIP file for easy download.\"}}, {\"@type\": \"Question\", \"name\": \"Is my PDF uploaded anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Splitting happens entirely in your browser on your own device. Password-protected PDFs cannot be split.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Split PDF\",\"item\":\"https://gettoolskaro.com/tools/pdf-splitter/\"}]}" }} />
 </Head>

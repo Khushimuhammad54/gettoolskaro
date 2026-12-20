@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Calculators Free Online | GetToolsKaro</title>
-        <meta name="description" content={"Quick answers for money, health, study and home: exact age, BMI, loan payments, profit margin, percentages, dates and budgets. Type your numbers and."} />
+        <title>Calculators Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Quick answers for money, health, study and home: exact age, BMI, loan payments, profit margin, percentages, dates and budgets.. Free online, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/calculators/"} />
         <meta property="og:type" content={"website"} />

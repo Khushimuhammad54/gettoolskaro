@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Free Jobs & Career Tools — CV & Job Search | GetToolsKaro</title>
-        <meta name="description" content={"Build a clean CV with live preview, search live jobs, and prepare applications faster. Practical career tools for students, fresh graduates and."} />
+        <title>Free Jobs & Career Tools Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Build a clean CV with live preview, search live jobs, and prepare applications faster.. Free online, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/jobs-career/"} />
         <meta property="og:type" content={"website"} />

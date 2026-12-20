@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Robots.txt Generator Free Online | GetToolsKaro</title>
-        <meta name="description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt file for your website."} />
+        <title>Robots.txt Generator Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/robots-generator/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Robots.txt Generator — Create a robots.txt File"} />
         <meta name="twitter:description" content={"Free robots.txt generator: choose what search engines may crawl, block folders, add your sitemap, and download a ready robots.txt file for your website."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=robots-generator"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"Robots.txt Generator\", \"url\": \"https://gettoolskaro.com/tools/robots-generator/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Robots.txt Generator\", \"url\": \"https://gettoolskaro.com/tools/robots-generator/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Where does robots.txt go?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"At the very root of your domain: https://yoursite.com/robots.txt. It must be a plain text file named exactly \\u201crobots.txt\\u201d.\"}}, {\"@type\": \"Question\", \"name\": \"Should I block my admin folder?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 blocking /admin/ or /wp-admin/ keeps crawlers out of login and management areas and saves your crawl budget for real content.\"}}, {\"@type\": \"Question\", \"name\": \"What happens if I have no robots.txt?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Crawlers assume everything is allowed. That is fine for many small sites, but adding the file with your sitemap line helps search engines find pages faster.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Robots.txt Generator\",\"item\":\"https://gettoolskaro.com/tools/robots-generator/\"}]}" }} />
 </Head>

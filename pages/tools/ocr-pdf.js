@@ -11,7 +11,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>OCR PDF Online — Make Scanned PDF Searchable | GetToolsKaro</title>
+        <title>OCR PDF Free Online — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"OCR PDF online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/ocr-pdf/"} />

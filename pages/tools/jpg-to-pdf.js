@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>JPG to PDF — Convert JPG to PDF Free Online | GetToolsKaro</title>
+        <title>JPG to PDF Free Online — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Convert JPG to PDF free online: turn JPG photos into a single PDF file, one image per page. No sign-up, no uploads — private, in your browser."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/jpg-to-pdf/"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"JPG to PDF — Convert JPG to PDF Free Online"} />
         <meta name="twitter:description" content={"Convert JPG to PDF free online: turn JPG photos into a single PDF file, one image per page. No sign-up, no uploads — private, in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=jpg-to-pdf"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "dateModified": "2026-12-19", "name": "JPG to PDF", "url": "https://gettoolskaro.com/tools/jpg-to-pdf/", "description": "Convert JPG to PDF free online: turn JPG photos into a single PDF file, one image per page. No sign-up, no uploads — private, in your browser."}) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "WebPage", "dateModified": "2026-12-20", "name": "JPG to PDF", "url": "https://gettoolskaro.com/tools/jpg-to-pdf/", "description": "Convert JPG to PDF free online: turn JPG photos into a single PDF file, one image per page. No sign-up, no uploads — private, in your browser."}) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert JPG to PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Choose one or more JPG images and press Create PDF. Each JPG becomes one page of the finished PDF, in the order you selected them."}}, {"@type": "Question", "name": "Can I convert multiple JPG files into one PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — select as many JPG images as you like and they are combined into a single PDF, one image per page."}}, {"@type": "Question", "name": "Are my JPG images uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The PDF is assembled entirely in your browser; your images never leave your device."}}]}) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gettoolskaro.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools Dashboard", "item": "https://gettoolskaro.com/dashboard/"}, {"@type": "ListItem", "position": 3, "name": "JPG to PDF", "item": "https://gettoolskaro.com/tools/jpg-to-pdf/"}]}) }} />
 </Head>

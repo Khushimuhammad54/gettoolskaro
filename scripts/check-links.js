@@ -558,6 +558,26 @@ const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britan
       if (warnOnly.test(u)) console.log('WARN ' + line); else { console.log(line); failures++; }
     }
   }
+
+// Competitor SEO guard (Khushi, 20 Dec 2026, Phase 2): every tool page title
+// must carry the Free + No Sign-Up formula (literal title, or the
+// ChecklistTool/PakistanTool component template), and meta/description must
+// mention no sign-up. Fail if a new tool ships without it.
+try {
+  const checklist = fs.readFileSync(path.join(root, 'components/ChecklistTool.js'), 'utf8');
+  const pakistan = fs.readFileSync(path.join(root, 'components/PakistanTool.js'), 'utf8');
+  if (!checklist.includes("Free — No Sign-Up")) { console.log('SEO FORMULA GUARD: ChecklistTool title template lost Free/No Sign-Up'); failures++; }
+  for (const f of walk(path.join(root, 'pages', 'tools'))) {
+    const t = fs.readFileSync(f, 'utf8');
+    const rel = path.relative(root, f);
+    const title = (t.match(/<title>([^<]+)<\/title>/) || [])[1];
+    if (title && !/No Sign-Up/.test(title)) { console.log(`SEO FORMULA TITLE MISSING No Sign-Up in ${rel}: ${title}`); failures++; }
+    if (!title && !t.includes('ChecklistTool') && !t.includes('PakistanTool')) { console.log(`SEO FORMULA TITLE NOT FOUND in ${rel}`); failures++; }
+    if (!/no sign-up/i.test(t) && !t.includes('ChecklistTool') && !t.includes('PakistanTool')) { console.log(`SEO FORMULA META MISSING no sign-up in ${rel}`); failures++; }
+  }
+  const pakTitles = [...pakistan.matchAll(/title: '([^']+)'/g)].map((m) => m[1]);
+  for (const t of pakTitles) if (!/No Sign-Up/.test(t)) { console.log(`SEO FORMULA TITLE MISSING No Sign-Up in components/PakistanTool.js: ${t}`); failures++; }
+} catch (e) { console.log('SEO FORMULA GUARD ERROR: ' + e.message); failures++; }
   console.log(failures ? `\nFAIL: ${failures} issue(s)` : '\nOK: titles, internal and external links clean');
   process.exit(failures ? 1 : 0);
 })();

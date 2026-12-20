@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image to PDF Converter Free Online | GetToolsKaro</title>
-        <meta name="description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
+        <title>Image to PDF Converter Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page.. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-pdf/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Image to PDF Converter — JPG & PNG into One PDF"} />
         <meta name="twitter:description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser — no uploads."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=image-to-pdf"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"Image to PDF Converter\", \"url\": \"https://gettoolskaro.com/tools/image-to-pdf/\", \"description\": \"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser \\u2014 no uploads.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Image to PDF Converter\", \"url\": \"https://gettoolskaro.com/tools/image-to-pdf/\", \"description\": \"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. Private, in your browser \\u2014 no uploads.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How many images can I combine?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"As many as your device can handle comfortably — each image becomes one page of the PDF, in the order you selected them.\"}},{\"@type\":\"Question\",\"name\":\"Which image formats are supported?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"JPG, PNG, WebP and most other formats your browser can display. Images are placed on standard A4-style pages, centred and scaled to fit.\"}},{\"@type\":\"Question\",\"name\":\"Are my images uploaded?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The PDF is assembled entirely in your browser; your images never leave your device.\"}},{\"@type\":\"Question\",\"name\":\"Can I convert PNG to PDF?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes — to convert PNG to PDF, choose your PNG images in the Image to PDF converter and press Create PDF. Each PNG becomes one page of the finished PDF, free with no sign-up.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Image to PDF\",\"item\":\"https://gettoolskaro.com/tools/image-to-pdf/\"}]}" }} />
 </Head>

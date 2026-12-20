@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Square Root Calculator — Square, Cube Roots | GetToolsKaro</title>
-        <meta name="description" content={"Free square root calculator: find square roots, cube roots and any nth root of a number instantly, with the checking power shown."} />
+        <title>Square Root Calculator Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Free square root calculator: find square roots, cube roots and any nth root of a number instantly, with the checking power shown. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/root-calculator/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Square Root Calculator — Square, Cube Roots"} />
         <meta name="twitter:description" content={"Free square root calculator: find square roots, cube roots and any nth root of a number instantly, with the checking power shown."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=root-calculator"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-19\",\"name\":\"Root Calculator\",\"url\":\"https://gettoolskaro.com/tools/root-calculator/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-20\",\"name\":\"Root Calculator\",\"url\":\"https://gettoolskaro.com/tools/root-calculator/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"What is the square root of 144?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The square root of 144 is 12, because 12 squared (12 \\u00d7 12) equals 144. Enter 144 with degree 2 above to see it.\"}}, {\"@type\": \"Question\", \"name\": \"Can I find the cube root of a negative number?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Odd roots (cube root, 5th root\\u2026) of negative numbers are real \\u2014 the cube root of \\u221227 is \\u22123. Even roots of negative numbers are not real numbers, and the calculator will say so.\"}}, {\"@type\": \"Question\", \"name\": \"What does nth root mean?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The nth root of a number is the value that, multiplied by itself n times, gives the original number. Degree 2 is the square root, degree 3 is the cube root.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Root Calculator\",\"item\":\"https://gettoolskaro.com/tools/root-calculator/\"}]}" }} />
 </Head>

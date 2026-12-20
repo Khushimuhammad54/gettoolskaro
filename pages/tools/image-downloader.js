@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Download Image from Link Free Online | GetToolsKaro</title>
+        <title>Download Image from Link Free — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Download image from link free online. Paste a JPG, PNG or WebP image URL and save the file to your phone or computer. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-downloader/"} />

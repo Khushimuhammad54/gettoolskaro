@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Whois Lookup & Domain Age Checker Free Online | GetToolsKaro</title>
-        <meta name="description" content={"Free whois lookup. Find any domain's registrar, registration date, expiry date, nameservers and exact age — using the official RDAP registry service."} />
+        <title>Whois Lookup Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Free whois lookup.. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/whois-lookup/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Whois & Domain Age Checker — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free whois lookup. Find any domain's registrar, registration date, expiry date, nameservers and exact age — using the official RDAP registry service."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=whois-lookup"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-19\",\"name\":\"Whois & Domain Age Checker\",\"url\":\"https://gettoolskaro.com/tools/whois-lookup/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-20\",\"name\":\"Whois & Domain Age Checker\",\"url\":\"https://gettoolskaro.com/tools/whois-lookup/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Why is the owner's name and email hidden?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Privacy laws and registrar privacy services hide personal details for most domains now. You will still see the registrar, dates and nameservers, which are public.\"}}, {\"@type\": \"Question\", \"name\": \"How is domain age calculated?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"From the registration (creation) date in the registry record to today \\u2014 shown in years and days.\"}}, {\"@type\": \"Question\", \"name\": \"A lookup failed \\u2014 why?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Some small or country registries do not offer RDAP data, and brand-new domains can take a little time to appear. Try again later, or check a different domain.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Whois & Domain Age Checker\",\"item\":\"https://gettoolskaro.com/tools/whois-lookup/\"}]}" }} />
 </Head>

@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Convert Word to PDF Free Online | GetToolsKaro</title>
-        <meta name="description" content={"Convert Word to PDF free online: turn a .docx document into a PDF in seconds. Text-only conversion — layout and images are not kept. No uploads."} />
+        <title>Convert Word to PDF Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Convert Word to PDF free online: turn a .docx document into a PDF in seconds. Text-only conversion — layout and images are not kept. No uploads. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/word-to-pdf/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Convert Word to PDF Free Online | GetToolsKaro"} />
         <meta name="twitter:description" content={"Convert Word to PDF free online: turn a .docx document into a PDF in seconds. Text-only conversion — layout and images are not kept. No uploads."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=word-to-pdf"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"Word to PDF\", \"url\": \"https://gettoolskaro.com/tools/word-to-pdf/\", \"description\": \"Convert Word to PDF free online: turn a .docx document into a PDF in seconds. Text-only conversion — layout and images are not kept. No uploads.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Word to PDF\", \"url\": \"https://gettoolskaro.com/tools/word-to-pdf/\", \"description\": \"Convert Word to PDF free online: turn a .docx document into a PDF in seconds. Text-only conversion — layout and images are not kept. No uploads.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How do I convert Word to PDF?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Choose a .docx file and press Convert to PDF. The document's text is written into a PDF that downloads instantly.\"}}, {\"@type\": \"Question\", \"name\": \"Is the layout preserved?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No — this is a text-only conversion. The words are kept in order, but layout, fonts, tables and images are not carried over.\"}}, {\"@type\": \"Question\", \"name\": \"Is my document uploaded anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The conversion runs entirely in your browser. Your file never leaves your device.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gettoolskaro.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Tools Dashboard\", \"item\": \"https://gettoolskaro.com/dashboard/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Word to PDF\", \"item\": \"https://gettoolskaro.com/tools/word-to-pdf/\"}]}" }} />
 </Head>

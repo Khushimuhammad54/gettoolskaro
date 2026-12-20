@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Free SEO & Web Tools for Website Owners | GetToolsKaro</title>
-        <meta name="description" content={"Check DNS and WHOIS records, generate meta tags and robots.txt, shorten links and test whether a site looks safe. Practical checks for bloggers, shop."} />
+        <title>SEO & Web Tools Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Check DNS and WHOIS records, generate meta tags and robots.txt, shorten links and test whether a site looks safe.. Free online, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/seo-web-tools/"} />
         <meta property="og:type" content={"website"} />

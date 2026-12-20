@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Free Image Tools — Compress, Resize & Convert | GetToolsKaro</title>
-        <meta name="description" content={"Compress photos for WhatsApp, resize images to exact pixels, convert between JPG, PNG and WebP, pick colours, invert a photo and extract text from a."} />
+        <title>Free Image Tools Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Compress. Free online, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-tools/"} />
         <meta property="og:type" content={"website"} />

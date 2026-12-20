@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Edit PDF Online — Add Text to Any PDF Free | GetToolsKaro</title>
+        <title>Edit PDF Free Online — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Edit PDF online free: add your own text to any PDF page, choose the position and size, and download the edited PDF. No sign-up, no uploads."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/edit-pdf/"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Edit PDF Online — Add Text to Any PDF Free"} />
         <meta name="twitter:description" content={"Edit PDF online free: add your own text to any PDF page, choose the position and size, and download the edited PDF. No sign-up, no uploads — edited privately in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=edit-pdf"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"Edit PDF Online\", \"url\": \"https://gettoolskaro.com/tools/edit-pdf/\", \"description\": \"Edit PDF online free: add your own text to any PDF page, choose the position and size, and download the edited PDF. No sign-up, no uploads — edited privately in your browser.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Edit PDF Online\", \"url\": \"https://gettoolskaro.com/tools/edit-pdf/\", \"description\": \"Edit PDF online free: add your own text to any PDF page, choose the position and size, and download the edited PDF. No sign-up, no uploads — edited privately in your browser.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Can I change text that is already in the PDF?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"This tool adds new text on top of a PDF page; it cannot rewrite or delete text that is already printed in the document. For that, use the original document or a full desktop PDF editor.\"}}, {\"@type\": \"Question\", \"name\": \"Is my PDF uploaded to a server?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The editing happens entirely inside your browser on your own device. Your document never leaves your phone or computer.\"}}, {\"@type\": \"Question\", \"name\": \"Which PDFs can I edit?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Any normal PDF works, including scanned pages — your text is stamped on top of the page. Password-protected PDFs cannot be edited.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Edit PDF\",\"item\":\"https://gettoolskaro.com/tools/edit-pdf/\"}]}" }} />
 </Head>

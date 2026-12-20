@@ -6,7 +6,7 @@ const num = (v) => { const n = Number(v); return Number.isFinite(n) && n > 0 ? n
 
 const META = {
   zakat: {
-    slug: 'zakat-calculator', title: 'Zakat Calculator Online Free | GetToolsKaro',
+    slug: 'zakat-calculator', title: 'Zakat Calculator Free — No Sign-Up | GetToolsKaro',
     h1: 'Zakat Calculator', lede: 'Work out your Zakat at 2.5% on cash, gold, silver and business assets. Free, private, no sign-up.',
     desc: 'Free Zakat calculator: add cash, gold, silver and business assets, subtract debts, and see 2.5% Zakat against the nisab. No sign-up.',
     steps: ['Add your cash and bank balance.', 'Add gold and silver weight and today\u2019s price per gram.', 'Add business stock or other zakatable assets.', 'Subtract debts you must pay now.', 'Tap Calculate to see if you reach nisab and your Zakat.'],
@@ -20,9 +20,9 @@ const META = {
     note: 'This is a simple estimate, not a fatwa. For your exact case, ask a trusted scholar.',
   },
   electricity: {
-    slug: 'electricity-bill-calculator-pakistan', title: 'Electricity Bill Calculator Pakistan | GetToolsKaro',
-    h1: 'Electricity Bill Calculator Pakistan', lede: 'Estimate your bijli bill from units used, with protected and unprotected slab rates. Free, no sign-up.',
-    desc: 'Free electricity bill calculator for Pakistan: enter units, pick protected or unprotected, and estimate your bijli bill with slab rates and fixed charge.',
+    slug: 'electricity-bill-calculator-pakistan', title: 'Electricity Bill Free — No Sign-Up | GetToolsKaro',
+    h1: 'Electricity Bill Free — No Sign-Up', lede: 'Estimate your bijli bill from units used, with protected and unprotected slab rates. Free, no sign-up.',
+    desc: 'Free electricity bill calculator for Pakistan: enter units, pick protected or unprotected, and estimate your bijli bill with slab rates and fixed charge. No sign-up.',
     steps: ['Read the units used on your meter or last bill.', 'Pick your category: protected, unprotected or lifeline.', 'Enter your sanctioned load in kW, if you know it.', 'Add fuel or quarterly adjustment per unit, if your bill shows it.', 'Tap Calculate for an itemised estimate.'],
     faqs: [
       ['Who is a protected consumer?', 'A home that used 200 units or less in each of the last 6 months. Protected homes pay Rs 10.54 per unit for the first 100 units and Rs 13.01 for the next 100.'],
@@ -34,7 +34,7 @@ const META = {
     note: 'Estimate only, using the domestic tariff notified in S.R.O. 279(I)/2026. Your official bill is the final word.',
   },
   tax: {
-    slug: 'salary-tax-calculator-pakistan', title: 'Salary Tax Calculator Pakistan 2026-27 | GetToolsKaro',
+    slug: 'salary-tax-calculator-pakistan', title: 'Salary Tax Calculator Free — No Sign-Up | GetToolsKaro',
     h1: 'Salary Tax Calculator Pakistan', lede: 'See your monthly and yearly income tax on salary for 2026-27, with the new FBR slabs. Free, no sign-up.',
     desc: 'Free salary tax calculator for Pakistan 2026-27: enter monthly salary and see income tax, take-home pay and your FBR slab. No sign-up.',
     steps: ['Enter your monthly taxable salary in rupees.', 'Tap Calculate.', 'Read your yearly tax, monthly tax and take-home pay.', 'Check which slab your salary falls in.'],
@@ -48,7 +48,7 @@ const META = {
     note: 'Estimate for salaried income in tax year 2026-27 (Finance Act 2026). Confirm with FBR or a tax advisor before filing.',
   },
   hijri: {
-    slug: 'hijri-date-converter', title: 'Hijri Date Converter Online Free | GetToolsKaro',
+    slug: 'hijri-date-converter', title: 'Hijri Date Converter Free — No Sign-Up | GetToolsKaro',
     h1: 'Hijri Date Converter', lede: 'Convert any date between the Gregorian calendar and the Islamic Hijri calendar. Free, no sign-up.',
     desc: 'Free Hijri date converter: turn a Gregorian date into the Islamic date, or a Hijri date back into Gregorian. No sign-up, works on mobile.',
     steps: ['Pick a Gregorian date to see the Hijri date.', 'Or enter a Hijri day, month and year.', 'Tap Convert.', 'Read the result below.'],
@@ -61,7 +61,7 @@ const META = {
     note: 'Calculated dates can differ by one day from local moon sighting. For Ramadan and Eid, follow your local announcement.',
   },
   urdu: {
-    slug: 'urdu-word-counter', title: 'Urdu Word Counter Online Free | GetToolsKaro',
+    slug: 'urdu-word-counter', title: 'Urdu Word Counter Free — No Sign-Up | GetToolsKaro',
     h1: 'Urdu Word Counter', lede: 'Count Urdu words, characters and sentences as you type. Free, private, no sign-up.',
     desc: 'Free Urdu word counter: paste Urdu text and count words, characters, sentences and reading time instantly in your browser. No sign-up.',
     steps: ['Paste or type your Urdu text.', 'Words and characters count as you type.', 'Use Clean spaces to fix extra gaps.', 'Copy the cleaned text if you need it.'],

@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Free Converters & Text Tools Online | GetToolsKaro</title>
-        <meta name="description" content={"Convert currency, units, text case, Morse code and data formats in seconds. Count words, clean line breaks, translate words and turn plain text into."} />
+        <title>Converters & Text Tools Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Convert currency, units, text case, Morse code and data formats in seconds.. Free online, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/converters/"} />
         <meta property="og:type" content={"website"} />

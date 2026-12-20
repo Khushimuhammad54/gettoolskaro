@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Unzip Files — Extract ZIP Archives in Browser | GetToolsKaro</title>
-        <meta name="description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
+        <title>Unzip Files Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need.. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/unzip-files/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Unzip Files Online — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free online unzip tool. Open a ZIP file in your browser, see everything inside, and download the files you need. Nothing is uploaded to any server."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=unzip-files"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-19\",\"name\":\"Unzip Files Online\",\"url\":\"https://gettoolskaro.com/tools/unzip-files/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-20\",\"name\":\"Unzip Files Online\",\"url\":\"https://gettoolskaro.com/tools/unzip-files/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Is it safe to unzip private files here?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 the archive is opened on your own device; nothing is sent to a server. The file list and downloads all happen in your browser.\"}}, {\"@type\": \"Question\", \"name\": \"Which formats are supported?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"ZIP archives (.zip). Other formats like RAR and 7z need dedicated software and are not supported in the browser.\"}}, {\"@type\": \"Question\", \"name\": \"Is there a size limit?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Only your device's memory. Most everyday ZIP files \\u2014 documents, photos, small projects \\u2014 work fine.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Unzip Files Online\",\"item\":\"https://gettoolskaro.com/tools/unzip-files/\"}]}" }} />
 </Head>

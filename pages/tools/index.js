@@ -9,7 +9,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>All Free Online Tools: PDF & Image | GetToolsKaro</title>
+        <title>All Free Online Tools — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Browse 119 free online tools: PDF to Word converter, JPG & PNG image tools, age calculator, text & file tools. No sign-up — runs in your browser."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/"} />

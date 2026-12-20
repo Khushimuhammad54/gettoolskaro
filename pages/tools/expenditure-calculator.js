@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Expenditure Calculator Free Online | GetToolsKaro</title>
+        <title>Expenditure Calculator Free — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Expenditure calculator free online: add daily expenses, see category totals and average spend, and find where your money goes. Private, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/expenditure-calculator/"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Expenditure Calculator — Track Daily Expenses"} />
         <meta name="twitter:description" content={"Expenditure calculator free online: add daily expenses, see category totals and average spend, and find where your money goes. Private, no sign-up."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=expenditure-calculator"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"Expenditure Calculator\", \"url\": \"https://gettoolskaro.com/tools/expenditure-calculator/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Expenditure Calculator\", \"url\": \"https://gettoolskaro.com/tools/expenditure-calculator/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Is my expense list saved?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 in your own browser's local storage on this device, so it is still here when you come back. It is never sent to a server, and clearing the list deletes it completely.\"}}, {\"@type\": \"Question\", \"name\": \"Can I remove a single expense?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Every item in the list has a remove button, and the totals update instantly.\"}}, {\"@type\": \"Question\", \"name\": \"What is the difference between this and the House Budget Maker?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The Budget Maker is a plan you set before the month; this calculator records what you actually spend, item by item, as it happens.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Expenditure Calculator\",\"item\":\"https://gettoolskaro.com/tools/expenditure-calculator/\"}]}" }} />
 </Head>

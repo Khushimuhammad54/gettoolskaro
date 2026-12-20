@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Resizer — Resize Images to Exact Pixels | GetToolsKaro</title>
-        <meta name="description" content={"Free image resizer. Resize any image to exact pixel width and height for websites, application forms and social media. Works privately in your browser."} />
+        <title>Image Resizer Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Free image resizer. Resize any image to exact pixel width and height for websites, application forms and social media.. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-resizer/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Image Resizer — Exact Pixel Sizes, Free"} />
         <meta name="twitter:description" content={"Resize images to any pixel dimensions in your browser. No upload needed."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=image-resizer"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-19\",\"name\":\"Image Resizer\",\"url\":\"https://gettoolskaro.com/tools/image-resizer/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-20\",\"name\":\"Image Resizer\",\"url\":\"https://gettoolskaro.com/tools/image-resizer/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What size should a passport-style photo be?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Requirements vary by country and form. A common digital size is 350 × 450 pixels or 600 × 600 pixels. Always check the exact pixel and file-size requirements on the form, then set those numbers here and compress afterwards if the file is still too large.\"}},{\"@type\":\"Question\",\"name\":\"Will resizing make my image blurry?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Making an image smaller stays sharp. Making it much larger than the original can look soft, because the tool has to stretch existing pixels. For best quality, start from the largest original you have.\"}},{\"@type\":\"Question\",\"name\":\"Are my images uploaded anywhere?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Resizing happens on your own device inside your browser. Nothing is sent to a server.\"}},{\"@type\":\"Question\",\"name\":\"How do I resize an image?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Choose an image, set the exact width and height you need, and press Resize image. The resized image downloads instantly — free, in your browser, with no sign-up.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Image Resizer\",\"item\":\"https://gettoolskaro.com/tools/image-resizer/\"}]}" }} />
 </Head>

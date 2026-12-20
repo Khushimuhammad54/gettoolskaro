@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>House Budget Maker — Monthly Household Budget | GetToolsKaro</title>
-        <meta name="description" content={"Free house budget maker: enter monthly income and expenses — rent, groceries, bills, transport — to see your balance, savings and where the money goes."} />
+        <title>House Budget Maker Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Free. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/house-budget/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"House Budget Maker — Monthly Household Budget"} />
         <meta name="twitter:description" content={"Free house budget maker: enter your monthly income and household expenses — rent, groceries, bills, transport — to see your balance, savings and where the money goes."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=house-budget"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"House Budget Maker\", \"url\": \"https://gettoolskaro.com/tools/house-budget/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"House Budget Maker\", \"url\": \"https://gettoolskaro.com/tools/house-budget/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What if my expenses are more than my income?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The maker shows the shortfall in red. Look at the biggest categories first \\u2014 usually rent, groceries and transport \\u2014 and trim wants before needs. Even a small monthly saving goal, kept consistently, beats a large one that collapses.\"}}, {\"@type\": \"Question\", \"name\": \"How much should a family save each month?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A common target is 10\\u201320% of income. If that is impossible right now, start with any fixed amount and raise it as income grows.\"}}, {\"@type\": \"Question\", \"name\": \"Is my budget data saved anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The calculation happens in your browser and nothing is sent to a server.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"House Budget Maker\",\"item\":\"https://gettoolskaro.com/tools/house-budget/\"}]}" }} />
 </Head>

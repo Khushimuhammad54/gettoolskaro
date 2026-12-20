@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Profit Percentage Calculator — Margin Formula | GetToolsKaro</title>
+        <title>Profit Calculator Free — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Profit percentage calculator free online: use the margin formula to calculate margin, markup and break-even from cost and selling price. No sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/profit-calculator/"} />

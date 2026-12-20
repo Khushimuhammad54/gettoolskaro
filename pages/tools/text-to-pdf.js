@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Text to PDF Converter — Turn Text into a PDF | GetToolsKaro</title>
+        <title>Text to PDF Converter Free — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-pdf/"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Text to PDF Converter — Turn Text into a PDF"} />
         <meta name="twitter:description" content={"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads — made in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=text-to-pdf"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"Text to PDF Converter\", \"url\": \"https://gettoolskaro.com/tools/text-to-pdf/\", \"description\": \"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads \\u2014 made in your browser.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Text to PDF Converter\", \"url\": \"https://gettoolskaro.com/tools/text-to-pdf/\", \"description\": \"Convert text to PDF free online: type or paste any text and download it as a clean PDF document. No sign-up, no uploads \\u2014 made in your browser.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What can I use Text to PDF for?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Notes, essays, letters, invoices, stories \\u2014 anything written. Paste or type the text, and download a clean, standard PDF.\"}}, {\"@type\": \"Question\", \"name\": \"Does it support long documents?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Long text is automatically split across as many pages as needed.\"}}, {\"@type\": \"Question\", \"name\": \"Which characters are supported?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Standard English letters, numbers and punctuation. Text is set in a clean Helvetica font.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Text to PDF\",\"item\":\"https://gettoolskaro.com/tools/text-to-pdf/\"}]}" }} />
 </Head>

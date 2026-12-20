@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>DNS Lookup — A, MX, TXT Records | GetToolsKaro</title>
+        <title>DNS Lookup Free Online — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Free DNS lookup with MX records: check any domain A, AAAA, CNAME, MX, TXT, NS, SOA, SRV, CAA and PTR records instantly. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/dns-lookup/"} />

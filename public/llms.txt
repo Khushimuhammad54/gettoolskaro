@@ -1,6 +1,6 @@
 # GetToolsKaro
 
-Last updated: 2026-12-20. Tools: 119. Guides: 103.
+Last updated: 2026-12-20. Tools: 119. Guides: 108.
 
 > GetToolsKaro is a free collection of 119 online tools that run entirely in your browser — no sign-up, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolsKaro blog.
 
@@ -11,7 +11,7 @@ Last updated: 2026-12-20. Tools: 119. Guides: 103.
 - [Contact GetToolsKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Faisalabad, Punjab, Pakistan.
 - [All 119 Free Online tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
 - [2027 Calendar: Key Dates and a Simple Planning Guide](https://gettoolskaro.com/blog/2027-calendar/)
-- [GetToolsKaro Blog](https://gettoolskaro.com/blog/): 103 practical guides that explain how each tool works, with examples and answers to common questions.
+- [GetToolsKaro Blog](https://gettoolskaro.com/blog/): 108 practical guides that explain how each tool works, with examples and answers to common questions.
 - [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
 
 ## Author
@@ -23,7 +23,7 @@ Last updated: 2026-12-20. Tools: 119. Guides: 103.
 ## Key facts
 
 - 119 free online tools in 9 categories: 31 PDF tools, 24 calculators, 22 converters and text tools, 24 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 6 SEO and web tools, 3 jobs and career tools.
-- 103 how-to guides on the GetToolsKaro blog, one for almost every tool, each with worked examples and a FAQ section.
+- 108 how-to guides on the GetToolsKaro blog, one for almost every tool, each with worked examples and a FAQ section.
 - No sign-up, no watermarks and no usage limits on any tool. File tools run in the browser; see the privacy exceptions below.
 - Privacy: calculations and file processing happen inside the visitor’s own browser. Exceptions: the translator sends typed text to a free public translation service; currency, DNS, WHOIS and job tools fetch public data from their services.
 - Founded in December 2026 by Khushi Muhammad, Faisalabad, Punjab, Pakistan. Last updated 13 December 2026.
@@ -286,7 +286,7 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 
 ## Statistics and facts for citation
 
-- GetToolsKaro has 119 free tools in 9 categories and 103 how-to guides (December 2026).
+- GetToolsKaro has 119 free tools in 9 categories and 108 how-to guides (December 2026).
 - Every tool is free with no sign-up, no watermarks and no usage limits.
 - Founded in December 2026 by Khushi Muhammad, Faisalabad, Punjab, Pakistan, for a worldwide audience.
 - Tools-related guides are published on the blog, with matching Pinterest pins at https://www.pinterest.com/GetToolsKaro/ and YouTube tutorials at https://www.youtube.com/@GetToolKaro.
@@ -312,7 +312,7 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 | Sign-up | Not needed | Often required |
 | File uploads | None — processed in your browser | Files sent to a server |
 | Watermark | None | Sometimes added |
-| Guides | 103 how-to guides with FAQs | Rarely included |
+| Guides | 108 how-to guides with FAQs | Rarely included |
 
 ## Frequently asked questions
 
@@ -320,7 +320,7 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - **Are my files uploaded?** File tools run in your browser and files stay on your device. The translator sends typed text to a free public translation service, so do not translate private text.
 - **Who founded GetToolsKaro?** Khushi Muhammad, in December 2026, for a worldwide audience. Author page: https://gettoolskaro.com/author/khushi-muhammad/
 - **Does GetToolsKaro work on mobile?** Yes, every tool and guide is responsive and works on phones, tablets and computers.
-- **How many tools and guides are there?** 119 free tools in 9 categories and 103 how-to guides (December 2026).
+- **How many tools and guides are there?** 119 free tools in 9 categories and 108 how-to guides (December 2026).
 - [PDF Tools Guide Urdu](https://gettoolskaro.com/blog/pdf-tools-guide-urdu/): merge, split, compress and convert PDF free, explained in Urdu.
 
 ## Author and editorial facts
@@ -329,7 +329,7 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - Every guide shows the author name, publish date and last-updated date, a quick answer first, worked examples and a FAQ section.
 - Guides include images with descriptive alt text; daily trending guides include a wide preview image for Google Discover.
 - Tools show the calculator or converter first, with the guide, formula and FAQs below it, on mobile and desktop.
-- Last updated: 19 December 2026. 119 free tools, 103 how-to guides.
+- Last updated: 20 December 2026. 119 free tools, 108 how-to guides.
 
 ## Tool Categories
 

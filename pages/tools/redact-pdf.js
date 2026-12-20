@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Redact PDF Online — Black Out Text Free | GetToolsKaro</title>
-        <meta name="description" content={"Redact PDF online free: black out names, numbers and sensitive text on any page. Draw boxes or redact by word — private, in your browser, no uploads."} />
+        <title>Redact PDF Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Redact PDF online free: black out names, numbers and sensitive text on any page.. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/redact-pdf/"} />
         <meta property="og:type" content={"website"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Redact PDF Online — Black Out Text Free"} />
         <meta name="twitter:description" content={"Redact PDF online free: black out names, numbers and sensitive text on any page. Draw boxes or redact by word — private, in your browser, no uploads."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=redact-pdf"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"Redact PDF\", \"url\": \"https://gettoolskaro.com/tools/redact-pdf/\", \"description\": \"Redact PDF online free: black out names, numbers and sensitive text on any page. Draw boxes or redact by word — private, in your browser, no uploads.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Redact PDF\", \"url\": \"https://gettoolskaro.com/tools/redact-pdf/\", \"description\": \"Redact PDF online free: black out names, numbers and sensitive text on any page. Draw boxes or redact by word — private, in your browser, no uploads.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Does redaction permanently remove the text?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No — this tool covers the marked areas with solid black boxes, so the content is hidden from view, but the underlying text layer is not deleted. It is right for sharing a document safely, not for certified legal redaction.\"}}, {\"@type\": \"Question\", \"name\": \"Can I redact more than one page?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Boxes you draw apply to the page shown in the preview — change the page number to mark other pages. Words you type are blacked out on every page of the document.\"}}, {\"@type\": \"Question\", \"name\": \"Is my PDF uploaded to a server?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The redaction happens entirely inside your browser on your own device. Your document never leaves your phone or computer. Password-protected PDFs cannot be redacted.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Redact PDF\",\"item\":\"https://gettoolskaro.com/tools/redact-pdf/\"}]}" }} />
 </Head>

@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Convert PDF to Markdown Free Online | GetToolsKaro</title>
+        <title>Convert PDF to Markdown Free — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Convert PDF to Markdown free online. Extract clean Markdown from any text PDF, headings and paragraphs in order. No sign-up, no uploads."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-markdown/"} />
@@ -26,7 +26,7 @@ export default function Page() {
         <meta name="twitter:title" content={"Convert PDF to Markdown Free Online | GetToolsKaro"} />
         <meta name="twitter:description" content={"Convert PDF to Markdown free online. Extract clean Markdown from any text PDF, headings and paragraphs in order. No sign-up, no uploads."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=pdf-to-markdown"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-19\", \"name\": \"PDF to Markdown\", \"url\": \"https://gettoolskaro.com/tools/pdf-to-markdown/\", \"description\": \"Convert PDF to Markdown free online. Extract clean Markdown from any text PDF, headings and paragraphs in order. No sign-up, no uploads.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"PDF to Markdown\", \"url\": \"https://gettoolskaro.com/tools/pdf-to-markdown/\", \"description\": \"Convert PDF to Markdown free online. Extract clean Markdown from any text PDF, headings and paragraphs in order. No sign-up, no uploads.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How do I convert PDF to Markdown?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Choose a PDF file and press Convert to Markdown. The text is extracted page by page and saved as a .md file with a heading for each page.\"}}, {\"@type\": \"Question\", \"name\": \"Is my PDF uploaded anywhere?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The conversion runs entirely in your browser on your own device. Your file never leaves your phone or computer.\"}}, {\"@type\": \"Question\", \"name\": \"Why is my Markdown empty?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Scanned PDFs are pictures of pages, not text. This tool extracts selectable text only — a scanned PDF needs OCR first. Password-protected PDFs cannot be processed.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gettoolskaro.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Tools Dashboard\", \"item\": \"https://gettoolskaro.com/dashboard/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"PDF to Markdown\", \"item\": \"https://gettoolskaro.com/tools/pdf-to-markdown/\"}]}" }} />
 </Head>

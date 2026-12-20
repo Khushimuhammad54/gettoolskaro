@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>PNG to JPG — Convert PNG to JPG Free Online | GetToolsKaro</title>
+        <title>PNG to JPG Free Online — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Convert PNG file to JPG free online: turn PNG images into smaller JPG photos in seconds, right in your browser. No sign-up, no uploads — private and free."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/png-to-jpg/"} />
