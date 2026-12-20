@@ -609,6 +609,14 @@ try {
   if (fs.existsSync(path.join(root, 'pages/tools/urdu-word-counter.js'))) { console.log('MERGED URDU WORD COUNTER PAGE BACK'); failures++; }
   const wc = fs.readFileSync(path.join(root, 'pages/tools/word-counter.js'), 'utf8');
   if (!wc.includes('wc-lang') || !wc.includes('Can I count Urdu words?')) { console.log('WORD COUNTER URDU MODE MISSING'); failures++; }
+  // All-languages guard (Khushi, 20 Dec 2026): 40+ language options,
+  // any-language FAQ and Unicode segmentation must not silently drop.
+  for (const code of ['ar','hi','bn','es','fr','ru','th','zh-CN','ja','ko','he']) {
+    if (!wc.includes('value=\\"' + code + '\\"')) { console.log('WORD COUNTER LANGUAGE MISSING: ' + code); failures++; }
+  }
+  if (!wc.includes('Can I count words in any language?')) { console.log('WORD COUNTER ANY-LANGUAGE FAQ MISSING'); failures++; }
+  const toolsJsWc = fs.readFileSync(path.join(root, 'public/tools.js'), 'utf8');
+  if (!toolsJsWc.includes('Intl.Segmenter') || !toolsJsWc.includes('Detected script') && !wc.includes('Detected script')) { console.log('WORD COUNTER SEGMENTATION/SCRIPT LOGIC MISSING'); failures++; }
   const vercel = fs.readFileSync(path.join(root, 'vercel.json'), 'utf8');
   if (!vercel.includes('/tools/urdu-word-counter/') || !vercel.includes('/tools/word-counter/?lang=urdu')) { console.log('URDU WORD COUNTER REDIRECT MISSING'); failures++; }
   for (const f of ['pages/index.js','pages/tools/index.js','pages/dashboard.js','public/ui.js','public/assistant.js','public/sitemap-tools.xml','public/llms.txt']) {
