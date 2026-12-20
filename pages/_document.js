@@ -24,6 +24,7 @@ export default function Document({ __NEXT_DATA__ }) {
         <link rel="icon" type="image/png" sizes="64x64" href="/logo.png?v=20261224" />
         <link rel="manifest" href="/manifest.webmanifest" />
         <meta name="theme-color" content="#d42a24" />
+        <meta property="og:site_name" content="GetToolsKaro" />
         <meta name="p:domain_verify" content="3773a44ebacaba073a7302e29fe969b0" />
         <link rel="apple-touch-icon" href="/logo.png?v=20261224" />
       </Head>

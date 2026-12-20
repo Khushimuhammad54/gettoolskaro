@@ -14,6 +14,10 @@ export default function Page() {
         <meta name="description" content={"Thank you. Your message has been sent to the GetToolsKaro team. We read every message and reply when a reply is needed."} />
         <meta name="robots" content={"noindex, follow"} />
         <link rel="canonical" href={"https://gettoolskaro.com/thanks/"} />
+        <meta property="og:type" content={"website"} />
+        <meta property="og:title" content={"Thank You — GetToolsKaro"} />
+        <meta property="og:description" content={"Thank you for contacting GetToolsKaro."} />
+        <meta property="og:url" content={"https://gettoolskaro.com/thanks/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta property="og:image:alt" content={"Message Sent — Thank You — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />

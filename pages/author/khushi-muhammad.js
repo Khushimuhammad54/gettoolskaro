@@ -14,6 +14,7 @@ export default function Page() {
         <meta property="og:description" content={"Founder of GetToolsKaro and author of practical guides for free PDF, image, calculator and text tools."} />
         <meta property="og:url" content={"https://gettoolskaro.com/author/khushi-muhammad/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image:alt" content={"Khushi Muhammad — Founder of GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />

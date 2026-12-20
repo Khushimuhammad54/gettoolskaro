@@ -460,6 +460,86 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
     }
   }
 }
+// Ahrefs guard (Khushi, 20 Dec 2026): Health 100 / Errors 0, but warnings
+// "Open Graph tags incomplete" (16 = every ChecklistTool page: og:type and
+// og:url were missing in the component), "Date modified missing or not
+// updated" (100: tool WebPage schema had no dateModified, most sitemap
+// entries had no lastmod, and blog dateModified lagged the 19 Dec sitewide
+// blog change), "Page has only one dofollow incoming internal link" (3).
+// Fail if any page loses a complete OG set, a blog/tool dateModified, a
+// sitemap lastmod, or drops below 2 incoming internal links. Dates must be
+// the page's real last change: update schema dateModified, the visible
+// Last updated line and the sitemap lastmod together whenever content
+// changes; never bump a date without a real change.
+{
+  const ogNeedles = ['og:type', 'og:title', 'og:description', 'og:url', 'og:image"', 'og:image:alt', 'og:image:width', 'og:image:height'];
+  const doc = fs.readFileSync(path.join(root, 'pages/_document.js'), 'utf8');
+  if (!doc.includes('og:site_name')) { console.log('OG GUARD: og:site_name missing in pages/_document.js'); failures++; }
+  for (const comp of ['components/ChecklistTool.js', 'components/PakistanTool.js']) {
+    const src = fs.readFileSync(path.join(root, comp), 'utf8');
+    for (const needle of ogNeedles) {
+      if (!src.includes(needle)) { console.log(`OG INCOMPLETE in ${comp}: missing ${needle}`); failures++; }
+    }
+    if (!src.includes('dateModified')) { console.log(`DATE MODIFIED MISSING in ${comp} WebPage schema`); failures++; }
+  }
+  const smEntries = ['sitemap-tools.xml', 'sitemap-blog.xml', 'sitemap-pages.xml']
+    .flatMap((n) => [...fs.readFileSync(path.join(root, 'public', n), 'utf8').matchAll(/<url>(.*?)<\/url>/g)].map((m) => m[1]));
+  const smLastmod = {};
+  for (const entry of smEntries) {
+    const loc = (entry.match(/<loc>https:\/\/gettoolskaro\.com([^<]*)<\/loc>/) || [])[1] || '/';
+    const lastmod = (entry.match(/<lastmod>([^<]+)<\/lastmod>/) || [])[1];
+    if (!lastmod) { console.log(`SITEMAP LASTMOD MISSING: ${loc}`); failures++; }
+    smLastmod[loc] = lastmod;
+  }
+  for (const f of walk(path.join(root, 'pages'))) {
+    const rel = path.relative(path.join(root, 'pages'), f).replace(/\.js$/, '');
+    if (path.basename(rel).startsWith('_')) continue;
+    const src = fs.readFileSync(f, 'utf8');
+    if (!src.includes('ChecklistTool') && !src.includes('PakistanTool')) {
+      for (const needle of ogNeedles) {
+        if (!src.includes(needle)) { console.log(`OG INCOMPLETE in pages/${rel}.js: missing ${needle}`); failures++; }
+      }
+    }
+    if (rel.startsWith('blog/') && rel !== 'blog/index') {
+      const dm = (src.match(/dateModified\\?"?\s*:\s*\\?"(\d{4}-\d{2}-\d{2})/) || [])[1];
+      const vis = (src.match(/Last updated: <time datetime=\\?"(\d{4}-\d{2}-\d{2})/) || [])[1];
+      const route = '/' + rel + '/';
+      if (!dm) { console.log(`BLOG DATE MODIFIED MISSING in pages/${rel}.js`); failures++; }
+      else if (vis && vis !== dm) { console.log(`BLOG DATE MISMATCH in pages/${rel}.js: schema ${dm} != visible ${vis}`); failures++; }
+      else if (smLastmod[route] && smLastmod[route] !== dm) { console.log(`BLOG DATE MISMATCH in pages/${rel}.js: schema ${dm} != sitemap ${smLastmod[route]}`); failures++; }
+    }
+    if (rel.startsWith('tools/') && !src.includes('ChecklistTool') && !src.includes('PakistanTool')
+        && src.includes('WebPage') && !src.includes('dateModified')) {
+      console.log(`TOOL DATE MODIFIED MISSING in pages/${rel}.js WebPage schema`); failures++;
+    }
+  }
+  // Incoming internal links: every indexable page needs at least 2 distinct
+  // linking source pages (nav/footer/components count as one GLOBAL source).
+  const incoming = {};
+  for (const route of pages) incoming[route] = new Set();
+  const linkSources = [...walk(path.join(root, 'pages')), path.join(root, 'components/ChecklistTool.js'), path.join(root, 'components/PakistanTool.js')];
+  for (const f of linkSources) {
+    const rel = path.relative(path.join(root, 'pages'), f).replace(/\.js$/, '');
+    const srcRoute = rel.startsWith('..') || path.basename(rel).startsWith('_')
+      ? 'GLOBAL' : '/' + (rel === 'index' ? '' : rel.replace(/\/index$/, '') + '/');
+    const src = fs.readFileSync(f, 'utf8');
+    const hrefs = new Set([
+      ...[...src.matchAll(/href=\\?"(\/[^"\\#? ]*)/g)].map((m) => m[1]),
+      ...[...src.matchAll(/\['[^']*',\s*'(\/[^']*)'\]/g)].map((m) => m[1]),
+      ...[...src.matchAll(/\[['"](\/[^'"]*)['"],/g)].map((m) => m[1]),
+    ]);
+    for (const href of hrefs) {
+      if (incoming[href] && href !== srcRoute) incoming[href].add(srcRoute);
+    }
+  }
+  for (const route of pages) {
+    if (['/404/', '/thanks/', '/dashboard/'].includes(route)) continue;
+    if (incoming[route].size < 2) {
+      console.log(`ONLY ${incoming[route].size} INCOMING INTERNAL LINK(S): ${route} (need at least 2 related pages linking to it)`);
+      failures++;
+    }
+  }
+}
 const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
 (async () => {
   for (const [u, rel] of external) {

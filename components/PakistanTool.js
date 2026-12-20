@@ -156,7 +156,7 @@ export default function PakistanTool({ kind }) {
 
   const schema = {
     '@context': 'https://schema.org', '@graph': [
-      { '@type': 'WebPage', name: m.h1, url: 'https://gettoolskaro.com/tools/' + m.slug + '/' },
+      { '@type': 'WebPage', dateModified: '2026-12-20', name: m.h1, url: 'https://gettoolskaro.com/tools/' + m.slug + '/' },
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://gettoolskaro.com/' },
         { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://gettoolskaro.com/tools/' },
@@ -178,7 +178,13 @@ export default function PakistanTool({ kind }) {
         <meta property="og:description" content={m.desc} />
         <meta property="og:url" content={'https://gettoolskaro.com/tools/' + m.slug + '/'} />
         <meta property="og:image" content={'https://gettoolskaro.com/api/og?tool='+m.slug} />
+        <meta property="og:image:alt" content={m.h1 + ' — GetToolsKaro'} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={m.title.replace(' | GetToolsKaro', '')} />
+        <meta name="twitter:description" content={m.desc} />
+        <meta name="twitter:image" content={'https://gettoolskaro.com/api/og?tool='+m.slug} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       </Head>
       <div className="wrap">
