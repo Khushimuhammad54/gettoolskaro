@@ -412,10 +412,10 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
 // SEO audit report guard (Khushi, 19 Dec 2026): every report opportunity
 // tool must exist and be registered in search (public/ui.js); sitemap must
 // stay split (tools/blog/pages) with an index; homepage OG image must be the
-// generated 114-tools image, not the stale static og-image.png.
+// generated 119-tools image, not the stale static og-image.png.
 {
   const uiJs = fs.readFileSync(path.join(root, 'public/ui.js'), 'utf8');
-  for (const slug of ['compress-jpg-to-100kb','compress-png-to-100kb','passport-size-photo','cnic-photo-resizer','exam-form-photo-signature-resizer','sar-to-pkr','aed-to-pkr']) {
+  for (const slug of ['compress-jpg-to-100kb','compress-png-to-100kb','passport-size-photo','cnic-photo-resizer','exam-form-photo-signature-resizer','sar-to-pkr','aed-to-pkr','gpa-calculator','attendance-calculator','cgpa-to-percentage','compound-interest-calculator','calorie-calculator']) {
     if (!fs.existsSync(path.join(root, 'pages/tools', slug + '.js')) || !uiJs.includes('/tools/' + slug + '/')) {
       console.log(`REPORT TOOL MISSING/UNREGISTERED: ${slug}`); failures++;
     }
@@ -429,7 +429,7 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
   const home = fs.readFileSync(path.join(root, 'pages/index.js'), 'utf8');
   if (!home.includes('/api/og?tool=home')) { console.log('HOMEPAGE OG IMAGE STALE: use /api/og?tool=home'); failures++; }
   const manifest = fs.readFileSync(path.join(root, 'public/manifest.webmanifest'), 'utf8');
-  if (!manifest.includes('114 free online tools')) { console.log('MANIFEST TOOL COUNT STALE'); failures++; }
+  if (!manifest.includes('119 free online tools')) { console.log('MANIFEST TOOL COUNT STALE'); failures++; }
 }
 // Tool-card small-icon guard (Khushi, 19 Dec 2026): every tool card on the
 // homepage, All Tools and dashboard must carry a small SVG icon

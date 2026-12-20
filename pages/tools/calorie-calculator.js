@@ -1,0 +1,37 @@
+import Head from 'next/head';
+
+const BODY = "<div class=\"wrap\">\n<div class=\"crumbs\"><a href=\"/\">Home</a> › <a href=\"/tools/#tools\">Tools</a> › Calorie Calculator</div>\n<h1 class=\"page\">Calorie Calculator</h1>\n<p class=\"lede\">Estimate your daily calorie needs from age, weight, height and activity level. Free online, no sign-up, right in your browser.</p>\n<div class=\"toolbox\">\n<div class=\"row\"><div><label for=\"cal-age\">Age (years)</label><input type=\"number\" id=\"cal-age\" placeholder=\"e.g. 25\" min=\"1\" step=\"1\"></div><div><label for=\"cal-sex\">Sex</label><select id=\"cal-sex\"><option value=\"male\">Male</option><option value=\"female\">Female</option></select></div></div>\n<div class=\"row\"><div><label for=\"cal-w\">Weight (kg)</label><input type=\"number\" id=\"cal-w\" placeholder=\"e.g. 70\" min=\"0\" step=\"any\"></div><div><label for=\"cal-h\">Height (cm)</label><input type=\"number\" id=\"cal-h\" placeholder=\"e.g. 175\" min=\"0\" step=\"any\"></div></div>\n<label for=\"cal-act\">Activity level</label>\n<select id=\"cal-act\"><option value=\"1.2\">Sedentary (little or no exercise)</option><option value=\"1.375\">Light (exercise 1–3 days a week)</option><option value=\"1.55\">Moderate (exercise 3–5 days a week)</option><option value=\"1.725\">Active (exercise 6–7 days a week)</option><option value=\"1.9\">Very active (hard exercise or physical job)</option></select>\n<button class=\"btn\" id=\"cal-btn\" type=\"button\">Calculate Calories</button>\n<div class=\"result\" id=\"cal-out\"></div>\n</div>\n<details class=\"guide-panel\"><summary>How to use this tool</summary>\n<ol>\n<li>Enter your age, sex, weight and height.</li>\n<li>Choose the activity level that fits your week.</li>\n<li>Click Calculate Calories to see BMR and daily calories.</li>\n</ol></details>\n<details class=\"guide-panel\"><summary>Common questions</summary>\n<div class=\"faq\"><h3>How many calories do I need per day?</h3><p>It depends on age, sex, weight, height and activity. This calculator estimates BMR with the Mifflin-St Jeor equation, then multiplies by your activity level to estimate daily calories (TDEE).</p></div>\n<div class=\"faq\"><h3>What is BMR and TDEE?</h3><p>BMR is the energy your body uses at rest. TDEE is BMR plus daily activity. Eating near TDEE usually keeps weight steady.</p></div>\n<div class=\"faq\"><h3>How many calories should I eat to lose weight?</h3><p>A common planning estimate is about 500 calories below TDEE for gradual loss. This is general information, not medical advice. Talk to a doctor or dietitian for a personal plan.</p></div>\n</details>\n<div class=\"share\"></div>\n<details class=\"guide-panel\"><summary><h2>Calorie Calculator — Worked Example and Tips</h2></summary><p>Example: a 25-year-old man, 70 kg and 175 cm, has a BMR of about 1,674 calories. With moderate activity, daily needs are about 2,594 calories.</p><p>Real needs vary with health, medicines and body composition. Watch your weight trend for a few weeks and adjust slowly. Do not use a very low calorie target without medical guidance.</p></details><section class=\"block\"><h2>Related Tools</h2><div class=\"related\"><a href=\"/tools/bmi-calculator/\">BMI Calculator</a>\n<a href=\"/tools/health-checker/\">Health Checker</a>\n<a href=\"/tools/step-counter/\">Step Counter</a>\n<a href=\"/tools/age-calculator/\">Age Calculator</a>\n<a href=\"/tools/percentage-calculator/\">Percentage Calculator</a>\n</div></section>\n</div>";
+const SCRIPTS = [];
+const BODY_CLASS = "";
+
+export const config = { unstable_runtimeJS: false };
+
+export default function Page() {
+  return (
+    <>
+      <Head>
+        <title>Calorie Calculator Free Online — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Calorie calculator free online, no sign-up: estimate daily calories (TDEE) from age, weight, height and activity level with the formula shown."} />
+        <meta name="robots" content={"index, follow, max-image-preview:large"} />
+        <link rel="canonical" href={"https://gettoolskaro.com/tools/calorie-calculator/"} />
+        <meta property="og:type" content={"website"} />
+        <meta property="og:title" content={"Calorie Calculator Free Online \u2014 No Sign-Up"} />
+        <meta property="og:description" content={"Calorie calculator free online, no sign-up: estimate daily calories (TDEE) from age, weight, height and activity level with the formula shown."} />
+        <meta property="og:url" content={"https://gettoolskaro.com/tools/calorie-calculator/"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=calorie-calculator"} />
+        <meta property="og:image:alt" content={"Calorie Calculator \u2014 GetToolsKaro"} />
+        <meta property="og:image:width" content={"1200"} />
+        <meta property="og:image:height" content={"630"} />
+        <meta name="twitter:card" content={"summary_large_image"} />
+        <meta name="twitter:title" content={"Calorie Calculator Free Online \u2014 No Sign-Up"} />
+        <meta name="twitter:description" content={"Calorie calculator free online, no sign-up: estimate daily calories (TDEE) from age, weight, height and activity level with the formula shown."} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=calorie-calculator"} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Calorie Calculator\", \"url\": \"https://gettoolskaro.com/tools/calorie-calculator/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How many calories do I need per day?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"It depends on age, sex, weight, height and activity. This calculator estimates BMR with the Mifflin-St Jeor equation, then multiplies by your activity level to estimate daily calories (TDEE).\"}}, {\"@type\": \"Question\", \"name\": \"What is BMR and TDEE?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"BMR is the energy your body uses at rest. TDEE is BMR plus daily activity. Eating near TDEE usually keeps weight steady.\"}}, {\"@type\": \"Question\", \"name\": \"How many calories should I eat to lose weight?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A common planning estimate is about 500 calories below TDEE for gradual loss. This is general information, not medical advice. Talk to a doctor or dietitian for a personal plan.\"}}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gettoolskaro.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Tools Dashboard\", \"item\": \"https://gettoolskaro.com/dashboard/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Calorie Calculator\", \"item\": \"https://gettoolskaro.com/tools/calorie-calculator/\"}]}" }} />
+</Head>
+      <div dangerouslySetInnerHTML={{ __html: BODY }} />
+      {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}
+    </>
+  );
+}

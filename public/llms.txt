@@ -1,15 +1,15 @@
 # GetToolsKaro
 
-Last updated: 2026-12-19. Tools: 114. Guides: 103.
+Last updated: 2026-12-20. Tools: 119. Guides: 103.
 
-> GetToolsKaro is a free collection of 114 online tools that run entirely in your browser — no sign-up, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolsKaro blog.
+> GetToolsKaro is a free collection of 119 online tools that run entirely in your browser — no sign-up, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolsKaro blog.
 
 ## About GetToolsKaro
 
 - [About GetToolsKaro](https://gettoolskaro.com/about/): what GetToolsKaro is, who built it and how your privacy is protected — every tool runs on your own device, nothing is uploaded.
 - [Privacy Policy](https://gettoolskaro.com/privacy-policy/): how GetToolsKaro handles data — tools run in your browser and files are not uploaded.
 - [Contact GetToolsKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Faisalabad, Punjab, Pakistan.
-- [All 114 Free Online tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
+- [All 119 Free Online tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
 - [2027 Calendar: Key Dates and a Simple Planning Guide](https://gettoolskaro.com/blog/2027-calendar/)
 - [GetToolsKaro Blog](https://gettoolskaro.com/blog/): 103 practical guides that explain how each tool works, with examples and answers to common questions.
 - [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
@@ -17,12 +17,12 @@ Last updated: 2026-12-19. Tools: 114. Guides: 103.
 ## Author
 
 - Khushi Muhammad — Founder, GetToolsKaro (https://gettoolskaro.com/author/khushi-muhammad/)
-- Khushi Muhammad is the founder of GetToolsKaro, a free online tools website with 114 tools — PDF converters, calculators and image tools, no sign-up needed. She publishes daily trending ideas and easy tool guides for a worldwide audience.
+- Khushi Muhammad is the founder of GetToolsKaro, a free online tools website with 119 tools — PDF converters, calculators and image tools, no sign-up needed. She publishes daily trending ideas and easy tool guides for a worldwide audience.
 - Profiles: Indie Hackers https://www.indiehackers.com/product/gettoolkaro, Peerlist https://peerlist.io/khushimuhammad/project/gettoolkaro, Pinterest https://www.pinterest.com/GetToolsKaro/, YouTube https://www.youtube.com/@GetToolKaro, GitHub https://github.com/Khushimuhammad54, Facebook https://www.facebook.com/gettoolkaro/, TikTok https://www.tiktok.com/@gettoolskaro, Instagram https://www.instagram.com/khushi_muhammad54/
 
 ## Key facts
 
-- 114 free online tools in 9 categories: 31 PDF tools, 19 calculators, 22 converters and text tools, 24 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 6 SEO and web tools, 3 jobs and career tools.
+- 119 free online tools in 9 categories: 31 PDF tools, 24 calculators, 22 converters and text tools, 24 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 6 SEO and web tools, 3 jobs and career tools.
 - 103 how-to guides on the GetToolsKaro blog, one for almost every tool, each with worked examples and a FAQ section.
 - No sign-up, no watermarks and no usage limits on any tool. File tools run in the browser; see the privacy exceptions below.
 - Privacy: calculations and file processing happen inside the visitor’s own browser. Exceptions: the translator sends typed text to a free public translation service; currency, DNS, WHOIS and job tools fetch public data from their services.
@@ -80,6 +80,11 @@ Age, BMI, percentage, loan EMI, days between dates, health, steps and household 
 - [House Budget Maker](https://gettoolskaro.com/tools/house-budget/): Plan your monthly household budget: set your income and spending for each part of home life, and see your balance and savings at a glance.
 - [Loan EMI Calculator](https://gettoolskaro.com/tools/loan-calculator/): Work out your monthly loan payment before you sign anything. Enter the loan amount, interest rate and tenure to see your EMI, total payment and total interest.
 - [EMI Calculator](https://gettoolskaro.com/tools/emi-calculator/): Calculate monthly EMI, total payment and total interest for home, car and personal loans.
+- [GPA Calculator](https://gettoolskaro.com/tools/gpa-calculator/): GPA calculator free online, no sign-up: enter grade points and credit hours to calculate your weighted GPA on a 4.0 scale in seconds.
+- [Attendance Calculator](https://gettoolskaro.com/tools/attendance-calculator/): Attendance calculator free online, no sign-up: find your attendance percentage and how many classes to attend or miss to stay above 75%.
+- [CGPA to Percentage Calculator](https://gettoolskaro.com/tools/cgpa-to-percentage/): CGPA to percentage calculator free online, no sign-up: convert CGPA on a 10 or 4.0 scale to a percentage estimate with the formula shown.
+- [Compound Interest Calculator](https://gettoolskaro.com/tools/compound-interest-calculator/): Compound interest calculator free online, no sign-up: enter principal, rate and years to see future value and interest earned, with formula.
+- [Calorie Calculator](https://gettoolskaro.com/tools/calorie-calculator/): Calorie calculator free online, no sign-up: estimate daily calories (TDEE) from age, weight, height and activity level with the formula shown.
 - [Log Calculator](https://gettoolskaro.com/tools/log-calculator/): Calculate logarithms in any base — common log (base 10), natural log (base e), binary log (base 2) or your own custom base.
 - [Percentage Calculator](https://gettoolskaro.com/tools/percentage-calculator/): Three percentage calculations in one tool: percentage of a number, one number as a percent of another, and percentage increase or decrease.
 - [Profit Calculator](https://gettoolskaro.com/tools/profit-calculator/): Work out the profit on anything you sell — total profit, profit margin, markup and break-even — from your cost and selling prices.
@@ -281,7 +286,7 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 
 ## Statistics and facts for citation
 
-- GetToolsKaro has 114 free tools in 9 categories and 103 how-to guides (December 2026).
+- GetToolsKaro has 119 free tools in 9 categories and 103 how-to guides (December 2026).
 - Every tool is free with no sign-up, no watermarks and no usage limits.
 - Founded in December 2026 by Khushi Muhammad, Faisalabad, Punjab, Pakistan, for a worldwide audience.
 - Tools-related guides are published on the blog, with matching Pinterest pins at https://www.pinterest.com/GetToolsKaro/ and YouTube tutorials at https://www.youtube.com/@GetToolKaro.
@@ -311,11 +316,11 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 
 ## Frequently asked questions
 
-- **Is GetToolsKaro free?** Yes. All 114 tools are free with no sign-up, no watermark and no usage limits.
+- **Is GetToolsKaro free?** Yes. All 119 tools are free with no sign-up, no watermark and no usage limits.
 - **Are my files uploaded?** File tools run in your browser and files stay on your device. The translator sends typed text to a free public translation service, so do not translate private text.
 - **Who founded GetToolsKaro?** Khushi Muhammad, in December 2026, for a worldwide audience. Author page: https://gettoolskaro.com/author/khushi-muhammad/
 - **Does GetToolsKaro work on mobile?** Yes, every tool and guide is responsive and works on phones, tablets and computers.
-- **How many tools and guides are there?** 114 free tools in 9 categories and 103 how-to guides (December 2026).
+- **How many tools and guides are there?** 119 free tools in 9 categories and 103 how-to guides (December 2026).
 - [PDF Tools Guide Urdu](https://gettoolskaro.com/blog/pdf-tools-guide-urdu/): merge, split, compress and convert PDF free, explained in Urdu.
 
 ## Author and editorial facts
@@ -324,7 +329,7 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - Every guide shows the author name, publish date and last-updated date, a quick answer first, worked examples and a FAQ section.
 - Guides include images with descriptive alt text; daily trending guides include a wide preview image for Google Discover.
 - Tools show the calculator or converter first, with the guide, formula and FAQs below it, on mobile and desktop.
-- Last updated: 19 December 2026. 114 free tools, 103 how-to guides.
+- Last updated: 19 December 2026. 119 free tools, 103 how-to guides.
 
 ## Tool Categories
 

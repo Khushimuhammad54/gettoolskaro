@@ -14,7 +14,7 @@ const NAV_GROUPS = [
   ]},
   { title: 'Calculators', links: [
     ['Age Calculator', '/tools/age-calculator/'], ['BMI Calculator', '/tools/bmi-calculator/'],
-    ['Percentage Calculator', '/tools/percentage-calculator/'], ['Loan EMI Calculator', '/tools/loan-calculator/'], ['EMI Calculator', '/tools/emi-calculator/'],
+    ['Percentage Calculator', '/tools/percentage-calculator/'], ['Loan EMI Calculator', '/tools/loan-calculator/'], ['EMI Calculator', '/tools/emi-calculator/'], ['GPA Calculator', '/tools/gpa-calculator/'], ['Attendance Calculator', '/tools/attendance-calculator/'], ['Calorie Calculator', '/tools/calorie-calculator/'],
     ['Days Calculator', '/tools/days-calculator/'], ['Profit Calculator', '/tools/profit-calculator/'],
     ['Health Checker', '/tools/health-checker/'], ['All calculators', '/tools/calculators/'],
   ]},
@@ -31,7 +31,7 @@ const NAV_GROUPS = [
     ['Compress Image to 100KB', '/tools/compress-image-to-100kb/'], ['Passport Size Photo', '/tools/passport-size-photo/'], ['CNIC Photo Resizer', '/tools/cnic-photo-resizer/'], ['Exam Form Photo Resizer', '/tools/exam-form-photo-signature-resizer/'], ['Image Tools', '/tools/image-tools/'],
   ]},
   { title: 'More', links: [
-    ['All 114 tools', '/tools/'], ['Tools Dashboard', '/dashboard/'],
+    ['All 119 tools', '/tools/'], ['Tools Dashboard', '/dashboard/'],
     ['YouTube & Social', '/tools/youtube-social/'], ['SEO & Web Tools', '/tools/seo-web-tools/'],
     ['Jobs & Career', '/tools/jobs-career/'], ['Safety & Downloads', '/tools/safety-downloads/'], ['File Tools', '/tools/file-tools/'],
   ]},
@@ -59,7 +59,7 @@ export default function App({ Component, pageProps }) {
           <button id="tk-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tk-main-nav">☰</button>
           <form className="tk-hsearch" role="search" action="/dashboard/" method="get" autoComplete="off">
             <label className="sr-only" htmlFor="tk-q">Search tools</label>
-            <input id="tk-q" name="q" type="search" placeholder="Search 114 tools…" aria-label="Search tools" aria-expanded="false" aria-controls="tk-search-results" role="combobox" aria-autocomplete="list" />
+            <input id="tk-q" name="q" type="search" placeholder="Search 119 tools…" aria-label="Search tools" aria-expanded="false" aria-controls="tk-search-results" role="combobox" aria-autocomplete="list" />
             <div className="tk-hresults" id="tk-search-results" role="listbox" aria-label="Search results" hidden></div>
           </form>
           <a className="top-cta" href="/tools/">All tools</a>
@@ -150,8 +150,8 @@ export default function App({ Component, pageProps }) {
       <div id="tk-live" className="sr-only" role="status" aria-live="polite" aria-atomic="true" />
       <div className="tk-backdrop" aria-hidden="true" />
 
-      {isToolPage && <script src="/tools.js?v=20261236" defer />}
-      <script dangerouslySetInnerHTML={{ __html: "(function(){var done=false;function load(){if(done)return;done=true;['/site.js?v=20261238','/ui.js?v=20261240'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});}['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});window.addEventListener('load',function(){setTimeout(load,3500);});})();" }} />
+      {isToolPage && <script src="/tools.js?v=20261237" defer />}
+      <script dangerouslySetInnerHTML={{ __html: "(function(){var done=false;function load(){if(done)return;done=true;['/site.js?v=20261238','/ui.js?v=20261241'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});}['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});window.addEventListener('load',function(){setTimeout(load,3500);});})();" }} />
     </>
   );
 }
