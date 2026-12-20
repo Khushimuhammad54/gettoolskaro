@@ -183,6 +183,7 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 - [Best Hashtags for Instagram, TikTok, YouTube](https://gettoolskaro.com/blog/best-hashtags-instagram-tiktok-youtube/)
 - [Case Converter: Change Text Case in Seconds](https://gettoolskaro.com/blog/case-converter-guide/)
 - [Compress an Image Without Losing Quality](https://gettoolskaro.com/blog/compress-image-without-losing-quality/)
+- [HEIC to JPG Converter](https://gettoolskaro.com/blog/how-to-convert-heic-to-jpg/): iPhone HEIC photo to JPG in 4 steps, no upload.
 - [Passport Size Photo Maker](https://gettoolskaro.com/blog/passport-size-photo-maker/): 35x45mm, 413x531px photo under 100KB, 5-step checklist.
 - [Convert Excel to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-excel-to-pdf/)
 - [How to Convert GBP to PKR (Pound Rate Today)](https://gettoolskaro.com/blog/how-to-convert-gbp-to-pkr/)
