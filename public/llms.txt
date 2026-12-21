@@ -1,6 +1,6 @@
 # GetToolsKaro
 
-Last updated: 2026-12-20. Tools: 112. Guides: 108.
+Last updated: 2026-12-21. Tools: 113. Guides: 108.
 
 > GetToolsKaro is a free collection of 113 online tools that run entirely in your browser — no sign-up, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolsKaro blog.
 
@@ -9,7 +9,7 @@ Last updated: 2026-12-20. Tools: 112. Guides: 108.
 - [About GetToolsKaro](https://gettoolskaro.com/about/): what GetToolsKaro is, who built it and how your privacy is protected — every tool runs on your own device, nothing is uploaded.
 - [Privacy Policy](https://gettoolskaro.com/privacy-policy/): how GetToolsKaro handles data — tools run in your browser and files are not uploaded.
 - [Contact GetToolsKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Faisalabad, Punjab, Pakistan.
-- [All 112 Free Online tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
+- [All 113 Free Online tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
 - [2027 Calendar: Key Dates and a Simple Planning Guide](https://gettoolskaro.com/blog/2027-calendar/)
 - [GetToolsKaro Blog](https://gettoolskaro.com/blog/): 108 practical guides that explain how each tool works, with examples and answers to common questions.
 - [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
@@ -17,12 +17,12 @@ Last updated: 2026-12-20. Tools: 112. Guides: 108.
 ## Author
 
 - Khushi Muhammad — Founder, GetToolsKaro (https://gettoolskaro.com/author/khushi-muhammad/)
-- Khushi Muhammad is the founder of GetToolsKaro, a free online tools website with 112 tools — PDF converters, calculators and image tools, no sign-up needed. She publishes daily trending ideas and easy tool guides for a worldwide audience.
+- Khushi Muhammad is the founder of GetToolsKaro, a free online tools website with 113 tools — PDF converters, calculators and image tools, no sign-up needed. She publishes daily trending ideas and easy tool guides for a worldwide audience.
 - Profiles: Indie Hackers https://www.indiehackers.com/product/gettoolkaro, Peerlist https://peerlist.io/khushimuhammad/project/gettoolkaro, Pinterest https://www.pinterest.com/GetToolsKaro/, YouTube https://www.youtube.com/@GetToolKaro, GitHub https://github.com/Khushimuhammad54, Facebook https://www.facebook.com/gettoolkaro/, TikTok https://www.tiktok.com/@gettoolskaro, Instagram https://www.instagram.com/khushi_muhammad54/
 
 ## Key facts
 
-- 112 free online tools in 9 categories: 31 PDF tools, 24 calculators, 22 converters and text tools, 24 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 6 SEO and web tools, 3 jobs and career tools.
+- 113 free online tools in 9 categories: 31 PDF tools, 24 calculators, 22 converters and text tools, 24 image tools, 2 file tools, 3 safety and download tools, 4 YouTube and social tools, 7 SEO and web tools, 3 jobs and career tools.
 - 108 how-to guides on the GetToolsKaro blog, one for almost every tool, each with worked examples and a FAQ section.
 - No sign-up, no watermarks and no usage limits on any tool. File tools run in the browser; see the privacy exceptions below.
 - Privacy: calculations and file processing happen inside the visitor’s own browser. Exceptions: the translator sends typed text to a free public translation service; currency, DNS, WHOIS and job tools fetch public data from their services.
@@ -160,6 +160,7 @@ YouTube thumbnail downloader, tag generator, description generator and hashtag g
 Meta tag generator, robots.txt generator, DNS lookup, Whois lookup and link shortener.
 
 - [DNS Lookup](https://gettoolskaro.com/tools/dns-lookup/): Check any domain's DNS records — A, MX, TXT, NS and more — using Google's public DNS-over-HTTPS service.
+- [SEO Checker](https://gettoolskaro.com/tools/seo-checker/): check any website SEO free — title, meta, headings, links, schema, robots.txt and sitemap with a score and simple fixes, no sign-up.
 - [Link Shortener](https://gettoolskaro.com/tools/link-shortener/): Paste a long link and get a short one you can share anywhere.
 - [Meta Tag Generator](https://gettoolskaro.com/tools/meta-tag-generator/): Create copy-ready SEO and social meta tags for any web page — with live character counts so your title and description fit Google perfectly.
 - [Robots.txt Generator](https://gettoolskaro.com/tools/robots-generator/): Create a correct robots.txt for your website in seconds — control what search engines may crawl, block private folders, and point to your sitemap.
@@ -287,7 +288,7 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 
 ## Statistics and facts for citation
 
-- GetToolsKaro has 112 free tools in 9 categories and 108 how-to guides (December 2026).
+- GetToolsKaro has 113 free tools in 9 categories and 108 how-to guides (December 2026).
 - Every tool is free with no sign-up, no watermarks and no usage limits.
 - Founded in December 2026 by Khushi Muhammad, Faisalabad, Punjab, Pakistan, for a worldwide audience.
 - Tools-related guides are published on the blog, with matching Pinterest pins at https://www.pinterest.com/GetToolsKaro/ and YouTube tutorials at https://www.youtube.com/@GetToolKaro.
@@ -317,11 +318,11 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 
 ## Frequently asked questions
 
-- **Is GetToolsKaro free?** Yes. All 112 tools are free with no sign-up, no watermark and no usage limits.
+- **Is GetToolsKaro free?** Yes. All 113 tools are free with no sign-up, no watermark and no usage limits.
 - **Are my files uploaded?** File tools run in your browser and files stay on your device. The translator sends typed text to a free public translation service, so do not translate private text.
 - **Who founded GetToolsKaro?** Khushi Muhammad, in December 2026, for a worldwide audience. Author page: https://gettoolskaro.com/author/khushi-muhammad/
 - **Does GetToolsKaro work on mobile?** Yes, every tool and guide is responsive and works on phones, tablets and computers.
-- **How many tools and guides are there?** 112 free tools in 9 categories and 108 how-to guides (December 2026).
+- **How many tools and guides are there?** 113 free tools in 9 categories and 108 how-to guides (December 2026).
 - [PDF Tools Guide Urdu](https://gettoolskaro.com/blog/pdf-tools-guide-urdu/): merge, split, compress and convert PDF free, explained in Urdu.
 
 ## Author and editorial facts
@@ -330,7 +331,7 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - Every guide shows the author name, publish date and last-updated date, a quick answer first, worked examples and a FAQ section.
 - Guides include images with descriptive alt text; daily trending guides include a wide preview image for Google Discover.
 - Tools show the calculator or converter first, with the guide, formula and FAQs below it, on mobile and desktop.
-- Last updated: 20 December 2026. 112 free tools, 108 how-to guides.
+- Last updated: 21 December 2026. 113 free tools, 108 how-to guides.
 
 ## Tool Categories
 
@@ -372,3 +373,4 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - [Electricity Bill Calculator Pakistan](https://gettoolskaro.com/tools/electricity-bill-calculator-pakistan/): Estimate your bijli bill from units used.
 - [Salary Tax Calculator Pakistan](https://gettoolskaro.com/tools/salary-tax-calculator-pakistan/): Monthly salary tax and take-home pay, 2026-27.
 - [Hijri Date Converter](https://gettoolskaro.com/tools/hijri-date-converter/): Convert Gregorian and Islamic Hijri dates.
+- [GetToolsKaro Chrome Extension](https://gettoolskaro.com/chrome-extension/): free Chrome extension with 30 popular tools in one click and right-click shortcuts; manual zip install, not on the Chrome Web Store yet.

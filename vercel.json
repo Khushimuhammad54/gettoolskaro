@@ -294,6 +294,10 @@
   ],
   "rewrites": [
     {
+      "source": "/gettoolskaro-chrome-extension.zip",
+      "destination": "/api/chrome-extension"
+    },
+    {
       "source": "/blog/best-browser-extensions/",
       "destination": "/api/gone"
     },
