@@ -375,3 +375,4 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - [Salary Tax Calculator Pakistan](https://gettoolskaro.com/tools/salary-tax-calculator-pakistan/): Monthly salary tax and take-home pay, 2026-27.
 - [Hijri Date Converter](https://gettoolskaro.com/tools/hijri-date-converter/): Convert Gregorian and Islamic Hijri dates.
 - [GetToolsKaro Chrome Extension](https://gettoolskaro.com/chrome-extension/): free Chrome extension with 30 popular tools in one click and right-click shortcuts; manual zip install, not on the Chrome Web Store yet.
+- [GetToolsKaro Newsletter](https://gettoolskaro.com/newsletter/): free weekly email with new free online tools and guides, no spam, unsubscribe anytime.

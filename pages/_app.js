@@ -133,6 +133,7 @@ export default function App({ Component, pageProps }) {
               <li>{JSX_LINK('Blog', '/blog/', pathname)}</li>
               <li>{JSX_LINK('About', '/about/', pathname)}</li>
               <li>{JSX_LINK('My tools', '/dashboard/', pathname)}</li>
+              <li>{JSX_LINK('Newsletter', '/newsletter/', pathname)}</li>
             </ul>
           </div>
         </nav>
