@@ -603,6 +603,29 @@ try {
   const pakTitles = [...pakistan.matchAll(/title: '([^']+)'/g)].map((m) => m[1]);
   for (const t of pakTitles) if (!/No Sign-Up/.test(t)) { console.log(`SEO FORMULA TITLE MISSING No Sign-Up in components/PakistanTool.js: ${t}`); failures++; }
 } catch (e) { console.log('SEO FORMULA GUARD ERROR: ' + e.message); failures++; }
+
+// Meta description length guard (Ahrefs 21 Dec 2026: 15 too long, 8 too
+// short). Every page meta description must be 120-160 chars, keyword first.
+try {
+  const checkDesc = (desc, rel) => {
+    if (desc.length < 120 || desc.length > 160) {
+      console.log(`META DESCRIPTION LENGTH ${desc.length} (need 120-160) in ${rel}: ${desc}`);
+      failures++;
+    }
+  };
+  for (const f of walk(path.join(root, 'pages'))) {
+    const rel = path.relative(root, f);
+    if (['pages/_app.js','pages/_document.js','pages/404.js'].includes(rel)) continue;
+    const t = fs.readFileSync(f, 'utf8');
+    const m = t.match(/name="description" content=\{"([^"]*)"\}/) || t.match(/name="description" content="([^"]*)"/);
+    if (m) { checkDesc(m[1], rel); continue; }
+    const c = t.match(/<ChecklistTool[^>]*description="([^"]*)"/);
+    if (c) { checkDesc(c[1], rel); continue; }
+    if (!t.includes('PakistanTool')) { console.log('META DESCRIPTION NOT FOUND in ' + rel); failures++; }
+  }
+  const pak = fs.readFileSync(path.join(root, 'components/PakistanTool.js'), 'utf8');
+  for (const m of pak.matchAll(/desc: '([^']+)'/g)) checkDesc(m[1], 'components/PakistanTool.js');
+} catch (e) { console.log('META DESCRIPTION GUARD ERROR: ' + e.message); failures++; }
   console.log(failures ? `\nFAIL: ${failures} issue(s)` : '\nOK: titles, internal and external links clean');
   process.exit(failures ? 1 : 0);
 })();

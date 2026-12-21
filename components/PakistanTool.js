@@ -22,7 +22,7 @@ const META = {
   electricity: {
     slug: 'electricity-bill-calculator-pakistan', title: 'Electricity Bill Free — No Sign-Up | GetToolsKaro',
     h1: 'Electricity Bill Free — No Sign-Up', lede: 'Estimate your bijli bill from units used, with protected and unprotected slab rates. Free, no sign-up.',
-    desc: 'Free electricity bill calculator for Pakistan: enter units, pick protected or unprotected, and estimate your bijli bill with slab rates and fixed charge. No sign-up.',
+    desc: 'Electricity bill calculator Pakistan free online: enter units, pick protected or unprotected, and estimate your bijli bill with slab rates. No sign-up.',
     steps: ['Read the units used on your meter or last bill.', 'Pick your category: protected, unprotected or lifeline.', 'Enter your sanctioned load in kW, if you know it.', 'Add fuel or quarterly adjustment per unit, if your bill shows it.', 'Tap Calculate for an itemised estimate.'],
     faqs: [
       ['Who is a protected consumer?', 'A home that used 200 units or less in each of the last 6 months. Protected homes pay Rs 10.54 per unit for the first 100 units and Rs 13.01 for the next 100.'],

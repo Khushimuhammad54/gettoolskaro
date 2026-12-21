@@ -11,12 +11,12 @@ export default function Page() {
     <>
       <Head>
         <title>Hashtag Generator Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Free hashtag generator for TikTok, Instagram, Facebook and X: enter a topic and get ready-to-copy hashtags in the right format for each platform. No sign-up needed."} />
+        <meta name="description" content={"Hashtag generator free online for TikTok, Instagram, Facebook and X: enter a topic and copy ready hashtags in the right format. No sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/hashtag-generator/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Hashtag Generator — TikTok, Instagram & Facebook"} />
-        <meta property="og:description" content={"Free hashtag generator for TikTok, Instagram, Facebook and X: enter a topic and get ready-to-copy hashtags in the right format for each platform."} />
+        <meta property="og:description" content={"Hashtag generator free online for TikTok, Instagram, Facebook and X: enter a topic and copy ready hashtags in the right format. No sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/hashtag-generator/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=hashtag-generator"} />
         <meta property="og:image:alt" content={"Hashtag Generator — TikTok, Instagram &amp; Facebook — GetToolsKaro"} />
@@ -24,9 +24,9 @@ export default function Page() {
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Hashtag Generator — TikTok, Instagram & Facebook"} />
-        <meta name="twitter:description" content={"Free hashtag generator for TikTok, Instagram, Facebook and X: enter a topic and get ready-to-copy hashtags in the right format for each platform."} />
+        <meta name="twitter:description" content={"Hashtag generator free online for TikTok, Instagram, Facebook and X: enter a topic and copy ready hashtags in the right format. No sign-up."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=hashtag-generator"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Hashtag Generator\", \"url\": \"https://gettoolskaro.com/tools/hashtag-generator/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-21\", \"name\": \"Hashtag Generator\", \"url\": \"https://gettoolskaro.com/tools/hashtag-generator/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How many hashtags should I use on TikTok?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Around 8\\u201315: a few broad discovery tags plus specific niche tags that describe exactly what is in the video.\"}}, {\"@type\": \"Question\", \"name\": \"Why do the hashtags have no spaces?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Hashtags must be one unbroken word \\u2014 #streetfood works, #street food does not. The generator joins multi-word topics correctly, keeping readable capitalisation.\"}}, {\"@type\": \"Question\", \"name\": \"Can I use the same tags on every post?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vary them. Repeating one identical block on every post looks spammy to platforms; generate per topic instead.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Hashtag Generator\",\"item\":\"https://gettoolskaro.com/tools/hashtag-generator/\"}]}" }} />
 </Head>

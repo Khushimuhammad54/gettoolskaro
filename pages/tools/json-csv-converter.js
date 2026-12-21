@@ -11,12 +11,12 @@ export default function Page() {
     <>
       <Head>
         <title>JSON to CSV Converter Free — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser. No sign-up needed."} />
+        <meta name="description" content={"JSON to CSV converter free online: turn JSON arrays into spreadsheet-ready CSV, and CSV tables back into JSON in your browser. No sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/json-csv-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"JSON ↔ CSV Converter — Free Online Tool | GetToolsKaro"} />
-        <meta property="og:description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
+        <meta property="og:description" content={"JSON to CSV converter free online: turn JSON arrays into spreadsheet-ready CSV, and CSV tables back into JSON in your browser. No sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/json-csv-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=json-csv-converter"} />
         <meta property="og:image:alt" content={"JSON to CSV &amp; CSV to JSON Converter Free Online — GetToolsKaro"} />
@@ -24,9 +24,9 @@ export default function Page() {
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"JSON ↔ CSV Converter — Free Online Tool | GetToolsKaro"} />
-        <meta name="twitter:description" content={"Free JSON to CSV and CSV to JSON converter. Turn JSON arrays into spreadsheet-ready CSV, and CSV tables into JSON — instantly in your browser."} />
+        <meta name="twitter:description" content={"JSON to CSV converter free online: turn JSON arrays into spreadsheet-ready CSV, and CSV tables back into JSON in your browser. No sign-up."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=json-csv-converter"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-20\",\"name\":\"JSON ↔ CSV Converter\",\"url\":\"https://gettoolskaro.com/tools/json-csv-converter/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-21\",\"name\":\"JSON ↔ CSV Converter\",\"url\":\"https://gettoolskaro.com/tools/json-csv-converter/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"What JSON shape does JSON \\u2192 CSV need?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"An array of objects, like [{&quot;name&quot;:&quot;Ali&quot;,&quot;age&quot;:30}]. The keys become the CSV column headers.\"}}, {\"@type\": \"Question\", \"name\": \"Will numbers stay numbers in CSV \\u2192 JSON?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Values that look like numbers are converted to real JSON numbers; everything else stays a string.\"}}, {\"@type\": \"Question\", \"name\": \"Is my data uploaded to a server?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The conversion runs entirely in your browser.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"JSON ↔ CSV Converter\",\"item\":\"https://gettoolskaro.com/tools/json-csv-converter/\"}]}" }} />
 </Head>

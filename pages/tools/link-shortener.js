@@ -11,12 +11,12 @@ export default function Page() {
     <>
       <Head>
         <title>Link Shortener Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Free link shortener.. No sign-up needed."} />
+        <meta name="description" content={"Link shortener free online: paste any long URL and get a short, clean link for WhatsApp, social media and messages. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/link-shortener/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Link Shortener — Free Online Tool | GetToolsKaro"} />
-        <meta property="og:description" content={"Free link shortener. Paste any long URL and get a short, clean link for WhatsApp, social media and messages — with your recent links saved on your device."} />
+        <meta property="og:description" content={"Link shortener free online: paste any long URL and get a short, clean link for WhatsApp, social media and messages. No sign-up needed."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/link-shortener/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=link-shortener"} />
         <meta property="og:image:alt" content={"Link Shortener — Shorten Long URLs, No Sign-Up — GetToolsKaro"} />
@@ -24,9 +24,9 @@ export default function Page() {
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Link Shortener — Free Online Tool | GetToolsKaro"} />
-        <meta name="twitter:description" content={"Free link shortener. Paste any long URL and get a short, clean link for WhatsApp, social media and messages — with your recent links saved on your device."} />
+        <meta name="twitter:description" content={"Link shortener free online: paste any long URL and get a short, clean link for WhatsApp, social media and messages. No sign-up needed."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=link-shortener"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-20\",\"name\":\"Link Shortener\",\"url\":\"https://gettoolskaro.com/tools/link-shortener/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-21\",\"name\":\"Link Shortener\",\"url\":\"https://gettoolskaro.com/tools/link-shortener/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\": \"Question\", \"name\": \"Is it free with no sign-up?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes \\u2014 shortening is free and unlimited for normal use, and no account is needed.\"}},{\"@type\": \"Question\", \"name\": \"Can I choose my own short name?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Free public shorteners assign the short code automatically. Custom names need an account with a shortening service.\"}},{\"@type\": \"Question\", \"name\": \"Where is my history stored?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Only in your browser (localStorage). Clearing your browser data clears the list; the short links themselves keep working.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Link Shortener\",\"item\":\"https://gettoolskaro.com/tools/link-shortener/\"}]}" }} />
 </Head>

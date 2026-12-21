@@ -11,12 +11,12 @@ export default function Page() {
     <>
       <Head>
         <title>Image to Text (OCR) Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Extract text from images free with OCR. Turn photos, screenshots and notes into editable English and Urdu text. Images never leave your device. No sign-up needed."} />
+        <meta name="description" content={"Image to text converter free online with OCR: turn photos, screenshots and notes into editable English and Urdu text. No sign-up, no upload."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-text/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Image to Text (OCR) — Extract Text from Photos"} />
-        <meta property="og:description" content={"Extract text from images free online with OCR: turn photos of documents, screenshots and notes into editable text, in English and Urdu. Your image never leaves your device."} />
+        <meta property="og:description" content={"Image to text converter free online with OCR: turn photos, screenshots and notes into editable English and Urdu text. No sign-up, no upload."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-to-text/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=image-to-text"} />
         <meta property="og:image:alt" content={"Image to Text (OCR) — Extract Text from Photos — GetToolsKaro"} />
@@ -24,9 +24,9 @@ export default function Page() {
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Image to Text (OCR) — Extract Text from Photos"} />
-        <meta name="twitter:description" content={"Extract text from images free online with OCR: turn photos of documents, screenshots and notes into editable text, in English and Urdu. Your image never leaves your device."} />
+        <meta name="twitter:description" content={"Image to text converter free online with OCR: turn photos, screenshots and notes into editable English and Urdu text. No sign-up, no upload."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=image-to-text"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Image to Text (OCR)\", \"url\": \"https://gettoolskaro.com/tools/image-to-text/\", \"description\": \"Extract text from images free online with OCR: turn photos of documents, screenshots and notes into editable text, in English and Urdu. Your image never leaves your device.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-21\", \"name\": \"Image to Text (OCR)\", \"url\": \"https://gettoolskaro.com/tools/image-to-text/\", \"description\": \"Image to text converter free online with OCR: turn photos, screenshots and notes into editable English and Urdu text. No sign-up, no upload.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How does Image to Text work?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Choose a photo or screenshot, pick the language printed in it, and press Extract Text. An OCR engine runs inside your browser and reads the words out of the picture into an editable text box.\"}}, {\"@type\": \"Question\", \"name\": \"Is my image uploaded to a server?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The reading happens on your own device. The first time you use a language, your browser downloads that language's reading pack (a few MB) from a public library — your image itself is never sent anywhere.\"}}, {\"@type\": \"Question\", \"name\": \"How accurate is it?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Clear, straight, well-lit printed text reads very accurately. Blurry photos, handwriting, decorative fonts and tilted pages reduce accuracy — a sharper, straighter photo always works better.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Image to Text (OCR)\",\"item\":\"https://gettoolskaro.com/tools/image-to-text/\"}]}" }} />
 </Head>

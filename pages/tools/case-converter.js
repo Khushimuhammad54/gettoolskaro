@@ -11,12 +11,12 @@ export default function Page() {
     <>
       <Head>
         <title>Case Converter Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Free case converter. Convert text to UPPERCASE, lowercase, Title Case or Sentence case instantly, remove extra spaces and copy with one click. No sign-up needed."} />
+        <meta name="description" content={"Case converter free online: convert text to UPPERCASE, lowercase, Title Case or Sentence case instantly, then copy in one click. No sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/case-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Case Converter — Change Text Case Instantly"} />
-        <meta property="og:description" content={"Convert text between UPPERCASE, lowercase, Title Case and Sentence case in one click."} />
+        <meta property="og:description" content={"Case converter free online: convert text to UPPERCASE, lowercase, Title Case or Sentence case instantly, then copy in one click. No sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/case-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=case-converter"} />
         <meta property="og:image:alt" content={"Case Converter — Change Text Case Instantly — GetToolsKaro"} />
@@ -24,9 +24,9 @@ export default function Page() {
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Case Converter — Change Text Case Instantly"} />
-        <meta name="twitter:description" content={"Convert text between UPPERCASE, lowercase, Title Case and Sentence case in one click."} />
+        <meta name="twitter:description" content={"Case converter free online: convert text to UPPERCASE, lowercase, Title Case or Sentence case instantly, then copy in one click. No sign-up."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=case-converter"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-20\",\"name\":\"Case Converter\",\"url\":\"https://gettoolskaro.com/tools/case-converter/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-21\",\"name\":\"Case Converter\",\"url\":\"https://gettoolskaro.com/tools/case-converter/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"What is Title Case?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Title Case capitalises the first letter of every word, like this: The Quick Brown Fox. It is commonly used for headlines, titles and headings.\"}},\n{\"@type\":\"Question\",\"name\":\"What is Sentence case?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sentence case capitalises only the first letter of each sentence, with the rest in lowercase — the normal style for paragraphs and articles.\"}},\n{\"@type\":\"Question\",\"name\":\"Can I convert a whole document at once?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Paste as much text as you like into the box and click a conversion button. The whole text converts instantly, and your original is only changed in the box itself.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Case Converter\",\"item\":\"https://gettoolskaro.com/tools/case-converter/\"}]}" }} />
 </Head>

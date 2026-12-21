@@ -11,12 +11,12 @@ export default function Page() {
     <>
       <Head>
         <title>Currency Converter Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly. No sign-up needed."} />
+        <meta name="description" content={"Currency converter free online with live exchange rates for 160+ currencies like USD, PKR, EUR and GBP. Convert any amount instantly, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/currency-converter/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"Currency Converter — Live Exchange Rates"} />
-        <meta property="og:description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
+        <meta property="og:description" content={"Currency converter free online with live exchange rates for 160+ currencies like USD, PKR, EUR and GBP. Convert any amount instantly, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/currency-converter/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=currency-converter"} />
         <meta property="og:image:alt" content={"Currency Converter — Live Exchange Rates — GetToolsKaro"} />
@@ -24,9 +24,9 @@ export default function Page() {
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Currency Converter — Live Exchange Rates"} />
-        <meta name="twitter:description" content={"Free currency converter with live exchange rates for 160+ world currencies — USD, PKR, EUR, GBP, INR, AED and more. Convert any amount instantly."} />
+        <meta name="twitter:description" content={"Currency converter free online with live exchange rates for 160+ currencies like USD, PKR, EUR and GBP. Convert any amount instantly, no sign-up."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=currency-converter"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-20\", \"name\": \"Currency Converter\", \"url\": \"https://gettoolskaro.com/tools/currency-converter/\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-21\", \"name\": \"Currency Converter\", \"url\": \"https://gettoolskaro.com/tools/currency-converter/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How often are the rates updated?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The rates come from a live exchange-rate service and are refreshed about once a day. The date of the rates being used is shown under the result.\"}},{\"@type\":\"Question\",\"name\":\"Why is the bank's rate different?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Banks and money changers add a small margin (spread) to the mid-market rate. This converter shows the mid-market reference rate, so you can judge how fair an offered rate is.\"}},{\"@type\":\"Question\",\"name\":\"Which currencies are supported?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"More than 160 world currencies, including USD, PKR, INR, EUR, GBP, AED, SAR, QAR, KWD, TRY, CNY, JPY, AUD and CAD.\"}},{\"@type\":\"Question\",\"name\":\"Can I convert USD to PKR with this currency converter?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Choose USD as the “From” currency and PKR as the “To” currency to convert dollars to Pakistani rupees at the live rate — or use the dedicated USD to PKR converter page for the dollar rate in Pakistan today.\"}},{\"@type\":\"Question\",\"name\":\"How does this compare to XE currency converter?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"XE currency converter is a well-known reference, and this tool uses the same kind of live mid-market rates. The difference: everything here is free with no sign-up, and you can jump straight to the USD to PKR and GBP to PKR pages that XE does not optimise for.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Currency Converter\",\"item\":\"https://gettoolskaro.com/tools/currency-converter/\"}]}" }} />
 </Head>

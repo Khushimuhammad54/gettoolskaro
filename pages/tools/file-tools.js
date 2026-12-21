@@ -11,12 +11,12 @@ export default function Page() {
     <>
       <Head>
         <title>Free File Tools Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Pack many files into one ZIP, or open a ZIP archive without installing software.. Free online, no sign-up."} />
+        <meta name="description" content={"Free file tools online: pack many files into one ZIP or open a ZIP archive in your browser, without installing software. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/file-tools/"} />
         <meta property="og:type" content={"website"} />
         <meta property="og:title" content={"File Tools"} />
-        <meta property="og:description" content={"Pack many files into one ZIP, or open a ZIP archive without installing software. Both tools work entirely in your browser, which keeps documents,."} />
+        <meta property="og:description" content={"Free file tools online: pack many files into one ZIP or open a ZIP archive in your browser, without installing software. No sign-up needed."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/file-tools/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
         <meta property="og:image:alt" content={"Free File Tools — ZIP & Unzip Online"} />
@@ -24,7 +24,7 @@ export default function Page() {
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"File Tools"} />
-        <meta name="twitter:description" content={"Pack many files into one ZIP, or open a ZIP archive without installing software. Both tools work entirely in your browser, which keeps documents,."} />
+        <meta name="twitter:description" content={"Free file tools online: pack many files into one ZIP or open a ZIP archive in your browser, without installing software. No sign-up needed."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/tools/file-tools/\"}]}" }} />
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"name\": \"File Tools\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Files to ZIP\", \"item\": \"https://gettoolskaro.com/tools/files-to-zip/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Unzip Files\", \"item\": \"https://gettoolskaro.com/tools/unzip-files/\"}]}" }} />
