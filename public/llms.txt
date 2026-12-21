@@ -1,6 +1,6 @@
 # GetToolsKaro
 
-Last updated: 2026-12-21. Tools: 113. Guides: 108.
+Last updated: 2026-12-21. Tools: 113. Guides: 110.
 
 > GetToolsKaro is a free collection of 113 online tools that run entirely in your browser — no sign-up, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolsKaro blog.
 
@@ -185,6 +185,7 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 - [Case Converter: Change Text Case in Seconds](https://gettoolskaro.com/blog/case-converter-guide/)
 - [Compress an Image Without Losing Quality](https://gettoolskaro.com/blog/compress-image-without-losing-quality/)
 - [HEIC to JPG Converter](https://gettoolskaro.com/blog/how-to-convert-heic-to-jpg/): iPhone HEIC photo to JPG in 4 steps, no upload.
+- [QR Code Generator Free](https://gettoolskaro.com/blog/how-to-make-a-qr-code-free/): make a QR code PNG for shop, menu or Wi-Fi in 4 steps, no sign-up.
 - [Passport Size Photo Maker](https://gettoolskaro.com/blog/passport-size-photo-maker/): 35x45mm, 413x531px photo under 100KB, 5-step checklist.
 - [Convert Excel to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-excel-to-pdf/)
 - [How to Convert GBP to PKR (Pound Rate Today)](https://gettoolskaro.com/blog/how-to-convert-gbp-to-pkr/)
