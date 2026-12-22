@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Compress PDF Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Compress PDF free online, no sign-up: shrink your PDF file size in seconds right in your browser. No uploads, your files stay private on your device."} />
+        <title>Compress PDF Online Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Compress PDF online free, no sign-up: shrink your PDF file size in seconds right in your browser. No uploads, your files stay private on your device."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/compress-pdf/"} />
         <meta property="og:type" content={"website"} />

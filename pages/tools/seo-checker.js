@@ -10,21 +10,21 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>SEO Checker Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Free SEO checker: audit any website title, meta, headings, links, schema and sitemap. Get a score out of 100 with simple fixes. No sign-up."} />
+        <title>Free SEO Checker Online — Website Audit | GetToolsKaro</title>
+        <meta name="description" content={"Free SEO checker and website SEO audit: check title, meta, headings, links, schema and sitemap. Get a score out of 100 with simple fixes."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/seo-checker/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"SEO Checker — Free Online Tool | GetToolsKaro"} />
-        <meta property="og:description" content={"Free SEO checker: audit any website title, meta, headings, links, schema and sitemap. Get a score out of 100 with simple fixes. No sign-up."} />
+        <meta property="og:title" content={"Free SEO Checker — Website SEO Audit | GetToolsKaro"} />
+        <meta property="og:description" content={"Free SEO checker and website SEO audit: check title, meta, headings, links, schema and sitemap. Get a score out of 100 with simple fixes."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/seo-checker/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=seo-checker"} />
         <meta property="og:image:alt" content={"SEO Checker — Check Any Website SEO Free — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"SEO Checker — Free Online Tool | GetToolsKaro"} />
-        <meta name="twitter:description" content={"Free SEO checker: audit any website title, meta, headings, links, schema and sitemap. Get a score out of 100 with simple fixes. No sign-up."} />
+        <meta name="twitter:title" content={"Free SEO Checker — Website SEO Audit | GetToolsKaro"} />
+        <meta name="twitter:description" content={"Free SEO checker and website SEO audit: check title, meta, headings, links, schema and sitemap. Get a score out of 100 with simple fixes."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=seo-checker"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-21\", \"name\": \"SEO Checker\", \"url\": \"https://gettoolskaro.com/tools/seo-checker/\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What does this SEO checker check?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"It checks the title, meta description, headings, canonical, robots meta, mobile viewport, Open Graph and Twitter tags, favicon, schema, image alt text, internal and external links, word count, HTTPS, response time, page size, robots.txt and sitemap.xml, then gives a score out of 100 with a fix for every problem.\"}}, {\"@type\": \"Question\", \"name\": \"Is this SEO checker free?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. The SEO checker is completely free with no sign-up and no usage limits. Paste any public website URL and press Check SEO.\"}}, {\"@type\": \"Question\", \"name\": \"Why is my SEO score low?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The most common reasons are a missing or very long title, no meta description, no H1 heading, missing image alt text, no sitemap.xml and slow response time. Each failed check in the report explains the simple fix.\"}}, {\"@type\": \"Question\", \"name\": \"Does a high score guarantee Google ranking?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No tool can guarantee ranking. A high score means the page basics are correct. Ranking also needs good content, helpful pages and trusted links over time.\"}}]}" }} />

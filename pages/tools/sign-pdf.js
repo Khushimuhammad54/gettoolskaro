@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Sign PDF Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>Sign PDF Online Free — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Sign PDF online free: type your name or draw your signature and place it on the last page of your PDF. No sign-up, files never leave your browser."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/sign-pdf/"} />

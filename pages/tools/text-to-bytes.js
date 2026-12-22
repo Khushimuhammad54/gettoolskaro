@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Text to Bytes Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>Text to Bytes Converter Free Online | GetToolsKaro</title>
         <meta name="description" content={"Free text to bytes converter. See the exact UTF-8 bytes of any text (decimal and hex), and convert byte lists back into text. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/text-to-bytes/"} />

@@ -11,7 +11,7 @@ export default function Page() {
     <>
       <Head>
         <title>PDF to Word Converter Free — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Convert PDF to Word free online, no sign-up and no watermark: editable .docx text extraction runs in your browser on phone or computer, in seconds."} />
+        <meta name="description" content={"PDF to Word converter free online, no sign-up and no watermark: editable .docx text extraction runs in your browser on phone or computer, in seconds."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-word/"} />
         <meta property="og:type" content={"website"} />

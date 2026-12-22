@@ -11,7 +11,7 @@ export default function Page() {
     <>
       <Head>
         <title>Meta Tag Generator Free — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Meta tag generator free online, no sign-up: create SEO title, description and Open Graph tags for any page with live character counts and copy-ready HTML."} />
+        <meta name="description" content={"Meta tag generator and website metadata checker free online: create SEO and Open Graph tags for any page with character counts, copy-ready."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/meta-tag-generator/"} />
         <meta property="og:type" content={"website"} />

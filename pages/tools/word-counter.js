@@ -11,7 +11,7 @@ export default function Page() {
     <>
       <Head>
         <title>Word Counter Online Free – Count Words & Characters</title>
-        <meta name="description" content={"Word counter free online, no sign-up: count words in any language — English, Urdu, Arabic, Hindi, Spanish, Chinese and more — with reading time."} />
+        <meta name="description" content={"Word counter online free, no sign-up: count words in any language — English, Urdu, Arabic, Hindi, Spanish, Chinese and more — with reading time."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/word-counter/"} />
         <meta property="og:type" content={"website"} />

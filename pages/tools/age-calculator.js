@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Age Calculator Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Age calculator free online, no sign-up: enter your date of birth to find your exact chronological age in years, months and days, plus total days lived."} />
+        <title>Age Calculator Online Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Age calculator online free, no sign-up: enter your date of birth to find your exact chronological age in years, months and days, plus total days lived."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/age-calculator/"} />
         <meta property="og:type" content={"website"} />

@@ -10,12 +10,12 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Auto Job Apply Assistant Free — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Free auto job apply assistant: save your profile once, paste any job post and get a tailored cover letter and application email in seconds. No sign-up needed."} />
+        <title>Job Application Assistant Free Online | GetToolsKaro</title>
+        <meta name="description" content={"Job application assistant free online: save your profile once, paste any job post and get a tailored cover letter and application email fast."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/auto-job-apply/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Auto Job Apply Assistant — Free Online Tool | GetToolsKaro"} />
+        <meta property="og:title" content={"Job Application Assistant — Free Online Tool | GetToolsKaro"} />
         <meta property="og:description" content={"Free job application assistant. Save your profile once, paste any job post, and get a tailored cover letter and application email instantly — plus a tracker for every application."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/auto-job-apply/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=auto-job-apply"} />
@@ -23,7 +23,7 @@ export default function Page() {
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Auto Job Apply Assistant — Free Online Tool | GetToolsKaro"} />
+        <meta name="twitter:title" content={"Job Application Assistant — Free Online Tool | GetToolsKaro"} />
         <meta name="twitter:description" content={"Free job application assistant. Save your profile once, paste any job post, and get a tailored cover letter and application email instantly — plus a tracker for every application."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=auto-job-apply"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\", \"dateModified\": \"2026-12-22\",\"name\":\"Auto Job Apply Assistant\",\"url\":\"https://gettoolskaro.com/tools/auto-job-apply/\"}" }} />

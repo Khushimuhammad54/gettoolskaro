@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Edit PDF Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>Edit PDF Online Free — No Sign-Up | GetToolsKaro</title>
         <meta name="description" content={"Edit PDF online free: add your own text to any PDF page, choose the position and size, and download the edited PDF. No sign-up, no uploads."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/edit-pdf/"} />

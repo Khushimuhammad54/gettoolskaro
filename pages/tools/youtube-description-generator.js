@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>YouTube Description Free — No Sign-Up | GetToolsKaro</title>
+        <title>YouTube Description Generator Free | GetToolsKaro</title>
         <meta name="description" content={"Free YouTube description generator. Build a professional description with about section, chapters, links and hashtags from a simple form.. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/youtube-description-generator/"} />

@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Unit Converter Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Unit converter free online, no sign-up: convert length, weight, area, temperature, volume, speed, time and data, including square feet and metres."} />
+        <title>Unit Converter Online Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Unit converter online free, no sign-up: convert length, weight, area, temperature, volume, speed, time and data, including square feet and metres."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/unit-converter/"} />
         <meta property="og:type" content={"website"} />

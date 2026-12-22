@@ -11,23 +11,23 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Scanned PDF to Word OCR Free Online | GetToolsKaro</title>
-        <meta name="description" content={"OCR PDF online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
+        <title>PDF OCR Online Free — Scanned PDF to Text | GetToolsKaro</title>
+        <meta name="description" content={"PDF OCR online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/ocr-pdf/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"OCR PDF Online — Make Scanned PDF Searchable"} />
-        <meta property="og:description" content={"OCR PDF online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
+        <meta property="og:title" content={"PDF OCR Online — Make Scanned PDF Searchable"} />
+        <meta property="og:description" content={"PDF OCR online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/ocr-pdf/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=ocr-pdf"} />
-        <meta property="og:image:alt" content={"OCR PDF Online — Make Scanned PDF Searchable — GetToolsKaro"} />
+        <meta property="og:image:alt" content={"PDF OCR Online — Make Scanned PDF Searchable — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"OCR PDF Online — Make Scanned PDF Searchable"} />
-        <meta name="twitter:description" content={"OCR PDF online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
+        <meta name="twitter:title" content={"PDF OCR Online — Make Scanned PDF Searchable"} />
+        <meta name="twitter:description" content={"PDF OCR online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=ocr-pdf"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-22\", \"name\": \"OCR PDF\", \"url\": \"https://gettoolskaro.com/tools/ocr-pdf/\", \"description\": \"OCR PDF online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2026-12-22\", \"name\": \"OCR PDF\", \"url\": \"https://gettoolskaro.com/tools/ocr-pdf/\", \"description\": \"PDF OCR online free: turn a scanned PDF into a searchable PDF with a hidden text layer. Runs in your browser — no uploads, no sign-up.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What is a searchable PDF?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A searchable PDF looks exactly like the original scan, but it has a hidden layer of recognised text underneath each page image. That makes the text findable with Ctrl+F and copyable, just like a normal document.\"}}, {\"@type\": \"Question\", \"name\": \"How many pages can I OCR?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Up to 5 pages at a time, to keep the work fast on phones and slower computers. For a longer document, split it first with our Split PDF tool and OCR each part.\"}}, {\"@type\": \"Question\", \"name\": \"Is my PDF uploaded to a server?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. The reading happens on your own device. The first time you use a language, your browser downloads that language's reading pack (a few MB) from a public library — your PDF itself is never sent anywhere. Password-protected PDFs cannot be OCRed.\"}}, {\"@type\": \"Question\", \"name\": \"How do I convert a scanned PDF to Word with OCR?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"First run the scan through this OCR tool to make it searchable (up to 5 pages at a time), then use the free PDF to Word converter to get an editable .docx file. OCR is not perfect, so proofread the result.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tools Dashboard\",\"item\":\"https://gettoolskaro.com/dashboard/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"OCR PDF\",\"item\":\"https://gettoolskaro.com/tools/ocr-pdf/\"}]}" }} />
 </Head>

@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Resizer Free Online — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Free image resizer. Resize any image to exact pixel width and height for websites, application forms and social media.. No sign-up needed."} />
+        <title>Resize Image Online Free — No Sign-Up | GetToolsKaro</title>
+        <meta name="description" content={"Resize image online free: change any image to exact pixel width and height for websites, application forms and social media. No sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-resizer/"} />
         <meta property="og:type" content={"website"} />
