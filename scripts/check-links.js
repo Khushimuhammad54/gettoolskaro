@@ -778,3 +778,20 @@ try {
     console.log('FAIL api/og home image must say GetToolsKaro 113 Free Online Tools'); process.exitCode = 1;
   }
 } catch (e) { console.log('WARN og-image guard skipped:', e.message); }
+
+// KEYWORD FOCUS (Khushi, 22 Dec 2026): Pakistan keyword pages ke title/H1
+// aur Roman Urdu FAQ sections gayab na hon. Roman Urdu alag blog nahi banta,
+// English main blog mein Roman Urdu FAQ rehta hai.
+try {
+  const fs6 = require('fs');
+  const pk = fs6.readFileSync('components/PakistanTool.js', 'utf8');
+  for (const need of ['Salary Tax Calculator Pakistan 2026-27', 'Electricity Bill Calculator Pakistan', 'Zakat Calculator', 'Ramadan 2027', '87.48', '612.36', '2.5%']) {
+    if (!pk.includes(need)) { console.log('FAIL keyword focus missing in PakistanTool:', need); process.exitCode = 1; }
+  }
+  const imgBlog = fs6.readFileSync('pages/blog/compress-image-without-losing-quality.js', 'utf8');
+  if (!imgBlog.includes('Image Ka Size Kam Kaise Karein')) { console.log('FAIL Roman Urdu FAQ missing: image blog'); process.exitCode = 1; }
+  const pdfBlog = fs6.readFileSync('pages/blog/pdf-to-word-without-losing-formatting.js', 'utf8');
+  if (!pdfBlog.includes('PDF Ko Word Mein Kaise Convert Karein')) { console.log('FAIL Roman Urdu FAQ missing: pdf blog'); process.exitCode = 1; }
+  const chk = fs6.readFileSync('components/ChecklistTool.js', 'utf8');
+  if (!chk.includes('Exam Form Photo and Signature Sizes')) { console.log('FAIL exam form slug content missing'); process.exitCode = 1; }
+} catch (e) { console.log('WARN keyword-focus guard skipped:', e.message); }

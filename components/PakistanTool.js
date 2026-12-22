@@ -6,22 +6,28 @@ const num = (v) => { const n = Number(v); return Number.isFinite(n) && n > 0 ? n
 
 const META = {
   zakat: {
-    slug: 'zakat-calculator', title: 'Zakat Calculator Free — No Sign-Up | GetToolsKaro',
-    h1: 'Zakat Calculator', lede: 'Work out your Zakat at 2.5% on cash, gold, silver and business assets. Free, private, no sign-up.',
-    desc: 'Free Zakat calculator: add cash, gold, silver and business assets, subtract debts, and see 2.5% Zakat against the nisab. No sign-up.',
+    slug: 'zakat-calculator', title: 'Zakat Calculator Free — Nisab, No Sign-Up | GetToolsKaro',
+    h1: 'Zakat Calculator', lede: 'Work out your Zakat at 2.5% on cash, gold, silver and business assets, and check the nisab before Ramadan 2027. Free, private, no sign-up.',
+    desc: 'Zakat calculator free online: add cash, gold, silver and business assets, subtract debts, check nisab and see your 2.5% Zakat due. No sign-up.',
     steps: ['Add your cash and bank balance.', 'Add gold and silver weight and today\u2019s price per gram.', 'Add business stock or other zakatable assets.', 'Subtract debts you must pay now.', 'Tap Calculate to see if you reach nisab and your Zakat.'],
     faqs: [
       ['How much Zakat do I pay?', 'Zakat is 2.5% of your zakatable wealth, if it stays at or above the nisab for one lunar year.'],
       ['What is the nisab?', 'The nisab is 87.48 grams of gold (7.5 tola) or 612.36 grams of silver (52.5 tola). Many people use the silver nisab, as it is lower.'],
       ['Is Zakat due on my house or car?', 'No. Zakat is not due on your home, car or personal items. It is due on cash, gold, silver and trade goods.'],
       ['When should I pay Zakat?', 'Pay it once every lunar year, on the date your wealth first reached the nisab. Many people pay in Ramadan.'],
+      ['How do I calculate Zakat on gold?', 'Weigh your gold in grams and multiply by today\u2019s price per gram. Add it to your cash and other assets. If the total reaches the nisab, Zakat is 2.5% of the total.'],
     ],
     related: [['/tools/salary-tax-calculator-pakistan/', 'Salary Tax Calculator Pakistan'], ['/tools/electricity-bill-calculator-pakistan/', 'Electricity Bill Calculator'], ['/tools/usd-to-pkr/', 'USD to PKR'], ['/tools/percentage-calculator/', 'Percentage Calculator']],
+    guide: [
+      ['Zakat Calculator Example: Cash, Gold and Silver', 'Example: you have Rs 800,000 cash, gold worth Rs 400,000 and silver worth Rs 50,000, and you owe Rs 50,000. Your zakatable wealth is Rs 1,200,000. If that stays at or above the nisab for one lunar year, Zakat is 2.5% of Rs 1,200,000, which is Rs 30,000.'],
+      ['Prepare Your Zakat Before Ramadan 2027', 'Ramadan 2027 is expected to begin around 8 February 2027, subject to moon sighting. Many people pay Zakat in Ramadan, so list your cash, bank balance, gold, silver and business stock now. Note the date your wealth first reached the nisab. That lunar date is your Zakat date every year.'],
+      ['Gold Nisab or Silver Nisab?', 'The gold nisab is 87.48 grams, or 7.5 tola. The silver nisab is 612.36 grams, or 52.5 tola. The silver nisab is lower in rupees, so more people reach it. Pick one basis and use it every year.'],
+    ],
     note: 'This is a simple estimate, not a fatwa. For your exact case, ask a trusted scholar.',
   },
   electricity: {
-    slug: 'electricity-bill-calculator-pakistan', title: 'Electricity Bill Free — No Sign-Up | GetToolsKaro',
-    h1: 'Electricity Bill Free — No Sign-Up', lede: 'Estimate your bijli bill from units used, with protected and unprotected slab rates. Free, no sign-up.',
+    slug: 'electricity-bill-calculator-pakistan', title: 'Electricity Bill Calculator Pakistan — No Sign-Up',
+    h1: 'Electricity Bill Calculator Pakistan', lede: 'Estimate your bijli bill from units used, with protected and unprotected slab rates. Free, no sign-up.',
     desc: 'Electricity bill calculator Pakistan free online: enter units, pick protected or unprotected, and estimate your bijli bill with slab rates. No sign-up.',
     steps: ['Read the units used on your meter or last bill.', 'Pick your category: protected, unprotected or lifeline.', 'Enter your sanctioned load in kW, if you know it.', 'Add fuel or quarterly adjustment per unit, if your bill shows it.', 'Tap Calculate for an itemised estimate.'],
     faqs: [
@@ -31,20 +37,31 @@ const META = {
       ['Which companies use these rates?', 'The uniform domestic tariff applies to LESCO, IESCO, MEPCO, FESCO, GEPCO, PESCO, HESCO, SEPCO, QESCO, TESCO and K-Electric.'],
     ],
     related: [['/tools/zakat-calculator/', 'Zakat Calculator'], ['/tools/salary-tax-calculator-pakistan/', 'Salary Tax Calculator Pakistan'], ['/tools/house-budget/', 'House Budget Maker'], ['/tools/expenditure-calculator/', 'Expenditure Calculator']],
+    guide: [
+      ['Electricity Bill Calculator Example: 250 Units', 'Example: an unprotected home using 250 units pays the Rs 33.10 slab rate on all 250 units. Energy alone is about Rs 8,275, before the fixed charge, fuel adjustment and GST. A protected home at 180 units pays far less, because protected rates apply per slab.'],
+      ['Protected vs Unprotected: Why One Unit Matters', 'Stay at 200 units or less for six months and you stay protected, with much lower rates. Cross 200 units and you become unprotected, and the higher slab rate applies to every unit, not just the extra ones. That is why one heavy month raises bills for months after.'],
+      ['LESCO, IESCO, MEPCO and K-Electric Bills', 'This estimate uses the uniform domestic tariff for LESCO, IESCO, MEPCO, FESCO, GEPCO, PESCO, HESCO, SEPCO, QESCO, TESCO and K-Electric. Copy the fuel and quarterly adjustment per unit from your last bill for a closer estimate.'],
+    ],
     note: 'Estimate only, using the domestic tariff notified in S.R.O. 279(I)/2026. Your official bill is the final word.',
   },
   tax: {
-    slug: 'salary-tax-calculator-pakistan', title: 'Salary Tax Calculator Free — No Sign-Up | GetToolsKaro',
+    slug: 'salary-tax-calculator-pakistan', title: 'Salary Tax Calculator Pakistan 2026-27 — No Sign-Up',
     h1: 'Salary Tax Calculator Pakistan', lede: 'See your monthly and yearly income tax on salary for 2026-27, with the new FBR slabs. Free, no sign-up.',
-    desc: 'Free salary tax calculator for Pakistan 2026-27: enter monthly salary and see income tax, take-home pay and your FBR slab. No sign-up.',
+    desc: 'Salary tax calculator Pakistan 2026-27 free online: enter monthly salary and see FBR income tax, take-home pay and your tax slab. No sign-up needed.',
     steps: ['Enter your monthly taxable salary in rupees.', 'Tap Calculate.', 'Read your yearly tax, monthly tax and take-home pay.', 'Check which slab your salary falls in.'],
     faqs: [
       ['How much salary is tax free in Pakistan?', 'Salary up to Rs 600,000 a year, about Rs 50,000 a month, is tax free in 2026-27.'],
       ['What are the 2026-27 salary tax slabs?', '1% above Rs 600,000, then 11%, 20%, 25%, 29% and 32% in higher slabs, and 35% only above Rs 7,000,000 a year.'],
       ['Is tax charged on my full salary?', 'No. Each rate applies only to the part of salary inside that slab, plus the fixed tax from lower slabs.'],
       ['Does this cover freelance income?', 'No. This tool is for salaried income only. Business and freelance income uses different slabs.'],
+      ['How much tax on Rs 100,000 monthly salary in 2026-27?', 'Rs 100,000 a month is Rs 1,200,000 a year. Tax is 1% of the Rs 600,000 above the tax-free limit, which is Rs 6,000 a year or Rs 500 a month.'],
     ],
     related: [['/tools/zakat-calculator/', 'Zakat Calculator'], ['/tools/electricity-bill-calculator-pakistan/', 'Electricity Bill Calculator'], ['/tools/house-budget/', 'House Budget Maker'], ['/tools/usd-to-pkr/', 'USD to PKR']],
+    guide: [
+      ['Salary Tax Calculator Pakistan 2026-27: Slab Table', 'Tax year 2026-27 runs from 1 July 2026 to 30 June 2027, under the Finance Act 2026. Up to Rs 600,000 a year: no tax. Rs 600,001 to 1,200,000: 1% above Rs 600,000. Rs 1,200,001 to 2,200,000: Rs 6,000 plus 11%. Rs 2,200,001 to 3,200,000: Rs 116,000 plus 20%. Rs 3,200,001 to 4,100,000: Rs 316,000 plus 25%. Rs 4,100,001 to 5,600,000: Rs 541,000 plus 29%. Rs 5,600,001 to 7,000,000: Rs 976,000 plus 32%. Above Rs 7,000,000: Rs 1,424,000 plus 35%.'],
+      ['Example: Rs 150,000 Monthly Salary', 'Rs 150,000 a month is Rs 1,800,000 a year. Tax is Rs 6,000 plus 11% of the Rs 600,000 above Rs 1,200,000, which is Rs 72,000 a year, or Rs 6,000 a month. Take-home pay is about Rs 144,000 a month before other deductions.'],
+      ['What Changed in 2026-27?', 'The Finance Act 2026 cut rates above Rs 2.2 million a year. The 35% rate now starts above Rs 7 million instead of Rs 4.1 million. The old 9% surcharge on high salary income was removed for salaried people.'],
+    ],
     note: 'Estimate for salaried income in tax year 2026-27 (Finance Act 2026). Confirm with FBR or a tax advisor before filing.',
   },
   hijri: {
@@ -156,7 +173,7 @@ export default function PakistanTool({ kind }) {
 
   const schema = {
     '@context': 'https://schema.org', '@graph': [
-      { '@type': 'WebPage', dateModified: '2026-12-20', name: m.h1, url: 'https://gettoolskaro.com/tools/' + m.slug + '/' },
+      { '@type': 'WebPage', dateModified: '2026-12-22', name: m.h1, url: 'https://gettoolskaro.com/tools/' + m.slug + '/' },
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://gettoolskaro.com/' },
         { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://gettoolskaro.com/tools/' },
@@ -243,6 +260,7 @@ export default function PakistanTool({ kind }) {
         <details className="guide-panel"><summary>Common questions</summary>
           {m.faqs.map(([q, a]) => <div className="faq" key={q}><h3>{q}</h3><p>{a}</p></div>)}
         </details>
+        {m.guide && m.guide.map(([h, t]) => <section className="block" key={h}><h2>{h}</h2><p>{t}</p></section>)}
         <section className="block"><h2>Related Tools</h2><div className="related">
           {m.related.map(([href, label]) => <a key={href} href={href}>{label}</a>)}
         </div></section>
