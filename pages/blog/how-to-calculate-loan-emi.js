@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Loan EMI Calculator: How to Calculate EMI | GetToolsKaro</title>
+        <title>How to Use Mortgage Loan Calculator – EMI Guide</title>
         <meta name="description" content={"Use an EMI calculator online to work out your monthly loan EMI before you borrow: principal, interest rate and tenure explained, with a worked example."} />
         <meta name="author" content={"Khushi Muhammad"} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
