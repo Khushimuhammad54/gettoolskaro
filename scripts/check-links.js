@@ -795,3 +795,34 @@ try {
   const chk = fs6.readFileSync('components/ChecklistTool.js', 'utf8');
   if (!chk.includes('Exam Form Photo and Signature Sizes')) { console.log('FAIL exam form slug content missing'); process.exitCode = 1; }
 } catch (e) { console.log('WARN keyword-focus guard skipped:', e.message); }
+
+// SEARCH CONSOLE QUERY FIXES (Khushi, 22 Dec 2026): heading mein "Convert"
+// missing ("How to PNG to JPG") aur dohra "Step by Step, Step by Step"
+// dobara na aaye. Query walay sections bhi gayab na hon.
+try {
+  const fs7 = require('fs');
+  const path7 = require('path');
+  const walk7 = (dir) => fs7.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk7(path7.join(dir, e.name)) : [path7.join(dir, e.name)]);
+  for (const f of walk7('pages').filter((x) => x.endsWith('.js'))) {
+    const src = fs7.readFileSync(f, 'utf8');
+    if (src.includes('Step by Step, Step by Step')) { console.log('FAIL doubled Step by Step heading:', f); process.exitCode = 1; }
+    if (/How to (PNG|JPG|Image|PDF|HEIC|Word|Excel|HTML) to /.test(src)) { console.log('FAIL heading missing Convert:', f); process.exitCode = 1; }
+  }
+  const need7 = [
+    ['pages/tools/image-downloader.js', 'Free Image Downloader Online'],
+    ['pages/tools/image-downloader.js', 'direct image link only'],
+    ['pages/blog/how-to-convert-png-to-jpg.js', 'How to Convert PNG to JPG on Phone'],
+    ['pages/blog/how-to-convert-scanned-pdf-to-word.js', 'Do it in this order'],
+    ['pages/blog/how-to-calculate-loan-emi.js', 'Mortgage Calculator Kaise Use Karein'],
+    ['pages/blog/how-to-calculate-percentage.js', '500 × 20 ÷ 100 = 100'],
+    ['pages/blog/how-to-use-a-log-calculator.js', 'log 100 = 2'],
+    ['pages/blog/how-to-check-if-a-website-is-a-scam.js', 'How to Check the Website Is Genuine or Not'],
+    ['pages/tools/morse-code.js', 'Morse Code Chart'],
+    ['pages/tools/weather-converter.js', 'Celsius to Fahrenheit Table'],
+    ['pages/blog/word-count-guide.js', 'Open the Free Word Counter Tool'],
+  ];
+  for (const [f, need] of need7) {
+    if (!fs7.readFileSync(f, 'utf8').includes(need)) { console.log('FAIL query-fix section missing:', f, need); process.exitCode = 1; }
+  }
+} catch (e) { console.log('WARN query-fix guard skipped:', e.message); }
