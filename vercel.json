@@ -1,6 +1,146 @@
 {
   "redirects": [
     {
+      "source": "/blog/how-to-calculate-age-for-official-documents/",
+      "destination": "/blog/how-to-calculate-your-exact-age/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-calculate-age-for-official-documents",
+      "destination": "/blog/how-to-calculate-your-exact-age/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/age-calculator-date-of-birth-se/",
+      "destination": "/blog/how-to-calculate-your-exact-age/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/age-calculator-date-of-birth-se",
+      "destination": "/blog/how-to-calculate-your-exact-age/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bmi-chart-healthy-weight-range/",
+      "destination": "/blog/what-is-bmi-how-to-calculate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bmi-chart-healthy-weight-range",
+      "destination": "/blog/what-is-bmi-how-to-calculate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-check-bmi-calories-and-water-intake/",
+      "destination": "/blog/what-is-bmi-how-to-calculate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-check-bmi-calories-and-water-intake",
+      "destination": "/blog/what-is-bmi-how-to-calculate/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/usd-to-pkr-currency-converter/",
+      "destination": "/blog/how-to-convert-usd-to-pkr/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/usd-to-pkr-currency-converter",
+      "destination": "/blog/how-to-convert-usd-to-pkr/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/usd-to-pkr-for-freelancers/",
+      "destination": "/blog/how-to-convert-usd-to-pkr/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/usd-to-pkr-for-freelancers",
+      "destination": "/blog/how-to-convert-usd-to-pkr/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-calculate-home-loan-emi/",
+      "destination": "/blog/how-to-calculate-loan-emi/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-calculate-home-loan-emi",
+      "destination": "/blog/how-to-calculate-loan-emi/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-ocr-pdf/",
+      "destination": "/blog/how-to-convert-scanned-pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-ocr-pdf",
+      "destination": "/blog/how-to-convert-scanned-pdf-to-word/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-ko-word-mein-kaise-convert-karein/",
+      "destination": "/blog/pdf-to-word-without-losing-formatting/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-ko-word-mein-kaise-convert-karein",
+      "destination": "/blog/pdf-to-word-without-losing-formatting/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-download-youtube-video-thumbnails/",
+      "destination": "/blog/youtube-thumbnail-downloader-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-download-youtube-video-thumbnails",
+      "destination": "/blog/youtube-thumbnail-downloader-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-merge-kaise-karein/",
+      "destination": "/blog/how-to-merge-pdf-files/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-merge-kaise-karein",
+      "destination": "/blog/how-to-merge-pdf-files/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-compress-images-for-whatsapp/",
+      "destination": "/blog/compress-image-without-losing-quality/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-compress-images-for-whatsapp",
+      "destination": "/blog/compress-image-without-losing-quality/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/image-ka-size-kam-kaise-karein-100kb/",
+      "destination": "/blog/compress-image-without-losing-quality/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/image-ka-size-kam-kaise-karein-100kb",
+      "destination": "/blog/compress-image-without-losing-quality/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-tools-guide-urdu/",
+      "destination": "/blog/how-to-merge-pdf-files/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pdf-tools-guide-urdu",
+      "destination": "/blog/how-to-merge-pdf-files/",
+      "permanent": true
+    },
+    {
       "source": "/merge-pdf/",
       "destination": "/tools/pdf-merger/",
       "permanent": true
@@ -12,52 +152,52 @@
     },
     {
       "source": "/blog/umar-kaise-nikalein-age-calculator/",
-      "destination": "/blog/how-to-calculate-age-for-official-documents/",
+      "destination": "/blog/how-to-calculate-your-exact-age/",
       "permanent": true
     },
     {
       "source": "/blog/umar-kaise-nikalein-age-calculator.html",
-      "destination": "/blog/how-to-calculate-age-for-official-documents/",
+      "destination": "/blog/how-to-calculate-your-exact-age/",
       "permanent": true
     },
     {
       "source": "/blog/bmi-kaise-calculate-karein/",
-      "destination": "/blog/bmi-chart-healthy-weight-range/",
+      "destination": "/blog/what-is-bmi-how-to-calculate/",
       "permanent": true
     },
     {
       "source": "/blog/bmi-kaise-calculate-karein.html",
-      "destination": "/blog/bmi-chart-healthy-weight-range/",
+      "destination": "/blog/what-is-bmi-how-to-calculate/",
       "permanent": true
     },
     {
       "source": "/blog/usd-to-pkr-rate-kaise-check-karein/",
-      "destination": "/blog/usd-to-pkr-for-freelancers/",
+      "destination": "/blog/how-to-convert-usd-to-pkr/",
       "permanent": true
     },
     {
       "source": "/blog/usd-to-pkr-rate-kaise-check-karein.html",
-      "destination": "/blog/usd-to-pkr-for-freelancers/",
+      "destination": "/blog/how-to-convert-usd-to-pkr/",
       "permanent": true
     },
     {
       "source": "/blog/image-compress-kaise-karein/",
-      "destination": "/blog/how-to-compress-images-for-whatsapp/",
+      "destination": "/blog/compress-image-without-losing-quality/",
       "permanent": true
     },
     {
       "source": "/blog/image-compress-kaise-karein.html",
-      "destination": "/blog/how-to-compress-images-for-whatsapp/",
+      "destination": "/blog/compress-image-without-losing-quality/",
       "permanent": true
     },
     {
       "source": "/blog/loan-emi-kaise-calculate-karein/",
-      "destination": "/blog/how-to-calculate-home-loan-emi/",
+      "destination": "/blog/how-to-calculate-loan-emi/",
       "permanent": true
     },
     {
       "source": "/blog/loan-emi-kaise-calculate-karein.html",
-      "destination": "/blog/how-to-calculate-home-loan-emi/",
+      "destination": "/blog/how-to-calculate-loan-emi/",
       "permanent": true
     },
     {
@@ -293,6 +433,14 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/blog/2027-calendar",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/blog/2027-calendar/",
+      "destination": "/api/gone"
+    },
     {
       "source": "/gettoolskaro-chrome-extension.zip",
       "destination": "/api/chrome-extension"

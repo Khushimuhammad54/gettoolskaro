@@ -734,3 +734,22 @@ try {
     }
   }
 } catch (e) { console.log('WARN audit22 guard skipped:', e.message); }
+
+// ONE TOOL ONE BLOG (Khushi, 22 Dec 2026): har tool ka sirf ek blog.
+// Daily Pinterest blog system: naya blog banane se pehle check karo us tool
+// ka blog pehle se hai ya nahi. Hai to wohi blog update karo, naya mat banao.
+// Merged purane blogs sitemap/blog-index mein wapas nahi aane chahiyein aur
+// un ka 301 redirect vercel.json mein rehna chahiye.
+try {
+  const fs4 = require('fs');
+  const mergedBlogs = {"how-to-calculate-age-for-official-documents": "how-to-calculate-your-exact-age", "age-calculator-date-of-birth-se": "how-to-calculate-your-exact-age", "bmi-chart-healthy-weight-range": "what-is-bmi-how-to-calculate", "how-to-check-bmi-calories-and-water-intake": "what-is-bmi-how-to-calculate", "usd-to-pkr-currency-converter": "how-to-convert-usd-to-pkr", "usd-to-pkr-for-freelancers": "how-to-convert-usd-to-pkr", "how-to-calculate-home-loan-emi": "how-to-calculate-loan-emi", "how-to-ocr-pdf": "how-to-convert-scanned-pdf-to-word", "pdf-ko-word-mein-kaise-convert-karein": "pdf-to-word-without-losing-formatting", "how-to-download-youtube-video-thumbnails": "youtube-thumbnail-downloader-guide", "pdf-merge-kaise-karein": "how-to-merge-pdf-files", "how-to-compress-images-for-whatsapp": "compress-image-without-losing-quality", "image-ka-size-kam-kaise-karein-100kb": "compress-image-without-losing-quality", "pdf-tools-guide-urdu": "how-to-merge-pdf-files"};
+  const sitemapBlog = fs4.readFileSync('public/sitemap-blog.xml', 'utf8');
+  const blogIndex = fs4.readFileSync('pages/blog/index.js', 'utf8');
+  const vercelJson = fs4.readFileSync('vercel.json', 'utf8');
+  for (const [oldSlug, mainSlug] of Object.entries(mergedBlogs)) {
+    if (sitemapBlog.includes('/blog/' + oldSlug + '/')) { console.log('FAIL merged blog back in sitemap:', oldSlug); process.exitCode = 1; }
+    if (blogIndex.includes('/blog/' + oldSlug + '/')) { console.log('FAIL merged blog back in blog index:', oldSlug); process.exitCode = 1; }
+    if (!vercelJson.includes('"/blog/' + oldSlug + '/"') || !vercelJson.includes('"/blog/' + mainSlug + '/"')) { console.log('FAIL merged blog redirect missing:', oldSlug, '->', mainSlug); process.exitCode = 1; }
+  }
+  if (sitemapBlog.includes('/blog/2027-calendar/') || blogIndex.includes('/blog/2027-calendar/')) { console.log('FAIL 2027 calendar blog back'); process.exitCode = 1; }
+} catch (e) { console.log('WARN one-tool-one-blog guard skipped:', e.message); }

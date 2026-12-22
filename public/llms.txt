@@ -10,7 +10,7 @@ Last updated: 2026-12-21. Tools: 113. Guides: 110.
 - [Privacy Policy](https://gettoolskaro.com/privacy-policy/): how GetToolsKaro handles data — tools run in your browser and files are not uploaded.
 - [Contact GetToolsKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Faisalabad, Punjab, Pakistan.
 - [All 113 Free Online tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
-- [2027 Calendar: Key Dates and a Simple Planning Guide](https://gettoolskaro.com/blog/2027-calendar/)
+- [2027 Calendar: Key Dates and a Simple Planning Guide](https://gettoolskaro.com/blog/)
 - [GetToolsKaro Blog](https://gettoolskaro.com/blog/): 108 practical guides that explain how each tool works, with examples and answers to common questions.
 - [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
 
@@ -180,7 +180,7 @@ Find jobs, generate tailored cover letters and build a CV.
 
 Practical how-to guides from the GetToolsKaro blog. Each guide explains the method behind a tool, gives a worked example and answers common questions.
 
-- [BMI Chart: Find Your Healthy Weight Range](https://gettoolskaro.com/blog/bmi-chart-healthy-weight-range/)
+- [BMI Chart: Find Your Healthy Weight Range](https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/)
 - [Best Hashtags for Instagram, TikTok, YouTube](https://gettoolskaro.com/blog/best-hashtags-instagram-tiktok-youtube/)
 - [Case Converter: Change Text Case in Seconds](https://gettoolskaro.com/blog/case-converter-guide/)
 - [Compress an Image Without Losing Quality](https://gettoolskaro.com/blog/compress-image-without-losing-quality/)
@@ -202,20 +202,20 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 - [How to Add Page Numbers to PDF](https://gettoolskaro.com/blog/how-to-add-page-numbers-to-pdf/)
 - [How to Add Watermark to PDF Online Free](https://gettoolskaro.com/blog/how-to-add-watermark-to-pdf/)
 - [How to Auto Apply for Jobs Online](https://gettoolskaro.com/blog/how-to-auto-apply-for-jobs-online/)
-- [How to Calculate Age for Official Documents](https://gettoolskaro.com/blog/how-to-calculate-age-for-official-documents/)
+- [How to Calculate Age for Official Documents](https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/)
 - [How to Calculate Audiobook Listening Time](https://gettoolskaro.com/blog/how-to-calculate-audiobook-listening-time/)
 - [How to Calculate Days Between Two Dates](https://gettoolskaro.com/blog/how-to-calculate-days-between-two-dates/)
-- [How to Calculate Home Loan EMI](https://gettoolskaro.com/blog/how-to-calculate-home-loan-emi/)
+- [How to Calculate Home Loan EMI](https://gettoolskaro.com/blog/how-to-calculate-loan-emi/)
 - [How to Calculate Percentage in Seconds](https://gettoolskaro.com/blog/how-to-calculate-percentage/)
 - [How to Calculate Profit Margin](https://gettoolskaro.com/blog/how-to-calculate-profit-margin/)
 - [How to Calculate Square Root Online](https://gettoolskaro.com/blog/how-to-calculate-square-root-online/)
 - [How to Calculate Your Exact Age](https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/)
-- [How to Check BMI, Calories and Water Intake](https://gettoolskaro.com/blog/how-to-check-bmi-calories-and-water-intake/)
+- [How to Check BMI, Calories and Water Intake](https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/)
 - [How to Check DNS Records Online](https://gettoolskaro.com/blog/how-to-check-dns-records-online/)
 - [How to Check Who Owns a Domain & Its Age](https://gettoolskaro.com/blog/whois-lookup-domain-age/)
 - [How to Check if a Website Is a Scam](https://gettoolskaro.com/blog/how-to-check-if-a-website-is-a-scam/)
 - [How to Compare PDF Files Online Free](https://gettoolskaro.com/blog/how-to-compare-pdf-files/)
-- [How to Compress Images for WhatsApp](https://gettoolskaro.com/blog/how-to-compress-images-for-whatsapp/)
+- [How to Compress Images for WhatsApp](https://gettoolskaro.com/blog/compress-image-without-losing-quality/)
 - [How to Compress PDF Online Free](https://gettoolskaro.com/blog/how-to-compress-pdf/)
 - [How to Convert JPG to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-jpg-to-pdf/)
 - [How to Convert JPG to PNG Online Free](https://gettoolskaro.com/blog/how-to-convert-jpg-to-png/)
@@ -240,12 +240,12 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 - [How to Extract Text From an Image (OCR)](https://gettoolskaro.com/blog/how-to-extract-text-from-image/)
 - [How to Fill PDF Forms Online Free](https://gettoolskaro.com/blog/how-to-fill-pdf-forms/)
 - [How to Find Jobs Online Free](https://gettoolskaro.com/blog/how-to-find-jobs-online-free/)
-- [How to Grab a Thumbnail From Any Video](https://gettoolskaro.com/blog/how-to-download-youtube-video-thumbnails/)
+- [How to Grab a Thumbnail From Any Video](https://gettoolskaro.com/blog/youtube-thumbnail-downloader-guide/)
 - [How to Invert Image Colors Online Free](https://gettoolskaro.com/blog/how-to-invert-image-colors-online/)
 - [How to Lighten or Darken an Image](https://gettoolskaro.com/blog/how-to-lighten-or-darken-an-image/)
 - [How to Make a Professional CV in 10 Minutes](https://gettoolskaro.com/blog/how-to-make-professional-cv/)
 - [How to Merge Multiple PDFs Into One File](https://gettoolskaro.com/blog/how-to-merge-pdf-files/)
-- [How to OCR PDF Online Free](https://gettoolskaro.com/blog/how-to-ocr-pdf/)
+- [How to OCR PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-scanned-pdf-to-word/)
 - [How to Organize PDF Pages Online](https://gettoolskaro.com/blog/how-to-organize-pdf-pages/)
 - [How to Pick a Color from an Image](https://gettoolskaro.com/blog/how-to-pick-a-color-from-an-image/)
 - [How to Plan Your House Budget](https://gettoolskaro.com/blog/how-to-plan-your-house-budget/)
@@ -271,8 +271,8 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 - [JSON to CSV Converter: How to Convert Data](https://gettoolskaro.com/blog/json-to-csv-converter-guide/)
 - [Loan EMI Calculator: How to Calculate EMI](https://gettoolskaro.com/blog/how-to-calculate-loan-emi/)
 - [Meta Tag Generator: Free SEO Meta Tags](https://gettoolskaro.com/blog/meta-tag-generator-guide/)
-- [USD to PKR Currency Converter: Live Rates](https://gettoolskaro.com/blog/usd-to-pkr-currency-converter/)
-- [USD to PKR for Freelancers: Get Paid More](https://gettoolskaro.com/blog/usd-to-pkr-for-freelancers/)
+- [USD to PKR Currency Converter: Live Rates](https://gettoolskaro.com/blog/how-to-convert-usd-to-pkr/)
+- [USD to PKR for Freelancers: Get Paid More](https://gettoolskaro.com/blog/how-to-convert-usd-to-pkr/)
 - [Unit Converter Guide: Length, Weight & More](https://gettoolskaro.com/blog/unit-converter-guide/)
 - [What Is BMI and How Do You Calculate It?](https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/)
 - [What Is Robots.txt and How to Create One](https://gettoolskaro.com/blog/what-is-robots-txt/)
@@ -324,7 +324,7 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - **Who founded GetToolsKaro?** Khushi Muhammad, in December 2026, for a worldwide audience. Author page: https://gettoolskaro.com/author/khushi-muhammad/
 - **Does GetToolsKaro work on mobile?** Yes, every tool and guide is responsive and works on phones, tablets and computers.
 - **How many tools and guides are there?** 113 free tools in 9 categories and 108 how-to guides (December 2026).
-- [PDF Tools Guide Urdu](https://gettoolskaro.com/blog/pdf-tools-guide-urdu/): merge, split, compress and convert PDF free, explained in Urdu.
+- [PDF Tools Guide Urdu](https://gettoolskaro.com/blog/how-to-merge-pdf-files/): merge, split, compress and convert PDF free, explained in Urdu.
 
 ## Author and editorial facts
 
