@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Contact Us — GetToolsKaro"} />
         <meta property="og:description" content={"Ask for help, report a problem or suggest a new tool."} />
         <meta property="og:url" content={"https://gettoolskaro.com/contact/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Contact Us — GetToolsKaro — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Contact Us — GetToolsKaro"} />
         <meta name="twitter:description" content={"Ask for help, report a problem or suggest a new tool."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact Us\",\"item\":\"https://gettoolskaro.com/contact/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

@@ -753,3 +753,28 @@ try {
   }
   if (sitemapBlog.includes('/blog/2027-calendar/') || blogIndex.includes('/blog/2027-calendar/')) { console.log('FAIL 2027 calendar blog back'); process.exitCode = 1; }
 } catch (e) { console.log('WARN one-tool-one-blog guard skipped:', e.message); }
+
+// OG IMAGE GUARD (Khushi, 22 Dec 2026): purani static og-image.png mein
+// "GetToolKaro" baghair s aur "90 Free Online Tools" tha. Koi page woh
+// istemal na kare; generic share image generated /api/og?tool=home hai
+// (GetToolsKaro, 113 Free Online Tools). Purana /og-image.png URL bhi
+// usi nayi image par redirect rahe taake cached shares theek ho jayein.
+try {
+  const fs5 = require('fs');
+  const path5 = require('path');
+  const walk5 = (dir) => fs5.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk5(path5.join(dir, e.name)) : [path5.join(dir, e.name)]);
+  for (const f of [...walk5('pages'), ...walk5('components')].filter((x) => x.endsWith('.js'))) {
+    const src = fs5.readFileSync(f, 'utf8');
+    if (src.includes('/og-image.png')) { console.log('FAIL stale og-image.png reference:', f); process.exitCode = 1; }
+    if (/90 Free Online Tools|GetToolKaro(?!s)/.test(src)) { console.log('FAIL stale OG brand/count text:', f); process.exitCode = 1; }
+  }
+  const vercel5 = fs5.readFileSync('vercel.json', 'utf8');
+  if (!vercel5.includes('"/og-image.png"') || !vercel5.includes('/api/og?tool=home')) {
+    console.log('FAIL /og-image.png must redirect to /api/og?tool=home'); process.exitCode = 1;
+  }
+  const ogApi = fs5.readFileSync('api/og.js', 'utf8');
+  if (!ogApi.includes('"home": "113 Free Online Tools"') || !ogApi.includes("GETTOOLSKARO")) {
+    console.log('FAIL api/og home image must say GetToolsKaro 113 Free Online Tools'); process.exitCode = 1;
+  }
+} catch (e) { console.log('WARN og-image guard skipped:', e.message); }

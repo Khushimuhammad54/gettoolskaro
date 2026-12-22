@@ -18,12 +18,12 @@ export default function Page() {
         <meta property="og:title" content={"Thank You — GetToolsKaro"} />
         <meta property="og:description" content={"Thank you for contacting GetToolsKaro."} />
         <meta property="og:url" content={"https://gettoolskaro.com/thanks/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Message Sent — Thank You — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />
       {SCRIPTS.map((item, i) => item.src ? <script key={i} src={item.src} defer /> : <script key={i} dangerouslySetInnerHTML={{ __html: item.code }} />)}

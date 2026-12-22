@@ -18,7 +18,7 @@ module.exports=(req,res)=>{
  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=(y*W+x)*3;const t=(x/W)*0.5+(y/H)*0.5;px[i]=Math.round(15+20*t);px[i+1]=Math.round(42+30*t);px[i+2]=Math.round(92+40*t);}
  rect(px,0,0,W,14,212,42,36);rect(px,72,72,84,84,212,42,36);text(px,'G',92,88,8,255,255,255);
  text(px,'GETTOOLSKARO',180,92,6,255,255,255);text(px,'FREE ONLINE TOOLS',182,140,3,180,210,240);
- const lines=wrap(title,22);let y=250;for(const line of lines){text(px,line,72,y,11,255,255,255);y+=105;}
+ const lines=wrap(title,15);let y=lines.length>2?215:250;for(const line of lines){text(px,line,72,y,11,255,255,255);y+=105;}
  text(px,'FREE - NO SIGN-UP - WORKS IN YOUR BROWSER',72,545,4,180,210,240);
  const body=png(px);
  res.statusCode=200;res.setHeader('Content-Type','image/png');res.setHeader('Cache-Control','public, max-age=86400, s-maxage=604800, immutable');res.end(body);

@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Terms and Conditions"} />
         <meta property="og:description" content={"Read the GetToolsKaro terms and conditions: free browser tools, acceptable use, accuracy of results, advertising and your rights as a visitor."} />
         <meta property="og:url" content={"https://gettoolskaro.com/terms/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Terms and Conditions | GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Terms and Conditions"} />
         <meta name="twitter:description" content={"Read the GetToolsKaro terms and conditions: free browser tools, acceptable use, accuracy of results, advertising and your rights as a visitor."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/terms/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

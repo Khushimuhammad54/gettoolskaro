@@ -16,17 +16,17 @@ export default function Page() {
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/blog/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"GetToolsKaro Blog — Practical Guides"} />
+        <meta property="og:title" content={"Free Tool Guides — GetToolsKaro"} />
         <meta property="og:description" content={"Step-by-step guides for everyday tasks, with free tools to do them instantly."} />
         <meta property="og:url" content={"https://gettoolskaro.com/blog/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
-        <meta property="og:image:alt" content={"How to Blog — Practical: Step by Step — GetToolsKaro"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
+        <meta property="og:image:alt" content={"GetToolsKaro — 113 Free Online Tools, No Sign-Up"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"GetToolsKaro Blog — Practical Guides"} />
+        <meta name="twitter:title" content={"Free Tool Guides — GetToolsKaro"} />
         <meta name="twitter:description" content={"Step-by-step guides for everyday tasks, with free tools to do them instantly."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"Blog\",\"name\":\"GetToolsKaro Blog\",\"url\":\"https://gettoolskaro.com/blog/\",\"dateModified\":\"2026-12-22\",\"description\":\"Practical guides for everyday online tools: image compression, age calculation, BMI, passwords, word counts and browser extensions.\",\"keywords\":\"online tools guides, how to compress image, age calculator guide, bmi guide, strong password guide, word count guide, browser extensions\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"GetToolsKaro\",\"url\":\"https://gettoolskaro.com/\"},\"mainEntity\":{\"@type\":\"ItemList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"url\":\"https://gettoolskaro.com/blog/compress-image-without-losing-quality/\",\"name\":\"Compress an Image Without Losing Quality\"},{\"@type\":\"ListItem\",\"position\":2,\"url\":\"https://gettoolskaro.com/blog/how-to-calculate-your-exact-age/\",\"name\":\"How to Calculate Your Exact Age\"},{\"@type\":\"ListItem\",\"position\":3,\"url\":\"https://gettoolskaro.com/blog/strong-password-guide/\",\"name\":\"Create a Strong Password You Will Remember\"},{\"@type\":\"ListItem\",\"position\":4,\"url\":\"https://gettoolskaro.com/blog/what-is-bmi-how-to-calculate/\",\"name\":\"What Is BMI and How Do You Calculate It?\"},{\"@type\":\"ListItem\",\"position\":5,\"url\":\"https://gettoolskaro.com/blog/word-count-guide/\",\"name\":\"How Long Should It Be? A Word Count Guide\"}]}}" }} />
       </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

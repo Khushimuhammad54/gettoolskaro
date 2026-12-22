@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"SEO & Web Tools"} />
         <meta property="og:description" content={"Check DNS and WHOIS records, generate meta tags and robots.txt, shorten links and test whether a site looks safe. Practical checks for bloggers, shop."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/seo-web-tools/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Free SEO & Web Tools for Website Owners"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"SEO & Web Tools"} />
         <meta name="twitter:description" content={"Check DNS and WHOIS records, generate meta tags and robots.txt, shorten links and test whether a site looks safe. Practical checks for bloggers, shop."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/tools/seo-web-tools/\"}]}" }} />
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"name\": \"SEO & Web Tools\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"SEO Checker\", \"item\": \"https://gettoolskaro.com/tools/seo-checker/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"DNS Lookup\", \"item\": \"https://gettoolskaro.com/tools/dns-lookup/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Whois Lookup\", \"item\": \"https://gettoolskaro.com/tools/whois-lookup/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Meta Tag Generator\", \"item\": \"https://gettoolskaro.com/tools/meta-tag-generator/\"}, {\"@type\": \"ListItem\", \"position\": 5, \"name\": \"Robots.txt Generator\", \"item\": \"https://gettoolskaro.com/tools/robots-generator/\"}, {\"@type\": \"ListItem\", \"position\": 6, \"name\": \"Link Shortener\", \"item\": \"https://gettoolskaro.com/tools/link-shortener/\"}, {\"@type\": \"ListItem\", \"position\": 7, \"name\": \"Scam Checker\", \"item\": \"https://gettoolskaro.com/tools/scam-checker/\"}]}" }} />
 </Head>

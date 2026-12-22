@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"YouTube & Social Tools"} />
         <meta property="og:description" content={"Free YouTube and social tools online: generate tags, write descriptions, create hashtags and download thumbnails faster. No sign-up needed."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/youtube-social/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Free YouTube & Social Media Tools"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"YouTube & Social Tools"} />
         <meta name="twitter:description" content={"Free YouTube and social tools online: generate tags, write descriptions, create hashtags and download thumbnails faster. No sign-up needed."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/tools/youtube-social/\"}]}" }} />
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"name\": \"YouTube & Social Tools\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"YouTube Tags Generator\", \"item\": \"https://gettoolskaro.com/tools/youtube-tag-generator/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"YouTube Description Generator\", \"item\": \"https://gettoolskaro.com/tools/youtube-description-generator/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"YouTube Thumbnail Downloader\", \"item\": \"https://gettoolskaro.com/tools/youtube-thumbnail/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Hashtag Generator\", \"item\": \"https://gettoolskaro.com/tools/hashtag-generator/\"}, {\"@type\": \"ListItem\", \"position\": 5, \"name\": \"Video Thumbnail Grabber\", \"item\": \"https://gettoolskaro.com/tools/video-thumbnail/\"}, {\"@type\": \"ListItem\", \"position\": 6, \"name\": \"Video Audio Extractor\", \"item\": \"https://gettoolskaro.com/tools/video-audio-extractor/\"}, {\"@type\": \"ListItem\", \"position\": 7, \"name\": \"Image Downloader\", \"item\": \"https://gettoolskaro.com/tools/image-downloader/\"}]}" }} />
 </Head>

@@ -13,14 +13,14 @@ export default function Page() {
         <meta property="og:title" content={"Khushi Muhammad — Founder of GetToolsKaro"} />
         <meta property="og:description" content={"Founder of GetToolsKaro and author of practical guides for free PDF, image, calculator and text tools."} />
         <meta property="og:url" content={"https://gettoolskaro.com/author/khushi-muhammad/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Khushi Muhammad — Founder of GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Khushi Muhammad — Founder of GetToolsKaro"} />
         <meta name="twitter:description" content={"Founder of GetToolsKaro and author of practical free-tool guides."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ProfilePage\", \"url\": \"https://gettoolskaro.com/author/khushi-muhammad/\", \"mainEntity\": {\"@type\": \"Person\", \"@id\": \"https://gettoolskaro.com/author/khushi-muhammad/#person\", \"name\": \"Khushi Muhammad\", \"url\": \"https://gettoolskaro.com/author/khushi-muhammad/\", \"jobTitle\": \"Founder, GetToolsKaro\", \"worksFor\": {\"@id\": \"https://gettoolskaro.com/#organization\"}, \"sameAs\": [\"https://www.indiehackers.com/product/gettoolkaro\", \"https://peerlist.io/khushimuhammad/project/gettoolkaro\", \"https://www.pinterest.com/GetToolsKaro/\", \"https://www.youtube.com/@GetToolsKaro\", \"https://github.com/Khushimuhammad54\"], \"description\": \"Khushi Muhammad is the founder of GetToolsKaro, a free online tools website with 113 tools — PDF converters, calculators and image tools, no sign-up needed. She publishes easy tool guides for a worldwide audience.\"}}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gettoolskaro.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"About\", \"item\": \"https://gettoolskaro.com/about/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Khushi Muhammad\", \"item\": \"https://gettoolskaro.com/author/khushi-muhammad/\"}]}" }} />
       </Head><div dangerouslySetInnerHTML={{ __html: BODY }} /></>);

@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Safety Tools"} />
         <meta property="og:description" content={"Create strong passwords, check whether a website looks like a scam, and look up who owns a domain before you trust it. Small checks that prevent big."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/safety-downloads/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Free Safety Tools — Passwords & Site Checks"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Safety Tools"} />
         <meta name="twitter:description" content={"Create strong passwords, check whether a website looks like a scam, and look up who owns a domain before you trust it. Small checks that prevent big."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/tools/safety-downloads/\"}]}" }} />
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"name\": \"Safety Tools\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Password Generator\", \"item\": \"https://gettoolskaro.com/tools/password-generator/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Scam Checker\", \"item\": \"https://gettoolskaro.com/tools/scam-checker/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Whois Lookup\", \"item\": \"https://gettoolskaro.com/tools/whois-lookup/\"}]}" }} />
 </Head>

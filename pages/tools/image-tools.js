@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Image Tools"} />
         <meta property="og:description" content={"Free image tools online: compress photos, resize to exact pixels, convert JPG, PNG and WebP, pick colours and extract text. No sign-up needed."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/image-tools/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Free Image Tools — Compress, Resize & Convert"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Image Tools"} />
         <meta name="twitter:description" content={"Free image tools online: compress photos, resize to exact pixels, convert JPG, PNG and WebP, pick colours and extract text. No sign-up needed."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/tools/image-tools/\"}]}" }} />
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"name\": \"Image Tools\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Image Compressor\", \"item\": \"https://gettoolskaro.com/tools/image-compressor/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Image Resizer\", \"item\": \"https://gettoolskaro.com/tools/image-resizer/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Image Converter\", \"item\": \"https://gettoolskaro.com/tools/image-converter/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Image to JPG\", \"item\": \"https://gettoolskaro.com/tools/image-to-jpg/\"}, {\"@type\": \"ListItem\", \"position\": 5, \"name\": \"PNG to JPG\", \"item\": \"https://gettoolskaro.com/tools/png-to-jpg/\"}, {\"@type\": \"ListItem\", \"position\": 6, \"name\": \"JPG to PNG\", \"item\": \"https://gettoolskaro.com/tools/jpg-to-png/\"}, {\"@type\": \"ListItem\", \"position\": 7, \"name\": \"Image Color Picker\", \"item\": \"https://gettoolskaro.com/tools/image-color-picker/\"}, {\"@type\": \"ListItem\", \"position\": 8, \"name\": \"Invert Image Colors\", \"item\": \"https://gettoolskaro.com/tools/invert-image-colors/\"}, {\"@type\": \"ListItem\", \"position\": 9, \"name\": \"Lighten & Darken Image\", \"item\": \"https://gettoolskaro.com/tools/lighten-darken-image/\"}, {\"@type\": \"ListItem\", \"position\": 10, \"name\": \"Image to Text (OCR)\", \"item\": \"https://gettoolskaro.com/tools/image-to-text/\"}]}" }} />
 </Head>

@@ -15,14 +15,14 @@ export default function Page() {
         <meta property="og:title" content={"Free Tools Newsletter | GetToolsKaro"} />
         <meta property="og:description" content={"One weekly email with new free online tools and guides. No spam, unsubscribe anytime."} />
         <meta property="og:url" content={"https://gettoolskaro.com/newsletter/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"GetToolsKaro free tools newsletter"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Free Tools Newsletter | GetToolsKaro"} />
         <meta name="twitter:description" content={"One weekly email with new free online tools and guides. No spam."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Free Tools Newsletter\",\"url\":\"https://gettoolskaro.com/newsletter/\",\"description\":\"Free weekly GetToolsKaro newsletter with new free online tools and guides.\",\"dateModified\":\"2026-12-21\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"GetToolsKaro\",\"url\":\"https://gettoolskaro.com/\"}}" }} />
       </Head>
       <div className="wrap">

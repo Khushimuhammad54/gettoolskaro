@@ -13,12 +13,12 @@ export default function NotFound() {
         <meta property="og:title" content={"Page Not Found — GetToolsKaro"} />
         <meta property="og:description" content={"This page could not be found. Browse 113 free online tools on GetToolsKaro."} />
         <meta property="og:url" content={"https://gettoolskaro.com/404/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Page Not Found — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       </Head>
       <div className="wrap">
         <div className="nf">

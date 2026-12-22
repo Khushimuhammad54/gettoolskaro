@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Disclaimer"} />
         <meta property="og:description" content={"GetToolsKaro disclaimer: tools and guides are for general information, results are estimates, and downloaded content must be yours or permitted."} />
         <meta property="og:url" content={"https://gettoolskaro.com/disclaimer/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Disclaimer | GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Disclaimer"} />
         <meta name="twitter:description" content={"GetToolsKaro disclaimer: tools and guides are for general information, results are estimates, and downloaded content must be yours or permitted."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/disclaimer/\"}]}" }} />
 </Head>
       <div dangerouslySetInnerHTML={{ __html: BODY }} />

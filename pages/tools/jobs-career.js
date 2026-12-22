@@ -18,14 +18,14 @@ export default function Page() {
         <meta property="og:title" content={"Jobs & Career Tools"} />
         <meta property="og:description" content={"Free jobs and career tools online: build a clean CV with live preview, search live jobs and prepare applications faster. No sign-up needed."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/jobs-career/"} />
-        <meta property="og:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"Free Jobs & Career Tools — CV & Job Search"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"Jobs & Career Tools"} />
         <meta name="twitter:description" content={"Free jobs and career tools online: build a clean CV with live preview, search live jobs and prepare applications faster. No sign-up needed."} />
-        <meta name="twitter:image" content={"https://gettoolskaro.com/og-image.png"} />
+        <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://gettoolskaro.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://gettoolskaro.com/tools/jobs-career/\"}]}" }} />
 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"ItemList\", \"name\": \"Jobs & Career Tools\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"CV Builder\", \"item\": \"https://gettoolskaro.com/tools/cv-builder/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Job Finder\", \"item\": \"https://gettoolskaro.com/tools/job-finder/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Auto Job Apply Assistant\", \"item\": \"https://gettoolskaro.com/tools/auto-job-apply/\"}]}" }} />
 </Head>
