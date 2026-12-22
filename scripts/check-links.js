@@ -689,3 +689,18 @@ try {
     if (/112 (free )?tools/.test(s)) { console.log('FAIL stale 112 tool count:', f); process.exitCode = 1; }
   }
 } catch (e) { console.log('WARN audit guard skipped:', e.message); }
+
+// duplicate-intro guard (22 Dec 2026): two tool pages must not share the same lede/intro text.
+try {
+  const fs2 = require('fs'); const path2 = require('path');
+  const seen = new Map();
+  for (const f of fs2.readdirSync('pages/tools')) {
+    if (!f.endsWith('.js')) continue;
+    const src = fs2.readFileSync(path2.join('pages/tools', f), 'utf8');
+    const m = src.match(/class=\\"lede\\">([^<]{40,})</) || src.match(/description="([^"]{40,})"/);
+    if (!m) continue;
+    const key = m[1].trim().toLowerCase();
+    if (seen.has(key)) { console.log('FAIL duplicate-intro: ' + f + ' shares intro with ' + seen.get(key)); process.exitCode = 1; }
+    else seen.set(key, f);
+  }
+} catch (e) { /* guard is best-effort */ }

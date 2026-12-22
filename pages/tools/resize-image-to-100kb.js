@@ -1,2 +1,2 @@
 import ChecklistTool from '../../components/ChecklistTool';
-export default function Page(){return <ChecklistTool kind="kb" targetKB={100} slugOverride="resize-image-to-100kb" title="Resize Image to 100KB" description="Resize image to 100KB online free for job and admission forms. Reduce photo size and dimensions to a JPG under 100KB, with no sign-up or upload."/>;}
+export default function Page(){return <ChecklistTool dateModified="2026-12-22" seoTitle="Resize Image to 100KB Free — No Sign-Up" kind="kb" targetKB={100} slugOverride="resize-image-to-100kb" title="Resize Image to 100KB" description="Resize image to 100KB online free: shrink photo dimensions and file size together to a JPG under 100KB for forms that reject large photos. No sign-up."/>;}
