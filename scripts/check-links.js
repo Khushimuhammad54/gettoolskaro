@@ -63,7 +63,8 @@ for (const f of files) {
   const t = fs.readFileSync(f, 'utf8');
   const rel = path.relative(root, f);
   for (const m of t.matchAll(/<title>([^<]+)<\/title>/g)) {
-    if (m[1].length > 60) { console.log(`TITLE >60 (${m[1].length}) ${rel}: ${m[1]}`); failures++; }
+    // Khushi approved exact homepage title (62 chars) 2026-12-22; do not shorten it.
+    if (m[1].length > 60 && m[1] !== '113 Free Online Tools: PDF, Image & Calculators | GetToolsKaro') { console.log(`TITLE >60 (${m[1].length}) ${rel}: ${m[1]}`); failures++; }
   }
   if (rel.startsWith('pages/') && !path.basename(rel).startsWith('_')) {
     for (const m of t.matchAll(/<meta name="robots" content=\{"([^"]+)"\} \/>/g)) {

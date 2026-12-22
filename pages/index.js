@@ -13,21 +13,21 @@ export default function Page() {
       <Head>
         <style dangerouslySetInnerHTML={{ __html: "body.home header.site{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(15,23,42,.07)}.grad{background:linear-gradient(92deg,#6a4bf0,#a855f7 60%,#0d9488);-webkit-background-clip:text;background-clip:text;color:transparent}.hp-badge{display:inline-block;background:#fff;border:1px solid #ddd2ff;color:#6a4bf0;font-weight:800;font-size:0.7812rem;letter-spacing:.05em;padding:6px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(106,75,240,.12)}.hero-cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:18px 0 10px}.hero-cta a.btn{display:inline-block;text-decoration:none;margin-top:0}.hero-trust{font-size:0.9062rem;color:var(--mut);margin:0 0 4px}@media(max-width:480px){.hero-cta a.btn{flex:1 1 100%;text-align:center;box-sizing:border-box}}.hero-pop{font-size:0.9062rem;color:var(--mut)}.hero-pop a{font-weight:700;margin-right:10px}.hp-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:6px}.hp-step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 2px 10px rgba(15,23,42,.05)}.hp-step .n{display:inline-flex;width:30px;height:30px;border-radius:50%;background:#e5322d;color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:10px}.hp-step h3{font-size:1.0312rem;margin-bottom:5px}.hp-step p{color:var(--mut);font-size:0.9062rem}.hp-pills{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px}.hp-pill{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;font-weight:700;font-size:0.875rem;color:var(--ink);cursor:pointer;font-family:inherit}.hp-pill:hover{border-color:var(--blue)}.hp-pill.active{background:#292931;border-color:#292931;color:#fff}.tk-corner{position:absolute;top:14px;right:14px;z-index:3;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 7px;display:flex;gap:2px;box-shadow:0 4px 14px rgba(15,23,42,.10)}" }} />
 
-        <title>113 Free Online Tools PDF, Image, Calculators | GetToolsKaro</title>
+        <title>113 Free Online Tools: PDF, Image & Calculators | GetToolsKaro</title>
         <meta name="google-site-verification" content={"k7ZhhCW7gsrzH6NSc-ZCB0meegzozj8mXume0Zb-xGU"} />
         <meta name="description" content={"Explore 113 free online tools for PDF conversion, image compression, calculators, file converters and more. No sign-up; many tools work in your browser."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"113 Free Online Tools PDF, Image, Calculators | GetToolsKaro"} />
+        <meta property="og:title" content={"113 Free Online Tools: PDF, Image & Calculators | GetToolsKaro"} />
         <meta property="og:description" content={"Explore 113 free online tools for PDF conversion, image compression, calculators, file converters and more. No sign-up; many tools work in your browser."} />
         <meta property="og:url" content={"https://gettoolskaro.com/"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"113 Free Online Tools PDF, Image, Calculators | GetToolsKaro"} />
+        <meta name="twitter:title" content={"113 Free Online Tools: PDF, Image & Calculators | GetToolsKaro"} />
         <meta name="twitter:description" content={"Explore 113 free online tools for PDF conversion, image compression, calculators, file converters and more. No sign-up; many tools work in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
-        <meta property="og:image:alt" content={"113 Free Online Tools PDF, Image, Calculators | GetToolsKaro — GetToolsKaro"} />
+        <meta property="og:image:alt" content={"113 Free Online Tools: PDF, Image & Calculators | GetToolsKaro — GetToolsKaro"} />
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"@id\": \"https://gettoolskaro.com/#website\", \"inLanguage\": \"en\", \"isAccessibleForFree\": true, \"name\": \"GetToolsKaro\", \"url\": \"https://gettoolskaro.com/\", \"description\": \"Free online daily-use tools: calculators, converters, word counter and image tools.\", \"dateModified\": \"2026-12-22\", \"potentialAction\": {\"@type\": \"SearchAction\", \"target\": \"https://gettoolskaro.com/tools/?q={search_term_string}\", \"query-input\": \"required name=search_term_string\"}, \"publisher\": {\"@id\": \"https://gettoolskaro.com/#organization\"}}" }} />
