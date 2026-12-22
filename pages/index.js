@@ -18,8 +18,8 @@ export default function Page() {
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"113 Free Online Tools: PDF, Image & Calculators | GetToolsKaro"} />
-        <meta property="og:description" content={"Explore 113 free online tools for PDF conversion, image compression, calculators, file converters and more. No sign-up; many tools work in your browser."} />
+        <meta property="og:title" content={"GetToolsKaro - Free Online Tools"} />
+        <meta property="og:description" content={"Explore free PDF, image, calculator and productivity tools."} />
         <meta property="og:url" content={"https://gettoolskaro.com/"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"113 Free Online Tools: PDF, Image & Calculators | GetToolsKaro"} />

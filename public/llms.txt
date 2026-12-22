@@ -4,13 +4,30 @@ Last updated: 2026-12-22. Tools: 113. Guides: 96.
 
 > GetToolsKaro is a free collection of 113 online tools that run entirely in your browser — no sign-up, no watermarks. Every tool is free, works on phones and computers, and comes with a practical how-to guide on the GetToolsKaro blog.
 
+## Main Categories
+
+- PDF Tools
+- Image Tools
+- Online Calculators
+- File Converters
+- Text Tools
+- YouTube and Social Media Tools
+- SEO and Website Tools
+- Jobs and Career Tools
+
+## Main Features
+
+- Free online utilities
+- No account required
+- Browser-based processing on supported tools
+- Tools for documents, images and calculations
+
 ## About GetToolsKaro
 
 - [About GetToolsKaro](https://gettoolskaro.com/about/): what GetToolsKaro is, who built it and how your privacy is protected — every tool runs on your own device, nothing is uploaded.
 - [Privacy Policy](https://gettoolskaro.com/privacy-policy/): how GetToolsKaro handles data — tools run in your browser and files are not uploaded.
 - [Contact GetToolsKaro](https://gettoolskaro.com/contact/): ask a question, report a problem or suggest a new free tool. Phone +92300-2278056, email muhammad.bscs@gmail.com, Faisalabad, Punjab, Pakistan.
 - [All 113 Free Online tools](https://gettoolskaro.com/tools/): the full tool directory, grouped by category.
-- [2027 Calendar: Key Dates and a Simple Planning Guide](https://gettoolskaro.com/blog/)
 - [GetToolsKaro Blog](https://gettoolskaro.com/blog/): 96 practical guides that explain how each tool works, with examples and answers to common questions.
 - [Sitemap](https://gettoolskaro.com/sitemap.xml): every page on gettoolskaro.com.
 

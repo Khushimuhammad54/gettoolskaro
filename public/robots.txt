@@ -1,6 +1,9 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
 # AI search and answer engines are welcome on GetToolsKaro.
 # GetToolsKaro publishes llms.txt (https://gettoolskaro.com/llms.txt) so AI
 # crawlers can understand the site. No AI crawler is blocked.
