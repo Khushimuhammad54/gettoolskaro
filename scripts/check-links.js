@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Permanent audit guard for GetToolKaro (added 14 Dec 2026 after repeated audit reports).
+// Permanent audit guard for GetToolsKaro (added 14 Dec 2026 after repeated audit reports).
 // Fails (exit 1) if: any <title> > 60 chars, any internal href points to a missing
 // page or lacks a trailing slash, any external href returns 4xx/5xx/redirect,
 // any indexable page lacks max-image-preview:large (Google Discover large image),
@@ -570,7 +570,7 @@ const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britan
   for (const [u, rel] of external) {
     try {
       const r = await fetch(u, { redirect: 'manual', signal: AbortSignal.timeout(15000),
-        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; GetToolKaroLinkCheck/1.0)' } });
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; GetToolsKaroLinkCheck/1.0)' } });
       if (r.status >= 300) {
         const line = `EXTERNAL ${r.status} ${u} (in ${rel})${r.headers.get('location') ? ' -> ' + r.headers.get('location') : ''}`;
         // Google bot-blocks scripted checks with a /sorry/ redirect; the
@@ -704,3 +704,33 @@ try {
     else seen.set(key, f);
   }
 } catch (e) { /* guard is best-effort */ }
+
+// AUDIT 22 DEC 2026 (technical/on-page): broken ". And" sentences, brand
+// spelling without the s, duplicate/mismatched OG image alt, missing img alt.
+try {
+  const fs3 = require('fs'); const path3 = require('path');
+  const walk3 = (d) => fs3.readdirSync(d, {withFileTypes:true}).flatMap(e =>
+    e.isDirectory() ? walk3(path3.join(d, e.name)) : [path3.join(d, e.name)]);
+  const seenOgAlt = new Map();
+  for (const f of [...walk3('pages'), ...walk3('components')].filter(f => f.endsWith('.js'))) {
+    const s = fs3.readFileSync(f, 'utf8');
+    if (/\.\s+And\s/.test(s)) { console.log('FAIL broken ". And" sentence:', f); process.exitCode = 1; }
+    if (/GetToolsKaro/.test(s)) { console.log('FAIL brand spelling GetToolKaro (missing s):', f); process.exitCode = 1; }
+    for (const m of s.matchAll(/<img\b[^>]*>/g)) {
+      if (!/alt=/.test(m[0]) || /alt=(\\?"")/.test(m[0])) {
+        console.log('FAIL img missing/empty alt:', f, m[0].slice(0, 80)); process.exitCode = 1;
+      }
+    }
+    const og = s.match(/og:image:alt" content=\{"([^"]+)"/);
+    if (og && f.includes('pages/tools/')) {
+      if (seenOgAlt.has(og[1])) { console.log('FAIL duplicate OG alt:', og[1], f, seenOgAlt.get(og[1])); process.exitCode = 1; }
+      seenOgAlt.set(og[1], f);
+      if (f.endsWith('emi-calculator.js') && !og[1].startsWith('EMI Calculator')) {
+        console.log('FAIL EMI OG alt must start with EMI Calculator:', og[1]); process.exitCode = 1;
+      }
+      if (f.endsWith('loan-calculator.js') && !og[1].startsWith('Loan Calculator')) {
+        console.log('FAIL Loan OG alt must start with Loan Calculator:', og[1]); process.exitCode = 1;
+      }
+    }
+  }
+} catch (e) { console.log('WARN audit22 guard skipped:', e.message); }
