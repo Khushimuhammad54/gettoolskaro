@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Free Image Tools Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>Image Tools Free — Compress, Resize, Convert | GetToolsKaro</title>
         <meta name="description" content={"Free image tools online: compress photos, resize to exact pixels, convert JPG, PNG and WebP, pick colours and extract text. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-tools/"} />

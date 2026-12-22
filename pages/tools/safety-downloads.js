@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Free Safety Tools Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>Safety Tools Free Online — Password & Privacy | GetToolsKaro</title>
         <meta name="description" content={"Create strong passwords, check whether a website looks like a scam, and look up who owns a domain before you trust it.. Free online, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/safety-downloads/"} />

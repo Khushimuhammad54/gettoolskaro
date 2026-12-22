@@ -671,3 +671,21 @@ try {
     if (fs.readFileSync(path.join(root, f), 'utf8').includes('urdu-word-counter')) { console.log('URDU WORD COUNTER CARD/LISTING BACK: ' + f); failures++; }
   }
 }
+
+// AUDIT DEC22 GUARD: duplicate titles, stale 112 count, double-Free hub titles, weird How-to titles
+try {
+  const fs2 = require('fs'); const path2 = require('path');
+  const seenTitles = new Map();
+  const walk = (d) => fs2.readdirSync(d, {withFileTypes:true}).flatMap(e => e.isDirectory() ? walk(path2.join(d,e.name)) : [path2.join(d,e.name)]);
+  for (const f of walk('pages').filter(f=>f.endsWith('.js'))) {
+    const s = fs2.readFileSync(f,'utf8');
+    const m = s.match(/<title>([^<{]+)<\/title>/);
+    if (m) {
+      if (seenTitles.has(m[1])) { console.log('FAIL duplicate title:', m[1], f, seenTitles.get(m[1])); process.exitCode = 1; }
+      seenTitles.set(m[1], f);
+      if ((m[1].match(/Free/g)||[]).length > 1 && f.includes('tools')) { console.log('FAIL double Free title:', f, m[1]); process.exitCode = 1; }
+      if (/How to [A-Z][^:]*: Step by Step/.test(m[1])) { console.log('FAIL weird How-to title:', f, m[1]); process.exitCode = 1; }
+    }
+    if (/112 (free )?tools/.test(s)) { console.log('FAIL stale 112 tool count:', f); process.exitCode = 1; }
+  }
+} catch (e) { console.log('WARN audit guard skipped:', e.message); }

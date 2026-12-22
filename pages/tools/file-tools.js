@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Free File Tools Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>File Tools Free — ZIP, Convert & Manage | GetToolsKaro</title>
         <meta name="description" content={"Free file tools online: pack many files into one ZIP or open a ZIP archive in your browser, without installing software. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/file-tools/"} />

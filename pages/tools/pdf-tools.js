@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Free PDF Tools Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>PDF Tools Free — Merge, Split, Compress | GetToolsKaro</title>
         <meta name="description" content={"Free PDF tools online: convert PDF to Word, Excel, JPG or text, merge, split, compress, sign and organise pages in one place. No sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-tools/"} />
