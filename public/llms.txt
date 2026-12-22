@@ -394,3 +394,7 @@ Each tool and guide has its own page, title and URL. Example tool page: https://
 - [Hijri Date Converter](https://gettoolskaro.com/tools/hijri-date-converter/): Convert Gregorian and Islamic Hijri dates.
 - [GetToolsKaro Chrome Extension](https://gettoolskaro.com/chrome-extension/): free Chrome extension with 30 popular tools in one click and right-click shortcuts; manual zip install, not on the Chrome Web Store yet.
 - [GetToolsKaro Newsletter](https://gettoolskaro.com/newsletter/): free weekly email with new free online tools and guides, no spam, unsubscribe anytime.
+
+- How to Calculate Salary Tax in Pakistan: https://gettoolskaro.com/blog/how-to-calculate-salary-tax-in-pakistan/
+- How to Check Website SEO for Free: https://gettoolskaro.com/blog/how-to-check-website-seo-for-free/
+- How to Compress an Image to 100KB: https://gettoolskaro.com/blog/how-to-compress-an-image-to-100kb/
