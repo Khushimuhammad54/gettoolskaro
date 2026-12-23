@@ -827,3 +827,20 @@ try {
     if (!fs7.readFileSync(f, 'utf8').includes(need)) { console.log('FAIL query-fix section missing:', f, need); process.exitCode = 1; }
   }
 } catch (e) { console.log('WARN query-fix guard skipped:', e.message); }
+
+// AHREFS FIX (Khushi, 23 Dec 2026): broken robots slug, redirecting CISA
+// link, 403 Adobe/CDC references, aur rating-bina SoftwareApplication /
+// deprecated HowTo schema dobara na aaye (fake rating kabhi nahi).
+try {
+  const fs8 = require('fs');
+  const path8 = require('path');
+  const walk8 = (dir) => fs8.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk8(path8.join(dir, e.name)) : [path8.join(dir, e.name)]);
+  for (const f of [...walk8('pages'), ...walk8('components')].filter((x) => x.endsWith('.js'))) {
+    const src = fs8.readFileSync(f, 'utf8');
+    if (src.includes('/tools/robots-txt-generator/')) { console.log('FAIL broken robots slug link:', f); process.exitCode = 1; }
+    if (src.includes('cisa.gov/secure-our-world')) { console.log('FAIL redirecting CISA link:', f); process.exitCode = 1; }
+    if (src.includes('helpx.adobe.com') || src.includes('cdc.gov/bmi')) { console.log('FAIL 403 external reference:', f); process.exitCode = 1; }
+    if (src.includes('SoftwareApplication') || src.includes("'HowTo'") || src.includes('\"HowTo\"')) { console.log('FAIL rich-results schema without rating:', f); process.exitCode = 1; }
+  }
+} catch (e) { console.log('WARN ahrefs guard skipped:', e.message); }

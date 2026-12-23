@@ -179,7 +179,6 @@ export default function PakistanTool({ kind }) {
         { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://gettoolskaro.com/tools/' },
         { '@type': 'ListItem', position: 3, name: m.h1, item: 'https://gettoolskaro.com/tools/' + m.slug + '/' }] },
       { '@type': 'FAQPage', mainEntity: m.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
-      { '@type': 'HowTo', name: 'How to use ' + m.h1, step: m.steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, text: s })) },
     ],
   };
 
