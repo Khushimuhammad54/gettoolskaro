@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "gettoolskaro.vercel.app"
+        }
+      ],
+      "destination": "https://gettoolskaro.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/blog/how-to-calculate-age-for-official-documents/",
       "destination": "/blog/how-to-calculate-your-exact-age/",
       "permanent": true

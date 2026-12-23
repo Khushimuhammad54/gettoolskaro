@@ -20,7 +20,7 @@ export default function Document({ __NEXT_DATA__ }) {
         <link rel="stylesheet" href="/style.css?v=20261238" />
         <link rel="preload" href="/ui.css?v=20261244" as="style" />
         <link rel="stylesheet" href="/ui.css?v=20261244" />
-        <link rel="stylesheet" href="/blog-card-fix.css?v=20261238" />
+        <link rel="stylesheet" href="/blog-card-fix.css?v=20261224" />
         {/* Favicon set (Khushi, 20 Dec 2026): stable URLs, no query version,
             so Google Search picks up the current red-toolbox icon. */}
         <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />

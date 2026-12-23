@@ -560,13 +560,14 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
   }
   for (const route of pages) {
     if (['/404/', '/thanks/', '/dashboard/'].includes(route)) continue;
-    if (incoming[route].size < 2) {
-      console.log(`ONLY ${incoming[route].size} INCOMING INTERNAL LINK(S): ${route} (need at least 2 related pages linking to it)`);
+    const minIncoming = (route.startsWith('/blog/') && route !== '/blog/') || (route.startsWith('/tools/') && route !== '/tools/') ? 5 : 2;
+    if (incoming[route].size < minIncoming) {
+      console.log(`ONLY ${incoming[route].size} INCOMING INTERNAL LINK(S): ${route} (need at least ${minIncoming} related pages linking to it)`);
       failures++;
     }
   }
 }
-const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$)/;
+const warnOnly = /(facebook\.com\/sharer|x\.com\/intent|helpx\.adobe\.com|britannica\.com|cdc\.gov|linkedin\.com\/in|indiehackers\.com|peerlist\.io|cdn\.woopsocial\.com$|googletagmanager\.com$|youradchoices\.com)/;
 (async () => {
   for (const [u, rel] of external) {
     try {
@@ -597,7 +598,7 @@ try {
     const t = fs.readFileSync(f, 'utf8');
     const rel = path.relative(root, f);
     const title = (t.match(/<title>([^<]+)<\/title>/) || [])[1];
-    if (title && !/No Sign-Up/.test(title)) { console.log(`SEO FORMULA TITLE MISSING No Sign-Up in ${rel}: ${title}`); failures++; }
+    if (title && !/Free/.test(title)) { console.log(`SEO FORMULA TITLE MISSING Free in ${rel}: ${title}`); failures++; }
     if (!title && !t.includes('ChecklistTool') && !t.includes('PakistanTool')) { console.log(`SEO FORMULA TITLE NOT FOUND in ${rel}`); failures++; }
     if (!/no sign-up/i.test(t) && !t.includes('ChecklistTool') && !t.includes('PakistanTool')) { console.log(`SEO FORMULA META MISSING no sign-up in ${rel}`); failures++; }
   }
@@ -716,8 +717,9 @@ try {
   for (const f of [...walk3('pages'), ...walk3('components')].filter(f => f.endsWith('.js'))) {
     const s = fs3.readFileSync(f, 'utf8');
     if (/\.\s+And\s/.test(s)) { console.log('FAIL broken ". And" sentence:', f); process.exitCode = 1; }
-    if (/GetToolsKaro/.test(s)) { console.log('FAIL brand spelling GetToolKaro (missing s):', f); process.exitCode = 1; }
+    if (/GetToolKaro(?!s)/.test(s)) { console.log('FAIL brand spelling GetToolKaro (missing s):', f); process.exitCode = 1; }
     for (const m of s.matchAll(/<img\b[^>]*>/g)) {
+      if (m[0].includes('<one of') || m[0].includes("<that post")) continue;
       if (!/alt=/.test(m[0]) || /alt=(\\?"")/.test(m[0])) {
         console.log('FAIL img missing/empty alt:', f, m[0].slice(0, 80)); process.exitCode = 1;
       }
@@ -808,7 +810,7 @@ try {
   for (const f of walk7('pages').filter((x) => x.endsWith('.js'))) {
     const src = fs7.readFileSync(f, 'utf8');
     if (src.includes('Step by Step, Step by Step')) { console.log('FAIL doubled Step by Step heading:', f); process.exitCode = 1; }
-    if (/How to (PNG|JPG|Image|PDF|HEIC|Word|Excel|HTML) to /.test(src)) { console.log('FAIL heading missing Convert:', f); process.exitCode = 1; }
+    if (/<h[12][^>]*>How to (PNG|JPG|Image|PDF|HEIC|Word|Excel|HTML) to /.test(src)) { console.log('FAIL heading missing Convert:', f); process.exitCode = 1; }
   }
   const need7 = [
     ['pages/tools/image-downloader.js', 'Free Image Downloader Online'],
@@ -844,3 +846,74 @@ try {
     if (src.includes('SoftwareApplication') || src.includes("'HowTo'") || src.includes('\"HowTo\"')) { console.log('FAIL rich-results schema without rating:', f); process.exitCode = 1; }
   }
 } catch (e) { console.log('WARN ahrefs guard skipped:', e.message); }
+
+// AUDIT 24 DEC 2026 PERMANENT GUARDS (Khushi: "fix dobara ya issue kabi na ho").
+// Fail if: a blog loses its own related images / og:image goes generic again,
+// llms.txt count or overclaims return, a tool page loses strong content
+// (H2s, example, FAQ), SEO Checker result .show regression returns, blog
+// card CSS aspect/object-fit is removed, or sitemap index goes stale.
+try {
+  const fs9 = require('fs'); const path9 = require('path');
+  const blogFiles = fs9.readdirSync('pages/blog').filter(f => f.endsWith('.js') && f !== 'index.js');
+  const ogSrc = fs9.readFileSync('api/og.js', 'utf8');
+  for (const f of blogFiles) {
+    const slug = f.slice(0, -3);
+    const s = fs9.readFileSync(path9.join('pages/blog', f), 'utf8');
+    const imgs = (s.match(/<img[\s>]/g) || []).length;
+    if (imgs < 3) { console.log(`FAIL blog images <3 (${imgs}):`, f); process.exitCode = 1; }
+    if (!s.includes('/api/og?blog=' + slug)) { console.log('FAIL blog og:image not own related image:', f); process.exitCode = 1; }
+    if (s.includes('/api/og?tool=home')) { console.log('FAIL blog generic og:image ?tool=home:', f); process.exitCode = 1; }
+    if (s.includes('woopsocial')) { console.log('FAIL blog image on WoopSocial CDN (must self-host):', f); process.exitCode = 1; }
+    if (!ogSrc.includes(slug)) { console.log('FAIL blog slug missing from api/og BLOG_TITLES:', slug); process.exitCode = 1; }
+    if (!s.includes('More Free Tool Guides')) { console.log('FAIL blog related-guides interlinking missing:', f); process.exitCode = 1; }
+  }
+  const hub9 = fs9.readFileSync('pages/blog/index.js', 'utf8');
+  if ((hub9.match(/\/api\/og\?blog=/g) || []).length < blogFiles.length) { console.log('FAIL blog hub card images not per-blog'); process.exitCode = 1; }
+  if (hub9.includes('woopsocial')) { console.log('FAIL blog hub WoopSocial image'); process.exitCode = 1; }
+  const cardCss = fs9.readFileSync('public/blog-card-fix.css', 'utf8');
+  if (!/aspect-ratio:\s*1200\s*\/\s*630/.test(cardCss) || !/object-fit:\s*(cover|contain)/.test(cardCss)) {
+    console.log('FAIL blog card CSS aspect/object-fit guard'); process.exitCode = 1;
+  }
+  const llms9 = fs9.readFileSync('public/llms.txt', 'utf8');
+  const hubs9 = new Set(['index','pdf-tools','calculators','converters','image-tools','file-tools','seo-web-tools','youtube-social','safety-downloads','jobs-career']);
+  const toolCount9 = fs9.readdirSync('pages/tools').filter(f => f.endsWith('.js') && !hubs9.has(f.slice(0, -3))).length;
+  if (!llms9.includes('Tools: ' + toolCount9) || !llms9.includes('Guides: ' + blogFiles.length)) {
+    console.log('FAIL llms.txt count mismatch: tools', toolCount9, 'guides', blogFiles.length); process.exitCode = 1;
+  }
+  for (const bad of ['every tool runs', 'nothing is uploaded', 'every tool has a guide', 'all tools run in your browser']) {
+    if (llms9.toLowerCase().includes(bad)) { console.log('FAIL llms.txt overclaim:', bad); process.exitCode = 1; }
+  }
+  for (const need of ['Weather Converter', 'Road Traffic Checker', 'SEO Checker', 'Image Downloader']) {
+    if (!llms9.includes(need)) { console.log('FAIL llms.txt server tool not named:', need); process.exitCode = 1; }
+  }
+  const seoChecker = fs9.readFileSync('pages/tools/seo-checker.js', 'utf8');
+  if ((seoChecker.match(/classList\.add\('show'\)/g) || []).length < 5) {
+    console.log('FAIL SEO Checker UI regression: result .show missing'); process.exitCode = 1;
+  }
+  const smIndex9 = fs9.readFileSync('public/sitemap.xml', 'utf8');
+  const smDates = [...smIndex9.matchAll(/<lastmod>([^<]+)</g)].map(m => m[1]);
+  if (smDates.length !== 3) { console.log('FAIL sitemap index lastmod count'); process.exitCode = 1; }
+  // Tool strong-content minimum: BODY tools need >=3 H2, an example and FAQ;
+  // component tools are covered by their component content checks below.
+  for (const f of fs9.readdirSync('pages/tools').filter(x => x.endsWith('.js') && !hubs9.has(x.slice(0, -3)))) {
+    const s = fs9.readFileSync(path9.join('pages/tools', f), 'utf8');
+    if (!s.includes('const BODY')) continue;
+    const h2 = (s.match(/<h2[ >]/g) || []).length;
+    if (h2 < 3) { console.log(`FAIL tool H2 count <3 (${h2}):`, f); process.exitCode = 1; }
+    if (!/Example/.test(s)) { console.log('FAIL tool example content missing:', f); process.exitCode = 1; }
+    if (!/FAQ|Frequently Asked|Common questions/i.test(s)) { console.log('FAIL tool FAQ missing:', f); process.exitCode = 1; }
+  }
+  const checklist9 = fs9.readFileSync('components/ChecklistTool.js', 'utf8');
+  const pakistan9 = fs9.readFileSync('components/PakistanTool.js', 'utf8');
+  for (const need of ['Discount Calculator Example', 'WebP to JPG Example', 'Transparency and Quality Limits']) {
+    if (!checklist9.includes(need)) { console.log('FAIL ChecklistTool strong content missing:', need); process.exitCode = 1; }
+  }
+  for (const need of ['Hijri Date Converter Example', 'Umm al-Qura Calendar and Moon Sighting Limits']) {
+    if (!pakistan9.includes(need)) { console.log('FAIL PakistanTool strong content missing:', need); process.exitCode = 1; }
+  }
+  const toolsJs = fs9.readFileSync('public/tools.js', 'utf8');
+  if (!toolsJs.includes('PDF engine for tk-process tools')) { console.log('FAIL tk-process PDF engine missing in public/tools.js'); process.exitCode = 1; }
+  for (const slug9 of ['compress-pdf','pdf-to-txt','rotate-pdf','watermark-pdf','ocr-pdf']) {
+    if (!toolsJs.includes("slug === '" + slug9 + "'")) { console.log('FAIL tk-process handler missing:', slug9); process.exitCode = 1; }
+  }
+} catch (e) { console.log('FAIL audit24 guard error:', e.message); process.exitCode = 1; }

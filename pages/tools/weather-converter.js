@@ -62,7 +62,7 @@ const BODY = `<div class="wrap">
 
 <section class="block"><h2>Celsius to Fahrenheit Table (°C to °F)</h2><p>Quick reference for common temperatures. For any other value, use the converter above: °F = °C × 9 ÷ 5 + 32.</p><table><thead><tr><th>Celsius (°C)</th><th>Fahrenheit (°F)</th></tr></thead><tbody><tr><td>-40 °C</td><td>-40 °F</td></tr><tr><td>-20 °C</td><td>-4 °F</td></tr><tr><td>0 °C</td><td>32 °F</td></tr><tr><td>10 °C</td><td>50 °F</td></tr><tr><td>20 °C</td><td>68 °F</td></tr><tr><td>25 °C</td><td>77 °F</td></tr><tr><td>30 °C</td><td>86 °F</td></tr><tr><td>37 °C</td><td>98.6 °F</td></tr><tr><td>40 °C</td><td>104 °F</td></tr><tr><td>100 °C</td><td>212 °F</td></tr></tbody></table></section>
 <section class="block"><h2>Weather Units: What You Can Convert</h2><p>Enter a value and pick the unit pair. Temperature converts between Celsius, Fahrenheit and Kelvin. Wind speed, air pressure and rainfall units convert the same way.</p><p>Example: 30 °C is 86 °F, a hot day. 0 °C is 32 °F, the freezing point of water.</p></section>
-<section class="block"><h2>Related Tools</h2>
+<section class="block"><p>Also try: <a href=\"/tools/road-traffic-checker/\">Road Traffic Checker — distance and travel time</a></p><h2>Related Tools</h2>
 <div class="related"><a href="/tools/unit-converter/">Unit Converter</a><a href="/tools/days-calculator/">Days Calculator</a><a href="/tools/currency-converter/">Currency Converter</a><a href="/tools/percentage-calculator/">Percentage Calculator</a></div>
 </section>
 </div>`;

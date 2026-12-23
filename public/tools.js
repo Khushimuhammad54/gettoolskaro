@@ -44,3 +44,338 @@ function $(e){return document.getElementById(e)}function show(e){e&&e.classList.
     out("cal-out","<b>BMR:</b> "+Math.round(bmr)+" calories/day<br><b>Daily calories to maintain (TDEE):</b> "+Math.round(tdee)+" calories/day<br><b>Gradual loss estimate (TDEE - 500):</b> "+Math.round(tdee-500)+" calories/day<br><b>Gradual gain estimate (TDEE + 300):</b> "+Math.round(tdee+300)+" calories/day<br>General estimate only, not medical advice.");
   };
 })();
+
+/* PDF engine for tk-process tools (24 Dec 2026 audit: these buttons had no
+   handler, so the tools did nothing). Runs fully in the browser with the
+   vendor pdf-lib / pdf.js already loaded by each page. */
+(function () {
+  var btn = document.getElementById('tk-process');
+  if (!btn) return;
+  var out = document.getElementById('tk-out');
+  function show(html) { if (out) { out.innerHTML = html; out.classList.add('show'); } }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function kb(n) { return n < 1024 ? n + ' bytes' : (n / 1024).toFixed(1) + ' KB'; }
+  function download(bytes, name, type, msg) {
+    var blob = bytes instanceof Blob ? bytes : new Blob([bytes], { type: type || 'application/pdf' });
+    var url = URL.createObjectURL(blob);
+    show((msg || 'Done.') + ' <a class="btn alt" href="' + url + '" download="' + esc(name) + '">Download ' + esc(name) + '</a>');
+  }
+  function fileOf(id) { var el = document.getElementById(id); return el && el.files && el.files[0] ? el.files[0] : null; }
+  function val(id, dflt) { var el = document.getElementById(id); return el ? el.value : (dflt || ''); }
+  function needFile(id) { var f = fileOf(id); if (!f) { show('Please choose a file first.'); return null; } return f; }
+  function needLib(name) { if (!window[name]) { show('The PDF engine is still loading — please wait a few seconds and try again.'); return false; } return true; }
+  function setupPdfJs() {
+    if (window.pdfjsLib && window.pdfjsLib.GlobalWorkerOptions) {
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc = '/vendor/pdf.worker.min.js';
+    }
+  }
+  async function loadLib(file) { return window.PDFLib.PDFDocument.load(await file.arrayBuffer(), { ignoreEncryption: true }); }
+  async function pdfJsDoc(file) {
+    setupPdfJs();
+    return window.pdfjsLib.getDocument({ data: await file.arrayBuffer() }).promise;
+  }
+  async function pageTexts(file) {
+    var doc = await pdfJsDoc(file), pages = [];
+    for (var p = 1; p <= doc.numPages; p++) {
+      var page = await doc.getPage(p), tc = await page.getTextContent(), lines = [], cur = '', lastY = null;
+      tc.items.forEach(function (it) {
+        var y = Math.round(it.transform[5]);
+        if (lastY !== null && Math.abs(y - lastY) > 2) { lines.push(cur.trim()); cur = ''; }
+        cur += it.str + ' '; lastY = y;
+      });
+      if (cur.trim()) lines.push(cur.trim());
+      pages.push(lines.filter(Boolean));
+    }
+    return pages;
+  }
+  function baseName(f, suffix, ext) { return f.name.replace(/\.[^.]+$/, '') + suffix + '.' + ext; }
+  function wrapLines(text, max) {
+    var words = String(text).split(/\s+/), lines = [], cur = '';
+    words.forEach(function (w) { if ((cur + ' ' + w).trim().length > max) { lines.push(cur.trim()); cur = w; } else cur += ' ' + w; });
+    if (cur.trim()) lines.push(cur.trim());
+    return lines;
+  }
+  async function textToPdf(pagesOfLines, name, msg) {
+    if (!needLib('PDFLib')) return;
+    var doc = await window.PDFLib.PDFDocument.create();
+    var font = await doc.embedFont(window.PDFLib.StandardFonts.Helvetica);
+    pagesOfLines.forEach(function (lines) {
+      var page = doc.addPage([595, 842]), y = 790;
+      lines.forEach(function (line) {
+        wrapLines(line, 95).forEach(function (l) {
+          if (y < 50) { page = doc.addPage([595, 842]); y = 790; }
+          page.drawText(l.replace(/[^\x20-\x7E]/g, ''), { x: 50, y: y, size: 11, font: font });
+          y -= 16;
+        });
+      });
+    });
+    download(await doc.save(), name, 'application/pdf', msg);
+  }
+  function parsePages(spec, total) {
+    var set = new Set();
+    String(spec || '').split(',').forEach(function (part) {
+      part = part.trim(); if (!part) return;
+      var m = part.match(/^(\d+)\s*-\s*(\d+)$/);
+      if (m) { for (var i = +m[1]; i <= +m[2]; i++) set.add(i); }
+      else if (/^\d+$/.test(part)) set.add(+part);
+    });
+    return [...set].filter(function (n) { return n >= 1 && n <= total; });
+  }
+  var slug = (location.pathname.match(/\/tools\/([a-z0-9-]+)/) || [])[1] || '';
+
+  async function run() {
+    try {
+      show('Working…');
+      if (slug === 'compress-pdf') {
+        var f = needFile('cmp-file'); if (!f || !needLib('PDFLib')) return;
+        var doc = await loadLib(f);
+        doc.setTitle(''); doc.setAuthor(''); doc.setSubject(''); doc.setKeywords([]); doc.setProducer('GetToolsKaro'); doc.setCreator('GetToolsKaro');
+        var bytes = await doc.save({ useObjectStreams: true });
+        download(bytes, baseName(f, '-compressed', 'pdf'), 'application/pdf',
+          'Compressed: ' + kb(f.size) + ' → ' + kb(bytes.length) + (bytes.length >= f.size ? ' (already well optimised, so it did not shrink much).' : '.'));
+      } else if (slug === 'rotate-pdf') {
+        var f2 = needFile('rt-file'); if (!f2 || !needLib('PDFLib')) return;
+        var d2 = await loadLib(f2), angle = parseInt(val('rt-angle', '90'), 10) || 90;
+        d2.getPages().forEach(function (p) { p.setRotation(window.PDFLib.degrees((p.getRotation().angle + angle) % 360)); });
+        download(await d2.save(), baseName(f2, '-rotated', 'pdf'), 'application/pdf', 'Rotated every page by ' + angle + '°.');
+      } else if (slug === 'crop-pdf') {
+        var f3 = needFile('cr-file'); if (!f3 || !needLib('PDFLib')) return;
+        var d3 = await loadLib(f3);
+        var top = +val('cr-top', 0) || 0, right = +val('cr-right', 0) || 0, bottom = +val('cr-bottom', 0) || 0, left = +val('cr-left', 0) || 0;
+        d3.getPages().forEach(function (p) { var s = p.getSize(); p.setCropBox(left, bottom, Math.max(50, s.width - left - right), Math.max(50, s.height - top - bottom)); });
+        download(await d3.save(), baseName(f3, '-cropped', 'pdf'), 'application/pdf', 'Cropped with the margins you entered.');
+      } else if (slug === 'remove-pages') {
+        var f4 = needFile('rp-file'); if (!f4 || !needLib('PDFLib')) return;
+        var d4 = await loadLib(f4), total = d4.getPageCount();
+        var remove = parsePages(val('rp-pages'), total);
+        if (!remove.length) { show('Enter page numbers to remove, for example 2, 4-6. This PDF has ' + total + ' pages.'); return; }
+        if (remove.length >= total) { show('That would remove every page. Keep at least one page.'); return; }
+        remove.sort(function (a, b) { return b - a; }).forEach(function (n) { d4.removePage(n - 1); });
+        download(await d4.save(), baseName(f4, '-trimmed', 'pdf'), 'application/pdf', 'Removed page(s) ' + remove.join(', ') + '. ' + d4.getPageCount() + ' page(s) left.');
+      } else if (slug === 'organize-pdf') {
+        var f5 = needFile('og-file'); if (!f5 || !needLib('PDFLib')) return;
+        var d5 = await loadLib(f5);
+        var listEl = document.getElementById('og-list');
+        var order = listEl ? [...listEl.querySelectorAll('[data-page]')].map(function (e) { return +e.dataset.page; }) : [];
+        var extra = fileOf('og-add');
+        var outDoc = await window.PDFLib.PDFDocument.create();
+        var idx = order.length ? order.map(function (n) { return n - 1; }) : d5.getPageIndices();
+        (await outDoc.copyPages(d5, idx)).forEach(function (p) { outDoc.addPage(p); });
+        if (extra) { var dExtra = await loadLib(extra); (await outDoc.copyPages(dExtra, dExtra.getPageIndices())).forEach(function (p) { outDoc.addPage(p); }); }
+        download(await outDoc.save(), baseName(f5, '-organized', 'pdf'), 'application/pdf', 'Organized PDF ready with ' + outDoc.getPageCount() + ' page(s).');
+      } else if (slug === 'page-numbers') {
+        var f6 = needFile('pn-file'); if (!f6 || !needLib('PDFLib')) return;
+        var d6 = await loadLib(f6), font6 = await d6.embedFont(window.PDFLib.StandardFonts.Helvetica), pos6 = val('pn-pos', 'bottom-center');
+        d6.getPages().forEach(function (p, i) {
+          var s = p.getSize(), label = String(i + 1), w = font6.widthOfTextAtSize(label, 11);
+          var x = pos6.includes('left') ? 36 : pos6.includes('right') ? s.width - 36 - w : (s.width - w) / 2;
+          var y = pos6.startsWith('top') ? s.height - 30 : 24;
+          p.drawText(label, { x: x, y: y, size: 11, font: font6 });
+        });
+        download(await d6.save(), baseName(f6, '-numbered', 'pdf'), 'application/pdf', 'Page numbers added to ' + d6.getPageCount() + ' page(s).');
+      } else if (slug === 'watermark-pdf') {
+        var f7 = needFile('wm-file'); if (!f7 || !needLib('PDFLib')) return;
+        var text7 = val('wm-text').trim(); if (!text7) { show('Type the watermark text first.'); return; }
+        var d7 = await loadLib(f7), font7 = await d7.embedFont(window.PDFLib.StandardFonts.HelveticaBold);
+        var opacity = parseFloat(val('wm-opacity', '0.3')) || 0.3, pos7 = val('wm-pos', 'center');
+        d7.getPages().forEach(function (p) {
+          var s = p.getSize(), size = pos7 === 'diagonal' || pos7 === 'center' ? 48 : 20;
+          var w = font7.widthOfTextAtSize(text7, size);
+          var x = (s.width - w) / 2, y = s.height / 2, rot = 0;
+          if (pos7 === 'diagonal') rot = 45;
+          if (pos7 === 'top-left') { x = 36; y = s.height - 48; }
+          if (pos7 === 'top-right') { x = s.width - 36 - w; y = s.height - 48; }
+          if (pos7 === 'bottom-left') { x = 36; y = 36; }
+          p.drawText(text7, { x: x, y: y, size: size, font: font7, opacity: opacity, rotate: window.PDFLib.degrees(rot), color: window.PDFLib.rgb(0.5, 0.5, 0.5) });
+        });
+        download(await d7.save(), baseName(f7, '-watermarked', 'pdf'), 'application/pdf', 'Watermark added to every page.');
+      } else if (slug === 'pdf-to-pdfa') {
+        var f8 = needFile('pa-file'); if (!f8 || !needLib('PDFLib')) return;
+        var d8 = await loadLib(f8);
+        if (val('pa-title').trim()) d8.setTitle(val('pa-title').trim());
+        if (val('pa-author').trim()) d8.setAuthor(val('pa-author').trim());
+        download(await d8.save(), baseName(f8, '-metadata', 'pdf'), 'application/pdf', 'Metadata saved. Note: this edits title/author metadata only; it does not convert or validate PDF/A.');
+      } else if (slug === 'edit-pdf') {
+        var f9 = needFile('ep-file'); if (!f9 || !needLib('PDFLib')) return;
+        var text9 = val('ep-text').trim(); if (!text9) { show('Type the text to add first.'); return; }
+        var d9 = await loadLib(f9), font9 = await d9.embedFont(window.PDFLib.StandardFonts.Helvetica);
+        var pageNo = Math.min(Math.max(parseInt(val('ep-page', '1'), 10) || 1, 1), d9.getPageCount());
+        var page9 = d9.getPage(pageNo - 1), s9 = page9.getSize(), size9 = parseInt(val('ep-size', '14'), 10) || 14, pos9 = val('ep-pos', 'tl');
+        var w9 = font9.widthOfTextAtSize(text9, size9);
+        var x9 = pos9.includes('r') ? s9.width - 40 - w9 : pos9 === 'c' ? (s9.width - w9) / 2 : 40;
+        var y9 = pos9.startsWith('b') ? 40 : pos9 === 'c' ? s9.height / 2 : s9.height - 50;
+        page9.drawText(text9, { x: x9, y: y9, size: size9, font: font9 });
+        download(await d9.save(), baseName(f9, '-edited', 'pdf'), 'application/pdf', 'Text added on page ' + pageNo + '.');
+      } else if (slug === 'sign-pdf') {
+        var f10 = needFile('sg-file'); if (!f10 || !needLib('PDFLib')) return;
+        var d10 = await loadLib(f10), last = d10.getPage(d10.getPageCount() - 1), s10 = last.getSize();
+        var canvas = document.getElementById('sg-canvas'), drew = false;
+        if (canvas && canvas.width) {
+          var ctx = canvas.getContext('2d'), data = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+          for (var i = 3; i < data.length; i += 4) if (data[i] > 0) { drew = true; break; }
+        }
+        if (drew) {
+          var png = await d10.embedPng(await (await fetch(canvas.toDataURL('image/png'))).arrayBuffer());
+          last.drawImage(png, { x: s10.width - 220, y: 50, width: 180, height: 70 });
+        } else {
+          var name10 = val('sg-name').trim(); if (!name10) { show('Type your name or draw your signature first.'); return; }
+          var font10 = await d10.embedFont(window.PDFLib.StandardFonts.TimesRomanItalic);
+          last.drawText(name10, { x: s10.width - 220, y: 70, size: 24, font: font10 });
+        }
+        download(await d10.save(), baseName(f10, '-signed', 'pdf'), 'application/pdf', 'Signature added on the last page.');
+      } else if (slug === 'redact-pdf') {
+        var f11 = needFile('rd-file'); if (!f11 || !needLib('PDFLib') || !needLib('pdfjsLib')) return;
+        var words = val('rd-words').split(',').map(function (w) { return w.trim().toLowerCase(); }).filter(Boolean);
+        if (!words.length) { show('Type the words to redact, separated by commas.'); return; }
+        var jsDoc = await pdfJsDoc(f11), d11 = await loadLib(f11), hits = 0;
+        for (var p11 = 1; p11 <= jsDoc.numPages; p11++) {
+          var pg = await jsDoc.getPage(p11), tc = await pg.getTextContent(), vp = pg.getViewport({ scale: 1 });
+          var target = d11.getPage(p11 - 1);
+          tc.items.forEach(function (it) {
+            if (words.some(function (w) { return it.str.toLowerCase().includes(w); })) {
+              hits++;
+              target.drawRectangle({ x: it.transform[4] - 2, y: it.transform[5] - 3, width: (it.width || 60) + 4, height: (it.height || 12) + 6, color: window.PDFLib.rgb(0, 0, 0) });
+            }
+          });
+        }
+        download(await d11.save(), baseName(f11, '-redacted', 'pdf'), 'application/pdf', 'Covered ' + hits + ' matching text item(s) with black boxes. Check the result before sharing.');
+      } else if (slug === 'pdf-forms') {
+        var f12 = needFile('pf-file'); if (!f12 || !needLib('PDFLib')) return;
+        var d12 = await loadLib(f12), filled = 0;
+        try {
+          var form = d12.getForm();
+          form.getFields().forEach(function (field) {
+            var n = field.getName().toLowerCase();
+            try {
+              if (/name/.test(n) && val('pf-name')) { field.setText(val('pf-name')); filled++; }
+              else if (/date/.test(n) && val('pf-date')) { field.setText(val('pf-date')); filled++; }
+              else if (/sign/.test(n) && val('pf-sign')) { field.setText(val('pf-sign')); filled++; }
+            } catch (e) {}
+          });
+          if (filled) form.updateFieldAppearances();
+        } catch (e) {}
+        if (!filled) {
+          var font12 = await d12.embedFont(window.PDFLib.StandardFonts.Helvetica), first = d12.getPage(0), y12 = 120;
+          [['Name: ', val('pf-name')], ['Date: ', val('pf-date')], ['Signature: ', val('pf-sign')]].forEach(function (pair) {
+            if (pair[1]) { first.drawText(pair[0] + pair[1], { x: 50, y: y12, size: 12, font: font12 }); y12 -= 22; filled++; }
+          });
+        }
+        download(await d12.save(), baseName(f12, '-filled', 'pdf'), 'application/pdf', filled ? 'Filled ' + filled + ' field(s).' : 'No matching form fields found; saved a copy.');
+      } else if (slug === 'scan-to-pdf') {
+        if (!needLib('PDFLib')) return;
+        var files = [];
+        ['sp-file', 'sp-camera'].forEach(function (id) { var el = document.getElementById(id); if (el && el.files) files.push(...el.files); });
+        if (!files.length) { show('Choose at least one photo first.'); return; }
+        var d13 = await window.PDFLib.PDFDocument.create();
+        for (var fi = 0; fi < files.length; fi++) {
+          var buf = await files[fi].arrayBuffer(), img;
+          try { img = files[fi].type.includes('png') ? await d13.embedPng(buf) : await d13.embedJpg(buf); }
+          catch (e) { continue; }
+          var pg13 = d13.addPage([595, 842]), scale = Math.min(535 / img.width, 782 / img.height);
+          pg13.drawImage(img, { x: (595 - img.width * scale) / 2, y: (842 - img.height * scale) / 2, width: img.width * scale, height: img.height * scale });
+        }
+        if (!d13.getPageCount()) { show('Those photos could not be read. Use JPG or PNG photos.'); return; }
+        download(await d13.save(), 'scanned.pdf', 'application/pdf', 'Created a PDF with ' + d13.getPageCount() + ' page(s).');
+      } else if (slug === 'compare-pdf') {
+        var fa = needFile('cp-a'), fb = needFile('cp-b'); if (!fa || !fb || !needLib('pdfjsLib')) return;
+        var ta = (await pageTexts(fa)).flat().join('\n'), tb = (await pageTexts(fb)).flat().join('\n');
+        var wa = new Set(ta.toLowerCase().split(/\W+/).filter(Boolean)), wb = new Set(tb.toLowerCase().split(/\W+/).filter(Boolean));
+        var onlyA = [...wa].filter(function (w) { return !wb.has(w); }), onlyB = [...wb].filter(function (w) { return !wa.has(w); });
+        show('First PDF: ' + ta.split(/\s+/).filter(Boolean).length + ' words. Second PDF: ' + tb.split(/\s+/).filter(Boolean).length +
+          ' words.<br>Words only in first: ' + esc(onlyA.slice(0, 30).join(', ') || 'none') +
+          '<br>Words only in second: ' + esc(onlyB.slice(0, 30).join(', ') || 'none'));
+      } else if (slug === 'pdf-to-txt' || slug === 'pdf-to-markdown') {
+        var f14 = needFile(slug === 'pdf-to-txt' ? 'pt-file' : 'pmd-file'); if (!f14 || !needLib('pdfjsLib')) return;
+        var pages14 = await pageTexts(f14);
+        var text14 = pages14.map(function (lines, i) { return (slug === 'pdf-to-markdown' ? '## Page ' + (i + 1) + '\n\n' : '') + lines.join('\n'); }).join('\n\n');
+        if (!text14.trim()) { show('No readable text found. This looks like a scanned PDF — try the OCR PDF tool.'); return; }
+        download(new Blob([text14], { type: 'text/plain' }), baseName(f14, '', slug === 'pdf-to-txt' ? 'txt' : 'md'), 'text/plain',
+          'Extracted text from ' + pages14.length + ' page(s): ' + text14.split(/\s+/).length + ' words.');
+      } else if (slug === 'pdf-to-jpg' || slug === 'pdf-to-png') {
+        var f15 = needFile(slug === 'pdf-to-jpg' ? 'pj-file' : 'pp-file'); if (!f15 || !needLib('pdfjsLib')) return;
+        var doc15 = await pdfJsDoc(f15), ext15 = slug === 'pdf-to-jpg' ? 'jpg' : 'png', links = [];
+        for (var p15 = 1; p15 <= doc15.numPages; p15++) {
+          var pg15 = await doc15.getPage(p15), vp15 = pg15.getViewport({ scale: 2 });
+          var cv = document.createElement('canvas'); cv.width = vp15.width; cv.height = vp15.height;
+          await pg15.render({ canvasContext: cv.getContext('2d'), viewport: vp15 }).promise;
+          var blob15 = await new Promise(function (res) { cv.toBlob(res, ext15 === 'jpg' ? 'image/jpeg' : 'image/png', 0.92); });
+          links.push('<a class="btn alt" href="' + URL.createObjectURL(blob15) + '" download="' + esc(baseName(f15, '-page-' + p15, ext15)) + '">Page ' + p15 + ' ' + ext15.toUpperCase() + '</a>');
+        }
+        show('Converted ' + doc15.numPages + ' page(s). ' + links.join(' '));
+      } else if (slug === 'pdf-to-excel') {
+        var f16 = needFile('pe-file'); if (!f16 || !needLib('pdfjsLib')) return;
+        if (!window.XLSX) { show('The Excel engine is still loading — please wait a few seconds and try again.'); return; }
+        var pages16 = await pageTexts(f16);
+        var wb16 = window.XLSX.utils.book_new();
+        pages16.forEach(function (lines, i) {
+          var rows = lines.map(function (l) { return l.split(/\s{2,}|\t/).map(function (c) { return c.trim(); }); });
+          window.XLSX.utils.book_append_sheet(wb16, window.XLSX.utils.aoa_to_sheet(rows), 'Page ' + (i + 1));
+        });
+        var out16 = window.XLSX.write(wb16, { bookType: 'xlsx', type: 'array' });
+        download(out16, baseName(f16, '', 'xlsx'), 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'Converted ' + pages16.length + ' page(s) to Excel rows.');
+      } else if (slug === 'pdf-to-powerpoint') {
+        var f17 = needFile('pp-file'); if (!f17 || !needLib('pdfjsLib')) return;
+        if (!window.PptxGenJS) { show('The PowerPoint engine is still loading — please wait a few seconds and try again.'); return; }
+        var pages17 = await pageTexts(f17), pptx = new window.PptxGenJS();
+        pages17.forEach(function (lines) {
+          var slide = pptx.addSlide();
+          slide.addText(lines.join('\n') || '(no readable text on this page)', { x: 0.5, y: 0.5, w: 9, h: 4.5, fontSize: 14, valign: 'top' });
+        });
+        var blob17 = await pptx.write({ outputType: 'blob' });
+        download(blob17, baseName(f17, '', 'pptx'), 'application/vnd.openxmlformats-officedocument.presentationml.presentation', 'Created ' + pages17.length + ' slide(s) from the PDF text.');
+      } else if (slug === 'word-to-pdf') {
+        var f18 = needFile('wp-file'); if (!f18) return;
+        if (!window.mammoth) { show('The Word engine is still loading — please wait a few seconds and try again.'); return; }
+        var res18 = await window.mammoth.extractRawText({ arrayBuffer: await f18.arrayBuffer() });
+        var lines18 = res18.value.split('\n').filter(function (l) { return l.trim(); });
+        await textToPdf([lines18.length ? lines18 : ['(no readable text found)']], baseName(f18, '', 'pdf'), 'Converted your Word document text to PDF. Formatting and images are not kept.');
+      } else if (slug === 'excel-to-pdf') {
+        var f19 = needFile('ep-file'); if (!f19) return;
+        if (!window.XLSX) { show('The Excel engine is still loading — please wait a few seconds and try again.'); return; }
+        var wb19 = window.XLSX.read(await f19.arrayBuffer());
+        var pages19 = wb19.SheetNames.map(function (name) {
+          var rows = window.XLSX.utils.sheet_to_json(wb19.Sheets[name], { header: 1 });
+          return [name].concat(rows.map(function (r) { return r.join(' | '); }));
+        });
+        await textToPdf(pages19, baseName(f19, '', 'pdf'), 'Converted ' + wb19.SheetNames.length + ' sheet(s) to PDF.');
+      } else if (slug === 'html-to-pdf') {
+        var html = val('ht-input').trim(); if (!html) { show('Paste your HTML code first.'); return; }
+        var tmp = document.createElement('div'); tmp.innerHTML = html;
+        var lines20 = (tmp.innerText || tmp.textContent || '').split('\n').map(function (l) { return l.trim(); }).filter(Boolean);
+        if (!lines20.length) { show('No readable text found in that HTML.'); return; }
+        await textToPdf([lines20], 'html.pdf', 'Converted the HTML text to PDF.');
+      } else if (slug === 'ocr-pdf') {
+        var f21 = needFile('oc-file'); if (!f21 || !needLib('pdfjsLib')) return;
+        if (!window.Tesseract) { show('The OCR engine is still loading — please wait a few seconds and try again.'); return; }
+        var doc21 = await pdfJsDoc(f21), lang = val('oc-lang', 'eng'), allText = [];
+        for (var p21 = 1; p21 <= doc21.numPages; p21++) {
+          show('Reading page ' + p21 + ' of ' + doc21.numPages + '…');
+          var pg21 = await doc21.getPage(p21), vp21 = pg21.getViewport({ scale: 2 });
+          var cv21 = document.createElement('canvas'); cv21.width = vp21.width; cv21.height = vp21.height;
+          await pg21.render({ canvasContext: cv21.getContext('2d'), viewport: vp21 }).promise;
+          var res21 = await window.Tesseract.recognize(cv21, lang);
+          allText.push(res21.data.text.trim());
+        }
+        var ta21 = document.getElementById('oc-text'); if (ta21) ta21.value = allText.join('\n\n');
+        await textToPdf([allText.join('\n').split('\n')], baseName(f21, '-ocr', 'pdf'), 'OCR finished for ' + doc21.numPages + ' page(s). The extracted text is in the box above.');
+      } else {
+        show('This tool is ready — choose your file and try again.');
+      }
+    } catch (e) {
+      show('Sorry — that file could not be processed. It may be password-protected, damaged, or too large for this device. (' + esc(e && e.message ? e.message.slice(0, 120) : 'error') + ')');
+    }
+  }
+  btn.addEventListener('click', run);
+  // Signature pad drawing
+  var sg = document.getElementById('sg-canvas');
+  if (sg) {
+    var drawing = false, sctx = sg.getContext('2d');
+    sctx.lineWidth = 2; sctx.lineCap = 'round';
+    function pos(e) { var r = sg.getBoundingClientRect(); var t = e.touches ? e.touches[0] : e; return { x: (t.clientX - r.left) * sg.width / r.width, y: (t.clientY - r.top) * sg.height / r.height }; }
+    sg.addEventListener('pointerdown', function (e) { drawing = true; var p = pos(e); sctx.beginPath(); sctx.moveTo(p.x, p.y); });
+    sg.addEventListener('pointermove', function (e) { if (!drawing) return; var p = pos(e); sctx.lineTo(p.x, p.y); sctx.stroke(); });
+    ['pointerup', 'pointerleave'].forEach(function (ev) { sg.addEventListener(ev, function () { drawing = false; }); });
+    var clear = document.getElementById('sg-clear');
+    if (clear) clear.addEventListener('click', function () { sctx.clearRect(0, 0, sg.width, sg.height); });
+  }
+})();

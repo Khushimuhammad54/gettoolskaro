@@ -74,6 +74,10 @@ const META = {
       ['Why can the Hijri date differ by one day?', 'The Islamic month starts with the moon sighting. Your local date can be one day before or after the calculated date.'],
       ['How many days are in a Hijri year?', 'A Hijri year has 354 or 355 days. It is about 11 days shorter than the Gregorian year.'],
     ],
+    guide: [
+      ['Hijri Date Converter Example: Ramadan and Eid Dates', 'Pick 18 February 2026 in the Gregorian box. The converter shows the matching Hijri date in Ramadan 1447 AH. Use the reverse boxes to plan ahead: enter 1 Ramadan 1448 AH and the tool gives the expected Gregorian date. This helps with school holidays, office leave and family events. Treat the result as a planning date. Ramadan and Eid start with the local moon sighting, so the real first day can move by one day.'],
+      ['Umm al-Qura Calendar and Moon Sighting Limits', 'This converter uses the Umm al-Qura calendar, the calculated calendar used in Saudi Arabia. Pakistan, India, Bangladesh and other countries announce months from local moon sighting. That is why your local Hijri date can differ by one day from the result here. A Hijri year has 354 or 355 days, so Islamic dates move about 11 days earlier each Gregorian year. For legal documents, write both dates and confirm with the issuing office.'],
+    ],
     related: [['/tools/zakat-calculator/', 'Zakat Calculator'], ['/tools/days-calculator/', 'Days Calculator'], ['/tools/age-calculator/', 'Age Calculator'], ['/tools/word-counter/?lang=urdu', 'Word Counter (Urdu)']],
     note: 'Calculated dates can differ by one day from local moon sighting. For Ramadan and Eid, follow your local announcement.',
   },
