@@ -90,7 +90,7 @@ function render(){
   var cards=[['Humidity',c.relative_humidity_2m+'%'],['Wind',Math.round(c.wind_speed_10m)+' km/h '+compass(c.wind_direction_10m)],['Pressure',Math.round(c.surface_pressure)+' hPa'],['Rain chance today',rain],['Rain now',(c.precipitation||0)+' mm'],['UV index max',dy.uv_index_max?Math.round(dy.uv_index_max[0]):'—'],['Sunrise',timeOnly(dy.sunrise&&dy.sunrise[0])],['Sunset',timeOnly(dy.sunset&&dy.sunset[0])]];
   h+='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0">';
   cards.forEach(function(x){h+='<div style="border:1px solid #cbd5e1;border-radius:10px;padding:10px;text-align:center"><div style="font-size:12px;opacity:.75">'+x[0]+'</div><div style="font-size:17px;font-weight:700">'+x[1]+'</div></div>';});
-  h+='</div><h3 style="margin:12px 0 6px">7-Day Forecast</h3>';
+  h+='</div><h3 style="margin:12px 0 6px">'+dy.time.length+'-Day Forecast</h3>';
   h+='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:8px">';
   for(var i=0;i<dy.time.length;i++){
     h+='<div style="border:1px solid #cbd5e1;border-radius:10px;padding:10px;text-align:center"><div style="font-weight:700;font-size:13px">'+(i===0?'Today':dayName(dy.time[i]))+'</div><div style="font-size:12px;min-height:28px">'+esc(CODES[dy.weather_code[i]]||'')+'</div><div style="font-weight:800">'+temp(dy.temperature_2m_max[i])+'</div><div style="opacity:.75">'+temp(dy.temperature_2m_min[i])+'</div><div style="font-size:12px">Rain '+((dy.precipitation_probability_max[i]==null)?'—':dy.precipitation_probability_max[i]+'%')+'</div></div>';
@@ -100,12 +100,14 @@ function render(){
 }
 async function loadWeather(place){
   out.innerHTML='<p>Loading weather for '+esc(place.name)+' …</p>';out.classList.add('show');
-  var url='https://api.open-meteo.com/v1/forecast?latitude='+place.latitude+'&longitude='+place.longitude+'&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,surface_pressure,wind_speed_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset,uv_index_max&timezone=auto&forecast_days=7';
-  var r=await fetch(url);var d=await r.json();
-  if(!r.ok||d.error||!d.current)throw new Error(d.reason||'Weather service busy');
+  var direct='https://api.open-meteo.com/v1/forecast?latitude='+place.latitude+'&longitude='+place.longitude+'&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,surface_pressure,wind_speed_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset,uv_index_max&timezone=auto&forecast_days=7';
+  var d=null;
+  try{var r0=await fetch('/api/weather/?lat='+place.latitude+'&lon='+place.longitude);d=await r0.json();if(!r0.ok||!d||d.error||!d.current)d=null;}catch(e){d=null;}
+  if(!d){var r=await fetch(direct);d=await r.json();if(!r.ok||d.error||!d.current)throw new Error(d.reason||'Weather service busy');}
   last={place:place,data:d};render();
 }
 async function search(q){
+  try{var r0=await fetch('/api/weather/?search='+encodeURIComponent(q));var d0=await r0.json();if(r0.ok&&d0&&d0.results)return d0.results;}catch(e){}
   var r=await fetch('https://geocoding-api.open-meteo.com/v1/search?name='+encodeURIComponent(q)+'&count=6&language=en&format=json');
   var d=await r.json();return d.results||[];
 }
