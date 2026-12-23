@@ -128,7 +128,7 @@ Unit and weather converters, word counter, case converter, password generator, M
 - [URL Encoder / Decoder](https://gettoolskaro.com/tools/url-encoder/): Encode special characters in a URL so links work everywhere — or decode a percent-encoded URL back into readable text.
 - [USD to PKR](https://gettoolskaro.com/tools/usd-to-pkr/): Convert USD to PKR with today's live dollar rate in Pakistan — free, with no sign-up.
 - [Unit Converter](https://gettoolskaro.com/tools/unit-converter/): Convert between metric and imperial units: length, weight, area and temperature.
-- [Weather Converter](https://gettoolskaro.com/tools/weather-converter/): Convert the units in any weather forecast: temperature, wind speed, air pressure and rainfall — plus a plain-English guide to how the temperature actually feels.
+- [Weather Converter](https://gettoolskaro.com/tools/weather-converter/): Check live weather today for any city or country with 7-day forecast, and convert temperature, wind speed, air pressure and rainfall units.
 - [Word Counter](https://gettoolskaro.com/tools/word-counter/): Count words, characters, sentences and paragraphs in any text — and check reading time plus keyword density for SEO. Results update as you type.
 - [Worldwide Dictionary](https://gettoolskaro.com/tools/worldwide-dictionary/): Look up any English word — clear meanings, how to pronounce it (with audio), example sentences and synonyms.
 - [Worldwide Translator](https://gettoolskaro.com/tools/worldwide-translator/): Translate words and sentences between 50+ languages — English, Urdu, Hindi, Arabic, Spanish, French, German, Chinese and many more.
