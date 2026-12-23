@@ -9,13 +9,43 @@ function png(pixels){const raw=Buffer.alloc(H*(1+W*3));for(let y=0;y<H;y++){raw[
 function rect(px,x,y,w,h,r,g,b){for(let yy=Math.max(0,y);yy<Math.min(H,y+h);yy++)for(let xx=Math.max(0,x);xx<Math.min(W,x+w);xx++){const i=(yy*W+xx)*3;px[i]=r;px[i+1]=g;px[i+2]=b;}}
 function text(px,str,x,y,scale,r,g,b){let cx=x;for(const ch of str.toUpperCase()){const glyph=FONT[ch]||FONT[' '];for(let row=0;row<7;row++)for(let col=0;col<5;col++)if(glyph[row][col]==='1')rect(px,cx+col*scale,y+row*scale,scale,scale,r,g,b);cx+=6*scale;}return cx;}
 function wrap(str,max){const words=str.split(' ');const lines=[];let line='';for(const w of words){if((line+' '+w).trim().length>max&&line){lines.push(line);line=w;}else line=(line+' '+w).trim();}if(line)lines.push(line);return lines.slice(0,3);}
+
+function circle(px,cx,cy,r,cr,cg,cb){for(let y=cy-r;y<=cy+r;y++)for(let x=cx-r;x<=cx+r;x++){if(x<0||y<0||x>=W||y>=H)continue;const d=(x-cx)*(x-cx)+(y-cy)*(y-cy);if(d<=r*r){const i=(y*W+x)*3;px[i]=cr;px[i+1]=cg;px[i+2]=cb;}}}
+function line(px,x1,y1,x2,y2,w,cr,cg,cb){const steps=Math.max(Math.abs(x2-x1),Math.abs(y2-y1),1);for(let s=0;s<=steps;s++){circle(px,Math.round(x1+(x2-x1)*s/steps),Math.round(y1+(y2-y1)*s/steps),w,cr,cg,cb);}}
+function weatherArt(px){
+ // Sun with rays (top right)
+ for(let a=0;a<8;a++){const t=a*Math.PI/4;line(px,1010+Math.cos(t)*95,175+Math.sin(t)*95,1010+Math.cos(t)*135,175+Math.sin(t)*135,7,255,190,40);}
+ circle(px,1010,175,82,255,205,60);circle(px,1010,175,64,255,220,90);
+ // Cloud
+ circle(px,900,360,78,255,255,255);circle(px,990,325,95,255,255,255);circle(px,1075,365,70,240,248,255);rect(px,845,350,285,72,255,255,255);
+ // Rain drops
+ for(const x of [880,950,1020,1090]){line(px,x,455,x-22,515,7,90,200,255);}
+ // Thermometer
+ rect(px,790,300,26,170,255,255,255);circle(px,803,490,34,255,255,255);rect(px,798,360,10,110,230,60,50);circle(px,803,490,22,230,60,50);
+}
+function roadArt(px){
+ // Road perspective (bottom right)
+ for(let y=300;y<H;y++){const t=(y-300)/(H-300);const half=60+t*300;const cx=985;rect(px,Math.round(cx-half),y,Math.round(half*2),1,38,42,52);}
+ // Lane dashes
+ for(let i=0;i<5;i++){const y=330+i*62;const w=6+i*4;rect(px,985-w/2,y,w,26+i*8,255,210,70);}
+ // Edge lines
+ line(px,925,300,690,625,6,255,255,255);line(px,1045,300,1185,625,6,255,255,255);
+ // Traffic light
+ rect(px,1078,84,64,168,25,28,36);circle(px,1110,124,20,230,50,45);circle(px,1110,168,20,255,190,40);circle(px,1110,212,20,45,200,110);rect(px,1104,252,12,90,25,28,36);
+ // Car silhouette
+ rect(px,905,470,190,52,220,45,40);rect(px,935,428,125,48,220,45,40);rect(px,950,438,42,32,170,220,245);rect(px,1002,438,42,32,170,220,245);
+ circle(px,945,528,26,20,20,25);circle(px,1055,528,26,20,20,25);circle(px,945,528,11,200,205,215);circle(px,1055,528,11,200,205,215);
+}
 module.exports=(req,res)=>{
  const url=new URL(req.url,'https://gettoolskaro.com');
  const slug=url.searchParams.get('tool')||'';
  const title=TITLES[slug];
  if(!title){res.statusCode=404;res.setHeader('Content-Type','text/plain');res.end('Unknown tool');return;}
  const px=Buffer.alloc(W*H*3);
- for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=(y*W+x)*3;const t=(x/W)*0.5+(y/H)*0.5;px[i]=Math.round(15+20*t);px[i+1]=Math.round(42+30*t);px[i+2]=Math.round(92+40*t);}
+ const bg=slug==='weather-converter'?[8,90,140,60,60,70]:slug==='road-traffic-checker'?[30,32,48,25,25,30]:[15,42,92,20,30,40];
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=(y*W+x)*3;const t=(x/W)*0.5+(y/H)*0.5;px[i]=Math.round(bg[0]+bg[3]*t);px[i+1]=Math.round(bg[1]+bg[4]*t);px[i+2]=Math.round(bg[2]+bg[5]*t);}
+ if(slug==='weather-converter')weatherArt(px);
+ if(slug==='road-traffic-checker')roadArt(px);
  rect(px,0,0,W,14,212,42,36);rect(px,72,72,84,84,212,42,36);text(px,'G',92,88,8,255,255,255);
  text(px,'GETTOOLSKARO',180,92,6,255,255,255);text(px,'FREE ONLINE TOOLS',182,140,3,180,210,240);
  const lines=wrap(title,15);let y=lines.length>2?215:250;for(const line of lines){text(px,line,72,y,11,255,255,255);y+=105;}
