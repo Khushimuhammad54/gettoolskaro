@@ -64,7 +64,7 @@ for (const f of files) {
   const rel = path.relative(root, f);
   for (const m of t.matchAll(/<title>([^<]+)<\/title>/g)) {
     // Khushi approved exact homepage title (62 chars) 2026-12-22; do not shorten it.
-    if (m[1].length > 60 && m[1] !== '113 Free Online Tools: PDF, Image & Calculators | GetToolsKaro') { console.log(`TITLE >60 (${m[1].length}) ${rel}: ${m[1]}`); failures++; }
+    if (m[1].length > 60 && m[1] !== '114 Free Online Tools: PDF, Image & Calculators | GetToolsKaro') { console.log(`TITLE >60 (${m[1].length}) ${rel}: ${m[1]}`); failures++; }
   }
   if (rel.startsWith('pages/') && !path.basename(rel).startsWith('_')) {
     for (const m of t.matchAll(/<meta name="robots" content=\{"([^"]+)"\} \/>/g)) {
@@ -430,7 +430,7 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
   const home = fs.readFileSync(path.join(root, 'pages/index.js'), 'utf8');
   if (!home.includes('/api/og?tool=home')) { console.log('HOMEPAGE OG IMAGE STALE: use /api/og?tool=home'); failures++; }
   const manifest = fs.readFileSync(path.join(root, 'public/manifest.webmanifest'), 'utf8');
-  if (!manifest.includes('113 free online tools')) { console.log('MANIFEST TOOL COUNT STALE'); failures++; }
+  if (!manifest.includes('114 free online tools')) { console.log('MANIFEST TOOL COUNT STALE'); failures++; }
 }
 // Favicon guard (Khushi, 20 Dec 2026): Google Search showed the old icon
 // when the homepage only declared a 64x64 query-versioned /logo.png and
@@ -758,7 +758,7 @@ try {
 // OG IMAGE GUARD (Khushi, 22 Dec 2026): purani static og-image.png mein
 // "GetToolKaro" baghair s aur "90 Free Online Tools" tha. Koi page woh
 // istemal na kare; generic share image generated /api/og?tool=home hai
-// (GetToolsKaro, 113 Free Online Tools). Purana /og-image.png URL bhi
+// (GetToolsKaro, 114 Free Online Tools). Purana /og-image.png URL bhi
 // usi nayi image par redirect rahe taake cached shares theek ho jayein.
 try {
   const fs5 = require('fs');
@@ -775,8 +775,8 @@ try {
     console.log('FAIL /og-image.png must redirect to /api/og?tool=home'); process.exitCode = 1;
   }
   const ogApi = fs5.readFileSync('api/og.js', 'utf8');
-  if (!ogApi.includes('"home": "113 Free Online Tools"') || !ogApi.includes("GETTOOLSKARO")) {
-    console.log('FAIL api/og home image must say GetToolsKaro 113 Free Online Tools'); process.exitCode = 1;
+  if (!ogApi.includes('"home": "114 Free Online Tools"') || !ogApi.includes("GETTOOLSKARO")) {
+    console.log('FAIL api/og home image must say GetToolsKaro 114 Free Online Tools'); process.exitCode = 1;
   }
 } catch (e) { console.log('WARN og-image guard skipped:', e.message); }
 

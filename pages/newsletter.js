@@ -35,7 +35,7 @@ export default function Page() {
         <section className="block">
           <h2>What You Will Get</h2>
           <p>Each week we share the newest free tools on GetToolsKaro, plus simple guides that save time. Recent examples include the <a href="/tools/seo-checker/">SEO Checker</a>, <a href="/tools/compress-pdf/">Compress PDF</a>, <a href="/tools/image-compressor/">Image Compressor</a> and <a href="/tools/qr-code-generator/">QR Code Generator</a>.</p>
-          <p>One email a week. Short, useful, and free, just like our <a href="/tools/">113 free online tools</a> and <a href="/blog/">blog guides</a>.</p>
+          <p>One email a week. Short, useful, and free, just like our <a href="/tools/">114 free online tools</a> and <a href="/blog/">blog guides</a>.</p>
         </section>
 
         <section className="block">
