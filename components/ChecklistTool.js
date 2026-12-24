@@ -4,14 +4,15 @@ import Script from 'next/script';
 
 let heicDecoder;
 function loadHeicDecoder(){
- if(typeof window.heic2any==='function')return Promise.resolve(window.heic2any);
- if(!heicDecoder)heicDecoder=new Promise((resolve,reject)=>{
-  const script=document.createElement('script');
-  script.src='/vendor/heic2any.js';
-  script.onload=()=>typeof window.heic2any==='function'?resolve(window.heic2any):reject(new Error('Decoder unavailable'));
-  script.onerror=()=>reject(new Error('Decoder unavailable'));
-  document.head.appendChild(script);
- }).catch(err=>{heicDecoder=null;throw err;});
+ // heic-to CSP build: libheif compiled without unsafe-eval, so it runs under
+ // the site CSP (script-src has no 'unsafe-eval'). The old heic2any bundle
+ // used the Function constructor and was blocked by CSP, hanging the tool.
+ if(!heicDecoder)heicDecoder=import(/* webpackIgnore: true */ 'https://cdn.jsdelivr.net/npm/heic-to@1.6.7/dist/csp/heic-to.js')
+  .then(mod=>{
+   if(typeof mod.heicTo!=='function')throw new Error('Decoder unavailable');
+   return ({blob,toType,quality})=>mod.heicTo({blob,type:toType||'image/jpeg',quality:quality||0.92});
+  })
+  .catch(err=>{heicDecoder=null;throw err;});
  return heicDecoder;
 }
 

@@ -917,3 +917,34 @@ try {
     if (!toolsJs.includes("slug === '" + slug9 + "'")) { console.log('FAIL tk-process handler missing:', slug9); process.exitCode = 1; }
   }
 } catch (e) { console.log('FAIL audit24 guard error:', e.message); process.exitCode = 1; }
+
+// TOOLS FIX 25 DEC 2026 PERMANENT GUARDS (Khushi: teeno kharab tools fix).
+// HEIC decoder must stay the eval-free CSP build (heic2any needs unsafe-eval
+// and hangs under the site CSP), OCR PDF page must load Tesseract.js, and
+// the Translator must keep its /api/translate backup chain.
+try {
+  const fs10 = require('fs');
+  const checklist10 = fs10.readFileSync('components/ChecklistTool.js', 'utf8');
+  if (!checklist10.includes('heic-to@') || !checklist10.includes('/dist/csp/heic-to.js')) {
+    console.log('FAIL HEIC decoder is not the eval-free CSP build'); process.exitCode = 1;
+  }
+  if (checklist10.includes('/vendor/heic2any.js')) {
+    console.log('FAIL HEIC tool back on heic2any (blocked by CSP unsafe-eval)'); process.exitCode = 1;
+  }
+  const ocrPdf10 = fs10.readFileSync('pages/tools/ocr-pdf.js', 'utf8');
+  if (!ocrPdf10.includes('tesseract.js@') || !ocrPdf10.includes('tesseract.min.js')) {
+    console.log('FAIL OCR PDF page missing Tesseract.js script'); process.exitCode = 1;
+  }
+  const toolsJs10 = fs10.readFileSync('public/tools.js', 'utf8');
+  if (!toolsJs10.includes('/api/translate?from=')) {
+    console.log('FAIL Translator backup /api/translate call missing in public/tools.js'); process.exitCode = 1;
+  }
+  if (!fs10.existsSync('api/translate.js')) {
+    console.log('FAIL api/translate.js backup endpoint missing'); process.exitCode = 1;
+  } else {
+    const api10 = fs10.readFileSync('api/translate.js', 'utf8');
+    for (const need10 of ['translate.googleapis.com', 'lingva.ml', 'api.mymemory.translated.net']) {
+      if (!api10.includes(need10)) { console.log('FAIL api/translate.js backup service missing:', need10); process.exitCode = 1; }
+    }
+  }
+} catch (e) { console.log('FAIL tools-fix-25dec guard error:', e.message); process.exitCode = 1; }
