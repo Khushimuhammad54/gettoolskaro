@@ -37,6 +37,7 @@ function roadArt(px){
  rect(px,905,470,190,52,220,45,40);rect(px,935,428,125,48,220,45,40);rect(px,950,438,42,32,170,220,245);rect(px,1002,438,42,32,170,220,245);
  circle(px,945,528,26,20,20,25);circle(px,1055,528,26,20,20,25);circle(px,945,528,11,200,205,215);circle(px,1055,528,11,200,205,215);
 }
+function signArt(px){rect(px,0,0,W,H,250,243,227);circle(px,1120,40,150,252,226,178);circle(px,40,620,120,214,240,232);text(px,'SIGN PDF',64,80,13,32,42,68);text(px,'ONLINE FREE',64,205,9,0,128,128);text(px,'NO PRINTER. NO SCANNING.',68,320,5,232,93,74);text(px,'DRAW, TYPE OR UPLOAD',68,385,4,32,42,68);text(px,'YOUR SIGNATURE.',68,425,4,32,42,68);rect(px,68,492,480,58,32,42,68);text(px,'FREE - NO SIGN-UP',92,508,4,255,255,255);rect(px,790,60,340,510,255,255,252);rect(px,820,90,110,48,232,93,74);text(px,'PDF',842,102,4,255,255,255);for(let i=0;i<5;i++)rect(px,822,175+i*42,270-(i%2)*60,10,205,212,222);for(let s2=0;s2<=100;s2++){const tt=s2/100;circle(px,Math.round(840+tt*240),Math.round(455+Math.sin(tt*Math.PI*3.2)*24-tt*16),4,30,64,175);}rect(px,822,492,276,4,32,42,68);text(px,'SIGNATURE',822,512,3,120,130,145);line(px,1040,540,1140,390,13,0,128,128);circle(px,1036,546,10,245,183,49);text(px,'GETTOOLSKARO',64,585,3,120,130,145);}
 module.exports=(req,res)=>{
  const url=new URL(req.url,'https://gettoolskaro.com');
  const slug=url.searchParams.get('tool')||'';
@@ -45,6 +46,7 @@ module.exports=(req,res)=>{
  const title=blogSlug?BLOG_TITLES[blogSlug]:TITLES[slug];
  if(!title){res.statusCode=404;res.setHeader('Content-Type','text/plain');res.end('Unknown tool');return;}
  const px=Buffer.alloc(W*H*3);
+ if(blogSlug==='how-to-sign-pdf-online'){signArt(px);const body2=png(px);res.statusCode=200;res.setHeader('Content-Type','image/png');res.setHeader('Cache-Control','public, max-age=86400, s-maxage=604800, immutable');res.end(body2);return;}
  const topic=(blogSlug+' '+title).toLowerCase();
  const bg=slug==='weather-converter'?[8,90,140,60,60,70]:slug==='road-traffic-checker'?[30,32,48,25,25,30]:/pdf/.test(topic)?[92,22,22,40,18,18]:/(image|photo|jpg|png|heic|webp)/.test(topic)?[8,90,90,18,45,40]:/(calculator|calculate|percentage|tax|zakat|bmi|age|gpa|attendance|salary|electricity|discount|loan|emi)/.test(topic)?[18,52,110,22,30,45]:[15,42,92,20,30,40];
  for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=(y*W+x)*3;const t=(x/W)*0.5+(y/H)*0.5;px[i]=Math.round(bg[0]+bg[3]*t);px[i+1]=Math.round(bg[1]+bg[4]*t);px[i+2]=Math.round(bg[2]+bg[5]*t);}

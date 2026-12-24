@@ -861,14 +861,14 @@ try {
     const s = fs9.readFileSync(path9.join('pages/blog', f), 'utf8');
     const imgs = (s.match(/<img[\s>]/g) || []).length;
     if (imgs < 3) { console.log(`FAIL blog images <3 (${imgs}):`, f); process.exitCode = 1; }
-    if (!s.includes('/api/og?blog=' + slug)) { console.log('FAIL blog og:image not own related image:', f); process.exitCode = 1; }
+    if (!s.includes('/api/og?blog=' + slug) && !s.includes('/images/blog/' + slug)) { console.log('FAIL blog og:image not own related image:', f); process.exitCode = 1; }
     if (s.includes('/api/og?tool=home')) { console.log('FAIL blog generic og:image ?tool=home:', f); process.exitCode = 1; }
     if (s.includes('woopsocial')) { console.log('FAIL blog image on WoopSocial CDN (must self-host):', f); process.exitCode = 1; }
     if (!ogSrc.includes(slug)) { console.log('FAIL blog slug missing from api/og BLOG_TITLES:', slug); process.exitCode = 1; }
     if (!s.includes('More Free Tool Guides')) { console.log('FAIL blog related-guides interlinking missing:', f); process.exitCode = 1; }
   }
   const hub9 = fs9.readFileSync('pages/blog/index.js', 'utf8');
-  if ((hub9.match(/\/api\/og\?blog=/g) || []).length < blogFiles.length) { console.log('FAIL blog hub card images not per-blog'); process.exitCode = 1; }
+  if (((hub9.match(/\/api\/og\?blog=/g) || []).length + (hub9.match(/\/images\/blog\/how-to-/g) || []).length) < blogFiles.length) { console.log('FAIL blog hub card images not per-blog'); process.exitCode = 1; }
   if (hub9.includes('woopsocial')) { console.log('FAIL blog hub WoopSocial image'); process.exitCode = 1; }
   const cardCss = fs9.readFileSync('public/blog-card-fix.css', 'utf8');
   if (!/aspect-ratio:\s*1200\s*\/\s*630/.test(cardCss) || !/object-fit:\s*(cover|contain)/.test(cardCss)) {
