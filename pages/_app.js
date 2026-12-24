@@ -152,7 +152,7 @@ export default function App({ Component, pageProps }) {
       <div className="tk-backdrop" aria-hidden="true" />
 
       {isToolPage && <script src="/tools.js?v=20261224" defer />}
-      <script dangerouslySetInnerHTML={{ __html: "(function(){var done=false;function load(){if(done)return;done=true;['/site.js?v=20261238','/ui.js?v=20261241'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});}['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});window.addEventListener('load',function(){setTimeout(load,3500);});})();" }} />
+      <script dangerouslySetInnerHTML={{ __html: "(function(){var done=false;function load(){if(done)return;done=true;['/site.js?v=20261238','/ui.js?v=20261242'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});}['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});window.addEventListener('load',function(){setTimeout(load,3500);});})();" }} />
     </>
   );
 }
