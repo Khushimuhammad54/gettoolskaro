@@ -20,6 +20,7 @@ const BODY = `<div class="wrap">
 </div>
 <p style="font-size:14px"><b>Honest note:</b> distance and time here are a road estimate. Live road closures, road work and traffic lines change minute by minute — tap the live traffic map link in your result to see the real road condition right now before you leave.</p>
 
+<div class="rt-near-section">
 <h2>Petrol Pump and ATM Near Me</h2>
 <div class="toolbox">
 <label for="rt-place">Your city or area</label>
@@ -32,6 +33,7 @@ const BODY = `<div class="wrap">
 <div class="result" id="rt-near-out" aria-live="polite" style="white-space:normal;word-break:break-word"></div>
 </div>
 <p style="font-size:14px">Petrol pump and ATM locations come from <a href="https://www.openstreetmap.org/" rel="noopener">OpenStreetMap</a>. In small towns some pumps or ATMs may be missing from the map, so also check the map link in the result.</p>
+</div>
 
 <details class="guide-panel"><summary>How to Use the Road Traffic Checker</summary>
 <ol>
