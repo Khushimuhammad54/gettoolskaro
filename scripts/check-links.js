@@ -868,7 +868,7 @@ try {
     if (!s.includes('More Free Tool Guides')) { console.log('FAIL blog related-guides interlinking missing:', f); process.exitCode = 1; }
   }
   const hub9 = fs9.readFileSync('pages/blog/index.js', 'utf8');
-  if (((hub9.match(/\/api\/og\?blog=/g) || []).length + (hub9.match(/\/images\/blog\/how-to-/g) || []).length) < blogFiles.length) { console.log('FAIL blog hub card images not per-blog'); process.exitCode = 1; }
+  if (((hub9.match(/\/api\/og\?blog=/g) || []).length + (hub9.match(/\/images\/blog\/[a-z0-9-]+-cover\.svg/g) || []).length) < blogFiles.length) { console.log('FAIL blog hub card images not per-blog'); process.exitCode = 1; }
   if (hub9.includes('woopsocial')) { console.log('FAIL blog hub WoopSocial image'); process.exitCode = 1; }
   const cardCss = fs9.readFileSync('public/blog-card-fix.css', 'utf8');
   if (!/aspect-ratio:\s*1200\s*\/\s*630/.test(cardCss) || !/object-fit:\s*(cover|contain)/.test(cardCss)) {
