@@ -63,6 +63,145 @@ export default function App({ Component, pageProps }) {
             <div className="tk-hresults" id="tk-search-results" role="listbox" aria-label="Search results" hidden></div>
           </form>
           <a className="top-cta" href="/tools/">All tools</a>
+          <label className="tk-lang-wrap">
+            <span className="sr-only">Select language</span>
+            <select id="tk-lang" className="tk-lang notranslate" aria-label="Select language" defaultValue="en">
+              <option value="en">🌐 English</option>
+              <option value="af">Afrikaans</option>
+              <option value="sq">Shqip</option>
+              <option value="am">አማርኛ</option>
+              <option value="ar">العربية</option>
+              <option value="hy">Հայերեն</option>
+              <option value="as">অসমীয়া</option>
+              <option value="ay">Aymara</option>
+              <option value="az">Azərbaycan</option>
+              <option value="bm">Bamanankan</option>
+              <option value="eu">Euskara</option>
+              <option value="be">Беларуская</option>
+              <option value="bn">বাংলা</option>
+              <option value="bho">भोजपुरी</option>
+              <option value="bs">Bosanski</option>
+              <option value="bg">Български</option>
+              <option value="ca">Català</option>
+              <option value="ceb">Cebuano</option>
+              <option value="ny">Chichewa</option>
+              <option value="zh-CN">中文 (简体)</option>
+              <option value="zh-TW">中文 (繁體)</option>
+              <option value="co">Corsu</option>
+              <option value="hr">Hrvatski</option>
+              <option value="cs">Čeština</option>
+              <option value="da">Dansk</option>
+              <option value="dv">ދިވެހި</option>
+              <option value="doi">डोगरी</option>
+              <option value="nl">Nederlands</option>
+              <option value="eo">Esperanto</option>
+              <option value="et">Eesti</option>
+              <option value="ee">Eʋegbe</option>
+              <option value="tl">Filipino</option>
+              <option value="fi">Suomi</option>
+              <option value="fr">Français</option>
+              <option value="fy">Frysk</option>
+              <option value="gl">Galego</option>
+              <option value="ka">ქართული</option>
+              <option value="de">Deutsch</option>
+              <option value="el">Ελληνικά</option>
+              <option value="gn">Guarani</option>
+              <option value="gu">ગુજરાતી</option>
+              <option value="ht">Kreyòl Ayisyen</option>
+              <option value="ha">Hausa</option>
+              <option value="haw">ʻŌlelo Hawaiʻi</option>
+              <option value="iw">עברית</option>
+              <option value="hi">हिन्दी</option>
+              <option value="hmn">Hmong</option>
+              <option value="hu">Magyar</option>
+              <option value="is">Íslenska</option>
+              <option value="ig">Igbo</option>
+              <option value="ilo">Ilocano</option>
+              <option value="id">Indonesia</option>
+              <option value="ga">Gaeilge</option>
+              <option value="it">Italiano</option>
+              <option value="ja">日本語</option>
+              <option value="jw">Basa Jawa</option>
+              <option value="kn">ಕನ್ನಡ</option>
+              <option value="kk">Қазақша</option>
+              <option value="km">ខ្មែរ</option>
+              <option value="rw">Kinyarwanda</option>
+              <option value="gom">कोंकणी</option>
+              <option value="ko">한국어</option>
+              <option value="kri">Krio</option>
+              <option value="ku">Kurdî</option>
+              <option value="ckb">کوردیی ناوەندی</option>
+              <option value="ky">Кыргызча</option>
+              <option value="lo">ລາວ</option>
+              <option value="la">Latina</option>
+              <option value="lv">Latviešu</option>
+              <option value="ln">Lingála</option>
+              <option value="lt">Lietuvių</option>
+              <option value="lg">Luganda</option>
+              <option value="lb">Lëtzebuergesch</option>
+              <option value="mk">Македонски</option>
+              <option value="mai">मैथिली</option>
+              <option value="mg">Malagasy</option>
+              <option value="ms">Bahasa Melayu</option>
+              <option value="ml">മലയാളം</option>
+              <option value="mt">Malti</option>
+              <option value="mi">Māori</option>
+              <option value="mr">मराठी</option>
+              <option value="mni-Mtei">ꯃꯤꯇꯩꯂꯣꯟ</option>
+              <option value="lus">Mizo</option>
+              <option value="mn">Монгол</option>
+              <option value="my">မြန်မာ</option>
+              <option value="ne">नेपाली</option>
+              <option value="no">Norsk</option>
+              <option value="or">ଓଡ଼ିଆ</option>
+              <option value="om">Afaan Oromoo</option>
+              <option value="ps">پښتو</option>
+              <option value="fa">فارسی</option>
+              <option value="pl">Polski</option>
+              <option value="pt">Português</option>
+              <option value="pa">ਪੰਜਾਬੀ</option>
+              <option value="qu">Quechua</option>
+              <option value="ro">Română</option>
+              <option value="ru">Русский</option>
+              <option value="sm">Gagana Sāmoa</option>
+              <option value="sa">संस्कृत</option>
+              <option value="gd">Gàidhlig</option>
+              <option value="nso">Sesotho sa Leboa</option>
+              <option value="sr">Српски</option>
+              <option value="st">Sesotho</option>
+              <option value="sn">Shona</option>
+              <option value="sd">سنڌي</option>
+              <option value="si">සිංහල</option>
+              <option value="sk">Slovenčina</option>
+              <option value="sl">Slovenščina</option>
+              <option value="so">Soomaali</option>
+              <option value="es">Español</option>
+              <option value="su">Basa Sunda</option>
+              <option value="sw">Kiswahili</option>
+              <option value="sv">Svenska</option>
+              <option value="tg">Тоҷикӣ</option>
+              <option value="ta">தமிழ்</option>
+              <option value="tt">Татарча</option>
+              <option value="te">తెలుగు</option>
+              <option value="th">ไทย</option>
+              <option value="ti">ትግርኛ</option>
+              <option value="ts">Xitsonga</option>
+              <option value="tr">Türkçe</option>
+              <option value="tk">Türkmen</option>
+              <option value="ak">Twi</option>
+              <option value="uk">Українська</option>
+              <option value="ur">اردو</option>
+              <option value="ug">ئۇيغۇرچە</option>
+              <option value="uz">Oʻzbek</option>
+              <option value="vi">Tiếng Việt</option>
+              <option value="cy">Cymraeg</option>
+              <option value="xh">isiXhosa</option>
+              <option value="yi">ייִדיש</option>
+              <option value="yo">Yorùbá</option>
+              <option value="zu">isiZulu</option>
+            </select>
+          </label>
+          <div id="google_translate_element" className="tk-gt-hidden" aria-hidden="true"></div>
           <nav className="main" id="tk-main-nav" aria-label="Main menu">
             <div className="tk-drawer-head">
               <span>Menu</span>
@@ -152,6 +291,7 @@ export default function App({ Component, pageProps }) {
       <div className="tk-backdrop" aria-hidden="true" />
 
       {isToolPage && <script src="/tools.js?v=20261224" defer />}
+      <script src="/language.js?v=20261225" defer />
       <script dangerouslySetInnerHTML={{ __html: "(function(){var done=false;function load(){if(done)return;done=true;['/site.js?v=20261238','/ui.js?v=20261242'].forEach(function(src){var s=document.createElement('script');s.src=src;s.async=false;document.body.appendChild(s);});}['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){window.addEventListener(ev,load,{once:true,passive:true});});window.addEventListener('load',function(){setTimeout(load,3500);});})();" }} />
     </>
   );
