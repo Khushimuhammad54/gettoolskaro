@@ -539,6 +539,11 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
       console.log(`TOOL DATE MODIFIED MISSING in pages/${rel}.js WebPage schema`); failures++;
     }
   }
+  // Job Finder live-data guard (25 Dec 2026 Ahrefs External 4XX): crai.com
+  // listings return 403, so the Arbeitnow results must filter them out.
+  if (!fs.readFileSync(path.join(root, 'pages/tools/job-finder.js'), 'utf8').includes('crai')) {
+    console.log('JOB FINDER GUARD: crai.com 403 filter missing'); failures++;
+  }
   // Incoming internal links: every indexable page needs at least 2 distinct
   // linking source pages (nav/footer/components count as one GLOBAL source).
   const incoming = {};
