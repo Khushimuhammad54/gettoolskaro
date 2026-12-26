@@ -14,7 +14,6 @@ export default function Document({ __NEXT_DATA__ }) {
       <Head>
         {showHreflang && <link rel="alternate" {...{ hreflang: 'en' }} href={canonicalUrl} />}
         {showHreflang && <link rel="alternate" {...{ hreflang: 'x-default' }} href={canonicalUrl} />}
-        <link rel="preconnect" href="https://cdn.woopsocial.com" />
         <link rel="preload" href="/inter-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/style.css?v=20261239" as="style" />
         <link rel="stylesheet" href="/style.css?v=20261239" />
