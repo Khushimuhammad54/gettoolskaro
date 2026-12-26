@@ -541,8 +541,17 @@ for (const f of [...walk(path.join(root, 'pages')), ...walk(path.join(root, 'com
   }
   // Job Finder live-data guard (25 Dec 2026 Ahrefs External 4XX): crai.com
   // listings return 403, so the Arbeitnow results must filter them out.
-  if (!fs.readFileSync(path.join(root, 'pages/tools/job-finder.js'), 'utf8').includes('crai')) {
+  const jfSrc = fs.readFileSync(path.join(root, 'pages/tools/job-finder.js'), 'utf8');
+  if (!jfSrc.includes('crai')) {
     console.log('JOB FINDER GUARD: crai.com 403 filter missing'); failures++;
+  }
+  // 26 Dec 2026 Ahrefs 404/broken redirect: live job URLs contained raw HTML
+  // (e.g. http...</p><p style=) and were inserted unescaped into href, creating
+  // a fake internal 404 under /tools/job-finder/. URLs must pass jfSafeUrl
+  // (valid http/https, no spaces/quotes/angle brackets, not own host) and all
+  // live text must be escaped with jfEsc. Raw j.url in href is banned.
+  if (!jfSrc.includes('jfSafeUrl') || !jfSrc.includes('jfEsc') || jfSrc.includes("href=\\\"'+j.url")) {
+    console.log('JOB FINDER GUARD: jfSafeUrl/jfEsc sanitize missing or raw j.url href present'); failures++;
   }
   // Incoming internal links: every indexable page needs at least 2 distinct
   // linking source pages (nav/footer/components count as one GLOBAL source).
