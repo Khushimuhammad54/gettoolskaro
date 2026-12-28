@@ -179,7 +179,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Road Traffic Checker Free — Distance &amp; Travel Time</title>
+        <title>Road Traffic Checker Free – Distance | GetToolsKaro</title>
         <meta name="description" content={"Check road distance, estimated travel time, arrival time and fuel cost between any two cities free, find petrol pumps and ATMs near you, and open live traffic."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/road-traffic-checker/"} />

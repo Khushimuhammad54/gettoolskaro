@@ -962,3 +962,22 @@ try {
     }
   }
 } catch (e) { console.log('FAIL tools-fix-25dec guard error:', e.message); process.exitCode = 1; }
+
+// AUDIT FIX 28 DEC 2026 GUARDS: no duplicate "Online Free Online Free"
+// headings, no HTML injected into tool SCRIPTS (broke Job Finder), every
+// blog carries a visible GetToolsKaro YouTube channel link.
+try {
+  const fs11 = require('fs'); const path11 = require('path');
+  const walk11 = (d) => fs11.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk11(path11.join(d, e.name)) : e.name.endsWith('.js') ? [path11.join(d, e.name)] : []);
+  for (const f11 of walk11('pages')) {
+    const t11 = fs11.readFileSync(f11, 'utf8');
+    if (t11.includes('Online Free Online Free')) { console.log('FAIL duplicate Online Free heading:', f11); process.exitCode = 1; }
+    const s11 = t11.indexOf('const SCRIPTS');
+    if (s11 >= 0 && t11.slice(s11).includes('<h2>Why Use')) { console.log('FAIL HTML injected into SCRIPTS:', f11); process.exitCode = 1; }
+    if (f11.startsWith('pages/blog/') && !f11.endsWith('index.js')) {
+      const body11 = t11.slice(t11.indexOf('const BODY'), s11 > 0 ? s11 : undefined);
+      if (!body11.includes('youtube.com/@GetToolsKaro')) { console.log('FAIL blog missing YouTube channel link:', f11); process.exitCode = 1; }
+    }
+  }
+} catch (e) { console.log('FAIL audit-fix-28dec guard error:', e.message); process.exitCode = 1; }

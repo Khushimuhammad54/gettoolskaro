@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Video Audio Extractor Free — No Sign-Up | GetToolsKaro</title>
+        <title>MP4 to Audio Converter Free (WAV) | GetToolsKaro</title>
         <meta name="description" content={"Extract audio from MP4 and other videos free online. Save the full sound track as a high-quality WAV file, privately in your browser. No sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/video-audio-extractor/"} />

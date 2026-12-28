@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Calorie Calculator Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>Calorie Calculator BMR TDEE Free | GetToolsKaro</title>
         <meta name="description" content={"Calorie calculator free online, no sign-up: estimate daily calories (TDEE) from age, weight, height and activity level with the formula shown."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/calorie-calculator/"} />

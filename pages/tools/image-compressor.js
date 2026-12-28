@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image Compressor Online Free — 10KB to 500KB</title>
+        <title>Image Compressor Free — 10KB to 500KB | GetToolsKaro</title>
         <meta name="description" content={"Image compressor online free, no sign-up: compress JPG and PNG to 10KB, 20KB, 50KB, 100KB, 200KB or 500KB in your browser, no upload."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-compressor/"} />

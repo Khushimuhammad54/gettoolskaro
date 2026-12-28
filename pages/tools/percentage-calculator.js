@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Percentage Calculator Online Free – % of a Number</title>
+        <title>Percentage Calculator Free – % of a Number | GetToolsKaro</title>
         <meta name="description" content={"Percentage calculator free online, no sign-up: find X% of a number, what percent one number is of another, and percentage increase or decrease."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/percentage-calculator/"} />

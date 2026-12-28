@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Root Calculator Online Free – Square & Cube Root</title>
+        <title>Root Calculator Free – Square &amp; Cube Root | GetToolsKaro</title>
         <meta name="description" content={"Free square root calculator: find square roots, cube roots and any nth root of a number instantly, with the checking power shown. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/root-calculator/"} />

@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Expenditure Calculator Online Free – Track Expenses</title>
+        <title>Expenditure Calculator Free – Track Expenses | GetToolsKaro</title>
         <meta name="description" content={"Expenditure calculator free online: add daily expenses, see category totals and average spend, and find where your money goes. Private, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/expenditure-calculator/"} />

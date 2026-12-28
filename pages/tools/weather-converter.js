@@ -157,7 +157,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Weather Today &amp; Converter Free — Live City Weather</title>
+        <title>Weather Converter Free – Live City Weather | GetToolsKaro</title>
         <meta name="description" content={"Check live weather today for any city or country free: temperature, feels like, humidity, wind, rain chance and 7-day forecast, plus weather unit converter."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/weather-converter/"} />
