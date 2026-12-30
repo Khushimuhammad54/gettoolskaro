@@ -45,7 +45,7 @@ const META = {
     note: 'Estimate only, using the domestic tariff notified in S.R.O. 279(I)/2026. Your official bill is the final word.',
   },
   tax: {
-    slug: 'salary-tax-calculator-pakistan', title: 'Salary Tax Calculator Pakistan 2026-27 — No Sign-Up',
+    slug: 'salary-tax-calculator-pakistan', title: 'Salary Tax Calculator Pakistan 2026-27 Free Online — No Sign-Up | GetToolsKaro',
     h1: 'Salary Tax Calculator Pakistan', lede: 'See your monthly and yearly income tax on salary for 2026-27, with the new FBR slabs. Free, no sign-up.',
     desc: 'Salary tax calculator Pakistan 2026-27 free online: enter monthly salary and see FBR income tax, take-home pay and your tax slab. No sign-up needed.',
     steps: ['Enter your monthly taxable salary in rupees.', 'Tap Calculate.', 'Read your yearly tax, monthly tax and take-home pay.', 'Check which slab your salary falls in.'],
