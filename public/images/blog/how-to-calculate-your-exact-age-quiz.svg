@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0f766e"/>
+<circle cx="1080" cy="60" r="190" fill="#115e59"/>
+<circle cx="90" cy="590" r="150" fill="#14b8a6" opacity="0.35"/>
+<rect x="70" y="70" width="700" height="490" rx="36" fill="#fffbeb"/>
+<text x="120" y="165" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#b45309">QUIZ TIME</text>
+<text x="120" y="245" font-family="Arial, sans-serif" font-size="66" font-weight="bold" fill="#134e4a">Age Calculator</text>
+<text x="120" y="320" font-family="Arial, sans-serif" font-size="66" font-weight="bold" fill="#134e4a">Online Free</text>
+<text x="120" y="395" font-family="Arial, sans-serif" font-size="36" fill="#374151">Guess your exact age in days?</text>
+<text x="120" y="460" font-family="Arial, sans-serif" font-size="32" fill="#0f766e">Years + months + days in seconds</text>
+<rect x="120" y="485" width="300" height="56" rx="28" fill="#f59e0b"/>
+<text x="270" y="523" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#451a03" text-anchor="middle">SAVE THIS PIN</text>
+<g font-family="Arial, sans-serif" font-size="34" font-weight="bold">
+<rect x="830" y="120" width="300" height="95" rx="24" fill="#ffffff"/><text x="875" y="180" fill="#134e4a">A  9,131 days</text>
+<rect x="830" y="245" width="300" height="95" rx="24" fill="#fde68a"/><text x="875" y="305" fill="#134e4a">B  10,000 days</text>
+<rect x="830" y="370" width="300" height="95" rx="24" fill="#ffffff"/><text x="875" y="430" fill="#134e4a">C  Check mine!</text>
+</g>
+<text x="980" y="545" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#ffffff" text-anchor="middle">GetToolsKaro</text>
+</svg>

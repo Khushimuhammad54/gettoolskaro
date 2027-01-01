@@ -1,6 +1,6 @@
 # GetToolsKaro
 
-Last updated: 2026-12-28. Tools: 114. Guides: 99.
+Last updated: 2027-01-01. Tools: 114. Guides: 99.
 
 > GetToolsKaro is a free collection of 114 online tools — no sign-up and no watermarks. Most tools run in your browser, and some tools use a server or a public data service (listed under Privacy below). The blog has 99 practical how-to guides for many of the tools.
 
