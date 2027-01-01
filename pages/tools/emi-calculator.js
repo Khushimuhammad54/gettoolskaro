@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>EMI Calculator Free Online — Monthly Payment | GetToolsKaro</title>
-        <meta name="description" content={"Loan EMI calculator free online: find your monthly instalment for a home, car or personal loan from amount, rate and tenure. No sign-up, instant result."} />
+        <title>EMI Calculator — Monthly Instalment | GetToolsKaro</title>
+        <meta name="description" content={"EMI calculator free online: find your exact monthly instalment for a home, car or personal loan from amount, rate and tenure. No sign-up, instant result."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/emi-calculator/"} />
         <meta property="og:type" content={"website"} />

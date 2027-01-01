@@ -11,7 +11,7 @@ export default function Page() {
     <>
       <Head>
         <title>Loan Calculator Free — Total Cost & Interest | GetToolsKaro</title>
-        <meta name="description" content={"Loan calculator free online: see the total cost of a loan, total interest and repayment over the full term before you borrow. Compare offers, no sign-up."} />
+        <meta name="description" content={"Loan calculator free online: see the total cost of a loan, total interest and full repayment over the whole term — not just the monthly EMI — before you borrow. Compare offers, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/loan-calculator/"} />
         <meta property="og:type" content={"website"} />

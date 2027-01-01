@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>GBP to PKR Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>GBP to PKR Today — Live Pound Rate | GetToolsKaro</title>
         <meta name="description" content={"Convert GBP to PKR with today's live pound to Pakistani rupees rate. Free GBP to PKR converter — check the pound rate in Pakistan, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/gbp-to-pkr/"} />

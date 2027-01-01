@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>USD to PKR Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>USD to PKR Today — Live Dollar Rate | GetToolsKaro</title>
         <meta name="description" content={"Convert USD to PKR with today's live dollar rate in Pakistan. Free USD to PKR converter — 1 dollar to Pakistani rupees, updated daily, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/usd-to-pkr/"} />

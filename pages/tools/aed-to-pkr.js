@@ -7,7 +7,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>AED to PKR Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>AED to PKR Today — Live Dirham Rate | GetToolsKaro</title>
         <meta name="description" content={"Convert AED to PKR with today's live UAE Dirham rate in Pakistan. Free AED to Pakistani rupees converter for remittance and salary checks, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/aed-to-pkr/"} />

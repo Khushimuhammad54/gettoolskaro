@@ -10,7 +10,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Currency Converter Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>Currency Converter — Live Rates, 160+ | GetToolsKaro</title>
         <meta name="description" content={"Currency converter free online with live exchange rates for 160+ currencies like USD, PKR, EUR and GBP. Convert any amount instantly, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/currency-converter/"} />

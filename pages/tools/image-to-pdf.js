@@ -10,8 +10,8 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Image to PDF Converter Free — No Sign-Up | GetToolsKaro</title>
-        <meta name="description" content={"Convert images to PDF free online: combine JPG, PNG and WebP pictures into a single PDF file, one image per page. No sign-up needed."} />
+        <title>Image to PDF Converter Free — JPG, PNG, WebP | GetToolsKaro</title>
+        <meta name="description" content={"Convert images to PDF free online: combine any image format — JPG, PNG and WebP pictures into a single PDF file, one image per page. No sign-up needed."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/image-to-pdf/"} />
         <meta property="og:type" content={"website"} />

@@ -7,7 +7,7 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>SAR to PKR Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>SAR to PKR Today — Live Riyal Rate | GetToolsKaro</title>
         <meta name="description" content={"Convert SAR to PKR with today's live Saudi Riyal rate in Pakistan. Free SAR to Pakistani rupees converter for remittance and salary checks, no sign-up."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/sar-to-pkr/"} />
