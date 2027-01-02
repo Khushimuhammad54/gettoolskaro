@@ -140,7 +140,7 @@ await run('edit page bounds',async()=>{
  assert.match(await output.innerText(),/1 to 2/)
 })
 await run('metadata disclosure',async()=>{
- await loadPdf('pdf-to-pdfa','pa')
+ await loadPdf('pdf-metadata-editor','pa')
  await p.click('#tk-process')
  await output.locator('a[download="test-metadata.pdf"]').waitFor()
  assert.match(await output.innerText(),/does not certify/)

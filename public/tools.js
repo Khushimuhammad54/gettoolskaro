@@ -189,7 +189,7 @@ function $(e){return document.getElementById(e)}function show(e){e&&e.classList.
           p.drawText(text7, { x: x, y: y, size: size, font: font7, opacity: opacity, rotate: window.PDFLib.degrees(rot), color: window.PDFLib.rgb(0.5, 0.5, 0.5) });
         });
         download(await d7.save(), baseName(f7, '-watermarked', 'pdf'), 'application/pdf', 'Watermark added to every page.');
-      } else if (slug === 'pdf-to-pdfa') {
+      } else if (slug === 'pdf-metadata-editor') {
         var f8 = needFile('pa-file'); if (!f8 || !needLib('PDFLib')) return;
         var d8 = await loadLib(f8);
         if (val('pa-title').trim()) d8.setTitle(val('pa-title').trim());

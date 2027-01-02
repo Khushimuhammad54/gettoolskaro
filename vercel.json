@@ -320,6 +320,26 @@
       "source": "/tools/urdu-word-counter",
       "destination": "/tools/word-counter/?lang=urdu",
       "permanent": true
+    },
+    {
+      "source": "/tools/pdf-to-pdfa/",
+      "destination": "/tools/pdf-metadata-editor/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/pdf-to-pdfa",
+      "destination": "/tools/pdf-metadata-editor/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-convert-pdf-to-pdfa/",
+      "destination": "/blog/pdf-metadata-editor-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-convert-pdf-to-pdfa",
+      "destination": "/blog/pdf-metadata-editor-guide/",
+      "permanent": true
     }
   ],
   "headers": [

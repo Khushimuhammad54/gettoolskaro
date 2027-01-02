@@ -68,7 +68,7 @@ Merge, split, compress, rotate, watermark, sign, redact, OCR and convert PDF fil
 - [PDF to Excel](https://gettoolskaro.com/tools/pdf-to-excel/): Convert PDF to Excel free online: turn the text in your PDF into a real Excel spreadsheet (.xlsx) — one row per line, split into columns — ready to open and …
 - [PDF to JPG](https://gettoolskaro.com/tools/pdf-to-jpg/): Convert PDF to JPG and turn every page of your PDF into a JPG image — free, online, with no sign-up and no uploads. Your document never leaves your browser.
 - [PDF to Markdown](https://gettoolskaro.com/tools/pdf-to-markdown/): Convert PDF to markdown free online: turn any text-based PDF into clean Markdown (.md) — one heading per page, paragraphs in order — ready for GitHub, …
-- [PDF to PDF/A](https://gettoolskaro.com/tools/pdf-to-pdfa/): Convert PDF to PDFA for long-term archiving — your file is re-saved with embedded metadata (title, author and creation date) so it stays readable for years.
+- [PDF Metadata Editor](https://gettoolskaro.com/tools/pdf-metadata-editor/): Edit PDF title and author metadata in your browser. This tool does not convert or validate PDF/A.
 - [PDF to PNG](https://gettoolskaro.com/tools/pdf-to-png/): Convert PDF to PNG free online: turn every page of your PDF into a sharp PNG image — free, with no sign-up and no uploads.
 - [PDF to TXT](https://gettoolskaro.com/tools/pdf-to-txt/): Convert PDF to TXT free online: extract the text from any PDF as a plain .txt file — free, with no sign-up and no uploads.
 - [PDF to PowerPoint](https://gettoolskaro.com/tools/pdf-to-powerpoint/): Convert PDF to PowerPoint free online: each page of your PDF becomes a full slide in a real PowerPoint (.pptx) file — ready to open in PowerPoint or Google …
@@ -211,7 +211,7 @@ Practical how-to guides from the GetToolsKaro blog. Each guide explains the meth
 - [How to Convert Image to JPG Online Free](https://gettoolskaro.com/blog/how-to-convert-image-to-jpg/)
 - [Convert Image to PDF on Mobile & PC](https://gettoolskaro.com/blog/how-to-convert-image-to-pdf/)
 - [Convert PDF to Excel Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-excel/)
-- [Convert PDF to PDF/A Online Free](https://gettoolskaro.com/blog/how-to-convert-pdf-to-pdfa/)
+- [PDF Metadata Editor Guide: What Is PDF/A?](https://gettoolskaro.com/blog/pdf-metadata-editor-guide/)
 - [Convert PDF to PowerPoint Online](https://gettoolskaro.com/blog/how-to-convert-pdf-to-powerpoint/)
 - [Convert Weather Units Online Free](https://gettoolskaro.com/blog/how-to-convert-temperature-wind-and-pressure/)
 - [Convert Word to PDF Online Free](https://gettoolskaro.com/blog/how-to-convert-word-to-pdf/)

@@ -9,7 +9,7 @@ const NAV_GROUPS = [
     ['Word to PDF', '/tools/word-to-pdf/'], ['Excel to PDF', '/tools/excel-to-pdf/'], ['HTML to PDF', '/tools/html-to-pdf/'],
     ['PDF to PNG', '/tools/pdf-to-png/'], ['PDF to TXT', '/tools/pdf-to-txt/'],
     ['PDF to Excel', '/tools/pdf-to-excel/'], ['PDF to PowerPoint', '/tools/pdf-to-powerpoint/'],
-    ['Image to PDF', '/tools/image-to-pdf/'], ['Text to PDF', '/tools/text-to-pdf/'], ['PDF to Markdown', '/tools/pdf-to-markdown/'], ['PDF Metadata Editor', '/tools/pdf-to-pdfa/'], ['Edit PDF', '/tools/edit-pdf/'], ['Sign PDF', '/tools/sign-pdf/'], ['Redact PDF', '/tools/redact-pdf/'], ['Organize PDF', '/tools/organize-pdf/'], ['Rotate PDF', '/tools/rotate-pdf/'], ['Crop PDF', '/tools/crop-pdf/'], ['Remove Pages', '/tools/remove-pages/'], ['Page Numbers', '/tools/page-numbers/'], ['Watermark PDF', '/tools/watermark-pdf/'], ['Compare PDF', '/tools/compare-pdf/'], ['OCR PDF', '/tools/ocr-pdf/'], ['Scan to PDF', '/tools/scan-to-pdf/'], ['PDF Forms', '/tools/pdf-forms/'], 
+    ['Image to PDF', '/tools/image-to-pdf/'], ['Text to PDF', '/tools/text-to-pdf/'], ['PDF to Markdown', '/tools/pdf-to-markdown/'], ['PDF Metadata Editor', '/tools/pdf-metadata-editor/'], ['Edit PDF', '/tools/edit-pdf/'], ['Sign PDF', '/tools/sign-pdf/'], ['Redact PDF', '/tools/redact-pdf/'], ['Organize PDF', '/tools/organize-pdf/'], ['Rotate PDF', '/tools/rotate-pdf/'], ['Crop PDF', '/tools/crop-pdf/'], ['Remove Pages', '/tools/remove-pages/'], ['Page Numbers', '/tools/page-numbers/'], ['Watermark PDF', '/tools/watermark-pdf/'], ['Compare PDF', '/tools/compare-pdf/'], ['OCR PDF', '/tools/ocr-pdf/'], ['Scan to PDF', '/tools/scan-to-pdf/'], ['PDF Forms', '/tools/pdf-forms/'], 
     ['All PDF tools', '/tools/pdf-tools/'],
   ]},
   { title: 'Calculators', links: [

@@ -1,2 +1,2 @@
 import ChecklistTool from '../../components/ChecklistTool';
-export default function Page(){return <ChecklistTool kind="heic" title="HEIC to JPG" description="Convert HEIC to JPG online free. Turn iPhone HEIC photos into JPG files for forms, websites and Windows apps, with no sign-up or upload."/>;}
+export default function Page(){return <ChecklistTool dateModified="2027-01-02" updatedLabel="2 January 2027" guideHref="/blog/how-to-convert-heic-to-jpg/" guideLabel="Read the guide: how to convert HEIC to JPG" kind="heic" title="HEIC to JPG" description="Convert HEIC to JPG online free. Turn iPhone HEIC photos into JPG files for forms, websites and Windows apps, with no sign-up or upload."/>;}

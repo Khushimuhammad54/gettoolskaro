@@ -980,4 +980,25 @@ try {
       if (!body11.includes('youtube.com/@GetToolsKaro')) { console.log('FAIL blog missing YouTube channel link:', f11); process.exitCode = 1; }
     }
   }
-} catch (e) { console.log('FAIL audit-fix-28dec guard error:', e.message); process.exitCode = 1; }
+} catch (e) { 
+// Overlap rename guard (2 Jan 2027): old pdf-to-pdfa slugs must only live in
+// vercel.json redirects, never as internal links; renamed tool engine slug
+// must match the new route.
+try {
+  for (const f of files) {
+    const t = fs.readFileSync(f, 'utf8');
+    if (t.includes('/tools/pdf-to-pdfa/') || t.includes('/blog/how-to-convert-pdf-to-pdfa/')) {
+      console.log('OLD PDF/A SLUG LINK ' + path.relative(root, f)); failures++;
+    }
+  }
+  const toolsJs = fs.readFileSync(path.join(root, 'public/tools.js'), 'utf8');
+  if (!toolsJs.includes("slug === 'pdf-metadata-editor'")) { console.log('PDF METADATA ENGINE SLUG MISSING'); failures++; }
+  const vercel2 = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
+  for (const src of ['/tools/pdf-to-pdfa/', '/blog/how-to-convert-pdf-to-pdfa/']) {
+    if (!(vercel2.redirects || []).some((r) => r.source === src && r.permanent === true)) {
+      console.log('PDF/A RENAME REDIRECT MISSING: ' + src); failures++;
+    }
+  }
+} catch (e) { console.log('PDF/A RENAME GUARD ERROR: ' + e.message); failures++; }
+
+console.log('FAIL audit-fix-28dec guard error:', e.message); process.exitCode = 1; }
