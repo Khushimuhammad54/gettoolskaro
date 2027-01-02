@@ -14,7 +14,7 @@ export default function Page() {
 
         <title>114 Free Tools: PDF, Image & Calculators | GetToolsKaro</title>
         <meta name="google-site-verification" content={"k7ZhhCW7gsrzH6NSc-ZCB0meegzozj8mXume0Zb-xGU"} />
-        <meta name="description" content={"Explore 114 free online tools for PDF conversion, image compression, calculators, file converters and more. No sign-up; many tools work in your browser."} />
+        <meta name="description" content={"Explore 114 free online tools for PDF, image compression, calculators and converters. No sign-up; files stay private in your browser."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/"} />
         <meta property="og:type" content={"website"} />
@@ -23,7 +23,7 @@ export default function Page() {
         <meta property="og:url" content={"https://gettoolskaro.com/"} />
         <meta name="twitter:card" content={"summary_large_image"} />
         <meta name="twitter:title" content={"114 Free Tools: PDF, Image & Calculators | GetToolsKaro"} />
-        <meta name="twitter:description" content={"Explore 114 free online tools for PDF conversion, image compression, calculators, file converters and more. No sign-up; many tools work in your browser."} />
+        <meta name="twitter:description" content={"Explore 114 free online tools for PDF, image compression, calculators and converters. No sign-up; files stay private in your browser."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=home"} />
         <meta property="og:image:alt" content={"114 Free Tools: PDF, Image & Calculators | GetToolsKaro — GetToolsKaro"} />
