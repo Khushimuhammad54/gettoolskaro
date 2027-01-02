@@ -26,3 +26,26 @@
 header.site .logo .logo-text{color:inherit;white-space:nowrap}
 header.site .logo .logo-text span{color:var(--blue,#1855cb)}
 .cv-name{font-size:1.6rem;font-weight:800;line-height:1.2}
+
+/* Dashboard tool cards same-to-same as homepage category cards (Khushi, 2 Jan 2027):
+   bara lal icon centre mein, koi box nahi, card/icon/title/description/grid
+   measurements homepage .tk-catsec .tk-grid .card walay. Search/filter/star/
+   recently-used dashboard features waisay hi hain. */
+.page-main #dash-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.page-main #dash-grid>.tool-card{background:#fff;border:1px solid var(--tk-line);border-radius:16px;padding:1.15rem 1rem 1.05rem;box-shadow:var(--tk-shadow-sm);transition:transform .18s var(--tk-ease),box-shadow .18s var(--tk-ease),border-color .18s var(--tk-ease)}
+.page-main #dash-grid>.tool-card:hover{transform:translateY(-3px);border-color:#b9c0cf;box-shadow:0 12px 26px rgba(16,24,40,.10)}
+.page-main #dash-grid>.tool-card>a{display:flex;flex-direction:column;height:100%;padding:0;text-align:left}
+.page-main #dash-grid>.tool-card .ic{display:flex;align-items:center;justify-content:center;width:auto;height:auto;background:none;border-radius:0;color:var(--tk-red);margin:0 0 .55rem;padding:0}
+.page-main #dash-grid>.tool-card .ic svg{width:2.25rem;height:2.25rem;color:inherit}
+.page-main #dash-grid>.tool-card h3{font-size:1rem;line-height:20px;font-weight:650;margin:0 0 .3rem;letter-spacing:normal;color:var(--tk-ink)}
+.page-main #dash-grid>.tool-card p{font-size:.84rem;line-height:1.45;margin:0;color:var(--tk-muted)}
+@media(max-width:1100px){.page-main #dash-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+@media(max-width:767px){
+.page-main .wrap:has(#dash-grid){padding-inline:14px!important}
+.page-main #dash-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.7rem!important}
+.page-main #dash-grid>.tool-card{padding:.95rem .85rem;border-radius:14px}
+.page-main #dash-grid>.tool-card .ic svg{width:1.9rem;height:1.9rem}
+.page-main #dash-grid>.tool-card h3{font-size:16px}
+.page-main #dash-grid>.tool-card p{font-size:.8rem}
+}
+@media(max-width:360px){.page-main #dash-grid{grid-template-columns:minmax(0,1fr)!important}}
