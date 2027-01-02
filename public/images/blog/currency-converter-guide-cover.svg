@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0b3b39"/>
+<circle cx="1050" cy="90" r="220" fill="#0d9488" opacity="0.35"/>
+<circle cx="90" cy="560" r="180" fill="#f59e0b" opacity="0.22"/>
+<text x="70" y="120" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#5eead4">RATE CHECK • BEFORE YOU EXCHANGE</text>
+<text x="70" y="205" font-family="Arial, sans-serif" font-size="76" font-weight="bold" fill="#ffffff">Currency Converter</text>
+<text x="70" y="290" font-family="Arial, sans-serif" font-size="76" font-weight="bold" fill="#fbbf24">Online Free</text>
+<rect x="70" y="340" width="470" height="96" rx="20" fill="#ffffff"/>
+<text x="100" y="402" font-family="Arial, sans-serif" font-size="44" font-weight="bold" fill="#0b3b39">100 USD</text>
+<text x="565" y="410" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="#5eead4">⇄</text>
+<rect x="650" y="340" width="470" height="96" rx="20" fill="#f59e0b"/>
+<text x="680" y="402" font-family="Arial, sans-serif" font-size="44" font-weight="bold" fill="#1f2937">? PKR</text>
+<text x="70" y="520" font-family="Arial, sans-serif" font-size="38" fill="#e5e7eb">Live rates • 160+ currencies • No sign-up</text>
+<text x="70" y="580" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#5eead4">GetToolsKaro.com</text>
+</svg>

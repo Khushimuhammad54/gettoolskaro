@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#fff7ed"/>
+<text x="60" y="105" font-family="Arial" font-size="56" font-weight="bold" fill="#7c2d12">Do Not Accept the First Rate</text>
+<rect x="60" y="160" width="510" height="330" rx="24" fill="#fee2e2"/>
+<text x="95" y="235" font-family="Arial" font-size="42" font-weight="bold" fill="#991b1b">✕ Wrong way</text>
+<text x="95" y="310" font-family="Arial" font-size="33" fill="#374151">Take the first offer.</text>
+<text x="95" y="365" font-family="Arial" font-size="33" fill="#374151">Ignore the fee.</text>
+<text x="95" y="420" font-family="Arial" font-size="33" fill="#374151">Lose money quietly.</text>
+<rect x="630" y="160" width="510" height="330" rx="24" fill="#d1fae5"/>
+<text x="665" y="235" font-family="Arial" font-size="42" font-weight="bold" fill="#065f46">✓ Right way</text>
+<text x="665" y="310" font-family="Arial" font-size="33" fill="#374151">Check the live rate first.</text>
+<text x="665" y="365" font-family="Arial" font-size="33" fill="#374151">Compare final amounts.</text>
+<text x="665" y="420" font-family="Arial" font-size="33" fill="#374151">Ask about all fees.</text>
+<text x="60" y="575" font-family="Arial" font-size="30" font-weight="bold" fill="#b45309">GetToolsKaro.com</text>
+</svg>
