@@ -63,8 +63,8 @@ for (const f of files) {
   const t = fs.readFileSync(f, 'utf8');
   const rel = path.relative(root, f);
   for (const m of t.matchAll(/<title>([^<]+)<\/title>/g)) {
-    // Khushi approved exact homepage title (62 chars) 2026-12-22; do not shorten it.
-    if (m[1].length > 60 && m[1] !== '114 Free Online Tools: PDF, Image & Calculators | GetToolsKaro') { console.log(`TITLE >60 (${m[1].length}) ${rel}: ${m[1]}`); failures++; }
+    // Homepage title shortened to 55 chars at Khushi order 2026-12-30, live 2027-01-02; no >60 exception.
+    if (m[1].length > 60) { console.log(`TITLE >60 (${m[1].length}) ${rel}: ${m[1]}`); failures++; }
   }
   if (rel.startsWith('pages/') && !path.basename(rel).startsWith('_')) {
     for (const m of t.matchAll(/<meta name="robots" content=\{"([^"]+)"\} \/>/g)) {
