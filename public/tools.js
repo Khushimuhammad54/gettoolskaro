@@ -128,11 +128,53 @@ function $(e){return document.getElementById(e)}function show(e){e&&e.classList.
       show('Working…');
       if (slug === 'compress-pdf') {
         var f = needFile('cmp-file'); if (!f || !needLib('PDFLib')) return;
+        var mode = val('cmp-mode', 'recommended');
+        var modes = {
+          recommended: { dpi: 150, q: 0.8, label: 'Recommended' },
+          strong: { dpi: 120, q: 0.65, label: 'Strong' },
+          maximum: { dpi: 96, q: 0.5, label: 'Maximum' }
+        };
         var doc = await loadLib(f);
         doc.setTitle(''); doc.setAuthor(''); doc.setSubject(''); doc.setKeywords([]); doc.setProducer('GetToolsKaro'); doc.setCreator('GetToolsKaro');
-        var bytes = await doc.save({ useObjectStreams: true });
+        var lossless = await doc.save({ useObjectStreams: true });
+        var bytes = lossless, note = '';
+        if (mode !== 'lossless' && modes[mode]) {
+          if (!needLib('pdfjsLib')) return;
+          var cfg = modes[mode];
+          var src = await pdfJsDoc(f);
+          var outDoc = await window.PDFLib.PDFDocument.create();
+          for (var p = 1; p <= src.numPages; p++) {
+            show('Compressing page ' + p + ' of ' + src.numPages + '…');
+            var page = await src.getPage(p);
+            var vp1 = page.getViewport({ scale: 1 });
+            var vp = page.getViewport({ scale: cfg.dpi / 72 });
+            var cv = document.createElement('canvas');
+            cv.width = Math.round(vp.width); cv.height = Math.round(vp.height);
+            var ctx = cv.getContext('2d');
+            ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, cv.width, cv.height);
+            await page.render({ canvasContext: ctx, viewport: vp }).promise;
+            var blob = await new Promise(function (res) { cv.toBlob(res, 'image/jpeg', cfg.q); });
+            cv.width = 0; cv.height = 0;
+            var img = await outDoc.embedJpg(await blob.arrayBuffer());
+            var np = outDoc.addPage([vp1.width, vp1.height]);
+            np.drawImage(img, { x: 0, y: 0, width: vp1.width, height: vp1.height });
+          }
+          outDoc.setProducer('GetToolsKaro'); outDoc.setCreator('GetToolsKaro');
+          var raster = await outDoc.save({ useObjectStreams: true });
+          if (raster.length < lossless.length) {
+            bytes = raster;
+            note = ' ' + cfg.label + ' mode recompressed the page images, so text is now part of the page image and cannot be selected.';
+          } else {
+            note = ' Image recompression did not make this file smaller, so the text-safe version was kept.';
+          }
+        } else if (mode === 'lossless') {
+          note = ' Keep-text mode: text and quality are unchanged.';
+        }
+        var saved = f.size - bytes.length;
+        var pct = saved > 0 ? Math.round(saved / f.size * 100) : 0;
         download(bytes, baseName(f, '-compressed', 'pdf'), 'application/pdf',
-          'Compressed: ' + kb(f.size) + ' → ' + kb(bytes.length) + (bytes.length >= f.size ? ' (already well optimised, so it did not shrink much).' : '.'));
+          'Before: ' + kb(f.size) + ' → After: ' + kb(bytes.length) +
+          (saved > 0 ? ' — saved ' + pct + '%.' : ' — the size did not go down; this PDF is already well optimised.') + note);
       } else if (slug === 'rotate-pdf') {
         var f2 = needFile('rt-file'); if (!f2 || !needLib('PDFLib')) return;
         var d2 = await loadLib(f2), angle = parseInt(val('rt-angle', '90'), 10) || 90;
