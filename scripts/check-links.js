@@ -642,6 +642,63 @@ try {
   const pak = fs.readFileSync(path.join(root, 'components/PakistanTool.js'), 'utf8');
   for (const m of pak.matchAll(/desc: '([^']+)'/g)) checkDesc(m[1], 'components/PakistanTool.js');
 } catch (e) { console.log('META DESCRIPTION GUARD ERROR: ' + e.message); failures++; }
+
+// Overlap guard (Khushi, 2 Jan 2027): exact duplicate title/H1/meta across
+// tool+blog pages fails. Near-duplicate titles (token similarity >= 0.85)
+// and tool pages with no blog guide link warn, so a new page cannot quietly
+// target the same intent as an existing page. Old PDF/A slugs may only live
+// in vercel.json redirects.
+try {
+  const overlapPages = [];
+  for (const section of ['tools', 'blog']) {
+    for (const f of walk(path.join(root, 'pages', section))) {
+      const rel = path.relative(root, f);
+      if (rel.endsWith('/index.js')) continue;
+      const t = fs.readFileSync(f, 'utf8');
+      const title = (t.match(/<title>([^<]+)<\/title>/) || [])[1]
+        || ((t.match(/seoTitle="([^"]+)"/) || [])[1] ? (t.match(/seoTitle="([^"]+)"/)[1] + ' | GetToolsKaro') : '')
+        || ((t.match(/<ChecklistTool[^>]*title="([^"]+)"/) || [])[1] || '');
+      const h1 = (t.match(/<h1[^>]*>([^<]+)<\/h1>/) || [])[1]
+        || (t.match(/<ChecklistTool[^>]*title="([^"]+)"/) || [])[1] || '';
+      const meta = (t.match(/name="description" content=\{"([^"]*)"\}/) || [])[1]
+        || (t.match(/<ChecklistTool[^>]*description="([^"]*)"/) || [])[1] || '';
+      overlapPages.push({ rel, section, title, h1, meta, text: t });
+      if (t.includes('/tools/pdf-to-pdfa/') || t.includes('/blog/how-to-convert-pdf-to-pdfa/')) {
+        console.log('OLD PDF/A SLUG LINK ' + rel); failures++;
+      }
+    }
+  }
+  for (const field of ['title', 'h1', 'meta']) {
+    const seen = new Map();
+    for (const pg of overlapPages) {
+      const key = pg[field].toLowerCase().replace(/\s+/g, ' ').trim();
+      if (!key) continue;
+      if (seen.has(key)) { console.log(`OVERLAP EXACT DUPLICATE ${field}: ${seen.get(key)} = ${pg.rel}: ${pg[field]}`); failures++; }
+      else seen.set(key, pg.rel);
+    }
+  }
+  const stop = new Set(['free','online','gettoolskaro','blog','no','sign','up','the','a','an','to','and','for','with']);
+  const toks = (x) => new Set((x.toLowerCase().match(/[a-z0-9]+/g) || []).filter((w) => !stop.has(w)));
+  let near = 0;
+  for (let i = 0; i < overlapPages.length; i++) {
+    for (let j = i + 1; j < overlapPages.length; j++) {
+      const A = toks(overlapPages[i].title), B = toks(overlapPages[j].title);
+      if (!A.size || !B.size) continue;
+      const sim = [...A].filter((w) => B.has(w)).length / new Set([...A, ...B]).size;
+      if (sim >= 0.85) { near++; console.log(`WARN OVERLAP NEAR-DUPLICATE TITLE ${sim.toFixed(2)}: ${overlapPages[i].rel} <> ${overlapPages[j].rel}`); }
+    }
+  }
+  console.log(`OVERLAP GUARD: ${overlapPages.length} tool/blog pages, ${near} near-duplicate title warning(s)`);
+  const toolsJs2 = fs.readFileSync(path.join(root, 'public/tools.js'), 'utf8');
+  if (!toolsJs2.includes("slug === 'pdf-metadata-editor'")) { console.log('PDF METADATA ENGINE SLUG MISSING'); failures++; }
+  const vercel2 = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
+  for (const src of ['/tools/pdf-to-pdfa/', '/blog/how-to-convert-pdf-to-pdfa/']) {
+    if (!(vercel2.redirects || []).some((r) => r.source === src && r.permanent === true)) {
+      console.log('PDF/A RENAME REDIRECT MISSING: ' + src); failures++;
+    }
+  }
+} catch (e) { console.log('OVERLAP GUARD ERROR: ' + e.message); failures++; }
+
   console.log(failures ? `\nFAIL: ${failures} issue(s)` : '\nOK: titles, internal and external links clean');
   process.exit(failures ? 1 : 0);
 })();
@@ -981,24 +1038,4 @@ try {
     }
   }
 } catch (e) { 
-// Overlap rename guard (2 Jan 2027): old pdf-to-pdfa slugs must only live in
-// vercel.json redirects, never as internal links; renamed tool engine slug
-// must match the new route.
-try {
-  for (const f of files) {
-    const t = fs.readFileSync(f, 'utf8');
-    if (t.includes('/tools/pdf-to-pdfa/') || t.includes('/blog/how-to-convert-pdf-to-pdfa/')) {
-      console.log('OLD PDF/A SLUG LINK ' + path.relative(root, f)); failures++;
-    }
-  }
-  const toolsJs = fs.readFileSync(path.join(root, 'public/tools.js'), 'utf8');
-  if (!toolsJs.includes("slug === 'pdf-metadata-editor'")) { console.log('PDF METADATA ENGINE SLUG MISSING'); failures++; }
-  const vercel2 = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
-  for (const src of ['/tools/pdf-to-pdfa/', '/blog/how-to-convert-pdf-to-pdfa/']) {
-    if (!(vercel2.redirects || []).some((r) => r.source === src && r.permanent === true)) {
-      console.log('PDF/A RENAME REDIRECT MISSING: ' + src); failures++;
-    }
-  }
-} catch (e) { console.log('PDF/A RENAME GUARD ERROR: ' + e.message); failures++; }
-
 console.log('FAIL audit-fix-28dec guard error:', e.message); process.exitCode = 1; }
