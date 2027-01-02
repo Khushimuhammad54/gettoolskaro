@@ -10,12 +10,12 @@ export default function Page() {
   return (
     <>
       <Head>
-        <title>Convert PDF to Excel Free Online — No Sign-Up | GetToolsKaro</title>
+        <title>PDF to Excel Free — Tables to XLSX | GetToolsKaro</title>
         <meta name="description" content={"Convert PDF to Excel free online: turn PDF tables and text into a real .xlsx spreadsheet, one row per line. No sign-up, no uploads."} />
         <meta name="robots" content={"index, follow, max-image-preview:large"} />
         <link rel="canonical" href={"https://gettoolskaro.com/tools/pdf-to-excel/"} />
         <meta property="og:type" content={"website"} />
-        <meta property="og:title" content={"Convert PDF to Excel Free Online | GetToolsKaro"} />
+        <meta property="og:title" content={"PDF to Excel Free — Tables to XLSX | GetToolsKaro"} />
         <meta property="og:description" content={"Convert PDF to Excel free online: turn PDF tables and text into a real .xlsx spreadsheet, one row per line. No sign-up, no uploads."} />
         <meta property="og:url" content={"https://gettoolskaro.com/tools/pdf-to-excel/"} />
         <meta property="og:image" content={"https://gettoolskaro.com/api/og?tool=pdf-to-excel"} />
@@ -23,10 +23,10 @@ export default function Page() {
         <meta property="og:image:width" content={"1200"} />
         <meta property="og:image:height" content={"630"} />
         <meta name="twitter:card" content={"summary_large_image"} />
-        <meta name="twitter:title" content={"Convert PDF to Excel Free Online | GetToolsKaro"} />
+        <meta name="twitter:title" content={"PDF to Excel Free — Tables to XLSX | GetToolsKaro"} />
         <meta name="twitter:description" content={"Convert PDF to Excel free online: turn PDF tables and text into a real .xlsx spreadsheet, one row per line. No sign-up, no uploads."} />
         <meta name="twitter:image" content={"https://gettoolskaro.com/api/og?tool=pdf-to-excel"} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2027-01-01\", \"name\": \"PDF to Excel\", \"url\": \"https://gettoolskaro.com/tools/pdf-to-excel/\", \"description\": \"Convert PDF to Excel free online: turn PDF tables and text into a real .xlsx spreadsheet, one row per line. No sign-up, no uploads.\"}" }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"dateModified\": \"2027-01-02\", \"name\": \"PDF to Excel\", \"url\": \"https://gettoolskaro.com/tools/pdf-to-excel/\", \"description\": \"Convert PDF to Excel free online: turn PDF tables and text into a real .xlsx spreadsheet, one row per line. No sign-up, no uploads.\"}" }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How do I convert PDF to Excel?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Choose a PDF and press Convert to Excel. Each line of text becomes a spreadsheet row, split into columns on tabs or commas, and downloads as a .xlsx file.\"}},{\"@type\":\"Question\",\"name\":\"Will my tables come out perfectly?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tables with clear rows usually come out well, but complex layouts may need tidying in Excel afterwards — the tool follows the PDF's text order.\"}},{\"@type\":\"Question\",\"name\":\"Is my PDF uploaded anywhere?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The conversion happens entirely in your browser. Your file never leaves your device.\"}},{\"@type\":\"Question\",\"name\":\"Is the PDF to Excel converter free with no sign-up?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes — this PDF to Excel converter is free with no sign-up. Turn PDF tables into a real .xlsx spreadsheet in your browser; nothing is uploaded.\"}}]}" }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gettoolskaro.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Tools Dashboard\", \"item\": \"https://gettoolskaro.com/dashboard/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"PDF to Excel\", \"item\": \"https://gettoolskaro.com/tools/pdf-to-excel/\"}]}" }} />
 </Head>
